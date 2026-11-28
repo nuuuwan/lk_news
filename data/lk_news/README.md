@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--28_23:51:06-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--29_01:51:07-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,296** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-28**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,297** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-28-dailymirrorlk-b8efa5f0",
-    "num": "dailymirrorlk-b8efa5f0",
-    "date_str": "2026-11-28",
-    "description": "Navy, Coast Guard seize dinghy suspected of carrying narcotics off Mirissa",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-Coast-Guard-seize-dinghy-suspected-of-carrying-narcotics-off-Mirissa/108-355994",
+    "doc_id": "2026-11-29-dailymirrorlk-b8a7ca60",
+    "num": "dailymirrorlk-b8a7ca60",
+    "date_str": "2026-11-29",
+    "description": "Several arrested over display of Prabhakaran photographs at remembrance events",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Several-arrested-over-display-of-Prabhakaran-photographs-at-remembrance-events/108-355995",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1795877200.0
+    "time_ut": 1795890936.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-29 | `dailymirrorlk-b8a7ca60` | Several arrested over display of Prabhakaran photographs at remembrance events | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-b8a7ca60)
 - 2026-11-28 | `dailymirrorlk-b8efa5f0` | Navy, Coast Guard seize dinghy suspected of carrying narcotics off Mirissa | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-dailymirrorlk-b8efa5f0)
 - 2026-11-28 | `dailymirrorlk-741228db` | Colombo landmarks turn orange against GBV | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-dailymirrorlk-741228db)
 - 2026-11-28 | `dailymirrorlk-186ce023` | Afghanistan explosion kills 10 students and injures more than 100, official says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-dailymirrorlk-186ce023)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-11-28 | `virakesarilk-8febd8f0` | அநுராதபுரத்தில் பிக்குகள் மீது பொலிஸார் கடும் நடவடிக்கை; யாழ்ப்பாணத்தில் விடுதலைப் புலிகள் நினைவேந்தலுக்கு அனுமதி – தயாசிறி ஜயசேகர விமர்சனம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-8febd8f0)
 - 2026-11-28 | `virakesarilk-83b28b8b` | நடிகர் ஸ்ரீ ஆதவ் நடிக்கும் 'கோரைக்காரன் 'படத்தின் முன்னோட்டம் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-83b28b8b)
 - 2026-11-28 | `virakesarilk-5fc247d2` | நடிகர்கள் பிரபுதேவா - யோகி பாபு இணைந்து கலக்கும் 'மூன் வாக் ' படத்தின் முன்னோட்டம் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-5fc247d2)
-- 2026-11-28 | `virakesarilk-c2f2c07b` | நூதன முறையில் 'ட்ரெயின்' திரைப்படத்தை விளம்பரப்படுத்தும் படக்குழு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-c2f2c07b)
 
 ---
 
