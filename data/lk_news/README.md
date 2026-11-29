@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--29_21:52:36-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--29_23:54:54-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,353** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,354** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-29-dailymirrorlk-23694b6a",
-    "num": "dailymirrorlk-23694b6a",
+    "doc_id": "2026-11-29-dailymirrorlk-4db146a5",
+    "num": "dailymirrorlk-4db146a5",
     "date_str": "2026-11-29",
-    "description": "Lalkantha questions justification for planned public sector strike",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Lalkantha-questions-justification-for-planned-public-sector-strike/108-356022",
+    "description": "Sri Lanka A clinch Rising Stars title in one-wicket thriller",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-A-clinch-Rising-Stars-title-in-one-wicket-thriller/108-356023",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1795964157.0
+    "time_ut": 1795973486.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-29 | `dailymirrorlk-4db146a5` | Sri Lanka A clinch Rising Stars title in one-wicket thriller | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-4db146a5)
 - 2026-11-29 | `dailymirrorlk-23694b6a` | Lalkantha questions justification for planned public sector strike | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-23694b6a)
 - 2026-11-29 | `dailymirrorlk-d23929cf` | Schools to remain open tomorrow; examinations to proceed as scheduled: PM | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-d23929cf)
 - 2026-11-29 | `dailymirrorlk-bb9c1f06` | Leo Club launches child safety project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-bb9c1f06)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-11-29 | `dailymirrorlk-00f7ee93` | SLTB assures normal bus services tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-00f7ee93)
 - 2026-11-29 | `virakesarilk-97d1b29c` | 11 மாவட்டங்களுக்கு கடும் மின்னல் தாக்கம் தொடர்பில் எச்சரிக்கை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-virakesarilk-97d1b29c)
 - 2026-11-29 | `virakesarilk-7162db60` | தம்பலகாமத்தில் நெல் உலர்த்தும் இயந்திரம் மற்றும் பாரம்பரிய உணவு உற்பத்தி நிலையம் அமைக்க 15 இலட்சம் ரூபா ஒதுக்கீடு – பிரதியமைச்சர் அருண் ஹேமச்சந்திரா நேரில் ஆய்வு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-virakesarilk-7162db60)
-- 2026-11-29 | `virakesarilk-6876a7a6` | சாதாரண புகைப்படக் கழகத்திலிருந்து பல மில்லியன் பார்வைகளை ஈர்க்கும் முன்னணி மாணவர் ஊடக நிறுவனமாக வளர்ந்த புனித பேதுரு கல்லூரியின் 'பீட்டரைட் மீடியா'! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-virakesarilk-6876a7a6)
 
 ---
 
