@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--29_09:54:05-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--29_11:57:27-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,299** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,304** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-29-dailymirrorlk-2f681d29",
-    "num": "dailymirrorlk-2f681d29",
+    "doc_id": "2026-11-29-dailymirrorlk-f8778631",
+    "num": "dailymirrorlk-f8778631",
     "date_str": "2026-11-29",
-    "description": "Three suspects arrested over shooting death of former Army Lieutenant Colonel",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Three-suspects-arrested-over-shooting-death-of-former-Army-Lieutenant-Colonel/108-355997",
+    "description": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "url_metadata": "https://www.dailymirror.lk/international/OpenAI-counter-sues-Apple-over-alleged-theft-of-trade-secrets/107-356003",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1795922988.0
+    "time_ut": 1795932246.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-29 | `dailymirrorlk-f8778631` | OpenAI counter-sues Apple over alleged theft of trade secrets | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-f8778631)
+- 2026-11-29 | `dailymirrorlk-1e9935ac` | Central Province schools told to proceed with term-end examinations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-1e9935ac)
+- 2026-11-29 | `dailymirrorlk-97b6085e` | Over 1,000 litres of petrol mistakenly unloaded into diesel tank at Hingurakgoda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-97b6085e)
+- 2026-11-29 | `dailymirrorlk-e0919431` | Dozens killed in Myanmar military strikes on wedding venue and school | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-e0919431)
+- 2026-11-29 | `dailymirrorlk-7d393b5b` | Three arrested over murder and burial of missing man in Polgasowita | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-7d393b5b)
 - 2026-11-29 | `dailymirrorlk-2f681d29` | Three suspects arrested over shooting death of former Army Lieutenant Colonel | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-2f681d29)
 - 2026-11-29 | `dailymirrorlk-5729fa51` | Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-5729fa51)
 - 2026-11-29 | `dailymirrorlk-b8a7ca60` | Several arrested over display of Prabhakaran photographs at remembrance events | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-b8a7ca60)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-11-28 | `virakesarilk-8c267b8d` | திருப்பரங்குன்றம் மலை தீபத்தூணில் உச்ச நீதிமன்ற உத்தரவின்படி கார்த்திகை தீபம் ஏற்றப்பட்டது! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-8c267b8d)
 - 2026-11-28 | `virakesarilk-dfc1932b` | வடக்கில் தடை செய்யப்பட்ட சின்னங்கள் பயன்படுத்தப்பட்டால் சட்ட நடவடிக்கை : ஆனந்த விஜேபால! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-dfc1932b)
 - 2026-11-28 | `virakesarilk-09b7c2d5` | 1983 கறுப்பு ஜூலை தாக்கங்கள் குறித்து ஆராய பாராளுமன்ற விசேட தெரிவுக்குழு நியமனம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-09b7c2d5)
-- 2026-11-28 | `dailymirrorlk-c2a0cd63` | Prabhakaran speech excerpts at Maaveerar Day event raise concerns | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-dailymirrorlk-c2a0cd63)
-- 2026-11-28 | `virakesarilk-365756b0` | முன்னாள் தமிழீழ காவல்துறையினரின் செயற்பாடுகளுடன் தற்போதைய பொலிஸாரை ஒப்பிட்டு விமர்சித்தார் துரைராசா ரவிகரன் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-365756b0)
-- 2026-11-28 | `dailymirrorlk-5d6626c8` | O/L tuition classes, guess papers banned from Dec. 2 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-dailymirrorlk-5d6626c8)
-- 2026-11-28 | `virakesarilk-fe2abc67` | மட்டக்களப்பு மற்றும் வடக்கு-கிழக்கு காணிகள் விடுவிப்பு : இரா. சாணக்கியன் பாராளுமன்றத்தில் வலியுறுத்தல்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-fe2abc67)
-- 2026-11-28 | `virakesarilk-8febd8f0` | அநுராதபுரத்தில் பிக்குகள் மீது பொலிஸார் கடும் நடவடிக்கை; யாழ்ப்பாணத்தில் விடுதலைப் புலிகள் நினைவேந்தலுக்கு அனுமதி – தயாசிறி ஜயசேகர விமர்சனம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-8febd8f0)
 
 ---
 
