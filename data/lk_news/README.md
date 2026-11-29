@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--29_11:57:27-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--29_13:54:01-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,304** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,308** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-29-dailymirrorlk-f8778631",
-    "num": "dailymirrorlk-f8778631",
+    "doc_id": "2026-11-29-dailymirrorlk-74758c62",
+    "num": "dailymirrorlk-74758c62",
     "date_str": "2026-11-29",
-    "description": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-    "url_metadata": "https://www.dailymirror.lk/international/OpenAI-counter-sues-Apple-over-alleged-theft-of-trade-secrets/107-356003",
+    "description": "Western Province third-term examinations to proceed as scheduled",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Western-Province-third-term-examinations-to-proceed-as-scheduled/108-356007",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1795932246.0
+    "time_ut": 1795937168.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-29 | `dailymirrorlk-74758c62` | Western Province third-term examinations to proceed as scheduled | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-74758c62)
+- 2026-11-29 | `dailymirrorlk-7e42ea8d` | Petroleum distributors to hoist black flags, assure uninterrupted fuel supply | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-7e42ea8d)
+- 2026-11-29 | `dailymirrorlk-2a821468` | IRD extends tax return deadline to December 14 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-2a821468)
+- 2026-11-29 | `dailymirrorlk-8a7d719c` | Railway Station Masters’ 103rd annual general meeting held | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-8a7d719c)
 - 2026-11-29 | `dailymirrorlk-f8778631` | OpenAI counter-sues Apple over alleged theft of trade secrets | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-f8778631)
 - 2026-11-29 | `dailymirrorlk-1e9935ac` | Central Province schools told to proceed with term-end examinations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-1e9935ac)
 - 2026-11-29 | `dailymirrorlk-97b6085e` | Over 1,000 litres of petrol mistakenly unloaded into diesel tank at Hingurakgoda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-97b6085e)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-11-28 | `dailymirrorlk-fb9d6972` | Fourteen found dead on migrant boat off Spain’s Canary Islands | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-dailymirrorlk-fb9d6972)
 - 2026-11-28 | `virakesarilk-372cd2f6` | பாதுகாப்பு அமைச்சுக்கான நிதி ஒதுக்கீடு 81 மேலதிக வாக்குகளால் நிறைவேற்றம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-372cd2f6)
 - 2026-11-28 | `virakesarilk-3134ca04` | பல மாவட்டங்களுக்கான மண்சரிவு அபாய எச்சரிக்கைகள் புதுப்பிப்பு: தேசிய கட்டிட ஆராய்ச்சி நிறுவனம் அறிவிப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-3134ca04)
-- 2026-11-28 | `dailymirrorlk-81401577` | Vijitha Herath meets Indian PM Modi in New Delhi | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-dailymirrorlk-81401577)
-- 2026-11-28 | `virakesarilk-8c267b8d` | திருப்பரங்குன்றம் மலை தீபத்தூணில் உச்ச நீதிமன்ற உத்தரவின்படி கார்த்திகை தீபம் ஏற்றப்பட்டது! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-8c267b8d)
-- 2026-11-28 | `virakesarilk-dfc1932b` | வடக்கில் தடை செய்யப்பட்ட சின்னங்கள் பயன்படுத்தப்பட்டால் சட்ட நடவடிக்கை : ஆனந்த விஜேபால! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-dfc1932b)
-- 2026-11-28 | `virakesarilk-09b7c2d5` | 1983 கறுப்பு ஜூலை தாக்கங்கள் குறித்து ஆராய பாராளுமன்ற விசேட தெரிவுக்குழு நியமனம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-28-virakesarilk-09b7c2d5)
 
 ---
 

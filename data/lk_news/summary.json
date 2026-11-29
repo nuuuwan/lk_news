@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-11-29 11:56:46",
-  "n_docs": 137304,
+  "time_updated": "2026-11-29 13:53:11",
+  "n_docs": 137308,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137304,
+  "n_docs_with_text": 137308,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-11-29",
-  "dataset_size": 2120692635,
+  "dataset_size": 2120724708,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "en",
-    "si"
+    "si",
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-29-dailymirrorlk-f8778631",
-    "num": "dailymirrorlk-f8778631",
+    "doc_id": "2026-11-29-dailymirrorlk-74758c62",
+    "num": "dailymirrorlk-74758c62",
     "date_str": "2026-11-29",
-    "description": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-    "url_metadata": "https://www.dailymirror.lk/international/OpenAI-counter-sues-Apple-over-alleged-theft-of-trade-secrets/107-356003",
+    "description": "Western Province third-term examinations to proceed as scheduled",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Western-Province-third-term-examinations-to-proceed-as-scheduled/108-356007",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1795932246.0
+    "time_ut": 1795937168.0
   }
 }
