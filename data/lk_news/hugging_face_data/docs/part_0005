@@ -125000,5 +125000,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1795937168.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-29-dailymirrorlk-8f43930f",
+    "num": "dailymirrorlk-8f43930f",
+    "date_str": "2026-11-29",
+    "description": "Over 20 injured as SLTB bus overturns in Hasalaka",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-20-injured-as-SLTB-bus-overturns-in-Hasalaka/108-356008",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1795943754.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-29-dailymirrorlk-0b2bcd56",
+    "num": "dailymirrorlk-0b2bcd56",
+    "date_str": "2026-11-29",
+    "description": "Tomorrow a normal school day, Ministry instructs schools to complete activities by December 4",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Tomorrow-a-normal-school-day-Ministry-instructs-schools-to-complete-activities-by-December-4/108-356009",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1795944946.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-29-dailymirrorlk-51d3ca12",
+    "num": "dailymirrorlk-51d3ca12",
+    "date_str": "2026-11-29",
+    "description": "Government has no intention of disrupting tomorrow\u2019s strike: Mahinda Jayasinghe",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-has-no-intention-of-disrupting-tomorrows-strike-Mahinda-Jayasinghe/108-356010",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1795946165.0
   }
 ]
