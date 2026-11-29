@@ -125473,5 +125473,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1795961313.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-29-dailymirrorlk-d23929cf",
+    "num": "dailymirrorlk-d23929cf",
+    "date_str": "2026-11-29",
+    "description": "Schools to remain open tomorrow; examinations to proceed as scheduled: PM",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Schools-to-remain-open-tomorrow-examinations-to-proceed-as-scheduled-PM/108-356021",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1795964018.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-29-dailymirrorlk-23694b6a",
+    "num": "dailymirrorlk-23694b6a",
+    "date_str": "2026-11-29",
+    "description": "Lalkantha questions justification for planned public sector strike",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Lalkantha-questions-justification-for-planned-public-sector-strike/108-356022",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1795964157.0
   }
 ]

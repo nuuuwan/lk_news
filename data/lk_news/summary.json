@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-11-29 19:50:18",
-  "n_docs": 137351,
+  "time_updated": "2026-11-29 21:51:51",
+  "n_docs": 137353,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137351,
+  "n_docs_with_text": 137353,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-11-29",
-  "dataset_size": 2120918641,
+  "dataset_size": 2121262668,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "si",
+    "en",
     "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-29-dailymirrorlk-bb9c1f06",
-    "num": "dailymirrorlk-bb9c1f06",
+    "doc_id": "2026-11-29-dailymirrorlk-23694b6a",
+    "num": "dailymirrorlk-23694b6a",
     "date_str": "2026-11-29",
-    "description": "Leo Club launches child safety project",
-    "url_metadata": "https://www.dailymirror.lk/caption-story/Leo-Club-launches-child-safety-project/110-356020",
+    "description": "Lalkantha questions justification for planned public sector strike",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Lalkantha-questions-justification-for-planned-public-sector-strike/108-356022",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1795961313.0
+    "time_ut": 1795964157.0
   }
 }
