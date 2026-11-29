@@ -125033,5 +125033,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1795946165.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-29-dailymirrorlk-972127d7",
+    "num": "dailymirrorlk-972127d7",
+    "date_str": "2026-11-29",
+    "description": "Traders face island-wide inspections ahead of Christmas",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Traders-face-island-wide-inspections-ahead-of-Christmas/108-356011",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1795948054.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-29-dailymirrorlk-00f7ee93",
+    "num": "dailymirrorlk-00f7ee93",
+    "date_str": "2026-11-29",
+    "description": "SLTB assures normal bus services tomorrow",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SLTB-assures-normal-bus-services-tomorrow/108-356012",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1795949885.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-29-dailymirrorlk-00b78950",
+    "num": "dailymirrorlk-00b78950",
+    "date_str": "2026-11-29",
+    "description": "346kg of \u2018Ice\u2019 seized in anti-drug raid at Mirissa beach",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/346kg-of-Ice-seized-in-anti-drug-raid-at-Mirissa-beach/108-356013",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1795953541.0
   }
 ]
