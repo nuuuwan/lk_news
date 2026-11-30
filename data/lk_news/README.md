@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_07:58:07-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_09:56:00-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,369** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,373** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-30-dailymirrorlk-447ef784",
-    "num": "dailymirrorlk-447ef784",
+    "doc_id": "2026-11-30-dailymirrorlk-adaac719",
+    "num": "dailymirrorlk-adaac719",
     "date_str": "2026-11-30",
-    "description": "Fuel train derails at Ragama, Puttalam line delays expected",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Fuel-train-derails-at-Ragama-Puttalam-line-delays-expected/108-356025",
+    "description": "President congratulates Sri Lanka \u2019A\u2019 on Rising Stars Asia Cup triumph",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-congratulates-Sri-Lanka-A-on-Rising-Stars-Asia-Cup-triumph/108-356029",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796002283.0
+    "time_ut": 1796010890.0
 }
 ```
 
@@ -41,7 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-30 | `dailymirrorlk-adaac719` | President congratulates Sri Lanka ’A’ on Rising Stars Asia Cup triumph | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-adaac719)
+- 2026-11-30 | `dailymirrorlk-d88ee087` | Hambantota Port handles five million vehicles | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-d88ee087)
+- 2026-11-30 | `dailymirrorlk-2df3231c` | Right-Wing Bloc wins Spanish election, defeating Sánchez | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-2df3231c)
 - 2026-11-30 | `dailymirrorlk-447ef784` | Fuel train derails at Ragama, Puttalam line delays expected | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-447ef784)
+- 2026-11-30 | `dailymirrorlk-e070a75c` | Petrol 92 Octane price reduced by Rs. 30 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-e070a75c)
 - 2026-11-30 | `dailymirrorlk-73727974` | Petrol 92 price reduced by Rs. 30 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-73727974)
 - 2026-11-30 | `dailyftlk-b39fc177` | Sri Lanka calls for IORA to be region’s first point of reference on Indian Ocean | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-b39fc177)
 - 2026-11-30 | `dailyftlk-02f4bbc1` | Kingdom of the Netherlands returns two wall guns to Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-02f4bbc1)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-11-30 | `dailyftlk-d0d104a6` | Govt.’s Catch-22: When the former  champions of workers face a nationwide strike | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-d0d104a6)
 - 2026-11-30 | `dailyftlk-fe6f82bb` | Beyond stabilisation: Building for growth | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-fe6f82bb)
 - 2026-11-29 | `dailymirrorlk-4db146a5` | Sri Lanka A clinch Rising Stars title in one-wicket thriller | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-4db146a5)
-- 2026-11-29 | `dailymirrorlk-23694b6a` | Lalkantha questions justification for planned public sector strike | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-23694b6a)
-- 2026-11-29 | `dailymirrorlk-d23929cf` | Schools to remain open tomorrow; examinations to proceed as scheduled: PM | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-d23929cf)
-- 2026-11-29 | `dailymirrorlk-bb9c1f06` | Leo Club launches child safety project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-bb9c1f06)
-- 2026-11-29 | `dailymirrorlk-a0eca385` | Train services to operate as usual tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-a0eca385)
 
 ---
 

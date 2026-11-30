@@ -125663,6 +125663,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-e070a75c",
+    "num": "dailymirrorlk-e070a75c",
+    "date_str": "2026-11-30",
+    "description": "Petrol 92 Octane price reduced by Rs. 30",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Petrol-92-Octane-price-reduced-by-Rs-30/108-356024",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796001936.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-11-30-dailymirrorlk-447ef784",
     "num": "dailymirrorlk-447ef784",
     "date_str": "2026-11-30",
@@ -125671,5 +125682,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796002283.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-2df3231c",
+    "num": "dailymirrorlk-2df3231c",
+    "date_str": "2026-11-30",
+    "description": "Right-Wing Bloc wins Spanish election, defeating S\u00e1nchez",
+    "url_metadata": "https://www.dailymirror.lk/international/Right-Wing-Bloc-wins-Spanish-election-defeating-S\u00e1nchez/107-356027",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796008774.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-d88ee087",
+    "num": "dailymirrorlk-d88ee087",
+    "date_str": "2026-11-30",
+    "description": "Hambantota Port handles five million vehicles",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Hambantota-Port-handles-five-million-vehicles/108-356028",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796010246.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-adaac719",
+    "num": "dailymirrorlk-adaac719",
+    "date_str": "2026-11-30",
+    "description": "President congratulates Sri Lanka \u2019A\u2019 on Rising Stars Asia Cup triumph",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-congratulates-Sri-Lanka-A-on-Rising-Stars-Asia-Cup-triumph/108-356029",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796010890.0
   }
 ]
