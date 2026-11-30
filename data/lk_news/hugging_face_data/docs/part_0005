@@ -126606,5 +126606,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796047674.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-e6b688b7",
+    "num": "dailymirrorlk-e6b688b7",
+    "date_str": "2026-11-30",
+    "description": "6.8-magnitude earthquake strikes southern Mexico",
+    "url_metadata": "https://www.dailymirror.lk/international/6-8-magnitude-earthquake-strikes-southern-Mexico/107-356104",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796048584.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-5fce441e",
+    "num": "dailymirrorlk-5fce441e",
+    "date_str": "2026-11-30",
+    "description": "Namal Rajapaksa\u2019s bail application in Airbus case to be taken up on December 2",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Namal-Rajapaksas-bail-application-in-Airbus-case-to-be-taken-up-on-December-2/108-356105",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796049650.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-62047be3",
+    "num": "dailymirrorlk-62047be3",
+    "date_str": "2026-11-30",
+    "description": "MEPA establishes 24-hour centre to respond to marine disasters",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/MEPA-establishes-24-hour-centre-to-respond-to-marine-disasters/108-356106",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796049756.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-c150baf6",
+    "num": "dailymirrorlk-c150baf6",
+    "date_str": "2026-11-30",
+    "description": "Namal Rajapaksa accuses government of intimidating trade unions",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Namal-Rajapaksa-accuses-government-of-intimidating-trade-unions/108-356107",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796051055.0
   }
 ]

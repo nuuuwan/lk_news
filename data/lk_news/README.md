@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_19:55:41-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_21:55:56-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,454** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,458** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-30-dailymirrorlk-6464c219",
-    "num": "dailymirrorlk-6464c219",
+    "doc_id": "2026-11-30-dailymirrorlk-c150baf6",
+    "num": "dailymirrorlk-c150baf6",
     "date_str": "2026-11-30",
-    "description": "101 judges transferred under annual reshuffle",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/101-judges-transferred-under-annual-reshuffle/108-356102",
+    "description": "Namal Rajapaksa accuses government of intimidating trade unions",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Namal-Rajapaksa-accuses-government-of-intimidating-trade-unions/108-356107",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796047674.0
+    "time_ut": 1796051055.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-30 | `dailymirrorlk-c150baf6` | Namal Rajapaksa accuses government of intimidating trade unions | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-c150baf6)
+- 2026-11-30 | `dailymirrorlk-62047be3` | MEPA establishes 24-hour centre to respond to marine disasters | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-62047be3)
+- 2026-11-30 | `dailymirrorlk-5fce441e` | Namal Rajapaksa’s bail application in Airbus case to be taken up on December 2 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-5fce441e)
+- 2026-11-30 | `dailymirrorlk-e6b688b7` | 6.8-magnitude earthquake strikes southern Mexico | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-e6b688b7)
 - 2026-11-30 | `dailymirrorlk-6464c219` | 101 judges transferred under annual reshuffle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-6464c219)
 - 2026-11-30 | `dailymirrorlk-c6c2478c` | Parliament approves Buddha Sasana and Religious Affairs Ministry budget head | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-c6c2478c)
 - 2026-11-30 | `dailymirrorlk-fdcbd11d` | 40 new police K-9 dogs arrive from Netherlands | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-fdcbd11d)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-11-30 | `dailymirrorlk-3fd6adbb` | Strike fails to cripple country: Mahinda Jayasinghe | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-3fd6adbb)
 - 2026-11-30 | `dailymirrorlk-34cc8537` | Sick leave campaign an utter failure: Bimal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-34cc8537)
 - 2026-11-30 | `dailymirrorlk-7b591a45` | Education Ministry says schools functioned normally today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-7b591a45)
-- 2026-11-30 | `dailymirrorlk-c1230f44` | Kim Jong-un heading to China for state visit | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-c1230f44)
-- 2026-11-30 | `dailymirrorlk-275cae1b` | Government to install 50 more air quality monitoring equipment in 2027: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-275cae1b)
-- 2026-11-30 | `dailymirrorlk-d21941fd` | First CPC fuel station in Jaffna islands opens in Delft | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-d21941fd)
-- 2026-11-30 | `virakesarilk-e9b73be3` | எரிபொருள் விலை குறைப்பினால் முச்சக்கரவண்டி கட்டணத்தில் மாற்றமில்லை - தேசிய முச்சக்கர வண்டி சாரதிகள் சங்கம் அறிவிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-e9b73be3)
 
 ---
 
