@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_06:09:33-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_07:58:07-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,367** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,369** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-30-dailyftlk-b39fc177",
-    "num": "dailyftlk-b39fc177",
+    "doc_id": "2026-11-30-dailymirrorlk-447ef784",
+    "num": "dailymirrorlk-447ef784",
     "date_str": "2026-11-30",
-    "description": "Sri Lanka calls for IORA to be region\u2019s first point of reference on Indian Ocean",
-    "url_metadata": "https://www.ft.lk/news/Sri-Lanka-calls-for-IORA-to-be-region-s-first-point-of-reference-on-Indian-Ocean/56-800783",
+    "description": "Fuel train derails at Ragama, Puttalam line delays expected",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Fuel-train-derails-at-Ragama-Puttalam-line-delays-expected/108-356025",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1795994611.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796002283.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-30 | `dailymirrorlk-447ef784` | Fuel train derails at Ragama, Puttalam line delays expected | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-447ef784)
+- 2026-11-30 | `dailymirrorlk-73727974` | Petrol 92 price reduced by Rs. 30 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-73727974)
 - 2026-11-30 | `dailyftlk-b39fc177` | Sri Lanka calls for IORA to be region’s first point of reference on Indian Ocean | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-b39fc177)
 - 2026-11-30 | `dailyftlk-02f4bbc1` | Kingdom of the Netherlands returns two wall guns to Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-02f4bbc1)
 - 2026-11-30 | `dailyftlk-809403f0` | Polycrome expands local manufacturing with new switchgear category | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-809403f0)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-11-29 | `dailymirrorlk-d23929cf` | Schools to remain open tomorrow; examinations to proceed as scheduled: PM | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-d23929cf)
 - 2026-11-29 | `dailymirrorlk-bb9c1f06` | Leo Club launches child safety project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-bb9c1f06)
 - 2026-11-29 | `dailymirrorlk-a0eca385` | Train services to operate as usual tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-a0eca385)
-- 2026-11-29 | `dailymirrorlk-61d55798` | Colombo National Hospital triples daily angiogram capacity with new Cath Lab | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-61d55798)
-- 2026-11-29 | `dailymirrorlk-2521e56a` | Immigration Department to remain open tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-2521e56a)
 
 ---
 
