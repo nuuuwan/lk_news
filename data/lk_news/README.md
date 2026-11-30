@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_17:58:32-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_19:55:41-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,451** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,454** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-30-dailymirrorlk-8c244031",
-    "num": "dailymirrorlk-8c244031",
+    "doc_id": "2026-11-30-dailymirrorlk-6464c219",
+    "num": "dailymirrorlk-6464c219",
     "date_str": "2026-11-30",
-    "description": "CSE ends November on a positive monthly note despite late pullback",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-ends-November-on-a-positive-monthly-note-despite-late-pullback/108-356098",
+    "description": "101 judges transferred under annual reshuffle",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/101-judges-transferred-under-annual-reshuffle/108-356102",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796041223.0
+    "time_ut": 1796047674.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-30 | `dailymirrorlk-6464c219` | 101 judges transferred under annual reshuffle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-6464c219)
+- 2026-11-30 | `dailymirrorlk-c6c2478c` | Parliament approves Buddha Sasana and Religious Affairs Ministry budget head | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-c6c2478c)
+- 2026-11-30 | `dailymirrorlk-fdcbd11d` | 40 new police K-9 dogs arrive from Netherlands | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-fdcbd11d)
 - 2026-11-30 | `dailymirrorlk-8c244031` | CSE ends November on a positive monthly note despite late pullback | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-8c244031)
 - 2026-11-30 | `dailymirrorlk-5da3e0a9` | Stolen Japanese Prius found in Sri Lanka after crossing Asia | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-5da3e0a9)
 - 2026-11-30 | `dailymirrorlk-ee6183c9` | Sri Lanka’s Looming Power Crisis Are We Heading Back into Darkness? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-ee6183c9)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-11-30 | `dailymirrorlk-275cae1b` | Government to install 50 more air quality monitoring equipment in 2027: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-275cae1b)
 - 2026-11-30 | `dailymirrorlk-d21941fd` | First CPC fuel station in Jaffna islands opens in Delft | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-d21941fd)
 - 2026-11-30 | `virakesarilk-e9b73be3` | எரிபொருள் விலை குறைப்பினால் முச்சக்கரவண்டி கட்டணத்தில் மாற்றமில்லை - தேசிய முச்சக்கர வண்டி சாரதிகள் சங்கம் அறிவிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-e9b73be3)
-- 2026-11-30 | `virakesarilk-58b6600a` | மாகாண சபைகளின் நிர்வாக மற்றும் நிதி சிக்கல்களுக்குத் தீர்வு காண ஜனாதிபதி செயலகத்தில் விசேட கலந்துரையாடல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-58b6600a)
-- 2026-11-30 | `dailymirrorlk-856048e8` | Sri Lanka can take off faster than many think: StanChart | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-856048e8)
-- 2026-11-30 | `virakesarilk-7c6a437c` | இலங்கையின் உயிரியல் வளங்கள் வெளிநாடுகளுக்குக் கடத்தப்படுகின்றனவா? சிங்கராஜ வனத்தில் நடந்தது என்ன? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-7c6a437c)
 
 ---
 
