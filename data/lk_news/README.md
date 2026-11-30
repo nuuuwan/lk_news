@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_15:55:27-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_17:58:32-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,443** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,451** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-30-dailymirrorlk-6c1e8fd2",
-    "num": "dailymirrorlk-6c1e8fd2",
+    "doc_id": "2026-11-30-dailymirrorlk-8c244031",
+    "num": "dailymirrorlk-8c244031",
     "date_str": "2026-11-30",
-    "description": "CAA raids trader for selling Rs. 11,900 empty gas cylinder at Rs. 20,000",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/CAA-raids-trader-for-selling-Rs-11-900-empty-gas-cylinder-at-Rs-20-000/108-356088",
+    "description": "CSE ends November on a positive monthly note despite late pullback",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-ends-November-on-a-positive-monthly-note-despite-late-pullback/108-356098",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796032974.0
+    "time_ut": 1796041223.0
 }
 ```
 
@@ -41,6 +41,14 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-30 | `dailymirrorlk-8c244031` | CSE ends November on a positive monthly note despite late pullback | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-8c244031)
+- 2026-11-30 | `dailymirrorlk-5da3e0a9` | Stolen Japanese Prius found in Sri Lanka after crossing Asia | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-5da3e0a9)
+- 2026-11-30 | `dailymirrorlk-ee6183c9` | Sri Lanka’s Looming Power Crisis Are We Heading Back into Darkness? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-ee6183c9)
+- 2026-11-30 | `dailymirrorlk-2de424dc` | Government faces massive opposition over ‘failed’ Budget, warns Saman Rathnapriya | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-2de424dc)
+- 2026-11-30 | `dailymirrorlk-c1c125ce` | Blind ‘Rani’ shows signs of recovery | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-c1c125ce)
+- 2026-11-30 | `dailymirrorlk-43f7dc15` | Defective Rs. 8.3 million car costs company Rs. 10 million after airbag fault | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-43f7dc15)
+- 2026-11-30 | `dailymirrorlk-f0819020` | Colombo inflation rises to 9.4% in November | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-f0819020)
+- 2026-11-30 | `dailymirrorlk-d2c3a5bc` | Mahinda Jayasinghe regrets remarks on trade union action | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-d2c3a5bc)
 - 2026-11-30 | `dailymirrorlk-6c1e8fd2` | CAA raids trader for selling Rs. 11,900 empty gas cylinder at Rs. 20,000 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-6c1e8fd2)
 - 2026-11-30 | `dailymirrorlk-c450caef` | SLBFE officer suspended over alleged Israel caregiver recruitment fraud | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-c450caef)
 - 2026-11-30 | `dailymirrorlk-3fd6adbb` | Strike fails to cripple country: Mahinda Jayasinghe | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-3fd6adbb)
@@ -53,14 +61,6 @@ A collection of lk_news documents.
 - 2026-11-30 | `virakesarilk-58b6600a` | மாகாண சபைகளின் நிர்வாக மற்றும் நிதி சிக்கல்களுக்குத் தீர்வு காண ஜனாதிபதி செயலகத்தில் விசேட கலந்துரையாடல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-58b6600a)
 - 2026-11-30 | `dailymirrorlk-856048e8` | Sri Lanka can take off faster than many think: StanChart | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-856048e8)
 - 2026-11-30 | `virakesarilk-7c6a437c` | இலங்கையின் உயிரியல் வளங்கள் வெளிநாடுகளுக்குக் கடத்தப்படுகின்றனவா? சிங்கராஜ வனத்தில் நடந்தது என்ன? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-7c6a437c)
-- 2026-11-30 | `virakesarilk-6ace8bb9` | சீனாவின் இரு மாகாணங்களில் 2,000 தொன்களுக்கும் அதிகமான தங்க இருப்பு ! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-6ace8bb9)
-- 2026-11-30 | `dailymirrorlk-bf5e8a1e` | Top 5% corner 39% of home loans as luxury condos bask in tax holidays | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-bf5e8a1e)
-- 2026-11-30 | `dailymirrorlk-bb30913c` | November tourist arrivals hold level with last year as India’s share climbs to 30% | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-bb30913c)
-- 2026-11-30 | `dailymirrorlk-6af64872` | SEC reprimands Richard Pieris Securities over KYC lapses, months after CSE suspension threat | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-6af64872)
-- 2026-11-30 | `dailymirrorlk-a2b0131d` | Channel EPF savings into home loans as fiscal space opens up: Jafferjee | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-a2b0131d)
-- 2026-11-30 | `dailymirrorlk-53c9a1b1` | Falling births and ageing population strengthen case for reverse mortgages | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-53c9a1b1)
-- 2026-11-30 | `virakesarilk-3880d2d7` | சம்பளக் கோரிக்கைகளை முன்வைத்து 70க்கும் மேற்பட்ட அரச சேவை தொழிற்சங்கங்கள் சுகயீன விடுமுறைப் போராட்டம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-3880d2d7)
-- 2026-11-30 | `dailymirrorlk-232f8de8` | IRD holds off tax return penalties till Dec. 14 as first-time filers jam RAMIS | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-232f8de8)
 
 ---
 

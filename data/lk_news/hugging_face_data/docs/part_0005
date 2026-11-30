@@ -126485,5 +126485,93 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796032974.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-d2c3a5bc",
+    "num": "dailymirrorlk-d2c3a5bc",
+    "date_str": "2026-11-30",
+    "description": "Mahinda Jayasinghe regrets remarks on trade union action",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mahinda-Jayasinghe-regrets-remarks-on-trade-union-action/108-356089",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796035066.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-f0819020",
+    "num": "dailymirrorlk-f0819020",
+    "date_str": "2026-11-30",
+    "description": "Colombo inflation rises to 9.4% in November",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Colombo-inflation-rises-to-9-4-in-November/108-356090",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796035640.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-43f7dc15",
+    "num": "dailymirrorlk-43f7dc15",
+    "date_str": "2026-11-30",
+    "description": "Defective Rs. 8.3 million car costs company Rs. 10 million after airbag fault",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Defective-Rs-8-3-million-car-costs-company-Rs-10-million-after-airbag-fault/108-356093",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796037170.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-c1c125ce",
+    "num": "dailymirrorlk-c1c125ce",
+    "date_str": "2026-11-30",
+    "description": "Blind \u2018Rani\u2019 shows signs of recovery",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Blind-Rani-shows-signs-of-recovery/108-356094",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796037669.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-2de424dc",
+    "num": "dailymirrorlk-2de424dc",
+    "date_str": "2026-11-30",
+    "description": "Government faces massive opposition over \u2018failed\u2019 Budget, warns Saman Rathnapriya",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-faces-massive-opposition-over-failed-Budget-warns-Saman-Rathnapriya/108-356095",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796038540.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-ee6183c9",
+    "num": "dailymirrorlk-ee6183c9",
+    "date_str": "2026-11-30",
+    "description": "Sri Lanka\u2019s Looming Power Crisis Are We Heading Back into Darkness?",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-Looming-Power-Crisis-Are-We-Heading-Back-into-Darkness/108-356096",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796040358.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-5da3e0a9",
+    "num": "dailymirrorlk-5da3e0a9",
+    "date_str": "2026-11-30",
+    "description": "Stolen Japanese Prius found in Sri Lanka after crossing Asia",
+    "url_metadata": "https://www.dailymirror.lk/international/Stolen-Japanese-Prius-found-in-Sri-Lanka-after-crossing-Asia/107-356097",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796041113.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailymirrorlk-8c244031",
+    "num": "dailymirrorlk-8c244031",
+    "date_str": "2026-11-30",
+    "description": "CSE ends November on a positive monthly note despite late pullback",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-ends-November-on-a-positive-monthly-note-despite-late-pullback/108-356098",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796041223.0
   }
 ]
