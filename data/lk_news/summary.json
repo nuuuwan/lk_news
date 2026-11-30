@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-11-30 03:50:47",
-  "n_docs": 137360,
+  "time_updated": "2026-11-30 06:08:42",
+  "n_docs": 137367,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137360,
+  "n_docs_with_text": 137367,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-11-30",
-  "dataset_size": 2121335892,
+  "dataset_size": 2121483155,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
+    "si",
     "ta",
-    "si"
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-30-dailyftlk-914d3d9f",
-    "num": "dailyftlk-914d3d9f",
+    "doc_id": "2026-11-30-dailyftlk-b39fc177",
+    "num": "dailyftlk-b39fc177",
     "date_str": "2026-11-30",
-    "description": "What Budget 2027 means for Sri Lanka\u2019s international trade",
-    "url_metadata": "https://www.ft.lk/columns/What-Budget-2027-means-for-Sri-Lanka-s-international-trade/4-800750",
+    "description": "Sri Lanka calls for IORA to be region\u2019s first point of reference on Indian Ocean",
+    "url_metadata": "https://www.ft.lk/news/Sri-Lanka-calls-for-IORA-to-be-region-s-first-point-of-reference-on-Indian-Ocean/56-800783",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1795987985.0
+    "time_ut": 1795994611.0
   }
 }

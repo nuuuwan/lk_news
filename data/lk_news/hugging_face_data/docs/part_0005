@@ -125572,5 +125572,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1795987985.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailyftlk-d2dc239d",
+    "num": "dailyftlk-d2dc239d",
+    "date_str": "2026-11-30",
+    "description": "EU-supported initiative advances Sri Lanka\u2019s national framework for eco-industrial parks",
+    "url_metadata": "https://www.ft.lk/business/EU-supported-initiative-advances-Sri-Lanka-s-national-framework-for-eco-industrial-parks/34-800774",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1795993153.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailyftlk-e26e0643",
+    "num": "dailyftlk-e26e0643",
+    "date_str": "2026-11-30",
+    "description": "Colombo Declaration sets regional vision for business-led circular economy in South Asia",
+    "url_metadata": "https://www.ft.lk/business/Colombo-Declaration-sets-regional-vision-for-business-led-circular-economy-in-South-Asia/34-800775",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1795993338.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailyftlk-8a36e75e",
+    "num": "dailyftlk-8a36e75e",
+    "date_str": "2026-11-30",
+    "description": "Sri Lanka India Society holds Economic Forum",
+    "url_metadata": "https://www.ft.lk/business/Sri-Lanka-India-Society-holds-Economic-Forum/34-800776",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1795993567.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailyftlk-c94c2944",
+    "num": "dailyftlk-c94c2944",
+    "date_str": "2026-11-30",
+    "description": "Don\u2019t squander stability bought at \u2018very high price\u2019: CBSL",
+    "url_metadata": "https://www.ft.lk/business/Don-t-squander-stability-bought-at-very-high-price-CBSL/34-800777",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1795993693.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailyftlk-809403f0",
+    "num": "dailyftlk-809403f0",
+    "date_str": "2026-11-30",
+    "description": "Polycrome expands local manufacturing with new switchgear category",
+    "url_metadata": "https://www.ft.lk/business/Polycrome-expands-local-manufacturing-with-new-switchgear-category/34-800778",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1795993873.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailyftlk-02f4bbc1",
+    "num": "dailyftlk-02f4bbc1",
+    "date_str": "2026-11-30",
+    "description": "Kingdom of the Netherlands returns two wall guns to Sri Lanka",
+    "url_metadata": "https://www.ft.lk/news/Kingdom-of-the-Netherlands-returns-two-wall-guns-to-Sri-Lanka/56-800782",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1795994517.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-11-30-dailyftlk-b39fc177",
+    "num": "dailyftlk-b39fc177",
+    "date_str": "2026-11-30",
+    "description": "Sri Lanka calls for IORA to be region\u2019s first point of reference on Indian Ocean",
+    "url_metadata": "https://www.ft.lk/news/Sri-Lanka-calls-for-IORA-to-be-region-s-first-point-of-reference-on-Indian-Ocean/56-800783",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1795994611.0
   }
 ]

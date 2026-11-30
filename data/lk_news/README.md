@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_03:51:28-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_06:09:33-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,360** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,367** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-30-dailyftlk-914d3d9f",
-    "num": "dailyftlk-914d3d9f",
+    "doc_id": "2026-11-30-dailyftlk-b39fc177",
+    "num": "dailyftlk-b39fc177",
     "date_str": "2026-11-30",
-    "description": "What Budget 2027 means for Sri Lanka\u2019s international trade",
-    "url_metadata": "https://www.ft.lk/columns/What-Budget-2027-means-for-Sri-Lanka-s-international-trade/4-800750",
+    "description": "Sri Lanka calls for IORA to be region\u2019s first point of reference on Indian Ocean",
+    "url_metadata": "https://www.ft.lk/news/Sri-Lanka-calls-for-IORA-to-be-region-s-first-point-of-reference-on-Indian-Ocean/56-800783",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1795987985.0
+    "time_ut": 1795994611.0
 }
 ```
 
@@ -41,6 +41,13 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-11-30 | `dailyftlk-b39fc177` | Sri Lanka calls for IORA to be region’s first point of reference on Indian Ocean | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-b39fc177)
+- 2026-11-30 | `dailyftlk-02f4bbc1` | Kingdom of the Netherlands returns two wall guns to Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-02f4bbc1)
+- 2026-11-30 | `dailyftlk-809403f0` | Polycrome expands local manufacturing with new switchgear category | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-809403f0)
+- 2026-11-30 | `dailyftlk-c94c2944` | Don’t squander stability bought at ‘very high price’: CBSL | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-c94c2944)
+- 2026-11-30 | `dailyftlk-8a36e75e` | Sri Lanka India Society holds Economic Forum | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-8a36e75e)
+- 2026-11-30 | `dailyftlk-e26e0643` | Colombo Declaration sets regional vision for business-led circular economy in South Asia | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-e26e0643)
+- 2026-11-30 | `dailyftlk-d2dc239d` | EU-supported initiative advances Sri Lanka’s national framework for eco-industrial parks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-d2dc239d)
 - 2026-11-30 | `dailyftlk-914d3d9f` | What Budget 2027 means for Sri Lanka’s international trade | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-914d3d9f)
 - 2026-11-30 | `dailyftlk-0990120b` | Income Tax 25/26 Return filing: Grace period extension move pragmatic | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-0990120b)
 - 2026-11-30 | `dailyftlk-d635aa8f` | Advocata Institute urges single Gross Revenue Tax for gaming industry | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailyftlk-d635aa8f)
@@ -54,13 +61,6 @@ A collection of lk_news documents.
 - 2026-11-29 | `dailymirrorlk-a0eca385` | Train services to operate as usual tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-a0eca385)
 - 2026-11-29 | `dailymirrorlk-61d55798` | Colombo National Hospital triples daily angiogram capacity with new Cath Lab | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-61d55798)
 - 2026-11-29 | `dailymirrorlk-2521e56a` | Immigration Department to remain open tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-2521e56a)
-- 2026-11-29 | `dailymirrorlk-191f8de6` | Puttalam Mayor arrested after video of alleged assault on fruit vendor goes viral | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-191f8de6)
-- 2026-11-29 | `virakesarilk-1c51639a` | மட்டக்களப்பில்  மின்சாரம் தாக்கி இரு இளைஞர்கள் பலி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-virakesarilk-1c51639a)
-- 2026-11-29 | `virakesarilk-31eadce2` | மட்டக்களப்பு பாலமீன்மடுவில் வாவியில் மூழ்கி ஒருவர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-virakesarilk-31eadce2)
-- 2026-11-29 | `virakesarilk-3b2744ca` | எரிபொருள் நிரப்பு நிலையங்களில் நாளை நாடளாவிய ரீதியில் கறுப்புக் கொடி பறக்கவிட்டு அடையாள எதிர்ப்பை வெளிப்படுத்த எரிபொருள் விநியோகஸ்தர்கள் சங்கம் தீர்மானம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-virakesarilk-3b2744ca)
-- 2026-11-29 | `dailymirrorlk-550c06c7` | Rs. 25.7 million worth of substandard drugs released last year: Audit report | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-550c06c7)
-- 2026-11-29 | `dailymirrorlk-571b2c51` | Police receive 40 new sniffer dogs from Netherlands | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-dailymirrorlk-571b2c51)
-- 2026-11-29 | `virakesarilk-8b5b546f` | நண்பரைச் சந்திக்கச் சென்ற இளைஞன் கொலை: கைது செய்யப்பட்ட மூவருக்கும் டிசம்பர் 8 வரை விளக்கமறியல்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-29-virakesarilk-8b5b546f)
 
 ---
 
