@@ -127739,5 +127739,115 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796117212.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-7c1fd8f8",
+    "num": "dailymirrorlk-7c1fd8f8",
+    "date_str": "2026-12-01",
+    "description": "Expert panel submits tusker Kavanthissa report",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Expert-panel-submits-tusker-Kavanthissa-report/108-356179",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796120476.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-467c4a30",
+    "num": "dailymirrorlk-467c4a30",
+    "date_str": "2026-12-01",
+    "description": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+    "url_metadata": "https://www.dailymirror.lk/international/Pakistan-asks-Netflix-to-block-Indian-content-in-tit-for-tat-move/107-356180",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796120610.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-39f3682d",
+    "num": "dailymirrorlk-39f3682d",
+    "date_str": "2026-12-01",
+    "description": "NIC department to open on Saturday for O/L examination candidates",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/NIC-department-to-open-on-Saturday-for-OL-examination-candidates/108-356181",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796120753.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-b4ab1c85",
+    "num": "dailymirrorlk-b4ab1c85",
+    "date_str": "2026-12-01",
+    "description": "Police Sergeant shot in accidental firing",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-Sergeant-shot-in-accidental-firing/108-356182",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796121067.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-89e41f8a",
+    "num": "dailymirrorlk-89e41f8a",
+    "date_str": "2026-12-01",
+    "description": "Take action against three wheeler driver who insulted Tamil community: MP",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Take-action-against-three-wheeler-driver-who-insulted-Tamil-community-MP/108-356183",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796122678.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-8b2f19d4",
+    "num": "dailymirrorlk-8b2f19d4",
+    "date_str": "2026-12-01",
+    "description": "Teacher cuts Grade 2 girl\u2019s hair; Child Rights activist demands ban on corporal punishment",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Teacher-cuts-Grade-2-girls-hair-Child-Rights-activist-demands-ban-on-corporal-punishment/108-356185",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796123452.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-281f19d3",
+    "num": "dailymirrorlk-281f19d3",
+    "date_str": "2026-12-01",
+    "description": "Old Kelani Railway bridge to undergo Rs. 4.87Bn rehabilitation",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Old-Kelani-Railway-bridge-to-undergo-Rs-4-87Bn-rehabilitation/108-356186",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796124925.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-4cca8093",
+    "num": "dailymirrorlk-4cca8093",
+    "date_str": "2026-12-01",
+    "description": "Government to remove rice import levy and increase sugar levy",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-to-remove-rice-import-levy-and-increase-sugar-levy/108-356187",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796125444.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-fb2b180d",
+    "num": "dailymirrorlk-fb2b180d",
+    "date_str": "2026-12-01",
+    "description": "Rs. 650 Mn digital economy experience centre to be established at Lotus Tower",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rs-650-Mn-digital-economy-experience-centre-to-be-established-at-Lotus-Tower/108-356188",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796127134.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-2e8a62e6",
+    "num": "dailymirrorlk-2e8a62e6",
+    "date_str": "2026-12-01",
+    "description": "W. M. Mendis directors under investigation over Rs. 21Mn bribe to Excise official",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/W-M-Mendis-directors-under-investigation-over-Rs-21Mn-bribe-to-Excise-official/108-356189",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796127437.0
   }
 ]
