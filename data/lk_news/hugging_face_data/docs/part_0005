@@ -127500,6 +127500,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-1faa0201",
+    "num": "dailymirrorlk-1faa0201",
+    "date_str": "2026-12-01",
+    "description": "British High Commissioner praises Colombo Metro Bus service",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/British-High-Commissioner-praises-Colombo-Metro-Bus-service/108-356153",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796107904.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-01-dailymirrorlk-07998097",
     "num": "dailymirrorlk-07998097",
     "date_str": "2026-12-01",
@@ -127662,5 +127673,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796112452.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-18d35c84",
+    "num": "dailymirrorlk-18d35c84",
+    "date_str": "2026-12-01",
+    "description": "Central Expressway sections to be completed between 2027 and 2029: President",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Central-Expressway-sections-to-be-completed-between-2027-and-2029-President/108-356171",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796113748.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-a13f7c5b",
+    "num": "dailymirrorlk-a13f7c5b",
+    "date_str": "2026-12-01",
+    "description": "Treasury to settle certified contractor bills within 45 days: President",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Treasury-to-settle-certified-contractor-bills-within-45-days-President/108-356172",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796114487.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-2b82c597",
+    "num": "dailymirrorlk-2b82c597",
+    "date_str": "2026-12-01",
+    "description": "Central Expressway projects to receive over Rs. 110 billion in 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Central-Expressway-projects-to-receive-over-Rs-110-billion-in-2027/108-356173",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796114662.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-b183e44d",
+    "num": "dailymirrorlk-b183e44d",
+    "date_str": "2026-12-01",
+    "description": "Vijitha Herath urges youth to explore new career opportunities",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vijitha-Herath-urges-youth-to-explore-new-career-opportunities/108-356174",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796114868.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-f4ccef03",
+    "num": "dailymirrorlk-f4ccef03",
+    "date_str": "2026-12-01",
+    "description": "Immunoglobulin scandal: Who is protecting the other officials?",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Immunoglobulin-scandal-Who-is-protecting-the-other-officials/108-356175",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796115031.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-8cb92411",
+    "num": "dailymirrorlk-8cb92411",
+    "date_str": "2026-12-01",
+    "description": "Colombo Port\u2013Ingurukade toll charges announced",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Colombo-PortIngurukade-toll-charges-announced/108-356176",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796117212.0
   }
 ]

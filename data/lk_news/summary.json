@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-01 13:59:06",
-  "n_docs": 137550,
+  "time_updated": "2026-12-01 15:56:55",
+  "n_docs": 137557,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137550,
+  "n_docs_with_text": 137557,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-01",
-  "dataset_size": 2124570627,
+  "dataset_size": 2124283758,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "en",
+    "ta",
     "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-01-dailymirrorlk-20c69259",
-    "num": "dailymirrorlk-20c69259",
+    "doc_id": "2026-12-01-dailymirrorlk-8cb92411",
+    "num": "dailymirrorlk-8cb92411",
     "date_str": "2026-12-01",
-    "description": "Gonamariya wetland declared Sri Lanka\u2019s 14th environmental protection area",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Gonamariya-wetland-declared-Sri-Lankas-14th-environmental-protection-area/108-356170",
+    "description": "Colombo Port\u2013Ingurukade toll charges announced",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Colombo-PortIngurukade-toll-charges-announced/108-356176",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796112452.0
+    "time_ut": 1796117212.0
   }
 }
