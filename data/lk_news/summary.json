@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-01 12:04:05",
-  "n_docs": 137515,
+  "time_updated": "2026-12-01 13:59:06",
+  "n_docs": 137550,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137515,
+  "n_docs_with_text": 137550,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-01",
-  "dataset_size": 2124346889,
+  "dataset_size": 2124570627,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "ta",
+    "en",
     "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-01-dailymirrorlk-1c894101",
-    "num": "dailymirrorlk-1c894101",
+    "doc_id": "2026-12-01-dailymirrorlk-20c69259",
+    "num": "dailymirrorlk-20c69259",
     "date_str": "2026-12-01",
-    "description": "President inaugurates construction of Kurunegala-Galewela section of Central Expressway",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-inaugurates-construction-of-Kurunegala-Galewela-section-of-Central-Expressway/108-356129",
+    "description": "Gonamariya wetland declared Sri Lanka\u2019s 14th environmental protection area",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Gonamariya-wetland-declared-Sri-Lankas-14th-environmental-protection-area/108-356170",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796105618.0
+    "time_ut": 1796112452.0
   }
 }
