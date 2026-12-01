@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--01_03:55:36-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--01_06:19:55-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,488** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-11-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,492** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-11-30-virakesarilk-7c97f851",
-    "num": "virakesarilk-7c97f851",
-    "date_str": "2026-11-30",
-    "description": "\u0b85\u0bb0\u0b9a \u0b9a\u0bc7\u0bb5\u0bc8 \u0bb5\u0bc7\u0bb2\u0bc8\u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4 \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf \u0ba4\u0bcb\u0bb2\u0bcd\u0bb5\u0bbf; \u0b85\u0bb0\u0b9a \u0b8a\u0bb4\u0bbf\u0baf\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bb4\u0bae\u0bc8\u0baf\u0bc8\u0bb5\u0bbf\u0b9f \u0bb5\u0bbf\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bbf\u0bb1\u0ba9\u0bc1\u0b9f\u0ba9\u0bcd \u0baa\u0ba3\u0bbf\u0baf\u0bbe\u0bb1\u0bcd\u0bb1\u0bbf\u0ba9\u0bb0\u0bcd - \u0ba8\u0bb3\u0bbf\u0ba8\u0bcd\u0ba4 \u0b9c\u0baf\u0ba4\u0bbf\u0bb8\u0bcd\u0bb8",
-    "url_metadata": "https://www.virakesari.lk/article/268636",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1796062260.0
+    "doc_id": "2026-12-01-dailyftlk-f3fa5035",
+    "num": "dailyftlk-f3fa5035",
+    "date_str": "2026-12-01",
+    "description": "Sri Lanka\u2019s two-thirds majority: Iron discipline or one-party rule?",
+    "url_metadata": "https://www.ft.lk/columns/Sri-Lanka-s-two-thirds-majority-Iron-discipline-or-one-party-rule/4-800829",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796085673.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-01 | `dailyftlk-f3fa5035` | Sri Lanka’s two-thirds majority: Iron discipline or one-party rule? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailyftlk-f3fa5035)
+- 2026-12-01 | `dailyftlk-71b7c5f3` | Fragile illusion: ‘Stabilisation’ alone won’t save Sri Lanka in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailyftlk-71b7c5f3)
+- 2026-12-01 | `dailyftlk-875574f1` | Golden Jubilee for Jaffna  University Economics Department: Retrospect and prospects | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailyftlk-875574f1)
+- 2026-12-01 | `dailyftlk-cc9e6109` | Everybody saw the signs: Psychology of undetected employee fraud | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailyftlk-cc9e6109)
 - 2026-11-30 | `virakesarilk-7c97f851` | அரச சேவை வேலைநிறுத்த முயற்சி தோல்வி; அரச ஊழியர்கள் வழமையைவிட வினைத்திறனுடன் பணியாற்றினர் - நளிந்த ஜயதிஸ்ஸ | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-7c97f851)
 - 2026-11-30 | `virakesarilk-903fdd45` | இலங்கை கடற்படையின் 76ஆவது ஆண்டு நிறைவை முன்னிட்டு விசேட சமய வழிபாடுகள் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-903fdd45)
 - 2026-11-30 | `virakesarilk-083b2d40` | கொழும்பு,  ப்ளூமெண்டல் பகுதியில் வீடொன்றை இலக்குவைத்து துப்பாக்கிச் சூடு ; எவருக்கும் பாதிப்பில்லை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-083b2d40)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-11-30 | `dailymirrorlk-5da3e0a9` | Stolen Japanese Prius found in Sri Lanka after crossing Asia | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-5da3e0a9)
 - 2026-11-30 | `dailymirrorlk-ee6183c9` | Sri Lanka’s Looming Power Crisis Are We Heading Back into Darkness? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-ee6183c9)
 - 2026-11-30 | `virakesarilk-b765999b` | பூங்காவில் அமர்ந்து தனிமையில் அழுதது குற்றமா? ; பெண்ணுக்கு அபராதம் விதித்த ஜேர்மனி பொலிஸார் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-b765999b)
-- 2026-11-30 | `dailymirrorlk-2de424dc` | Government faces massive opposition over ‘failed’ Budget, warns Saman Rathnapriya | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-2de424dc)
-- 2026-11-30 | `virakesarilk-8118deb0` | அறிமுக நடிகர் சூரஜ் குமார் நடிக்கும் முதல் படத்தின் தொடக்க விழா | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-8118deb0)
-- 2026-11-30 | `virakesarilk-9cf0252e` | 'குஜிலி மஸ்து' பாடலை வெளியிட்ட 'ராவடி' படக்குழு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-9cf0252e)
-- 2026-11-30 | `virakesarilk-3425ca05` | சிவம் சங்கர் கதாநாயகனாக அறிமுகமாகும் ‘பீட்சா பாய்ஸ்’ இசை வெளியீடு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-3425ca05)
 
 ---
 

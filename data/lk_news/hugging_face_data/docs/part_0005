@@ -126980,5 +126980,49 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1796062260.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailyftlk-cc9e6109",
+    "num": "dailyftlk-cc9e6109",
+    "date_str": "2026-12-01",
+    "description": "Everybody saw the signs: Psychology of undetected employee fraud",
+    "url_metadata": "https://www.ft.lk/columns/Everybody-saw-the-signs-Psychology-of-undetected-employee-fraud/4-800815",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796081754.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailyftlk-875574f1",
+    "num": "dailyftlk-875574f1",
+    "date_str": "2026-12-01",
+    "description": "Golden Jubilee for Jaffna  University Economics Department: Retrospect and prospects",
+    "url_metadata": "https://www.ft.lk/columns/Golden-Jubilee-for-Jaffna-University-Economics-Department-Retrospect-and-prospects/4-800827",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796083319.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailyftlk-71b7c5f3",
+    "num": "dailyftlk-71b7c5f3",
+    "date_str": "2026-12-01",
+    "description": "Fragile illusion: \u2018Stabilisation\u2019 alone won\u2019t save Sri Lanka in 2027",
+    "url_metadata": "https://www.ft.lk/columns/Fragile-illusion-Stabilisation-alone-won-t-save-Sri-Lanka-in-2027/4-800828",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796085423.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailyftlk-f3fa5035",
+    "num": "dailyftlk-f3fa5035",
+    "date_str": "2026-12-01",
+    "description": "Sri Lanka\u2019s two-thirds majority: Iron discipline or one-party rule?",
+    "url_metadata": "https://www.ft.lk/columns/Sri-Lanka-s-two-thirds-majority-Iron-discipline-or-one-party-rule/4-800829",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796085673.0
   }
 ]
