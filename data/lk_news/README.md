@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--01_07:59:56-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--01_09:56:11-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,501** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,504** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-01-dailymirrorlk-003c19ea",
-    "num": "dailymirrorlk-003c19ea",
+    "doc_id": "2026-12-01-dailymirrorlk-e837b038",
+    "num": "dailymirrorlk-e837b038",
     "date_str": "2026-12-01",
-    "description": "Three expressway projects to begin today as elevated highway section opens",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Three-expressway-projects-to-begin-today-as-elevated-highway-section-opens/108-356108",
+    "description": "University non-academic staff launch two-day strike",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/University-non-academic-staff-launch-two-day-strike/108-356111",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796090927.0
+    "time_ut": 1796097384.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-01 | `dailymirrorlk-e837b038` | University non-academic staff launch two-day strike | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-e837b038)
+- 2026-12-01 | `dailymirrorlk-2e67e46f` | Crane also derails during Ragama train recovery | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-2e67e46f)
+- 2026-12-01 | `dailymirrorlk-341e0db9` | ’Slopaganda’ named Oxford word of the year 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-341e0db9)
 - 2026-12-01 | `dailymirrorlk-003c19ea` | Three expressway projects to begin today as elevated highway section opens | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-003c19ea)
 - 2026-12-01 | `dailyftlk-59235220` | Govt. says public sector trade union action failed | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailyftlk-59235220)
 - 2026-12-01 | `dailyftlk-79284494` | Court seeks Bribery Commission’s stance on Namal’s bail plea | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailyftlk-79284494)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-11-30 | `virakesarilk-903fdd45` | இலங்கை கடற்படையின் 76ஆவது ஆண்டு நிறைவை முன்னிட்டு விசேட சமய வழிபாடுகள் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-903fdd45)
 - 2026-11-30 | `virakesarilk-083b2d40` | கொழும்பு,  ப்ளூமெண்டல் பகுதியில் வீடொன்றை இலக்குவைத்து துப்பாக்கிச் சூடு ; எவருக்கும் பாதிப்பில்லை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-083b2d40)
 - 2026-11-30 | `virakesarilk-de4f7c73` | திருகோணேச்சரம் ஆலயத்திற்கு முன்புள்ள 42 கடைகளையும் அகற்றுங்கள் – சாணக்கியன் சவால் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-de4f7c73)
-- 2026-11-30 | `virakesarilk-0e250c79` | அரசின் வாக்குறுதிகள் நிறைவேற்றப்படாததாலேயே தொழிற்சங்கப் போராட்டம் – முஜிபுர் ரஹ்மான் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-virakesarilk-0e250c79)
-- 2026-11-30 | `dailymirrorlk-c150baf6` | Namal Rajapaksa accuses government of intimidating trade unions | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-c150baf6)
-- 2026-11-30 | `dailymirrorlk-62047be3` | MEPA establishes 24-hour centre to respond to marine disasters | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-11-30-dailymirrorlk-62047be3)
 
 ---
 

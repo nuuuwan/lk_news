@@ -127123,5 +127123,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796090927.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-341e0db9",
+    "num": "dailymirrorlk-341e0db9",
+    "date_str": "2026-12-01",
+    "description": "\u2019Slopaganda\u2019 named Oxford word of the year 2026",
+    "url_metadata": "https://www.dailymirror.lk/international/Slopaganda-named-Oxford-word-of-the-year-2026/107-356109",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796096443.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-2e67e46f",
+    "num": "dailymirrorlk-2e67e46f",
+    "date_str": "2026-12-01",
+    "description": "Crane also derails during Ragama train recovery",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Crane-also-derails-during-Ragama-train-recovery/108-356110",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796097171.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-e837b038",
+    "num": "dailymirrorlk-e837b038",
+    "date_str": "2026-12-01",
+    "description": "University non-academic staff launch two-day strike",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/University-non-academic-staff-launch-two-day-strike/108-356111",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796097384.0
   }
 ]
