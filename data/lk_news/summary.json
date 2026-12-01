@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-01 06:18:50",
-  "n_docs": 137492,
+  "time_updated": "2026-12-01 07:59:07",
+  "n_docs": 137501,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137492,
+  "n_docs_with_text": 137501,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-01",
-  "dataset_size": 2124069252,
+  "dataset_size": 2124198311,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "si",
-    "ta"
+    "ta",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-01-dailyftlk-f3fa5035",
-    "num": "dailyftlk-f3fa5035",
+    "doc_id": "2026-12-01-dailymirrorlk-003c19ea",
+    "num": "dailymirrorlk-003c19ea",
     "date_str": "2026-12-01",
-    "description": "Sri Lanka\u2019s two-thirds majority: Iron discipline or one-party rule?",
-    "url_metadata": "https://www.ft.lk/columns/Sri-Lanka-s-two-thirds-majority-Iron-discipline-or-one-party-rule/4-800829",
+    "description": "Three expressway projects to begin today as elevated highway section opens",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Three-expressway-projects-to-begin-today-as-elevated-highway-section-opens/108-356108",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1796085673.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796090927.0
   }
 }
