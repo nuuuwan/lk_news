@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--01_18:01:41-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--01_19:55:47-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,567** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,573** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-01-dailymirrorlk-2e8a62e6",
-    "num": "dailymirrorlk-2e8a62e6",
+    "doc_id": "2026-12-01-dailymirrorlk-875048fb",
+    "num": "dailymirrorlk-875048fb",
     "date_str": "2026-12-01",
-    "description": "W. M. Mendis directors under investigation over Rs. 21Mn bribe to Excise official",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/W-M-Mendis-directors-under-investigation-over-Rs-21Mn-bribe-to-Excise-official/108-356189",
+    "description": "Yasantha Kodagoda appointed as Acting Chief Justice",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Yasantha-Kodagoda-appointed-as-Acting-Chief-Justice/108-356199",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796127437.0
+    "time_ut": 1796134490.0
 }
 ```
 
@@ -41,6 +41,12 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-01 | `dailymirrorlk-875048fb` | Yasantha Kodagoda appointed as Acting Chief Justice | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-875048fb)
+- 2026-12-01 | `dailymirrorlk-5bc0aa49` | Dental services disrupted as 82% of supplies run out, Union says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-5bc0aa49)
+- 2026-12-01 | `dailymirrorlk-3d8656a3` | Sri Lanka seeks foreign assistance to track 41 wanted fugitives | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-3d8656a3)
+- 2026-12-01 | `dailymirrorlk-eded1e21` | Rs. 3.6Bn Kalu Palama pumping station planned to tackle Kolonnawa floods | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-eded1e21)
+- 2026-12-01 | `dailymirrorlk-a3edd275` | Over 60 killed by electrocution in Sri Lanka in first 10 months of 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-a3edd275)
+- 2026-12-01 | `dailymirrorlk-15b51b57` | Israel might have committed war crimes in Lebanon — UN | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-15b51b57)
 - 2026-12-01 | `dailymirrorlk-2e8a62e6` | W. M. Mendis directors under investigation over Rs. 21Mn bribe to Excise official | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-2e8a62e6)
 - 2026-12-01 | `dailymirrorlk-fb2b180d` | Rs. 650 Mn digital economy experience centre to be established at Lotus Tower | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-fb2b180d)
 - 2026-12-01 | `dailymirrorlk-4cca8093` | Government to remove rice import levy and increase sugar levy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-4cca8093)
@@ -55,12 +61,6 @@ A collection of lk_news documents.
 - 2026-12-01 | `dailymirrorlk-f4ccef03` | Immunoglobulin scandal: Who is protecting the other officials? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-f4ccef03)
 - 2026-12-01 | `dailymirrorlk-b183e44d` | Vijitha Herath urges youth to explore new career opportunities | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-b183e44d)
 - 2026-12-01 | `dailymirrorlk-2b82c597` | Central Expressway projects to receive over Rs. 110 billion in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-2b82c597)
-- 2026-12-01 | `dailymirrorlk-a13f7c5b` | Treasury to settle certified contractor bills within 45 days: President | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-a13f7c5b)
-- 2026-12-01 | `dailymirrorlk-18d35c84` | Central Expressway sections to be completed between 2027 and 2029: President | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-18d35c84)
-- 2026-12-01 | `dailymirrorlk-20c69259` | Gonamariya wetland declared Sri Lanka’s 14th environmental protection area | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-20c69259)
-- 2026-12-01 | `dailymirrorlk-3c81ddf3` | Ravi Karunanayake seeks temporary lifting of travel ban | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-3c81ddf3)
-- 2026-12-01 | `dailymirrorlk-4f2b0b24` | NHDA warns public against fake housing assistance applications | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-4f2b0b24)
-- 2026-12-01 | `dailymirrorlk-b7e18f3c` | Colombo inflation hits 9.4% | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-dailymirrorlk-b7e18f3c)
 
 ---
 

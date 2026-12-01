@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-01 18:00:50",
-  "n_docs": 137567,
+  "time_updated": "2026-12-01 19:55:02",
+  "n_docs": 137573,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137567,
+  "n_docs_with_text": 137573,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-01",
-  "dataset_size": 2124343365,
+  "dataset_size": 2124410136,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-01-dailymirrorlk-2e8a62e6",
-    "num": "dailymirrorlk-2e8a62e6",
+    "doc_id": "2026-12-01-dailymirrorlk-875048fb",
+    "num": "dailymirrorlk-875048fb",
     "date_str": "2026-12-01",
-    "description": "W. M. Mendis directors under investigation over Rs. 21Mn bribe to Excise official",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/W-M-Mendis-directors-under-investigation-over-Rs-21Mn-bribe-to-Excise-official/108-356189",
+    "description": "Yasantha Kodagoda appointed as Acting Chief Justice",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Yasantha-Kodagoda-appointed-as-Acting-Chief-Justice/108-356199",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796127437.0
+    "time_ut": 1796134490.0
   }
 }
