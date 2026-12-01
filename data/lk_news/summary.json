@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-01 19:55:02",
-  "n_docs": 137573,
+  "time_updated": "2026-12-01 22:00:16",
+  "n_docs": 137574,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137573,
+  "n_docs_with_text": 137574,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-01",
-  "dataset_size": 2124410136,
+  "dataset_size": 2124442632,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
+    "si",
     "en",
-    "si"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-01-dailymirrorlk-875048fb",
-    "num": "dailymirrorlk-875048fb",
+    "doc_id": "2026-12-01-dailymirrorlk-d407f18f",
+    "num": "dailymirrorlk-d407f18f",
     "date_str": "2026-12-01",
-    "description": "Yasantha Kodagoda appointed as Acting Chief Justice",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Yasantha-Kodagoda-appointed-as-Acting-Chief-Justice/108-356199",
+    "description": "China, North Korea share \u2019common destiny\u2019, Xi says in meeting with Kim",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/China-North-Korea-share-common-destiny-Xi-says-in-meeting-with-Kim/108-356200",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796134490.0
+    "time_ut": 1796139494.0
   }
 }

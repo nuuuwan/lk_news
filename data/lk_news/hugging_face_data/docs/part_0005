@@ -127915,5 +127915,16 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796134490.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-01-dailymirrorlk-d407f18f",
+    "num": "dailymirrorlk-d407f18f",
+    "date_str": "2026-12-01",
+    "description": "China, North Korea share \u2019common destiny\u2019, Xi says in meeting with Kim",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/China-North-Korea-share-common-destiny-Xi-says-in-meeting-with-Kim/108-356200",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796139494.0
   }
 ]
