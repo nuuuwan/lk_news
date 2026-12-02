@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-02 06:11:03",
-  "n_docs": 137605,
+  "time_updated": "2026-12-02 08:00:06",
+  "n_docs": 137616,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137605,
+  "n_docs_with_text": 137616,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-02",
-  "dataset_size": 2125147689,
+  "dataset_size": 2125280068,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "si",
-    "en",
-    "ta"
+    "ta",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-02-dailyftlk-973a66b7",
-    "num": "dailyftlk-973a66b7",
+    "doc_id": "2026-12-02-dailyftlk-eacddb77",
+    "num": "dailyftlk-eacddb77",
     "date_str": "2026-12-02",
-    "description": "Bank of Ceylon CEO wins two international titles at World CEO Awards 2026 \u2013 Dubai",
-    "url_metadata": "https://www.ft.lk/business/Bank-of-Ceylon-CEO-wins-two-international-titles-at-World-CEO-Awards-2026-Dubai/34-800869",
+    "description": "Kavanthissa probe calls for rapid response vet unit for wild elephants",
+    "url_metadata": "https://www.ft.lk/news/Kavanthissa-probe-calls-for-rapid-response-vet-unit-for-wild-elephants/56-800881",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1796171606.0
+    "time_ut": 1796175380.0
   }
 }
