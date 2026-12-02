@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_12:05:09-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_13:59:22-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,635** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-02**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,664** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-02**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-02-dailymirrorlk-74f83df0",
-    "num": "dailymirrorlk-74f83df0",
+    "doc_id": "2026-12-02-dailymirrorlk-d22ef7a2",
+    "num": "dailymirrorlk-d22ef7a2",
     "date_str": "2026-12-02",
-    "description": "BRICS+ and G20 reshaping globalisation: Ranil",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/BRICS-and-G20-reshaping-globalisation-Ranil/108-356222",
+    "description": "Committee on High Posts approves new Sri Lankan Ambassador to China",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Committee-on-High-Posts-approves-new-Sri-Lankan-Ambassador-to-China/108-356266",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796191489.0
+    "time_ut": 1796199412.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
-- 2026-12-02 | `dailymirrorlk-74f83df0` | BRICS+ and G20 reshaping globalisation: Ranil | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-74f83df0)
-- 2026-12-02 | `dailymirrorlk-7c74d73f` | Forest trip turns into ordeal for two 17-year-olds | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-7c74d73f)
-- 2026-12-02 | `dailymirrorlk-0256e3a5` | China tested a new space-based weapon, Pentagon says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-0256e3a5)
-- 2026-12-02 | `dailymirrorlk-2f866327` | Supermarkets, cinemas, fuel stations in new Mega Co-op Cities | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-2f866327)
-- 2026-12-02 | `dailymirrorlk-dc098e41` | Fisherman admitted to hospital with machete lodged in his back after attack | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-dc098e41)
-- 2026-12-02 | `dailymirrorlk-2b210f7e` | Doctors urge public to overcome fears of organ donation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-2b210f7e)
-- 2026-12-02 | `dailymirrorlk-7bfee336` | Uni student dies under mysterious circumstances | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-7bfee336)
-- 2026-12-02 | `dailymirrorlk-cac46ef0` | SriLankan Airlines cabin crew issue ultimatum threaten to strike | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-cac46ef0)
-- 2026-12-02 | `dailymirrorlk-db294573` | Over 3,000 HIV cases remain undiagnosed in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-db294573)
-- 2026-12-02 | `dailymirrorlk-f23baf2b` | Insulting the war victory is an insult to the motherland: Mahinda Rajapaksa | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-f23baf2b)
-- 2026-12-02 | `dailymirrorlk-284e93b6` | Michael Caine, Oscar-winning British legend, dead at 93 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-284e93b6)
-- 2026-12-02 | `dailymirrorlk-8cc5eaba` | Woman arrested over illegally assembled jeep | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-8cc5eaba)
-- 2026-12-02 | `dailymirrorlk-05053ad3` | More than 220 migrants die after boat capsizes off Mauritania, official says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-05053ad3)
-- 2026-12-02 | `dailymirrorlk-9c449ddb` | Sri Lanka’s first 5-metre radio telescope installed at Colombo University | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-9c449ddb)
-- 2026-12-02 | `dailymirrorlk-3581b937` | Warren Buffett, investing titan who appealed to the masses, dies at 96 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-3581b937)
-- 2026-12-02 | `dailyftlk-55e3cf3b` | Nawaloka Hospitals PLC, Colombo expands to Ratmalana in landmark mixed-development project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-55e3cf3b)
-- 2026-12-02 | `dailyftlk-79022889` | Clifford T. Casinader inducted into SiGMA Hall of Game: Milestone in three decades of industry leadership | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-79022889)
-- 2026-12-02 | `dailyftlk-7bbac1ed` | ZILLIONe hosts CXO Forum 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-7bbac1ed)
-- 2026-12-02 | `dailyftlk-102e9b39` | Cabinet approves tabling of SCL regulations on food levy cuts in Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-102e9b39)
-- 2026-12-02 | `dailyftlk-eacddb77` | Kavanthissa probe calls for rapid response vet unit for wild elephants | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-eacddb77)
+- 2026-12-02 | `dailymirrorlk-d22ef7a2` | Committee on High Posts approves new Sri Lankan Ambassador to China | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-d22ef7a2)
+- 2026-12-02 | `dailymirrorlk-46296e41` | Egg and chicken prices to remain stable during festive season | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-46296e41)
+- 2026-12-02 | `dailymirrorlk-d50d4611` | Amber-level lightning warning issued for several districts | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-d50d4611)
+- 2026-12-02 | `dailymirrorlk-d6f3aaab` | Xi Jinping pledges ‘unwavering’ support for Kim Jong Un’s regime | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-d6f3aaab)
+- 2026-12-02 | `dailymirrorlk-0aef1ca9` | Dining costs keep Sri Lanka out of world’s 10 cheapest destinations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-0aef1ca9)
+- 2026-12-02 | `dailymirrorlk-76b50295` | Sri Lanka weighs export incentives, seeks proposals from drug makers | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-76b50295)
+- 2026-12-02 | `dailymirrorlk-97b72a9b` | Janashakthi’s Rs. 5.14bn Continental Insurance deal lapses | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-97b72a9b)
+- 2026-12-02 | `dailymirrorlk-ec602043` | Late selling triggers modest uptick in yields | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-ec602043)
+- 2026-12-02 | `dailymirrorlk-435b8ced` | Indices close on a mixed note | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-435b8ced)
+- 2026-12-02 | `dailymirrorlk-c3ef90dd` | Lanka Harness showcases SL’s readiness for Japan-India economic corridor | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-c3ef90dd)
+- 2026-12-02 | `dailymirrorlk-a390ebd3` | China extends visa-free policy until the end of 2028 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-a390ebd3)
+- 2026-12-02 | `dailymirrorlk-27117bd2` | Hemas Holdings appoints Harikrishnan Sundaram to mobility sector board | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-27117bd2)
+- 2026-12-02 | `dailymirrorlk-431e9fc0` | Autodirect-Vallibel Finance hold vehicle promo | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-431e9fc0)
+- 2026-12-02 | `dailymirrorlk-bea14248` | Unimo Enterprises unveils 4 new vehicles | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-bea14248)
+- 2026-12-02 | `dailymirrorlk-9b21c990` | Amana Bank introduces FinFit platform | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-9b21c990)
+- 2026-12-02 | `dailymirrorlk-7500df5d` | Five-year plan sought to ease Colombo traffic congestion | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-7500df5d)
+- 2026-12-02 | `dailymirrorlk-e050ee2e` | Choreo Labs’ Choreo Cloud to govern agents and every system they touch | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-e050ee2e)
+- 2026-12-02 | `dailymirrorlk-5831b8f6` | HIP reaches 5 mn vehicles, plans dedicated RoRo berth and new yard | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-5831b8f6)
+- 2026-12-02 | `dailymirrorlk-37d88083` | Finetech Consultancy’s ‘AXON LIVE’ showcases future of AI-powered conversational intelligence | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-37d88083)
+- 2026-12-02 | `dailymirrorlk-d72e7868` | Preview of new BMW 7 Series in Sri Lanka ahead of market launch | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-d72e7868)
 
 ---
 
