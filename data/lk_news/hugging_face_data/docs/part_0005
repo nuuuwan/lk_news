@@ -128388,5 +128388,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1796175380.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailyftlk-102e9b39",
+    "num": "dailyftlk-102e9b39",
+    "date_str": "2026-12-02",
+    "description": "Cabinet approves tabling of SCL regulations on food levy cuts in Parliament",
+    "url_metadata": "https://www.ft.lk/business/Cabinet-approves-tabling-of-SCL-regulations-on-food-levy-cuts-in-Parliament/34-800890",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796179101.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailyftlk-7bbac1ed",
+    "num": "dailyftlk-7bbac1ed",
+    "date_str": "2026-12-02",
+    "description": "ZILLIONe hosts CXO Forum 2026",
+    "url_metadata": "https://www.ft.lk/business/ZILLIONe-hosts-CXO-Forum-2026/34-800891",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796179295.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailyftlk-79022889",
+    "num": "dailyftlk-79022889",
+    "date_str": "2026-12-02",
+    "description": "Clifford T. Casinader inducted into SiGMA Hall of Game: Milestone in three decades of industry leadership",
+    "url_metadata": "https://www.ft.lk/business/Clifford-T-Casinader-inducted-into-SiGMA-Hall-of-Game-Milestone-in-three-decades-of-industry-leadership/34-800892",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796179349.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailyftlk-55e3cf3b",
+    "num": "dailyftlk-55e3cf3b",
+    "date_str": "2026-12-02",
+    "description": "Nawaloka Hospitals PLC, Colombo expands to Ratmalana in landmark mixed-development project",
+    "url_metadata": "https://www.ft.lk/business/Nawaloka-Hospitals-PLC-Colombo-expands-to-Ratmalana-in-landmark-mixed-development-project/34-800893",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796179445.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailymirrorlk-3581b937",
+    "num": "dailymirrorlk-3581b937",
+    "date_str": "2026-12-02",
+    "description": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+    "url_metadata": "https://www.dailymirror.lk/international/Warren-Buffett-investing-titan-who-appealed-to-the-masses-dies-at-96/107-356202",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796183867.0
   }
 ]

@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_08:00:56-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_09:59:29-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,616** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-02**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,621** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-02**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-02-dailyftlk-eacddb77",
-    "num": "dailyftlk-eacddb77",
+    "doc_id": "2026-12-02-dailymirrorlk-3581b937",
+    "num": "dailymirrorlk-3581b937",
     "date_str": "2026-12-02",
-    "description": "Kavanthissa probe calls for rapid response vet unit for wild elephants",
-    "url_metadata": "https://www.ft.lk/news/Kavanthissa-probe-calls-for-rapid-response-vet-unit-for-wild-elephants/56-800881",
+    "description": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+    "url_metadata": "https://www.dailymirror.lk/international/Warren-Buffett-investing-titan-who-appealed-to-the-masses-dies-at-96/107-356202",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1796175380.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796183867.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-02 | `dailymirrorlk-3581b937` | Warren Buffett, investing titan who appealed to the masses, dies at 96 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-3581b937)
+- 2026-12-02 | `dailyftlk-55e3cf3b` | Nawaloka Hospitals PLC, Colombo expands to Ratmalana in landmark mixed-development project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-55e3cf3b)
+- 2026-12-02 | `dailyftlk-79022889` | Clifford T. Casinader inducted into SiGMA Hall of Game: Milestone in three decades of industry leadership | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-79022889)
+- 2026-12-02 | `dailyftlk-7bbac1ed` | ZILLIONe hosts CXO Forum 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-7bbac1ed)
+- 2026-12-02 | `dailyftlk-102e9b39` | Cabinet approves tabling of SCL regulations on food levy cuts in Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-102e9b39)
 - 2026-12-02 | `dailyftlk-eacddb77` | Kavanthissa probe calls for rapid response vet unit for wild elephants | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-eacddb77)
 - 2026-12-02 | `dailyftlk-32b50d06` | Pakistani astronaut returns to Earth after historic stay aboard China’s Tiangong space station | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-32b50d06)
 - 2026-12-02 | `dailyftlk-0036096a` | Cabinet green lights Rs. 5,000 monthly allowance for all university students with disabilities | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-0036096a)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-12-02 | `dailyftlk-7a6ef69e` | Sri Lanka electronic and electrical sector expands market access at Electronica 2026 in Germany | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-7a6ef69e)
 - 2026-12-02 | `dailyftlk-e944a191` | Access Engineering gets Rs. 4.87 b contract to repair old Kelani railway bridge | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-e944a191)
 - 2026-12-02 | `dailyftlk-509c00a9` | Port access expressway tolls set at Rs. 250-700 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-509c00a9)
-- 2026-12-02 | `dailyftlk-00ec4931` | ComBank property arm Commercial Development appoints Prasanna Indrajith to Board | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailyftlk-00ec4931)
-- 2026-12-01 | `virakesarilk-76d37b03` | உலக பொருளாதார மாற்றங்களுக்கு ஏற்ப இளைஞர்கள் புதிய தொழில்வாய்ப்புக்களை அடையாளம் காணவேண்டும் - விஜித்த ஹேரத் அறைகூவல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-virakesarilk-76d37b03)
-- 2026-12-01 | `virakesarilk-2fc871ce` | கீழைத்தேய மொழிகள் நிறுவனத்தின் பட்டமளிப்பு விழா ஏற்பாடுகள் குறித்து கலந்துரையாடல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-virakesarilk-2fc871ce)
-- 2026-12-01 | `virakesarilk-50525559` | பதில் பிரதம நீதியரசராக யசந்த கோதாகொட நியமனம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-virakesarilk-50525559)
-- 2026-12-01 | `virakesarilk-d828a040` | வங்காள விரிகுடாவில் உருவான காற்றுச் சுழற்சி தாழ்வு மண்டலமாக வலுப்பெற வாய்ப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-01-virakesarilk-d828a040)
 
 ---
 
