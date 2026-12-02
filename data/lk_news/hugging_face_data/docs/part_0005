@@ -128212,5 +128212,60 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1796147460.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailyftlk-00ec4931",
+    "num": "dailyftlk-00ec4931",
+    "date_str": "2026-12-02",
+    "description": "ComBank property arm Commercial Development appoints Prasanna Indrajith to Board",
+    "url_metadata": "https://www.ft.lk/news/ComBank-property-arm-Commercial-Development-appoints-Prasanna-Indrajith-to-Board/56-800865",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796171441.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailyftlk-509c00a9",
+    "num": "dailyftlk-509c00a9",
+    "date_str": "2026-12-02",
+    "description": "Port access expressway tolls set at Rs. 250-700",
+    "url_metadata": "https://www.ft.lk/news/Port-access-expressway-tolls-set-at-Rs-250-700/56-800866",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796171460.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailyftlk-e944a191",
+    "num": "dailyftlk-e944a191",
+    "date_str": "2026-12-02",
+    "description": "Access Engineering gets Rs. 4.87 b contract to repair old Kelani railway bridge",
+    "url_metadata": "https://www.ft.lk/news/Access-Engineering-gets-Rs-4-87-b-contract-to-repair-old-Kelani-railway-bridge/56-800867",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796171481.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailyftlk-7a6ef69e",
+    "num": "dailyftlk-7a6ef69e",
+    "date_str": "2026-12-02",
+    "description": "Sri Lanka electronic and electrical sector expands market access at Electronica 2026 in Germany",
+    "url_metadata": "https://www.ft.lk/news/Sri-Lanka-electronic-and-electrical-sector-expands-market-access-at-Electronica-2026-in-Germany/56-800868",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796171535.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailyftlk-973a66b7",
+    "num": "dailyftlk-973a66b7",
+    "date_str": "2026-12-02",
+    "description": "Bank of Ceylon CEO wins two international titles at World CEO Awards 2026 \u2013 Dubai",
+    "url_metadata": "https://www.ft.lk/business/Bank-of-Ceylon-CEO-wins-two-international-titles-at-World-CEO-Awards-2026-Dubai/34-800869",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796171606.0
   }
 ]
