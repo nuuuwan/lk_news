@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-02 15:55:11",
-  "n_docs": 137679,
+  "time_updated": "2026-12-02 18:00:30",
+  "n_docs": 137686,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137679,
+  "n_docs_with_text": 137686,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-02",
-  "dataset_size": 2126016595,
+  "dataset_size": 2126134285,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
+    "ta",
     "en",
-    "ta"
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-02-dailymirrorlk-a68bb3fe",
-    "num": "dailymirrorlk-a68bb3fe",
+    "doc_id": "2026-12-02-dailymirrorlk-214efdec",
+    "num": "dailymirrorlk-214efdec",
     "date_str": "2026-12-02",
-    "description": "Parent awareness week on new education reforms begins",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Parent-awareness-week-on-new-education-reforms-begins/108-356282",
+    "description": "Deadline extended for 2027 school stationery allowance applications",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Deadline-extended-for-2027-school-stationery-allowance-applications/108-356287",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796206206.0
+    "time_ut": 1796210417.0
   }
 }
