@@ -129158,5 +129158,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796210417.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailymirrorlk-1a047947",
+    "num": "dailymirrorlk-1a047947",
+    "date_str": "2026-12-02",
+    "description": "Prosecution defends validity of CIABOC certificate in Namal Rajapaksa Airbus case",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Prosecution-defends-validity-of-CIABOC-certificate-in-Namal-Rajapaksa-Airbus-case/108-356290",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796214997.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailymirrorlk-2400bba9",
+    "num": "dailymirrorlk-2400bba9",
+    "date_str": "2026-12-02",
+    "description": "Puttalam railway line services return to normal after derailment",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Puttalam-railway-line-services-return-to-normal-after-derailment/108-356291",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796215506.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailymirrorlk-a807baf1",
+    "num": "dailymirrorlk-a807baf1",
+    "date_str": "2026-12-02",
+    "description": "CSE stabilizes as ASPI snaps four-session losing streak",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-stabilizes-as-ASPI-snaps-four-session-losing-streak/108-356292",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796215604.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-02-dailymirrorlk-fad2c221",
+    "num": "dailymirrorlk-fad2c221",
+    "date_str": "2026-12-02",
+    "description": "7,500-step walk by Bohra community to raise diabetes awareness, promote early testing",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/7-500-step-walk-by-Bohra-community-to-raise-diabetes-awareness-promote-early-testing/108-356294",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796218120.0
   }
 ]

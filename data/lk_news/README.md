@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_18:01:11-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_19:58:16-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,686** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-02**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,690** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-02**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-02-dailymirrorlk-214efdec",
-    "num": "dailymirrorlk-214efdec",
+    "doc_id": "2026-12-02-dailymirrorlk-fad2c221",
+    "num": "dailymirrorlk-fad2c221",
     "date_str": "2026-12-02",
-    "description": "Deadline extended for 2027 school stationery allowance applications",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Deadline-extended-for-2027-school-stationery-allowance-applications/108-356287",
+    "description": "7,500-step walk by Bohra community to raise diabetes awareness, promote early testing",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/7-500-step-walk-by-Bohra-community-to-raise-diabetes-awareness-promote-early-testing/108-356294",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796210417.0
+    "time_ut": 1796218120.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-02 | `dailymirrorlk-fad2c221` | 7,500-step walk by Bohra community to raise diabetes awareness, promote early testing | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-fad2c221)
+- 2026-12-02 | `dailymirrorlk-a807baf1` | CSE stabilizes as ASPI snaps four-session losing streak | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-a807baf1)
+- 2026-12-02 | `dailymirrorlk-2400bba9` | Puttalam railway line services return to normal after derailment | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-2400bba9)
+- 2026-12-02 | `dailymirrorlk-1a047947` | Prosecution defends validity of CIABOC certificate in Namal Rajapaksa Airbus case | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-1a047947)
 - 2026-12-02 | `dailymirrorlk-214efdec` | Deadline extended for 2027 school stationery allowance applications | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-214efdec)
 - 2026-12-02 | `dailymirrorlk-134a4c8e` | Heavy rains lash western slopes of Central hills | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-134a4c8e)
 - 2026-12-02 | `dailymirrorlk-6e35ded3` | Government refuses to release cancer-linked chillies; 100 containers held at port | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-6e35ded3)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-02 | `dailymirrorlk-f79453aa` | CTB employees must take responsibility for buses and passengers: Wasantha | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-f79453aa)
 - 2026-12-02 | `dailymirrorlk-516c8a21` | South Korea to introduce public AI service on December 15, minister says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-516c8a21)
 - 2026-12-02 | `dailymirrorlk-37a4e27a` | UAE in advanced talks to buy $800 million BrahMos missile system from India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-37a4e27a)
-- 2026-12-02 | `dailymirrorlk-dfa644f7` | Mein Schiff 6 arrives in Colombo | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-dfa644f7)
-- 2026-12-02 | `dailymirrorlk-d22ef7a2` | Committee on High Posts approves new Sri Lankan Ambassador to China | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-d22ef7a2)
-- 2026-12-02 | `dailymirrorlk-b1363f9d` | Prof. Kapila Perera appointed as Sri Lanka’s new Ambassador to China | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-b1363f9d)
-- 2026-12-02 | `dailymirrorlk-46296e41` | Egg and chicken prices to remain stable during festive season | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-02-dailymirrorlk-46296e41)
 
 ---
 
