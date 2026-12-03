@@ -130830,5 +130830,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796285865.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-aa0b2618",
+    "num": "dailymirrorlk-aa0b2618",
+    "date_str": "2026-12-03",
+    "description": "Government aims to make Beira Lake sutable for bathing within 10 years: Bimal",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-aims-to-make-Beira-Lake-sutable-for-bathing-within-10-years-Bimal/108-356369",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796287315.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-a6ec6f15",
+    "num": "dailymirrorlk-a6ec6f15",
+    "date_str": "2026-12-03",
+    "description": "GMOA to launch 24-hour strike in three provinces",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/GMOA-to-launch-24-hour-strike-in-three-provinces/108-356370",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796287414.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-4cc91687",
+    "num": "dailymirrorlk-4cc91687",
+    "date_str": "2026-12-03",
+    "description": "Sri Lanka, France can join hands to secure Indian Ocean: French diplomat",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-France-can-join-hands-to-secure-Indian-Ocean-French-diplomat/108-356372",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796289324.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-4978e2f2",
+    "num": "dailymirrorlk-4978e2f2",
+    "date_str": "2026-12-03",
+    "description": "Over 50% of cricketers willing to reject national contracts for better pay",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-50-of-cricketers-willing-to-reject-national-contracts-for-better-pay/108-356377",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796290576.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-949422ea",
+    "num": "dailymirrorlk-949422ea",
+    "date_str": "2026-12-03",
+    "description": "Sri Lankan sailor among crew stranded on ships seized by Iran in Persian Gulf",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-sailor-among-crew-stranded-on-ships-seized-by-Iran-in-Persian-Gulf/108-356378",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796291387.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-6216aa5b",
+    "num": "dailymirrorlk-6216aa5b",
+    "date_str": "2026-12-03",
+    "description": "China to help Sri Lanka strengthen cybercrime investigations",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/China-to-help-Sri-Lanka-strengthen-cybercrime-investigations/108-356379",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796291605.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-a680b915",
+    "num": "dailymirrorlk-a680b915",
+    "date_str": "2026-12-03",
+    "description": "Northern Province gets new Chief Secretary",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Northern-Province-gets-new-Chief-Secretary/108-356381",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796292779.0
   }
 ]

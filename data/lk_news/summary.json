@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-03 13:59:41",
-  "n_docs": 137838,
+  "time_updated": "2026-12-03 15:56:18",
+  "n_docs": 137845,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137838,
+  "n_docs_with_text": 137845,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-03",
-  "dataset_size": 2128514204,
+  "dataset_size": 2128824830,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "ta",
-    "si",
-    "en"
+    "en",
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-03-dailymirrorlk-6ce28121",
-    "num": "dailymirrorlk-6ce28121",
+    "doc_id": "2026-12-03-dailymirrorlk-a680b915",
+    "num": "dailymirrorlk-a680b915",
     "date_str": "2026-12-03",
-    "description": "Supersized El Ni\u00f1o to persist into 2027, prolonging extreme weather risk",
-    "url_metadata": "https://www.dailymirror.lk/international/Supersized-El-Ni\u00f1o-to-persist-into-2027-prolonging-extreme-weather-risk/107-356368",
+    "description": "Northern Province gets new Chief Secretary",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Northern-Province-gets-new-Chief-Secretary/108-356381",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796285865.0
+    "time_ut": 1796292779.0
   }
 }
