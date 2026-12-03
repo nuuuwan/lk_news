@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--03_08:02:34-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--03_09:55:43-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,761** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-03**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,763** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-03**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-03-dailyftlk-c182e68e",
-    "num": "dailyftlk-c182e68e",
+    "doc_id": "2026-12-03-dailymirrorlk-d3bfa123",
+    "num": "dailymirrorlk-d3bfa123",
     "date_str": "2026-12-03",
-    "description": "Vidullanka triumphs at JASTECA National Awards 2026",
-    "url_metadata": "https://www.ft.lk/business/Vidullanka-triumphs-at-JASTECA-National-Awards-2026/34-800970",
+    "description": "17 Indian fishermen nabbed with fishing trawler",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/17-Indian-fishermen-nabbed-with-fishing-trawler/108-356299",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1796262957.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796270287.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-03 | `dailymirrorlk-d3bfa123` | 17 Indian fishermen nabbed with fishing trawler | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-d3bfa123)
+- 2026-12-03 | `dailymirrorlk-900037d1` | Geopolitical tensions could cloud Sri Lanka’s growth prospects – IMF | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-900037d1)
 - 2026-12-03 | `dailyftlk-c182e68e` | Vidullanka triumphs at JASTECA National Awards 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailyftlk-c182e68e)
 - 2026-12-03 | `dailyftlk-92bbafa0` | Watawala Plantations appoints Binesh Pananwala as new CEO | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailyftlk-92bbafa0)
 - 2026-12-03 | `dailyftlk-638f007e` | Janashakthi’s Rs. 5.14 b Continental Insurance buy lapses | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailyftlk-638f007e)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-03 | `dailyftlk-7c799c3b` | Energy security and uninterrupted electricity supply: Is it only a dream for Sri Lankans? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailyftlk-7c799c3b)
 - 2026-12-03 | `virakesarilk-51bc23ff` | மலையக மக்களின் காணி உரிமைக்காக ஒதுக்கிய ரூ.5,000 மில்லியனையே சம்பள உயர்வுக்கு பயன்படுத்துகின்றனர் – ஜீவன் தொண்டமான் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-virakesarilk-51bc23ff)
 - 2026-12-03 | `virakesarilk-7e9ebfe9` | நாளையுடன் பாடசாலைகளுக்கு விடுமுறை – ஜனவரி 4ஆம் திகதி மீண்டும் ஆரம்பம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-virakesarilk-7e9ebfe9)
-- 2026-12-03 | `virakesarilk-543bdb9e` | மலையக அபிவிருத்திக்கு ரூ.7,100 மில்லியன், பெருந்தோட்டத் துறைக்கு ரூ.13,000 மில்லியன் ஒதுக்கீடு - சுந்தரலிங்கம் பிரதீப் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-virakesarilk-543bdb9e)
-- 2026-12-03 | `dailyftlk-84139adb` | Hayleys Mattresses launches Comfy Gel and SleepRoll, expanding sleep solutions portfolio | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailyftlk-84139adb)
 
 ---
 

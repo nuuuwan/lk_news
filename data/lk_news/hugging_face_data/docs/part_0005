@@ -129983,5 +129983,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1796262957.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-900037d1",
+    "num": "dailymirrorlk-900037d1",
+    "date_str": "2026-12-03",
+    "description": "Geopolitical tensions could cloud Sri Lanka\u2019s growth prospects \u2013 IMF",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Geopolitical-tensions-could-cloud-Sri-Lankas-growth-prospects-IMF/108-356298",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796269986.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-d3bfa123",
+    "num": "dailymirrorlk-d3bfa123",
+    "date_str": "2026-12-03",
+    "description": "17 Indian fishermen nabbed with fishing trawler",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/17-Indian-fishermen-nabbed-with-fishing-trawler/108-356299",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796270287.0
   }
 ]
