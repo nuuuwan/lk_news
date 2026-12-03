@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-03 15:56:18",
-  "n_docs": 137845,
+  "time_updated": "2026-12-03 18:01:29",
+  "n_docs": 137856,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137845,
+  "n_docs_with_text": 137856,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-03",
-  "dataset_size": 2128824830,
+  "dataset_size": 2128889025,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "en",
+    "ta",
     "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-03-dailymirrorlk-a680b915",
-    "num": "dailymirrorlk-a680b915",
+    "doc_id": "2026-12-03-dailymirrorlk-113afe33",
+    "num": "dailymirrorlk-113afe33",
     "date_str": "2026-12-03",
-    "description": "Northern Province gets new Chief Secretary",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Northern-Province-gets-new-Chief-Secretary/108-356381",
+    "description": "Government to import 36,000 metric tonnes of bitumen to resume stalled road projects",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-to-import-36-000-metric-tonnes-of-bitumen-to-resume-stalled-road-projects/108-356395",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796292779.0
+    "time_ut": 1796300264.0
   }
 }

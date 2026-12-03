@@ -130907,5 +130907,126 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796292779.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-b5408c19",
+    "num": "dailymirrorlk-b5408c19",
+    "date_str": "2026-12-03",
+    "description": "Nepal confirms thousands more deaths from August floods",
+    "url_metadata": "https://www.dailymirror.lk/international/Nepal-confirms-thousands-more-deaths-from-August-floods/107-356383",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796293771.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-91367b89",
+    "num": "dailymirrorlk-91367b89",
+    "date_str": "2026-12-03",
+    "description": "Sri Lanka unveil 30-man white-ball line-up for India tour",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-unveil-30-man-white-ball-line-up-for-India-tour/108-356384",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796293902.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-bd36cc20",
+    "num": "dailymirrorlk-bd36cc20",
+    "date_str": "2026-12-03",
+    "description": "Couple arrested over Rs. 150 million Canada job scam",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Couple-arrested-over-Rs-150-million-Canada-job-scam/108-356385",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796295920.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-7f41b124",
+    "num": "dailymirrorlk-7f41b124",
+    "date_str": "2026-12-03",
+    "description": "Former MP Buddhika Pathirana arrested",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-MP-Buddhika-Pathirana-arrested/108-356386",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796296281.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-7b5106e0",
+    "num": "dailymirrorlk-7b5106e0",
+    "date_str": "2026-12-03",
+    "description": "Feasibility study on linking elevated highway with Marine Drive to begin soon",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Feasibility-study-on-linking-elevated-highway-with-Marine-Drive-to-begin-soon/108-356388",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796297422.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-0a0a3e3d",
+    "num": "dailymirrorlk-0a0a3e3d",
+    "date_str": "2026-12-03",
+    "description": "Six Israeli MPs defect from Bennett\u2019s party, enter talks with Eisenkot",
+    "url_metadata": "https://www.dailymirror.lk/international/Six-Israeli-MPs-defect-from-Bennetts-party-enter-talks-with-Eisenkot/107-356390",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796297794.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-3e9e01db",
+    "num": "dailymirrorlk-3e9e01db",
+    "date_str": "2026-12-03",
+    "description": "Schoolchildren to monitor household energy use under new national project",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Schoolchildren-to-monitor-household-energy-use-under-new-national-project/108-356391",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796298912.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-e098055f",
+    "num": "dailymirrorlk-e098055f",
+    "date_str": "2026-12-03",
+    "description": "Sri Pada pilgrimage season to begin with plastic-free initiative",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Pada-pilgrimage-season-to-begin-with-plastic-free-initiative/108-356392",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796298996.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-668551b3",
+    "num": "dailymirrorlk-668551b3",
+    "date_str": "2026-12-03",
+    "description": "Israel jobs portal to open tomorrow for 8,000 Sri Lankans",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Israel-jobs-portal-to-open-tomorrow-for-8-000-Sri-Lankans/108-356393",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796299202.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-8dcbebce",
+    "num": "dailymirrorlk-8dcbebce",
+    "date_str": "2026-12-03",
+    "description": "CSE extends recovery as foreign buying returns",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-extends-recovery-as-foreign-buying-returns/108-356394",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796299303.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-113afe33",
+    "num": "dailymirrorlk-113afe33",
+    "date_str": "2026-12-03",
+    "description": "Government to import 36,000 metric tonnes of bitumen to resume stalled road projects",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-to-import-36-000-metric-tonnes-of-bitumen-to-resume-stalled-road-projects/108-356395",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796300264.0
   }
 ]
