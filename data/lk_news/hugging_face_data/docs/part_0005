@@ -130965,6 +130965,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-4adbe97d",
+    "num": "dailymirrorlk-4adbe97d",
+    "date_str": "2026-12-03",
+    "description": "Sri Lanka wins Zero Project Award 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-wins-Zero-Project-Award-2027/108-356389",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796297538.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-03-dailymirrorlk-0a0a3e3d",
     "num": "dailymirrorlk-0a0a3e3d",
     "date_str": "2026-12-03",
@@ -131028,5 +131039,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796300264.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-ea99494f",
+    "num": "dailymirrorlk-ea99494f",
+    "date_str": "2026-12-03",
+    "description": "Govt. tells IMF no fuel price cuts while subsidies remain, rules out subsidies in 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Govt-tells-IMF-no-fuel-price-cuts-while-subsidies-remain-rules-out-subsidies-in-2027/108-356396",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796306912.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-03-dailymirrorlk-c6e19c22",
+    "num": "dailymirrorlk-c6e19c22",
+    "date_str": "2026-12-03",
+    "description": "Tech companies issue urgent call for advanced security over AI threat",
+    "url_metadata": "https://www.dailymirror.lk/international/Tech-companies-issue-urgent-call-for-advanced-security-over-AI-threat/107-356397",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796307132.0
   }
 ]
