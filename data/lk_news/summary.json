@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-03 06:12:22",
-  "n_docs": 137747,
+  "time_updated": "2026-12-03 08:01:28",
+  "n_docs": 137761,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137747,
+  "n_docs_with_text": 137761,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-03",
-  "dataset_size": 2127192001,
+  "dataset_size": 2127741070,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
     "ta",
+    "si",
     "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-03-virakesarilk-75b1751c",
-    "num": "virakesarilk-75b1751c",
+    "doc_id": "2026-12-03-dailyftlk-c182e68e",
+    "num": "dailyftlk-c182e68e",
     "date_str": "2026-12-03",
-    "description": "\u0b9a\u0baa\u0bc8\u0b95\u0bcd\u0b95\u0bc1\u0bb3\u0bcd \u0b92\u0bb0\u0bc1 \u0b95\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc8\u0baf\u0bc1\u0bae\u0bcd, \u0b9a\u0baa\u0bc8\u0b95\u0bcd\u0b95\u0bc1 \u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bc7 \u0bb5\u0bc7\u0bb1\u0bca\u0bb0\u0bc1 \u0b95\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0bae\u0bc1\u0ba9\u0bcd\u0bb5\u0bc8\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0b85\u0bb0\u0b9a\u0bbf\u0baf\u0bb2\u0bcd \u0b85\u0ba3\u0bc1\u0b95\u0bc1\u0bae\u0bc1\u0bb1\u0bc8\u0baf\u0bc7  \u0b8e\u0ba4\u0bbf\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0b9f\u0bcd\u0b9a\u0bbf\u0baf\u0bbf\u0ba9\u0bb0\u0bbf\u0b9f\u0bae\u0bcd \u0b95\u0bbe\u0ba3\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0b95\u0bbf\u0ba9\u0bcd\u0bb1\u0ba4\u0bc1 - \u0b95\u0bbf\u0b9f\u0bcd\u0ba3\u0ba9\u0bcd \u0b9a\u0bc6\u0bb2\u0bcd\u0bb5\u0bb0\u0bbe\u0b9c\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/268889",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1796257740.0
+    "description": "Vidullanka triumphs at JASTECA National Awards 2026",
+    "url_metadata": "https://www.ft.lk/business/Vidullanka-triumphs-at-JASTECA-National-Awards-2026/34-800970",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796262957.0
   }
 }
