@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--03_19:57:22-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--03_21:56:51-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,859** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-03**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,861** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-03**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-03-dailymirrorlk-c6e19c22",
-    "num": "dailymirrorlk-c6e19c22",
+    "doc_id": "2026-12-03-dailymirrorlk-0682efed",
+    "num": "dailymirrorlk-0682efed",
     "date_str": "2026-12-03",
-    "description": "Tech companies issue urgent call for advanced security over AI threat",
-    "url_metadata": "https://www.dailymirror.lk/international/Tech-companies-issue-urgent-call-for-advanced-security-over-AI-threat/107-356397",
+    "description": "Norway ousts Nobel Peace Prize chair in rare move",
+    "url_metadata": "https://www.dailymirror.lk/international/Norway-ousts-Nobel-Peace-Prize-chair-in-rare-move/107-356399",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796307132.0
+    "time_ut": 1796307532.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-03 | `dailymirrorlk-0682efed` | Norway ousts Nobel Peace Prize chair in rare move | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-0682efed)
+- 2026-12-03 | `dailymirrorlk-82d1db40` | Sri Lanka to remove additional vehicle import tax by year-end, IMF says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-82d1db40)
 - 2026-12-03 | `dailymirrorlk-c6e19c22` | Tech companies issue urgent call for advanced security over AI threat | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-c6e19c22)
 - 2026-12-03 | `dailymirrorlk-ea99494f` | Govt. tells IMF no fuel price cuts while subsidies remain, rules out subsidies in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-ea99494f)
 - 2026-12-03 | `dailymirrorlk-113afe33` | Government to import 36,000 metric tonnes of bitumen to resume stalled road projects | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-113afe33)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-03 | `dailymirrorlk-6216aa5b` | China to help Sri Lanka strengthen cybercrime investigations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-6216aa5b)
 - 2026-12-03 | `dailymirrorlk-949422ea` | Sri Lankan sailor among crew stranded on ships seized by Iran in Persian Gulf | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-949422ea)
 - 2026-12-03 | `dailymirrorlk-4978e2f2` | Over 50% of cricketers willing to reject national contracts for better pay | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-4978e2f2)
-- 2026-12-03 | `dailymirrorlk-4cc91687` | Sri Lanka, France can join hands to secure Indian Ocean: French diplomat | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-4cc91687)
-- 2026-12-03 | `dailymirrorlk-a6ec6f15` | GMOA to launch 24-hour strike in three provinces | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-03-dailymirrorlk-a6ec6f15)
 
 ---
 
