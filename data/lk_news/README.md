@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--04_15:53:25-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--04_17:57:12-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,927** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-04**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,930** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-04**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-04-dailymirrorlk-fd93869a",
-    "num": "dailymirrorlk-fd93869a",
+    "doc_id": "2026-12-04-dailymirrorlk-d8ec21ab",
+    "num": "dailymirrorlk-d8ec21ab",
     "date_str": "2026-12-04",
-    "description": "Aflatoxin-contaminated chillies will not be released to market: Minister",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Aflatoxin-contaminated-chillies-will-not-be-released-to-market-Minister/108-356459",
+    "description": "Army denies abolishing ration allowances for military personnel",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Army-denies-abolishing-ration-allowances-for-military-personnel/108-356466",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796379126.0
+    "time_ut": 1796386569.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-04 | `dailymirrorlk-d8ec21ab` | Army denies abolishing ration allowances for military personnel | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-d8ec21ab)
+- 2026-12-04 | `dailymirrorlk-d31f0f9d` | Buddhika Pathirana remanded until December 18 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-d31f0f9d)
+- 2026-12-04 | `dailymirrorlk-f9b65e8b` | Keeri Samba rice available only in Sri Lanka: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-f9b65e8b)
 - 2026-12-04 | `dailymirrorlk-fd93869a` | Aflatoxin-contaminated chillies will not be released to market: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-fd93869a)
 - 2026-12-04 | `dailymirrorlk-2d361016` | Rs. 12,000 million allocated to strengthen local authorities | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-2d361016)
 - 2026-12-04 | `dailymirrorlk-dfb60c28` | NSO expects uninterrupted power supply in first quarter of 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-dfb60c28)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-04 | `dailymirrorlk-1e110eff` | Ceylon Chamber’s Import Section leads dialogue on  Sri Lanka’s Next Trade Policy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-1e110eff)
 - 2026-12-04 | `dailymirrorlk-596fab0b` | SLT-MOBITEL earns recognition at SAFA Best Presented Annual Report Awards 2025 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-596fab0b)
 - 2026-12-04 | `dailymirrorlk-fdb239fd` | JEWELS 2026 exhibition | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-fdb239fd)
-- 2026-12-04 | `dailymirrorlk-e2da9340` | Sri Lanka – Korea Business Council holds 31st AGM | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-e2da9340)
-- 2026-12-04 | `dailymirrorlk-c3771ed0` | SLIM Brand Excellence 2026 judging concludes ahead of 25th anniversary finale | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-c3771ed0)
-- 2026-12-04 | `dailymirrorlk-7e22d0f9` | Sri Lanka Expo 2027 sees strong exhibitor participation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-7e22d0f9)
 
 ---
 
