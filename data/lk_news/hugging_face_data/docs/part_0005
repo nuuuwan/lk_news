@@ -131963,5 +131963,104 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796396446.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailyftlk-df1f5f3a",
+    "num": "dailyftlk-df1f5f3a",
+    "date_str": "2026-12-04",
+    "description": "Sampath Bank strengthens national efforts to empower senior citizens",
+    "url_metadata": "https://www.ft.lk/business/Sampath-Bank-strengthens-national-efforts-to-empower-senior-citizens/34-801058",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796407081.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailyftlk-0d990061",
+    "num": "dailyftlk-0d990061",
+    "date_str": "2026-12-04",
+    "description": "Import Section of The Ceylon Chamber of Commerce leads dialogue  on Sri Lanka\u2019s next trade policy",
+    "url_metadata": "https://www.ft.lk/business/Import-Section-of-The-Ceylon-Chamber-of-Commerce-leads-dialogue-on-Sri-Lanka-s-next-trade-policy/34-801059",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796407124.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailyftlk-6200a302",
+    "num": "dailyftlk-6200a302",
+    "date_str": "2026-12-04",
+    "description": "Tourism Task Force pushes One-Stop-Shop for investors, considers tourist visa exemptions",
+    "url_metadata": "https://www.ft.lk/business/Tourism-Task-Force-pushes-One-Stop-Shop-for-investors-considers-tourist-visa-exemptions/34-801060",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796407166.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailyftlk-e7945f8b",
+    "num": "dailyftlk-e7945f8b",
+    "date_str": "2026-12-04",
+    "description": "Mayor, it is raining again",
+    "url_metadata": "https://www.ft.lk/columns/Mayor-it-is-raining-again/4-801062",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796407381.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailyftlk-469b6aee",
+    "num": "dailyftlk-469b6aee",
+    "date_str": "2026-12-04",
+    "description": "Growth paradox: Quantity vs. Quality Part II : Human capital: The equaliser ?",
+    "url_metadata": "https://www.ft.lk/columns/Growth-paradox-Quantity-vs-Quality-Part-II-Human-capital-The-equaliser/4-801063",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796407585.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailyftlk-9dccd0bc",
+    "num": "dailyftlk-9dccd0bc",
+    "date_str": "2026-12-04",
+    "description": "The road to $14,375",
+    "url_metadata": "https://www.ft.lk/columns/The-road-to-14-375/4-801072",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796408370.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailyftlk-d4922a3e",
+    "num": "dailyftlk-d4922a3e",
+    "date_str": "2026-12-04",
+    "description": "Who is using digital devices for what?",
+    "url_metadata": "https://www.ft.lk/columns/Who-is-using-digital-devices-for-what/4-801073",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796408516.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailyftlk-9d1e2ee1",
+    "num": "dailyftlk-9d1e2ee1",
+    "date_str": "2026-12-04",
+    "description": "The Kaduwela tragedy:   Where does the buck stop?",
+    "url_metadata": "https://www.ft.lk/columns/The-Kaduwela-tragedy-Where-does-the-buck-stop/4-801074",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796408623.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailyftlk-c09d6bd6",
+    "num": "dailyftlk-c09d6bd6",
+    "date_str": "2026-12-04",
+    "description": "Badulla rail services to resume by 15 January",
+    "url_metadata": "https://www.ft.lk/news/Badulla-rail-services-to-resume-by-15-January/56-801075",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796408969.0
   }
 ]
