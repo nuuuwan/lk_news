@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-04 11:57:47",
-  "n_docs": 137889,
+  "time_updated": "2026-12-04 13:56:40",
+  "n_docs": 137913,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137889,
+  "n_docs_with_text": 137913,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-04",
-  "dataset_size": 2129458137,
+  "dataset_size": 2129535665,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
     "en",
-    "ta"
+    "ta",
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-04-dailymirrorlk-d20c00a9",
-    "num": "dailymirrorlk-d20c00a9",
+    "doc_id": "2026-12-04-dailymirrorlk-e35623fb",
+    "num": "dailymirrorlk-e35623fb",
     "date_str": "2026-12-04",
-    "description": "I make controversial statements to change society: Lalkantha",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/I-make-controversial-statements-to-change-society-Lalkantha/108-356416",
+    "description": "Secondary market undertakes muted trading day",
+    "url_metadata": "https://www.dailymirror.lk/business/Secondary-market-undertakes-muted-trading-day/215-356441",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796364564.0
+    "time_ut": 1796372263.0
   }
 }
