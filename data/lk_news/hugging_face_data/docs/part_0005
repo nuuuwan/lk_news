@@ -131834,6 +131834,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-d5ee5bf3",
+    "num": "dailymirrorlk-d5ee5bf3",
+    "date_str": "2026-12-04",
+    "description": "Marathon Parliament session tomorrow",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Marathon-Parliament-session-tomorrow/108-356465",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796385179.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-04-dailymirrorlk-d8ec21ab",
     "num": "dailymirrorlk-d8ec21ab",
     "date_str": "2026-12-04",
@@ -131842,5 +131853,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796386569.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-09a59bec",
+    "num": "dailymirrorlk-09a59bec",
+    "date_str": "2026-12-04",
+    "description": "Five workers killed in blast at Russia\u2019s main nuclear research center",
+    "url_metadata": "https://www.dailymirror.lk/international/Five-workers-killed-in-blast-at-Russias-main-nuclear-research-center/107-356467",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796386650.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-c1869702",
+    "num": "dailymirrorlk-c1869702",
+    "date_str": "2026-12-04",
+    "description": "Minister Wasantha Samarasinghe\u2019s apology won\u2019t do any good: MP",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Minister-Wasantha-Samarasinghes-apology-wont-do-any-good-MP/108-356468",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796388084.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-7cd1b893",
+    "num": "dailymirrorlk-7cd1b893",
+    "date_str": "2026-12-04",
+    "description": "OpenAI falls short of internal fourth-quarter revenue targets, report says",
+    "url_metadata": "https://www.dailymirror.lk/international/OpenAI-falls-short-of-internal-fourth-quarter-revenue-targets-report-says/107-356469",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796392361.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-cdd57796",
+    "num": "dailymirrorlk-cdd57796",
+    "date_str": "2026-12-04",
+    "description": "Yal Devi train to operate daily from December 8",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Yal-Devi-train-to-operate-daily-from-December-8/108-356470",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796392844.0
   }
 ]
