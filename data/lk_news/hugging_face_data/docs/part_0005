@@ -131358,5 +131358,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796357496.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-a07aa507",
+    "num": "dailymirrorlk-a07aa507",
+    "date_str": "2026-12-04",
+    "description": "GMOA launches 24-hour token strike in three provinces",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/GMOA-launches-24-hour-token-strike-in-three-provinces/108-356413",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796359846.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-c01b453b",
+    "num": "dailymirrorlk-c01b453b",
+    "date_str": "2026-12-04",
+    "description": "LankaPropertyWeb\u2019s Inaugural Sri Lankan Realtors\u2019 Night 2026",
+    "url_metadata": "https://www.dailymirror.lk/business/LankaPropertyWebs-Inaugural-Sri-Lankan-Realtors-Night-2026/215-356415",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796363356.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-d20c00a9",
+    "num": "dailymirrorlk-d20c00a9",
+    "date_str": "2026-12-04",
+    "description": "I make controversial statements to change society: Lalkantha",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/I-make-controversial-statements-to-change-society-Lalkantha/108-356416",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796364564.0
   }
 ]

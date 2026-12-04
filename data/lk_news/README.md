@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--04_09:52:39-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--04_11:58:38-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,886** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-04**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,889** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-04**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-04-dailymirrorlk-c76ea056",
-    "num": "dailymirrorlk-c76ea056",
+    "doc_id": "2026-12-04-dailymirrorlk-d20c00a9",
+    "num": "dailymirrorlk-d20c00a9",
     "date_str": "2026-12-04",
-    "description": "Third school term ends today",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Third-school-term-ends-today/108-356410",
+    "description": "I make controversial statements to change society: Lalkantha",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/I-make-controversial-statements-to-change-society-Lalkantha/108-356416",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796357496.0
+    "time_ut": 1796364564.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-04 | `dailymirrorlk-d20c00a9` | I make controversial statements to change society: Lalkantha | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-d20c00a9)
+- 2026-12-04 | `dailymirrorlk-c01b453b` | LankaPropertyWeb’s Inaugural Sri Lankan Realtors’ Night 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-c01b453b)
+- 2026-12-04 | `dailymirrorlk-a07aa507` | GMOA launches 24-hour token strike in three provinces | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-a07aa507)
 - 2026-12-04 | `dailymirrorlk-c76ea056` | Third school term ends today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-c76ea056)
 - 2026-12-04 | `dailymirrorlk-038a4ea7` | Apeksha Hospital cancer patients depend on donations due to drug shortages | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-038a4ea7)
 - 2026-12-04 | `dailymirrorlk-cfdcbcf4` | Indonesia discovers rare earth reserves worth over $200 billion, president says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-cfdcbcf4)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-04 | `dailyftlk-990f88e5` | US showcases $ 17 m port tech project as Colombo handles  $ 30 b of American cargo | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailyftlk-990f88e5)
 - 2026-12-04 | `dailyftlk-74df0ffb` | Wealth of letting go: Conversation with Eng. Nahil Wijesuriya | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailyftlk-74df0ffb)
 - 2026-12-04 | `dailyftlk-dfb19dcd` | Beyond IMF safety net: Navigating Sri Lanka’s post-EFF economy in fractured world | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailyftlk-dfb19dcd)
-- 2026-12-04 | `dailymirrorlk-3a2af80a` | Children need balanced lives and 8-9 hours of sleep: PM | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-3a2af80a)
-- 2026-12-04 | `dailyftlk-51fb4b98` | Verité Research launches “Rupi”, AI-powered research agent on Sri Lanka’s Budgets | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailyftlk-51fb4b98)
-- 2026-12-04 | `dailyftlk-6ef8a4ec` | Fireworks nuisance | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailyftlk-6ef8a4ec)
 
 ---
 
