@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--04_19:54:10-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--04_21:57:22-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**137,935** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-04**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**137,940** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-04**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-04-dailymirrorlk-cdd57796",
-    "num": "dailymirrorlk-cdd57796",
+    "doc_id": "2026-12-04-dailymirrorlk-7d572d32",
+    "num": "dailymirrorlk-7d572d32",
     "date_str": "2026-12-04",
-    "description": "Yal Devi train to operate daily from December 8",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Yal-Devi-train-to-operate-daily-from-December-8/108-356470",
+    "description": "Newborn baby girl\u2019s body found in bag at Siyambalanduwa Hospital",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Newborn-baby-girls-body-found-in-bag-at-Siyambalanduwa-Hospital/108-356481",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796392844.0
+    "time_ut": 1796396446.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-04 | `dailymirrorlk-7d572d32` | Newborn baby girl’s body found in bag at Siyambalanduwa Hospital | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-7d572d32)
+- 2026-12-04 | `dailymirrorlk-19f7a2ed` | Five killed in explosives accident at Russian nuclear centre, officials say | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-19f7a2ed)
+- 2026-12-04 | `dailymirrorlk-b6fc1a7b` | Sri Lanka, Indonesia discuss expanding defence cooperation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-b6fc1a7b)
+- 2026-12-04 | `dailymirrorlk-d9ca4c20` | Police deploy islandwide security for G.C.E. O/L examination | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-d9ca4c20)
+- 2026-12-04 | `dailymirrorlk-de52a6e3` | Police widen hunt for suspect linked to 333kg ‘Ice’ seizure | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-de52a6e3)
 - 2026-12-04 | `dailymirrorlk-cdd57796` | Yal Devi train to operate daily from December 8 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-cdd57796)
 - 2026-12-04 | `dailymirrorlk-7cd1b893` | OpenAI falls short of internal fourth-quarter revenue targets, report says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-7cd1b893)
 - 2026-12-04 | `dailymirrorlk-c1869702` | Minister Wasantha Samarasinghe’s apology won’t do any good: MP | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-c1869702)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-12-04 | `dailymirrorlk-7a8e5cd0` | Severe lightning alert issued for five districts; heavy rain expected | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-7a8e5cd0)
 - 2026-12-04 | `dailymirrorlk-65fe028d` | IMF clears US$ 340mn for Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-65fe028d)
 - 2026-12-04 | `dailymirrorlk-6e87495a` | Senators grill Nvidia CEO Jensen Huang over alleged AI chip diversion to China | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-6e87495a)
-- 2026-12-04 | `dailymirrorlk-7659b7f9` | ADB approves US$ 102.5mn for Sri Lanka’s agriculture sector | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-7659b7f9)
-- 2026-12-04 | `dailymirrorlk-ab5ca49c` | Browns to buy Argentina’s biggest tea producer in  US$ 15mn plus Finlay deal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-ab5ca49c)
-- 2026-12-04 | `dailymirrorlk-c1436537` | Tea sale average falls 2.3% in November | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-c1436537)
-- 2026-12-04 | `dailymirrorlk-89f7dbb8` | Wasantha Samarasinghe clarifies remarks on elephants, expresses regret | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-89f7dbb8)
-- 2026-12-04 | `dailymirrorlk-3adafd99` | Asia Asset Finance eyes up to Rs. 5bn in debenture issue | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-04-dailymirrorlk-3adafd99)
 
 ---
 

@@ -131897,5 +131897,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796392844.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-de52a6e3",
+    "num": "dailymirrorlk-de52a6e3",
+    "date_str": "2026-12-04",
+    "description": "Police widen hunt for suspect linked to 333kg \u2018Ice\u2019 seizure",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-widen-hunt-for-suspect-linked-to-333kg-Ice-seizure/108-356474",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796394122.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-d9ca4c20",
+    "num": "dailymirrorlk-d9ca4c20",
+    "date_str": "2026-12-04",
+    "description": "Police deploy islandwide security for G.C.E. O/L examination",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-deploy-islandwide-security-for-G-C-E-OL-examination/108-356475",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796394341.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-b6fc1a7b",
+    "num": "dailymirrorlk-b6fc1a7b",
+    "date_str": "2026-12-04",
+    "description": "Sri Lanka, Indonesia discuss expanding defence cooperation",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Indonesia-discuss-expanding-defence-cooperation/108-356478",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796395312.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-19f7a2ed",
+    "num": "dailymirrorlk-19f7a2ed",
+    "date_str": "2026-12-04",
+    "description": "Five killed in explosives accident at Russian nuclear centre, officials say",
+    "url_metadata": "https://www.dailymirror.lk/international/Five-killed-in-explosives-accident-at-Russian-nuclear-centre-officials-say/107-356480",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796395983.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-04-dailymirrorlk-7d572d32",
+    "num": "dailymirrorlk-7d572d32",
+    "date_str": "2026-12-04",
+    "description": "Newborn baby girl\u2019s body found in bag at Siyambalanduwa Hospital",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Newborn-baby-girls-body-found-in-bag-at-Siyambalanduwa-Hospital/108-356481",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796396446.0
   }
 ]
