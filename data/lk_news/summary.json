@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-04 07:58:12",
-  "n_docs": 137882,
+  "time_updated": "2026-12-04 09:51:54",
+  "n_docs": 137886,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 137882,
+  "n_docs_with_text": 137886,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-04",
-  "dataset_size": 2129163400,
+  "dataset_size": 2129430391,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-04-dailyftlk-918368c6",
-    "num": "dailyftlk-918368c6",
+    "doc_id": "2026-12-04-dailymirrorlk-c76ea056",
+    "num": "dailymirrorlk-c76ea056",
     "date_str": "2026-12-04",
-    "description": "Govt. revives FTA push: India talks by year-end, UAE, Oman and Indonesia next",
-    "url_metadata": "https://www.ft.lk/business/Govt-revives-FTA-push-India-talks-by-year-end-UAE-Oman-and-Indonesia-next/34-801008",
+    "description": "Third school term ends today",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Third-school-term-ends-today/108-356410",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1796350403.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796357496.0
   }
 }
