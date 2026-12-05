@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-05 15:51:48",
-  "n_docs": 138034,
+  "time_updated": "2026-12-05 17:54:05",
+  "n_docs": 138035,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138034,
+  "n_docs_with_text": 138035,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-05",
-  "dataset_size": 2131195060,
+  "dataset_size": 2131261421,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "si",
-    "en",
-    "ta"
+    "ta",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-05-dailymirrorlk-cc9b9067",
-    "num": "dailymirrorlk-cc9b9067",
+    "doc_id": "2026-12-05-dailymirrorlk-0ee4710d",
+    "num": "dailymirrorlk-0ee4710d",
     "date_str": "2026-12-05",
-    "description": "Independent MP Ramanathan Archchuna resigns from Parliament",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Independent-MP-Ramanathan-Archchuna-resigns-from-Parliament/108-356540",
+    "description": "Navy Chief of Staff retires on his 55th birthday",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-Chief-of-Staff-retires-on-his-55th-birthday/108-356541",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796463744.0
+    "time_ut": 1796466788.0
   }
 }

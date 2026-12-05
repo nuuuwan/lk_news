@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--05_15:52:38-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--05_17:54:47-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,034** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-05**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,035** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-05**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-05-dailymirrorlk-cc9b9067",
-    "num": "dailymirrorlk-cc9b9067",
+    "doc_id": "2026-12-05-dailymirrorlk-0ee4710d",
+    "num": "dailymirrorlk-0ee4710d",
     "date_str": "2026-12-05",
-    "description": "Independent MP Ramanathan Archchuna resigns from Parliament",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Independent-MP-Ramanathan-Archchuna-resigns-from-Parliament/108-356540",
+    "description": "Navy Chief of Staff retires on his 55th birthday",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-Chief-of-Staff-retires-on-his-55th-birthday/108-356541",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796463744.0
+    "time_ut": 1796466788.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-05 | `dailymirrorlk-0ee4710d` | Navy Chief of Staff retires on his 55th birthday | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-0ee4710d)
 - 2026-12-05 | `dailymirrorlk-cc9b9067` | Independent MP Ramanathan Archchuna resigns from Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-cc9b9067)
 - 2026-12-05 | `dailymirrorlk-085c9ec6` | Harini honours women’s and Sri Lanka A teams after title wins | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-085c9ec6)
 - 2026-12-05 | `dailymirrorlk-fc44b325` | US Supreme Court will not stop Fort Hood attacker’s execution | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-fc44b325)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-05 | `virakesarilk-2bc5a2e5` | மரணத்தின் விளிம்பிலிருந்து மீண்ட 'ஹல்துமுல்ல ராணி' ! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-virakesarilk-2bc5a2e5)
 - 2026-12-05 | `dailymirrorlk-06030004` | Modest selling seen across mid-tenures amid thin volumes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-06030004)
 - 2026-12-05 | `dailymirrorlk-b2054e4f` | Police deploy special security for 2026 O/L examination | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-b2054e4f)
-- 2026-12-05 | `dailymirrorlk-f337c793` | Week ends in a mixed note | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-f337c793)
 
 ---
 

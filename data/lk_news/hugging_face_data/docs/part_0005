@@ -132986,5 +132986,16 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796463744.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-0ee4710d",
+    "num": "dailymirrorlk-0ee4710d",
+    "date_str": "2026-12-05",
+    "description": "Navy Chief of Staff retires on his 55th birthday",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-Chief-of-Staff-retires-on-his-55th-birthday/108-356541",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796466788.0
   }
 ]
