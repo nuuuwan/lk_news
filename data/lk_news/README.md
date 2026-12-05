@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--05_13:53:17-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--05_15:52:38-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,027** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-05**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,034** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-05**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-05-dailymirrorlk-fe6997e2",
-    "num": "dailymirrorlk-fe6997e2",
+    "doc_id": "2026-12-05-dailymirrorlk-cc9b9067",
+    "num": "dailymirrorlk-cc9b9067",
     "date_str": "2026-12-05",
-    "description": "Will the Beira ever get cleaned?",
-    "url_metadata": "https://www.dailymirror.lk/opinion/Will-the-Beira-ever-get-cleaned/172-356530",
+    "description": "Independent MP Ramanathan Archchuna resigns from Parliament",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Independent-MP-Ramanathan-Archchuna-resigns-from-Parliament/108-356540",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796458348.0
+    "time_ut": 1796463744.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-05 | `dailymirrorlk-cc9b9067` | Independent MP Ramanathan Archchuna resigns from Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-cc9b9067)
+- 2026-12-05 | `dailymirrorlk-085c9ec6` | Harini honours women’s and Sri Lanka A teams after title wins | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-085c9ec6)
+- 2026-12-05 | `dailymirrorlk-fc44b325` | US Supreme Court will not stop Fort Hood attacker’s execution | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-fc44b325)
+- 2026-12-05 | `dailymirrorlk-2caad936` | Israel’s conditions on  ISF troops  keeps Gazans trapped | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-2caad936)
+- 2026-12-05 | `dailymirrorlk-98acbda6` | The strike reveals  inconvenient truths | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-98acbda6)
 - 2026-12-05 | `dailymirrorlk-fe6997e2` | Will the Beira ever get cleaned? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-fe6997e2)
 - 2026-12-05 | `dailymirrorlk-8531fa5c` | Keep AI under human control or risk extinction, Anthropic investor warns | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-8531fa5c)
 - 2026-12-05 | `dailymirrorlk-fe5ea8b1` | Cut the Coat According to the Cloth | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-fe5ea8b1)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-12-05 | `dailymirrorlk-06030004` | Modest selling seen across mid-tenures amid thin volumes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-06030004)
 - 2026-12-05 | `dailymirrorlk-b2054e4f` | Police deploy special security for 2026 O/L examination | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-b2054e4f)
 - 2026-12-05 | `dailymirrorlk-f337c793` | Week ends in a mixed note | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-f337c793)
-- 2026-12-05 | `virakesarilk-ce903539` | டிசம்பர் மாதத்திலும் லிட்ரோ எரிவாயு விலையில் மாற்றமில்லை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-virakesarilk-ce903539)
-- 2026-12-05 | `dailymirrorlk-80d4375a` | Engages private sector on wildlife conservation-infra development integration | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-80d4375a)
-- 2026-12-05 | `dailymirrorlk-9fc455e5` | Seylan Bank opens 300th ‘Pahasara’ library in Piliyandala | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-9fc455e5)
-- 2026-12-05 | `virakesarilk-904531b0` | ஜப்பானிய வர்த்தக அமைப்புகளுடன் உலகத் தமிழ் வர்த்தக சங்கம் இரு புரிந்துணர்வு ஒப்பந்தங்களில் கைச்சாத்து | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-virakesarilk-904531b0)
-- 2026-12-05 | `virakesarilk-290f00b3` | இணையவழி மோசடி மற்றும் சைபர் குற்றச்சாட்டில் கொழும்பில் 119 வெளிநாட்டவர்கள் கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-virakesarilk-290f00b3)
 
 ---
 

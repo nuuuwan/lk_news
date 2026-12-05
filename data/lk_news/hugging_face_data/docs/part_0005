@@ -132681,6 +132681,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-47322140",
+    "num": "dailymirrorlk-47322140",
+    "date_str": "2026-12-05",
+    "description": "Rush Lanka launches school pack initiative",
+    "url_metadata": "https://www.dailymirror.lk/business/Rush-Lanka-launches-school-pack-initiative/215-356512",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796455471.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-05-dailymirrorlk-389cb3c7",
     "num": "dailymirrorlk-389cb3c7",
     "date_str": "2026-12-05",
@@ -132700,6 +132711,17 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1796455740.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-778c367b",
+    "num": "dailymirrorlk-778c367b",
+    "date_str": "2026-12-05",
+    "description": "AAT Sri Lanka honours July 2026 exam top achievers",
+    "url_metadata": "https://www.dailymirror.lk/business/AAT-Sri-Lanka-honours-July-2026-exam-top-achievers/215-356514",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796455831.0
   },
   {
     "doc_type": "lk_news",
@@ -132909,5 +132931,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796458348.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-98acbda6",
+    "num": "dailymirrorlk-98acbda6",
+    "date_str": "2026-12-05",
+    "description": "The strike reveals  inconvenient truths",
+    "url_metadata": "https://www.dailymirror.lk/opinion/The-strike-reveals-inconvenient-truths/172-356532",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796459021.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-2caad936",
+    "num": "dailymirrorlk-2caad936",
+    "date_str": "2026-12-05",
+    "description": "Israel\u2019s conditions on  ISF troops  keeps Gazans trapped",
+    "url_metadata": "https://www.dailymirror.lk/opinion/Israels-conditions-on-ISF-troops-keeps-Gazans-trapped/172-356533",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796459921.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-fc44b325",
+    "num": "dailymirrorlk-fc44b325",
+    "date_str": "2026-12-05",
+    "description": "US Supreme Court will not stop Fort Hood attacker\u2019s execution",
+    "url_metadata": "https://www.dailymirror.lk/international/US-Supreme-Court-will-not-stop-Fort-Hood-attackers-execution/107-356538",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796462741.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-085c9ec6",
+    "num": "dailymirrorlk-085c9ec6",
+    "date_str": "2026-12-05",
+    "description": "Harini honours women\u2019s and Sri Lanka A teams after title wins",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Harini-honours-womens-and-Sri-Lanka-A-teams-after-title-wins/108-356539",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796463430.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-cc9b9067",
+    "num": "dailymirrorlk-cc9b9067",
+    "date_str": "2026-12-05",
+    "description": "Independent MP Ramanathan Archchuna resigns from Parliament",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Independent-MP-Ramanathan-Archchuna-resigns-from-Parliament/108-356540",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796463744.0
   }
 ]
