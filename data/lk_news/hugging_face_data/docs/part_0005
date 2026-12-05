@@ -132997,5 +132997,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796466788.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-0c287915",
+    "num": "dailymirrorlk-0c287915",
+    "date_str": "2026-12-05",
+    "description": "Man shot dead in Matara",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Man-shot-dead-in-Matara/108-356542",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796478125.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-b8f07d8f",
+    "num": "dailymirrorlk-b8f07d8f",
+    "date_str": "2026-12-05",
+    "description": "Sri Lanka Cricket Bill will be amended  soon: Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-Bill-will-be-amended-soon-Minister/108-356543",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796478406.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-05-dailymirrorlk-a2398584",
+    "num": "dailymirrorlk-a2398584",
+    "date_str": "2026-12-05",
+    "description": "Rear Admiral Dammika Wijewardana appointed Navy Chief of Staff",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rear-Admiral-Dammika-Wijewardana-appointed-Navy-Chief-of-Staff/108-356544",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796478694.0
   }
 ]

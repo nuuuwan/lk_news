@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-05 17:54:05",
-  "n_docs": 138035,
+  "time_updated": "2026-12-05 19:51:40",
+  "n_docs": 138038,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138035,
+  "n_docs_with_text": 138038,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-05",
-  "dataset_size": 2131261421,
+  "dataset_size": 2131270414,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "en",
     "si",
-    "ta",
-    "en"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-05-dailymirrorlk-0ee4710d",
-    "num": "dailymirrorlk-0ee4710d",
+    "doc_id": "2026-12-05-dailymirrorlk-a2398584",
+    "num": "dailymirrorlk-a2398584",
     "date_str": "2026-12-05",
-    "description": "Navy Chief of Staff retires on his 55th birthday",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-Chief-of-Staff-retires-on-his-55th-birthday/108-356541",
+    "description": "Rear Admiral Dammika Wijewardana appointed Navy Chief of Staff",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rear-Admiral-Dammika-Wijewardana-appointed-Navy-Chief-of-Staff/108-356544",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796466788.0
+    "time_ut": 1796478694.0
   }
 }
