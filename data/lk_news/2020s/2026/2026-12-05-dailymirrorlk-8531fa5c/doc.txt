@@ -1,0 +1,43 @@
+Keep AI under human control or risk extinction, Anthropic investor warns
+
+BBC - A leading investor in Anthropic has said he does not believe any government "has realised what is actually going to happen in the next few years" if they do not take steps to regulate AI development.
+
+Billionaire Skype co-founder Jaan Tallinn told the BBC that if there were no action to stop artificial intelligence from exceeding human control then he expected "extinction in the next few years".
+
+He also called for a moratorium on the further training of AI models, warning of the risk of them being able to expand their own capabilities without human involvement.
+
+Tallinn, who co-founded the University of Cambridge's Centre for the Study of Existential Risk, is one of a growing number of tech industry figures to have called for better safeguards.
+
+Global regulations have struggled to keep pace with recent AI development, with governments around the world having diverse responses to the rise of the technology.
+
+"I do think there is kind of increased awareness among the governments, but I think they're still like nowhere," Tallinn told the BBC's Sunday with Laura Kuenssberg.
+
+"I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it."
+
+But he said there had been steps in the right direction, citing the Trump administration - which has broadly welcomed AI development and been light-touch when it comes to regulating the industry - stopping the public release of one of Anthropic's most advanced models
+
+AI capabilities were now "accelerating exponentially, exactly because the AI capabilities themselves are feeding back into creating more AI capabilities and faster, so that process needs to stop", the Estonian investor said.
+
+Tallinn added that this was why he felt there ought to be a moratorium on AI training - when models are given data to learn from.
+
+He said current AI models could continue to be used while "[we] put ourselves in a better position so we could take the next steps more carefully and [in a way that is] more informed".
+
+There has been pressure from the industry on governments to show that guardrails on AI development were keeping pace with the technology's capability.
+
+But some have dismissed calls from the industry as an effort by major AI developers to cement their dominance over rivals, while others have questioned why the industry cannot regulate itself.
+
+Several AI leaders and industry insiders have issued similarly stark predictions as Tallinn, who was also an early investor in Google DeepMind, another AI company.
+
+Anthropic, in which Tallinn is an investor and which produces the AI model Claude, was first listed as a public company a fortnight ago.
+
+Concerns were raised over the summer when there was a string of high-profile resignations from Anthropic and OpenAI over apparent safety concerns.
+
+In August, a group of 100 firms - including Google, Microsoft, Anthropic and OpenAI - signed an open letter calling on countries and organisations to increase their cyber defences alongside the proliferation of AI.
+
+Hackers have recently launched successful attacks on the Department of Work and Pensions and the Canadian government using AI, while several government websites were temporarily taken offline after cyber-security researchers alerted them to a flaw with a programming language they had found using AI.
+
+Critics, including some in Silicon Valley, view AI leaders' striking predictions as a way to generate hype for their products.
+
+Prime Minister Andy Burnham this week said "we all need to be concerned" about the speed of AI development but not "alarmed".
+
+Big tech firms involved in AI development - including Nvidia, Google and Microsoft - have also agreed to 10 principles for guiding AI development at a summit convened by King Charles III in September.
