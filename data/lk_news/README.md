@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--06_09:52:56-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--06_11:57:55-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,049** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-06**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,054** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-06**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-06-dailymirrorlk-aadcf5ab",
-    "num": "dailymirrorlk-aadcf5ab",
+    "doc_id": "2026-12-06-dailymirrorlk-06b849d2",
+    "num": "dailymirrorlk-06b849d2",
     "date_str": "2026-12-06",
-    "description": "US military executes Fort Hood attacker by firing squad",
-    "url_metadata": "https://www.dailymirror.lk/international/US-military-executes-Fort-Hood-attacker-by-firing-squad/107-356556",
+    "description": "SLBFE seeks to expand skilled employment opportunities in Japan",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SLBFE-seeks-to-expand-skilled-employment-opportunities-in-Japan/108-356561",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796529546.0
+    "time_ut": 1796534432.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-06 | `dailymirrorlk-06b849d2` | SLBFE seeks to expand skilled employment opportunities in Japan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-06b849d2)
+- 2026-12-06 | `dailymirrorlk-a555e8b7` | Rajanganaya Reservoir opens 12 spill gates as water levels rise | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-a555e8b7)
+- 2026-12-06 | `dailymirrorlk-3be0d086` | Five oil tankers catch fire in Strait of Hormuz, Iran says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-3be0d086)
+- 2026-12-06 | `dailymirrorlk-8539aefd` | 40 Sri Lankan female domestic workers deported from Kuwait | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-8539aefd)
+- 2026-12-06 | `dailymirrorlk-e881b885` | Kaushalya Narendran tipped to succeed Archchuna in Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-e881b885)
 - 2026-12-06 | `dailymirrorlk-aadcf5ab` | US military executes Fort Hood attacker by firing squad | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-aadcf5ab)
 - 2026-12-06 | `dailymirrorlk-8fda47d0` | Police set time limits for festive season musical shows | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-8fda47d0)
 - 2026-12-06 | `dailymirrorlk-91d73558` | Anojan Sivarasa freed from Saudi death row returns home | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-91d73558)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-12-05 | `dailymirrorlk-b8f07d8f` | Sri Lanka Cricket Bill will be amended  soon: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-b8f07d8f)
 - 2026-12-05 | `dailymirrorlk-0c287915` | Man shot dead in Matara | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-0c287915)
 - 2026-12-05 | `dailymirrorlk-0ee4710d` | Navy Chief of Staff retires on his 55th birthday | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-0ee4710d)
-- 2026-12-05 | `dailymirrorlk-cc9b9067` | Independent MP Ramanathan Archchuna resigns from Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-cc9b9067)
-- 2026-12-05 | `dailymirrorlk-085c9ec6` | Harini honours women’s and Sri Lanka A teams after title wins | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-085c9ec6)
-- 2026-12-05 | `dailymirrorlk-fc44b325` | US Supreme Court will not stop Fort Hood attacker’s execution | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-fc44b325)
-- 2026-12-05 | `dailymirrorlk-2caad936` | Israel’s conditions on  ISF troops  keeps Gazans trapped | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-2caad936)
-- 2026-12-05 | `dailymirrorlk-98acbda6` | The strike reveals  inconvenient truths | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-98acbda6)
 
 ---
 

@@ -133151,5 +133151,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796529546.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-e881b885",
+    "num": "dailymirrorlk-e881b885",
+    "date_str": "2026-12-06",
+    "description": "Kaushalya Narendran tipped to succeed Archchuna in Parliament",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kaushalya-Narendran-tipped-to-succeed-Archchuna-in-Parliament/108-356557",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796530185.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-8539aefd",
+    "num": "dailymirrorlk-8539aefd",
+    "date_str": "2026-12-06",
+    "description": "40 Sri Lankan female domestic workers deported from Kuwait",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/40-Sri-Lankan-female-domestic-workers-deported-from-Kuwait/108-356558",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796533692.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-3be0d086",
+    "num": "dailymirrorlk-3be0d086",
+    "date_str": "2026-12-06",
+    "description": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+    "url_metadata": "https://www.dailymirror.lk/international/Five-oil-tankers-catch-fire-in-Strait-of-Hormuz-Iran-says/107-356559",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796533853.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-a555e8b7",
+    "num": "dailymirrorlk-a555e8b7",
+    "date_str": "2026-12-06",
+    "description": "Rajanganaya Reservoir opens 12 spill gates as water levels rise",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rajanganaya-Reservoir-opens-12-spill-gates-as-water-levels-rise/108-356560",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796534122.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-06b849d2",
+    "num": "dailymirrorlk-06b849d2",
+    "date_str": "2026-12-06",
+    "description": "SLBFE seeks to expand skilled employment opportunities in Japan",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SLBFE-seeks-to-expand-skilled-employment-opportunities-in-Japan/108-356561",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796534432.0
   }
 ]
