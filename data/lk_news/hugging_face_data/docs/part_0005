@@ -133217,5 +133217,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796539459.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-82163f0b",
+    "num": "dailymirrorlk-82163f0b",
+    "date_str": "2026-12-06",
+    "description": "Traffic suspended on Kandy-Matale road due to flooding",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Traffic-suspended-on-Kandy-Matale-road-due-to-flooding/108-356564",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796548566.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-8967cada",
+    "num": "dailymirrorlk-8967cada",
+    "date_str": "2026-12-06",
+    "description": "A relieved Minister!",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/A-relieved-Minister/110-356565",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796549219.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-06c32e08",
+    "num": "dailymirrorlk-06c32e08",
+    "date_str": "2026-12-06",
+    "description": "Six senior Police officers transferred",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Six-senior-Police-officers-transferred/108-356566",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796551163.0
   }
 ]
