@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-06 11:57:04",
-  "n_docs": 138054,
+  "time_updated": "2026-12-06 13:53:06",
+  "n_docs": 138055,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138054,
+  "n_docs_with_text": 138055,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-06",
-  "dataset_size": 2131366043,
+  "dataset_size": 2131395111,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-06-dailymirrorlk-06b849d2",
-    "num": "dailymirrorlk-06b849d2",
+    "doc_id": "2026-12-06-dailymirrorlk-5c08413f",
+    "num": "dailymirrorlk-5c08413f",
     "date_str": "2026-12-06",
-    "description": "SLBFE seeks to expand skilled employment opportunities in Japan",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/SLBFE-seeks-to-expand-skilled-employment-opportunities-in-Japan/108-356561",
+    "description": "Vehicle excise revenue rises 18% to Rs. 411.1 billion",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vehicle-excise-revenue-rises-18-to-Rs-411-1-billion/108-356562",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796534432.0
+    "time_ut": 1796539459.0
   }
 }

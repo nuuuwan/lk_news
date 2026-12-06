@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--06_11:57:55-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--06_13:53:56-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,054** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-06**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,055** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-06**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-06-dailymirrorlk-06b849d2",
-    "num": "dailymirrorlk-06b849d2",
+    "doc_id": "2026-12-06-dailymirrorlk-5c08413f",
+    "num": "dailymirrorlk-5c08413f",
     "date_str": "2026-12-06",
-    "description": "SLBFE seeks to expand skilled employment opportunities in Japan",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/SLBFE-seeks-to-expand-skilled-employment-opportunities-in-Japan/108-356561",
+    "description": "Vehicle excise revenue rises 18% to Rs. 411.1 billion",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vehicle-excise-revenue-rises-18-to-Rs-411-1-billion/108-356562",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796534432.0
+    "time_ut": 1796539459.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-06 | `dailymirrorlk-5c08413f` | Vehicle excise revenue rises 18% to Rs. 411.1 billion | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-5c08413f)
 - 2026-12-06 | `dailymirrorlk-06b849d2` | SLBFE seeks to expand skilled employment opportunities in Japan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-06b849d2)
 - 2026-12-06 | `dailymirrorlk-a555e8b7` | Rajanganaya Reservoir opens 12 spill gates as water levels rise | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-a555e8b7)
 - 2026-12-06 | `dailymirrorlk-3be0d086` | Five oil tankers catch fire in Strait of Hormuz, Iran says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-3be0d086)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-05 | `dailymirrorlk-a2398584` | Rear Admiral Dammika Wijewardana appointed Navy Chief of Staff | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-a2398584)
 - 2026-12-05 | `dailymirrorlk-b8f07d8f` | Sri Lanka Cricket Bill will be amended  soon: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-b8f07d8f)
 - 2026-12-05 | `dailymirrorlk-0c287915` | Man shot dead in Matara | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-0c287915)
-- 2026-12-05 | `dailymirrorlk-0ee4710d` | Navy Chief of Staff retires on his 55th birthday | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-0ee4710d)
 
 ---
 
