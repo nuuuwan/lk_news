@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-06 19:49:38",
-  "n_docs": 138061,
+  "time_updated": "2026-12-06 21:52:36",
+  "n_docs": 138067,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138061,
+  "n_docs_with_text": 138067,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-06",
-  "dataset_size": 2131418172,
+  "dataset_size": 2131450800,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "ta",
-    "si"
+    "si",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-06-dailymirrorlk-71c45b7a",
-    "num": "dailymirrorlk-71c45b7a",
+    "doc_id": "2026-12-06-dailymirrorlk-574e5367",
+    "num": "dailymirrorlk-574e5367",
     "date_str": "2026-12-06",
-    "description": "Vehicle importers await decision on 50% duty surcharge",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vehicle-importers-await-decision-on-50-duty-surcharge/108-356569",
+    "description": "Oshala Herath urges Elections Commission to hold off on filing Archchuna\u2019s seat",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Oshala-Herath-urges-Elections-Commission-to-hold-off-on-filing-Archchunas-seat/108-356576",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796562508.0
+    "time_ut": 1796573702.0
   }
 }
