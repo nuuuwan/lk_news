@@ -133250,5 +133250,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796551163.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-55c3a824",
+    "num": "dailymirrorlk-55c3a824",
+    "date_str": "2026-12-06",
+    "description": "Standard Chartered digital banking services hit by outages in India, Singapore, Japan: What we know so far",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Standard-Chartered-digital-banking-services-hit-by-outages-in-India-Singapore-Japan-What-we-know-so-far/108-356567",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796561837.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-450bd6b4",
+    "num": "dailymirrorlk-450bd6b4",
+    "date_str": "2026-12-06",
+    "description": "Rumesh Tharanga sets new meet record with 89.40m javelin throw",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rumesh-Tharanga-sets-new-meet-record-with-89-40m-javelin-throw/108-356568",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796562265.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-06-dailymirrorlk-71c45b7a",
+    "num": "dailymirrorlk-71c45b7a",
+    "date_str": "2026-12-06",
+    "description": "Vehicle importers await decision on 50% duty surcharge",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vehicle-importers-await-decision-on-50-duty-surcharge/108-356569",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796562508.0
   }
 ]

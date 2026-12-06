@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--06_17:55:43-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--06_19:50:22-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,058** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-06**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,061** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-06**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-06-dailymirrorlk-06c32e08",
-    "num": "dailymirrorlk-06c32e08",
+    "doc_id": "2026-12-06-dailymirrorlk-71c45b7a",
+    "num": "dailymirrorlk-71c45b7a",
     "date_str": "2026-12-06",
-    "description": "Six senior Police officers transferred",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Six-senior-Police-officers-transferred/108-356566",
+    "description": "Vehicle importers await decision on 50% duty surcharge",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vehicle-importers-await-decision-on-50-duty-surcharge/108-356569",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796551163.0
+    "time_ut": 1796562508.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-06 | `dailymirrorlk-71c45b7a` | Vehicle importers await decision on 50% duty surcharge | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-71c45b7a)
+- 2026-12-06 | `dailymirrorlk-450bd6b4` | Rumesh Tharanga sets new meet record with 89.40m javelin throw | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-450bd6b4)
+- 2026-12-06 | `dailymirrorlk-55c3a824` | Standard Chartered digital banking services hit by outages in India, Singapore, Japan: What we know so far | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-55c3a824)
 - 2026-12-06 | `dailymirrorlk-06c32e08` | Six senior Police officers transferred | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-06c32e08)
 - 2026-12-06 | `dailymirrorlk-8967cada` | A relieved Minister! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-8967cada)
 - 2026-12-06 | `dailymirrorlk-82163f0b` | Traffic suspended on Kandy-Matale road due to flooding | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-06-dailymirrorlk-82163f0b)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-05 | `dailymirrorlk-ffade672` | Parliament approves Sri Lanka Cricket Bill with amendments | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-ffade672)
 - 2026-12-05 | `dailymirrorlk-8e8a2db8` | Five killed and foreign hostages seized in militant attack on Pakistan mine | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-8e8a2db8)
 - 2026-12-05 | `dailymirrorlk-a247ce3f` | Weekly fair premises to host sports activities on non-market days | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-a247ce3f)
-- 2026-12-05 | `dailymirrorlk-c276e32a` | Sri Lanka Cricket Interim Committee has done a great job: Harsha | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-c276e32a)
-- 2026-12-05 | `dailymirrorlk-24678ef1` | Police arrest two more over Kiribathgoda drug haul | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-24678ef1)
-- 2026-12-05 | `dailymirrorlk-0deb67db` | Election Commission notified of Archchuna’s parliamentary vacancy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-05-dailymirrorlk-0deb67db)
 
 ---
 
