@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-07 13:56:08",
-  "n_docs": 138159,
+  "time_updated": "2026-12-07 15:51:59",
+  "n_docs": 138177,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138159,
+  "n_docs_with_text": 138177,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-07",
-  "dataset_size": 2132914463,
+  "dataset_size": 2133192324,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
+    "ta",
     "en",
-    "ta"
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-07-dailymirrorlk-472a00fb",
-    "num": "dailymirrorlk-472a00fb",
+    "doc_id": "2026-12-07-dailymirrorlk-5a94dd8e",
+    "num": "dailymirrorlk-5a94dd8e",
     "date_str": "2026-12-07",
-    "description": "IMF warns housing bank takeovers must not pass weaknesses to BOC and People\u2019s Bank",
-    "url_metadata": "https://www.dailymirror.lk/business/IMF-warns-housing-bank-takeovers-must-not-pass-weaknesses-to-BOC-and-Peoples-Bank/215-356622",
+    "description": "President orders islandwide Economic Census",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-orders-islandwide-Economic-Census/108-356647",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796631438.0
+    "time_ut": 1796638001.0
   }
 }
