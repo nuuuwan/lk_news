@@ -135090,6 +135090,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-a15aa50b",
+    "num": "dailymirrorlk-a15aa50b",
+    "date_str": "2026-12-07",
+    "description": "Deduru Oya nears flood level as reservoir releases 19,400 cusecs",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Deduru-Oya-nears-flood-level-as-reservoir-releases-19-400-cusecs/108-356665",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796652888.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-07-dailymirrorlk-120f28f4",
     "num": "dailymirrorlk-120f28f4",
     "date_str": "2026-12-07",
@@ -135153,5 +135164,16 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1796659020.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-b0948719",
+    "num": "dailymirrorlk-b0948719",
+    "date_str": "2026-12-07",
+    "description": "US Embassy warns of possible cyclone threat to Sri Lanka; India also on alert",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/US-Embassy-warns-of-possible-cyclone-threat-to-Sri-Lanka-India-also-on-alert/108-356671",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796664060.0
   }
 ]

@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-07 21:53:35",
-  "n_docs": 138231,
+  "time_updated": "2026-12-07 23:53:17",
+  "n_docs": 138233,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138231,
+  "n_docs_with_text": 138233,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-07",
-  "dataset_size": 2133627511,
+  "dataset_size": 2134233761,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "si",
-    "ta",
-    "en"
+    "en",
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-07-virakesarilk-5efa09b0",
-    "num": "virakesarilk-5efa09b0",
+    "doc_id": "2026-12-07-dailymirrorlk-b0948719",
+    "num": "dailymirrorlk-b0948719",
     "date_str": "2026-12-07",
-    "description": "\u0bae\u0bbe\u0b95\u0bbe\u0ba3 \u0b9a\u0baa\u0bc8\u0ba4\u0bcd \u0ba4\u0bc7\u0bb0\u0bcd\u0ba4\u0bb2\u0bc8 \u0ba8\u0b9f\u0ba4\u0bcd\u0ba4 \u0b85\u0bb0\u0b9a\u0bbe\u0b99\u0bcd\u0b95\u0bae\u0bcd \u0ba4\u0baf\u0bbe\u0bb0\u0bcd \u2013 \u0bb2\u0b95\u0bcd\u0bb7\u0bcd\u0bae\u0ba9\u0bcd \u0ba8\u0bbf\u0baa\u0bc1\u0ba3\u0bbe\u0bb0\u0b9a\u0bcd\u0b9a\u0bbf",
-    "url_metadata": "https://www.virakesari.lk/article/269456",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1796659020.0
+    "description": "US Embassy warns of possible cyclone threat to Sri Lanka; India also on alert",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/US-Embassy-warns-of-possible-cyclone-threat-to-Sri-Lanka-India-also-on-alert/108-356671",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796664060.0
   }
 }
