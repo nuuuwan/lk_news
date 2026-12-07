@@ -1,0 +1,55 @@
+The Hidden Cost of Digital Progress
+
+Technostress is the strain people feel when digital demands become difficult to manage
+
+Imagine finishing a day at work, coming home and sitting down to relax. Then your phone lights up with an email from your manager, a message from a colleague and an alert about a task you haven’t finished. You tell yourself you will deal with it tomorrow, but your mind never quite leaves the office.
+
+Technology is growing fast and changing how we work, turning hours of work into minutes. Not everything has gotten better.
+
+Technostress is the strain people feel when digital demands become difficult to manage. Notifications, pressure to respond, hard-to-learn systems and the expectation of being always available all feed into it.
+
+It is not about employees disliking computers. It is about pressure created when technology becomes another demand rather than a useful tool. The question is no longer whether organisations should use technology, but whether they use it in ways that protect the people who work with it.
+
+Technology is meant to make work easier, but poorly managed use creates pressure. Research by Ragu-Nathan and colleagues (2008) identifies five sources of technostress: Overload, where staff are expected to work faster and the workload just changes shape; invasion, where after-hours messages blur work and home; complexity, where new systems are hard to use and taught with little support; insecurity, the fear that technology will make skills obsolete; and uncertainty, where systems keep changing and you must learn all over again.
+
+Picture an employee using separate systems for attendance, communication, reporting, meetings and reviews. Each was created to help, but jumping between them and answering constant notifications is mentally exhausting.
+
+The real question is not how many technologies an organisation uses, but whether they genuinely make employees’ work easier.
+
+When organisations chase speed and productivity, the human cost of digital pressure is easily overlooked. Employees struggle to focus and finish tasks well, and long-term stress brings tiredness, worry and trouble sleeping that follow them home. A review by La Torre and colleagues (2019) showed how technostress affects both work and personal life.
+
+It also creates organisational problems. Overwhelmed employees lose motivation and struggle to perform, leading to more mistakes, lower productivity and difficulty retaining experienced staff. Perhaps it is time to ask whether organisations measure output by results or by how quickly people reply to alerts.
+
+Technostress is not only an issue for global firms. It matters in Sri Lankan workplaces too, where digital tools now shape education, banking and daily office tasks. A study by Ranathunga and Rathnakara (2022) looked at 350 government school teachers in the Kurunegala Educational Zone and found that technostress factors did affect their job satisfaction.
+
+To see how these pressures play out in practice, we spoke with Dinesh Yapa, Manager IT at Ceylon Tea Marketing Ltd. He says digital tools have greatly improved efficiency, giving staff real-time information for shipment planning, inventory and analytics, while email and WhatsApp have made working with overseas partners easier. But he admits technology creates pressure to stay connected.
+
+“The constant flow of information and the need to adapt to new systems can at times lead to stress and difficulty maintaining a healthy work-life balance,” he says. His advice is that “organisations should use technology to support employees, not overwhelm them,” through clear boundaries on after-hours contact, training and realistic workloads.
+
+Just as workers adjust to current systems, artificial intelligence brings another shift. It can automate routine tasks and free people for work needing judgement, but it also raises worries about job security.
+
+Will some jobs vanish? Imagine a customer service team introducing an AI chatbot for routine questions. The organisation sees better service, but employees wonder whether their jobs will disappear. When managers bring in technology without explaining why, fear grows. The answer is not to reject progress, but to help workers understand how changes affect their work and build the skills they will need.
+
+If technostress is a growing workplace concern, telling employees to get better with technology is not enough. Organisations must examine their own practices.
+
+Make training part of tech change, with guidance before new systems arrive and continued support afterwards.
+
+Respect personal time. Not every message needs a reply, and clear rules should stop people feeling guilty for switching off.
+
+Listen to workers before bringing in systems. Those who use technology daily often know its problems best. Provide reliable technical support so employees know where to turn when systems fail.
+
+Be open about AI and automation, explaining how roles may change and offering chances to reskill.
+
+Watch for well-being by checking workloads, hours and feedback, and be willing to change when demands get high.
+
+These are not just good workplace habits. They are management duties.
+
+Berger and colleagues (2024), in a study on preventing technostress, identified 24 preventive measures, making one point clear: organisations should not wait until employees are overwhelmed.
+
+Technostress does not always show up as complaints. Some employees stay silent rather than seem lacking in digital skills, while others keep working because they believe constant availability is part of being responsible. Repeated mistakes, frustration with unfamiliar systems and falling motivation may show that employees need support.
+
+Technology will keep changing how we work, and organisations cannot avoid being part of this shift. Constant digital pressure affects mental health, sleep and focus, while causing problems for organisations through lower job satisfaction, poor output and staff turnover.
+
+Ultimately, new technology alone is not enough. Managers must consider whether employees feel comfortable and supported when using it. Digital progress should make work better, not make working life more stressful.
+
+(S. Annissa Isolda holds BSc. (Hons) degree in Management and teaches at the Trincomalee Campus, Eastern University)

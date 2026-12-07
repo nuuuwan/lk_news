@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-07 12:03:09",
-  "n_docs": 138139,
+  "time_updated": "2026-12-07 13:56:08",
+  "n_docs": 138159,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138139,
+  "n_docs_with_text": 138159,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-07",
-  "dataset_size": 2132738345,
+  "dataset_size": 2132914463,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-07-dailymirrorlk-6451c6b0",
-    "num": "dailymirrorlk-6451c6b0",
+    "doc_id": "2026-12-07-dailymirrorlk-472a00fb",
+    "num": "dailymirrorlk-472a00fb",
     "date_str": "2026-12-07",
-    "description": "Health unions launch three-day protests from today over Budget 2027",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Health-unions-launch-three-day-protests-from-today-over-Budget-2027/108-356600",
+    "description": "IMF warns housing bank takeovers must not pass weaknesses to BOC and People\u2019s Bank",
+    "url_metadata": "https://www.dailymirror.lk/business/IMF-warns-housing-bank-takeovers-must-not-pass-weaknesses-to-BOC-and-Peoples-Bank/215-356622",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796623786.0
+    "time_ut": 1796631438.0
   }
 }

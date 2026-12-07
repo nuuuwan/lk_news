@@ -1,0 +1,95 @@
+Who Owns a Song: The Creator’s  Rights and Singer’s Rights
+
+A lyricist creates the words; a composer creates the music; a singer performs them
+
+A singer who also writes the song may wear several legal hats. A singer who only performs still makes an indispensable artistic contribution deserving protection
+
+There is also a third layer: Rights in the sound recording. Understanding these separate layers is essential to fair payment, proper credit and lawful use of music. The Copyright laws expressly distinguish the musical composition from the recording embodying it
+
+Original lyrics are generally protected as literary expression, while original music is protected as a musical work
+
+The words,  music and voice may reach us together. Legally, however, they carry different rights—and paying one person does not necessarily settle the rights of everyone involved.
+
+When a much-loved song is played, audiences usually remember the singer. The lyricist and composer may remain almost invisible. That imbalance can encourage a mistaken belief: That the person whose voice made the song famous owns the song itself.
+
+Each contribution deserves protection, but the protection does not necessarily take the same legal form.
+
+There is also a third layer: Rights in the sound recording. Understanding these separate layers is essential to fair payment, proper credit and lawful use of music. The Copyright laws expressly distinguish the musical composition from the recording embodying it.
+
+Original lyrics are generally protected as literary expression, while original music is protected as a musical work. Depending on national law and the manner of collaboration, the words and music may involve separate authorship interests or form a jointly authored song.
+
+Author’s copyright protects the creative expression itself. It can control activities such as reproducing, adapting, performing and communicating that expression, subject to statutory exceptions and licensing arrangements. The Berne Convention establishes the international foundation for protecting literary and artistic works, including musical compositions with or without words.
+
+On the other hand,  Performers’ rights protect the singer’s particular performance and its limited to that performance. Singing a song does not, by itself, make the singer the author of its lyrics or melody. These rights may control the recording of a performance, certain broadcasts, copying of recordings and online availability. The rights also provide remuneration and protection for attribution and reputation of the performer. The WIPO Performances and Phonograms Treaty expressly protects performers as a category distinct from producers of recordings which is incorporated in local laws of countries
+
+Consider a new singer making a fresh recording of someone else’s song. The songwriter’s rights and music composer’s rights remain relevant because the words and melody are being used and obtaining permission is mandatory. The new singer acquires rights associated with the new performance. But the earlier singer’s performance rights do not ordinarily confer a monopoly over every later rendition of the same song. The general legal position in all countries is that the new singer does not require permission from the original singer, provided the new singer makes an entirely fresh recording and does not reproduce or incorporate the original singer’s recorded performance. This conclusion assumes that no part of the original performance or master recording is reused, no separate contractual restriction applies, and the new recording does not infringe applicable moral, publicity or other rights.
+
+Conversely, if the new artist wants to copy or incorporate an existing recording, then the recorded performers’ rights and the recording owner’s rights together will have to be obtained in addition. Permission covering one layer should therefore never automatically be treated as permission covering all three.
+
+The international framework preserves this distinction rather than treating everyone involved as an owner of the same copyright.
+
+The Berne Convention, particularly Articles 2, 6bis, 9 and 11, addresses authors’ works, moral rights, reproduction and public performance. The WIPO Copyright Treaty, 1996, builds on Berne and addresses authors’ rights in the digital environment, including communication and making works available online. Neither makes a singer the songwriter merely because the singer
+
+performs the work.  The Rome Convention, 1961, separately protects performers, phonogram producers and broadcasters. Article 7 concerns protection against specified unauthorised uses of performances. Article 12 provides for equitable remuneration for certain uses of commercially published phonograms, subject to permitted reservations. Significantly, Article 1 preserves authors’ copyright: related-rights protection must not prejudice it.
+
+The WIPO Performances and Phonograms Treaty, 1996, strengthens protection for live aural performances and performances fixed in sound recordings. Articles 5–10 address performers’ moral rights and rights over fixation, reproduction, distribution, rental and online availability. Article 15 provides for a single equitable remuneration for specified broadcasting and public communication uses, while permitting reservations. Accordingly, there is no identical worldwide royalty entitlement for every use. The Beijing Treaty on Audiovisual Performances, 2012, addresses performances captured in films and other audiovisual recordings. It recognises economic and moral rights, but permits national arrangements transferring certain rights to producers following consent to recording. It also allows provision for continuing royalties or remuneration. This matters particularly to singers appearing in filmed concerts and music videos.
+
+The WTO TRIPS Agreement, Articles 9 and 14, likewise treats authors’ copyright and performers’ protection separately. Article 14 requires protection against specified unauthorised recording, reproduction and live broadcasting or public communication; it does not declare performers to be authors of the underlying compositions.
+
+Other instruments have narrower purposes. The Geneva Phonograms Convention, 1971, concerns protection of recording producers against unauthorised duplication; the Brussels Satellites Convention, 1974, concerns programme-carrying satellite signals. The Universal Copyright Convention belongs to the historical framework of international copyright protection, while the Marrakesh Treaty, 2013, facilitates access to covered works for people with print disabilities. These instruments do not erase the distinction between composing and performing.
+
+Treaties establish obligations for their parties. Actual claims still require attention to domestic implementation, eligibility, reservations, exceptions and contracts.
+
+United Kingdom: The Copyright, Designs and Patents Act 1988 protects literary and musical works under Part I and rights in performances under Part II. Sections 182–182CA address recording and specified exploitation of performances. Section 182D provides performers with equitable remuneration for qualifying uses of sound recordings, including broadcasting and public playing. That entitlement is distinct from the songwriter’s copyright and does not operate identically for on-demand streaming. Performers also have moral rights, subject to statutory conditions and exceptions.
+
+United States: The U.S. position is somewhat different. An important qualification prevents an absolute claim that singers can never own copyright. However, the Copyright Law Office specifically includes singing and playing a musical instrument as examples of what is called performance authorship. A singer may therefore have copyright authorship in the sound recording without having written the song.
+
+This is how it unravels: Under United States copyright law, the singer’s creative performance, once fixed in a sound recording, may constitute copyrightable authorship in that recording only. This means a singer’s creative vocal performance may form the basis of authorship in the fixed sound recording. But the singer cannot necessarily isolate that performance from the recording and assert an additional, freestanding copyright. Accordingly, a singer may be an original copyright owner or joint owner of the sound recording, independently of the copyright held by the composer and lyricist in the underlying musical work.
+
+This must be distinguished from the singer’s separate statutory performer protections and remuneration rights. To reiterate the key to note here is that the U.S. law does not confer a complete all encompassing copyright in the performance by the singer apart from the performance in the sound recording itself. It is limited to that sound recording which may be shared with others subject to the rules on joint authorship, employment, works made for hire and assignment by the record label, another singer etc. etc.
+
+India: The Copyright Act 1957 distinguishes copyright in literary and musical works from performers’ rights under sections 38, 38A and 38B. Section 38A expressly preserves authors’ rights while giving performers exclusive rights over specified uses. Where a performer consents in writing to inclusion in a cinematograph film, the provision limits subsequent objection to the producer’s exploitation, subject to the contract, but preserves the statutory entitlement to royalties for commercial use. Section 38B protects identification and reputation. These provisions should not be confused with the separate royalty safeguards for lyricists and composers under sections 18 and 19.
+
+Australia: The Copyright Act 1968 protects literary and musical works, supplies performers’ protections under Part XIA, and recognises performers’ moral rights under Part IX. It also provides a significant recording-ownership rule: under section 22(3A), performers can be among the makers of a sound recording of a live performance. Read with section 97, this can produce an ownership interest in the recording, subject to employment, commissioning and contractual rules. Here again, recording ownership is different from authorship of the song.
+
+Europe: Europe has multiple national systems; the European Union supplies an important harmonised framework. Directive 2001/29 distinguishes authors’ and performers’ reproduction and online-availability rights. Article 8(2) of Directive 2006/115 requires a single equitable remuneration for specified uses of commercial phonograms, shared between performers and producers. Articles 18–22 of Directive 2019/790 address fair remuneration, transparency, contract adjustment and related safeguards for authors and performers through national implementation.
+
+Singapore: The Copyright Act 2021 separately protects authorial works and performances. Its performance provisions address unauthorised recording and specified exploitation, with remedies for infringing use. Section 391 also recognises performers’ identification rights, subject to exceptions and conditions. These protections do not automatically give a vocalist authorship of the lyrics or tune.  Sri Lanka: The Intellectual Property Act No. 36 of 2003 makes the separation explicit. Chapter I protects copyright; Chapter II protects related rights.
+
+Sections 6, 9 and 10 concern protected works and authors’ economic and moral rights. Section 14 addresses initial ownership, including employment and commissioned works: identifying the creator does not always settle who owns the economic rights.
+
+Section 17 separately protects performers against specified unauthorised broadcasting or communication, fixation and reproduction. Section 18 protects sound-recording producers.
+
+Section 19 requires a single equitable remuneration for specified uses of commercially published recordings, benefiting performers and producers. Unless otherwise agreed between performer and producer, half the sum received by the producer is payable to performers.
+
+There is an important audiovisual qualification: under section 17(2), once a performer authorises incorporation into an audiovisual fixation, section 17(1) ceases to apply. Section 17(3) preserves the ability to negotiate more favourable contractual terms. Clear agreements are therefore particularly important for filmed performances.
+
+Yes—but the judgments demonstrate why the nature of the claim matters.
+
+In Hodgens v Beckingham [2003] EWCA Civ 143, professionally known fiddle player Bobby Valentino successfully retained recognition as a joint author of the music in the Bluebells’ version of Young at Heart. His contribution involved composing the violin part. The Court of Appeal rejected the proposed additional requirement of a shared intention to possess joint-author status.
+
+The case supports a performer’s claim to authorship where the performer also contributes original composition. It does not establish that playing or singing someone else’s music automatically creates songwriting copyright. See particularly paragraphs 11–12 and 49–52. [19]
+
+A historical American example is Waring v WDAS Broadcasting Station, Inc., 327 Pa. 433, 194 A. 631 (1937). Fred Waring challenged unauthorised broadcasting of his orchestra’s recorded interpretations. The Pennsylvania Supreme Court recognised a common-law property interest in the artistic performances and upheld protection against broadcasting contrary to the restriction accompanying the records.
+
+This was protection of the performers’ rendition under the law then applicable, rather than ownership of the composer’s underlying music. It should not be presented as a universal statement of modern federal copyright law.
+
+The boundary was tested sharply in Garcia v Google, Inc., 786 F.3d 733 (9th Cir. 2015) (en banc). An actress asserted copyright in her brief filmed performance to obtain removal of a film. An earlier panel had accepted her claim sufficiently to order relief, but the larger court rejected that approach and dissolved the injunction. It accepted the Copyright Office’s position against registering her acting contribution separately from the integrated film.
+
+Garcia is an acting case, not a singing case. Nevertheless, it directly illustrates a performer seeking copyright in the performance—and why artistic participation does not necessarily create a separately enforceable copyright. It also does not negate the recognised possibility of performers authoring sound recordings.
+
+India provides a particularly clear singing example. In Neha Bhasin v Anand Raj Anand, 2006 (32) PTC 779 (Delhi), the singer challenged use of her voice while another person received lead-vocal credit. At the interim stage, the court distinguished possible absence of copyright in the song from a serious claim based on performers’ rights. Paragraph 35 explains that a studio performance is initially live and can subsequently be recorded and exploited.
+
+The court also relied on equitable and quasi-contractual considerations. The decision therefore supports protection and proper credit for the singer; it does not declare her the author of the lyrics or composition.
+
+In Indian Singers’ Rights Association v Chapter 25 Bar and Restaurant, decided on 12 August 2016, the Delhi High Court granted relief concerning commercial use of members’ recorded performances without the claimed clearance and royalties. The judgment was delivered ex parte. Its significance lies in enforcing singers’ performers’ entitlements, rather than awarding them songwriting copyright.
+
+In Recorded Artists Actors Performers Ltd v Phonographic Performance (Ireland) Ltd, C-265/19, EU:C:2020:677, the EU Court addressed performers’ entitlement to share equitable remuneration and restrictions concerning performers from outside the EU. The dispute concerned related-rights remuneration, not authorship of the songs
+
+These distinctions have practical consequences. A singer’s performance fee, a songwriter’s royalty, a recording royalty and statutory equitable remuneration are different legal and commercial entitlements. Whether any particular payment settles another entitlement depends on the governing law and agreement.
+
+A recording contract should therefore identify who wrote the lyrics and music, who performed, who owns the recording, what uses are authorised, what credit must appear and how revenue will be accounted for. A singer who also writes the song may wear several legal hats. A singer who only performs still makes an indispensable artistic contribution deserving protection.
+
+The proper question is not simply, “Who made this song famous?” It is: Who created the words, who created the music, who gave this performance, and who owns this recording? Answering each question separately allows the law to recognise everyone’s contribution without confusing one person’s rights with another’s.
+
+(Chanakya Jayadeva is an Entertainment Law and Media Law Attorney).
