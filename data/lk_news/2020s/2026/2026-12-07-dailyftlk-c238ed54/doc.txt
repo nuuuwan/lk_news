@@ -1,0 +1,15 @@
+Kiwi Money partners with Roar AI in a first step towards keeping financial data onshore
+
+From left:  Kiwi Money Co-founder and CEO Harrish S., Kiwi Money Co-founder and Head of Product Kavishma Jayasinghe, Roar AI Head of Growth Roshith Ranasinghe, Roar AI Solutions Lead - AI Thalal Nawas and Roar AI Engineering Lead – AI Dasith Kuruppu
+
+Kiwi Money, a personal finance app built for Sri Lanka, recently partnered with Roar AI for its AI infrastructure development. The partnership will help Kiwi Money streamline its internal operations using locally hosted infrastructure, as the first step toward moving its servers to Sri Lanka and eventually keeping its data in the country.”
+
+Kiwi Money is an app that automatically tracks expenses using bank transaction SMS alerts. Those alerts contain sensitive financial information, making the infrastructure behind its data and AI capabilities a key consideration for the business. Kiwi Money says it does not ask for users’ bank login details and uses on-device filters to screen out personal messages and one-time passwords before processing.
+
+For Kiwi Money, data residency is a determinant of product and trust consideration as well as a technical one. Because the app works with sensitive transaction data, knowing where AI processing takes place gives the company clearer oversight of its data flows and a more straightforward way to explain how that information is handled. That makes local infrastructure commercially relevant as Kiwi Money builds AI capabilities into a service people rely on to manage their finances.
+
+“We wanted a practical way to bring AI into our internal operations without adding unnecessary complexity for our team. The decision to build with Roar AI came down to a practical question - where will data be processed and hosted? Roar AI’s local infrastructure made it easy to get started, giving us a strong foundation to build capabilities that can create real value for the business and our users,” said Kiwi Money Co-founder
+
+“AI infrastructure should fit both the task and the data a business handles. Roar AI gives Sri Lankan businesses one gateway to multiple models, including locally hosted models like the Qwen 3.8-27B. For a business like Kiwi Money, that offers a practical way to build AI capabilities with greater control over data residency, without having to establish its own local model environment.” Said Roar Global Founder and Chief Executive Officer Mustafa Kassim.
+
+Selected open-source models, including Qwen 3.8-27B, run on Roar AI’s infrastructure in Colombo. For these workloads, processing takes place in Sri Lanka, giving businesses greater control over where their data is handled along with lower latency for local users. More details on how Roar AI works are available at roar-ai.com/lk.
