@@ -133954,5 +133954,93 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1796603164.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-e7cace15",
+    "num": "dailymirrorlk-e7cace15",
+    "date_str": "2026-12-07",
+    "description": "Tharanga makes history with record Rs. 125 Mn sports award",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Tharanga-makes-history-with-record-Rs-125-Mn-sports-award/108-356578",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796610734.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-75e5360d",
+    "num": "dailymirrorlk-75e5360d",
+    "date_str": "2026-12-07",
+    "description": "Eisenkot says he\u2019s ready to form Israeli government",
+    "url_metadata": "https://www.dailymirror.lk/international/Eisenkot-says-hes-ready-to-form-Israeli-government/107-356579",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796613390.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-43a2458e",
+    "num": "dailymirrorlk-43a2458e",
+    "date_str": "2026-12-07",
+    "description": "Search for missing MH370 plane resumes, families say, as they \u2019remain hopeful\u2019",
+    "url_metadata": "https://www.dailymirror.lk/international/Search-for-missing-MH370-plane-resumes-families-say-as-they-remain-hopeful/107-356580",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796613527.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-16d86605",
+    "num": "dailymirrorlk-16d86605",
+    "date_str": "2026-12-07",
+    "description": "Rock and earth slip blocks Kandy\u2013Mahiyanganaya road",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rock-and-earth-slip-blocks-KandyMahiyanganaya-road/108-356581",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796614118.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-26bf9592",
+    "num": "dailymirrorlk-26bf9592",
+    "date_str": "2026-12-07",
+    "description": "Central Bank\u2019s vehicle leasing restrictions hit first-time buyers: VIASL",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Central-Banks-vehicle-leasing-restrictions-hit-first-time-buyers-VIASL/108-356582",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796616067.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-57402f71",
+    "num": "dailymirrorlk-57402f71",
+    "date_str": "2026-12-07",
+    "description": "Colombo Dhamma schools drop from 126 to 73",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Colombo-Dhamma-schools-drop-from-126-to-73/108-356583",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796616267.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-9f2563b6",
+    "num": "dailymirrorlk-9f2563b6",
+    "date_str": "2026-12-07",
+    "description": "Nachchaduwa Reservoir spill gates to be opened",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Nachchaduwa-Reservoir-spill-gates-to-be-opened/108-356584",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796616363.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-56f23c5a",
+    "num": "dailymirrorlk-56f23c5a",
+    "date_str": "2026-12-07",
+    "description": "Water levels rise in Nilwala, Mahaweli rivers; public urged to remain vigilant",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Water-levels-rise-in-Nilwala-Mahaweli-rivers-public-urged-to-remain-vigilant/108-356585",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796616502.0
   }
 ]

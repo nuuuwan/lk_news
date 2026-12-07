@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--07_07:57:01-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--07_09:56:27-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,122** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-07**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,130** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-07**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-07-dailyftlk-c70284d7",
-    "num": "dailyftlk-c70284d7",
+    "doc_id": "2026-12-07-dailymirrorlk-56f23c5a",
+    "num": "dailymirrorlk-56f23c5a",
     "date_str": "2026-12-07",
-    "description": "Rising loan repayments, tax burdens and household expenses take centre stage in Parliament",
-    "url_metadata": "https://www.ft.lk/news/Rising-loan-repayments-tax-burdens-and-household-expenses-take-centre-stage-in-Parliament/56-801137",
+    "description": "Water levels rise in Nilwala, Mahaweli rivers; public urged to remain vigilant",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Water-levels-rise-in-Nilwala-Mahaweli-rivers-public-urged-to-remain-vigilant/108-356585",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1796603164.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796616502.0
 }
 ```
 
@@ -41,6 +41,14 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-07 | `dailymirrorlk-56f23c5a` | Water levels rise in Nilwala, Mahaweli rivers; public urged to remain vigilant | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-56f23c5a)
+- 2026-12-07 | `dailymirrorlk-9f2563b6` | Nachchaduwa Reservoir spill gates to be opened | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-9f2563b6)
+- 2026-12-07 | `dailymirrorlk-57402f71` | Colombo Dhamma schools drop from 126 to 73 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-57402f71)
+- 2026-12-07 | `dailymirrorlk-26bf9592` | Central Bank’s vehicle leasing restrictions hit first-time buyers: VIASL | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-26bf9592)
+- 2026-12-07 | `dailymirrorlk-16d86605` | Rock and earth slip blocks Kandy–Mahiyanganaya road | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-16d86605)
+- 2026-12-07 | `dailymirrorlk-43a2458e` | Search for missing MH370 plane resumes, families say, as they ’remain hopeful’ | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-43a2458e)
+- 2026-12-07 | `dailymirrorlk-75e5360d` | Eisenkot says he’s ready to form Israeli government | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-75e5360d)
+- 2026-12-07 | `dailymirrorlk-e7cace15` | Tharanga makes history with record Rs. 125 Mn sports award | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-e7cace15)
 - 2026-12-07 | `dailyftlk-c70284d7` | Rising loan repayments, tax burdens and household expenses take centre stage in Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-c70284d7)
 - 2026-12-07 | `dailyftlk-1b1e4430` | Anojan Sivarasa returns home after Saudi death sentence overturned | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-1b1e4430)
 - 2026-12-07 | `dailyftlk-d4500206` | MP Archchuna resigns from Parliament, vacancy notified to Election Commission | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-d4500206)
@@ -53,14 +61,6 @@ A collection of lk_news documents.
 - 2026-12-07 | `dailyftlk-c713d8f0` | Strengthening Sri Lanka’s future: SLIIT and University of Leicester partner to bring global education closer to home | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-c713d8f0)
 - 2026-12-07 | `dailyftlk-b8a53b85` | Big draw for Jewels 2026 International Gem and Jewellery Exhibition | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-b8a53b85)
 - 2026-12-07 | `dailyftlk-8cb80875` | SITREK Group makes international debut at Safety & Security Asia 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-8cb80875)
-- 2026-12-07 | `dailyftlk-c238ed54` | Kiwi Money partners with Roar AI in a first step towards keeping financial data onshore | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-c238ed54)
-- 2026-12-07 | `dailyftlk-14c1f5c4` | University of Moratuwa hosts 48th Inaugural lecture series, Research Week 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-14c1f5c4)
-- 2026-12-07 | `dailyftlk-aa538c01` | Sri Lanka must address structural barriers to unlock poultry export potential: EDB Chief | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-aa538c01)
-- 2026-12-07 | `dailyftlk-fe20b28f` | CMA Excellence in Integrated Reporting Awards and inaugural CMA Sri Lanka National Cost and Management Accounting Excellence Awards | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-fe20b28f)
-- 2026-12-07 | `dailyftlk-2212f5b7` | Hayleys Fentons empowers renewable energy project owners to generate additional value through I-REC Certification | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-2212f5b7)
-- 2026-12-07 | `dailyftlk-26883f84` | Beyond the 8-night ceiling: Operational blueprint for Sri Lanka’s $ 10 b tourism goal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-26883f84)
-- 2026-12-07 | `dailyftlk-09a3c805` | ‘When President says he’s not going to change a letter in the agreement, you might as well let IMF run this country’ | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-09a3c805)
-- 2026-12-07 | `dailyftlk-8c257052` | Beyond trillions of rupees are men and women with hearts and brains | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailyftlk-8c257052)
 
 ---
 
