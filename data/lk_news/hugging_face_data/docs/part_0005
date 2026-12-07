@@ -134559,5 +134559,93 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796638001.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-eb4b20dd",
+    "num": "dailymirrorlk-eb4b20dd",
+    "date_str": "2026-12-07",
+    "description": "Nelfarms brings global expertise to Sri Lankan farmers",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Nelfarms-brings-global-expertise-to-Sri-Lankan-farmers/108-356649",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796638430.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-59b1c2e5",
+    "num": "dailymirrorlk-59b1c2e5",
+    "date_str": "2026-12-07",
+    "description": "Police freeze Rs. 63 Mn assets of major drug trafficker \u2018Lakshman\u2019",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-freeze-Rs-63-Mn-assets-of-major-drug-trafficker-Lakshman/108-356652",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796640621.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-0f484baf",
+    "num": "dailymirrorlk-0f484baf",
+    "date_str": "2026-12-07",
+    "description": "Sri Lanka targets mine-free status by 2032",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-targets-mine-free-status-by-2032/108-356653",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796641247.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-dfc850af",
+    "num": "dailymirrorlk-dfc850af",
+    "date_str": "2026-12-07",
+    "description": "Special NIC mobile service for elderly, disabled and kidney patients on December 9",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Special-NIC-mobile-service-for-elderly-disabled-and-kidney-patients-on-December-9/108-356654",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796642352.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-929116be",
+    "num": "dailymirrorlk-929116be",
+    "date_str": "2026-12-07",
+    "description": "Shangri-La lights up Christmas tree",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Shangri-La-lights-up-Christmas-tree/110-356655",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796643194.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-8ce41f89",
+    "num": "dailymirrorlk-8ce41f89",
+    "date_str": "2026-12-07",
+    "description": "School welfare programmes for 2027 outlined",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/School-welfare-programmes-for-2027-outlined/108-356658",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796645079.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-90c9b923",
+    "num": "dailymirrorlk-90c9b923",
+    "date_str": "2026-12-07",
+    "description": "New labour laws to be introduced next year",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/New-labour-laws-to-be-introduced-next-year/108-356659",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796645674.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-26119daf",
+    "num": "dailymirrorlk-26119daf",
+    "date_str": "2026-12-07",
+    "description": "Govt silent over insults directed at two former Presidents overseas",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Govt-silent-over-insults-directed-at-two-former-Presidents-overseas/108-356660",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796645792.0
   }
 ]
