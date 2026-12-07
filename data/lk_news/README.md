@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--07_17:56:44-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--07_19:57:21-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,185** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-07**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,188** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-07**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-07-dailymirrorlk-26119daf",
-    "num": "dailymirrorlk-26119daf",
+    "doc_id": "2026-12-07-dailymirrorlk-c6e72865",
+    "num": "dailymirrorlk-c6e72865",
     "date_str": "2026-12-07",
-    "description": "Govt silent over insults directed at two former Presidents overseas",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Govt-silent-over-insults-directed-at-two-former-Presidents-overseas/108-356660",
+    "description": "Mahinda\u2019s former residence to become national AI centre",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mahindas-former-residence-to-become-national-AI-centre/108-356664",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796645792.0
+    "time_ut": 1796649950.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-07 | `dailymirrorlk-c6e72865` | Mahinda’s former residence to become national AI centre | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-c6e72865)
+- 2026-12-07 | `dailymirrorlk-14204c63` | Rabies eradication and dog registration bill passed in Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-14204c63)
+- 2026-12-07 | `dailymirrorlk-89470ca8` | Lanka Metro Transit Park & Ride facility to open in Ekala tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-89470ca8)
 - 2026-12-07 | `dailymirrorlk-26119daf` | Govt silent over insults directed at two former Presidents overseas | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-26119daf)
 - 2026-12-07 | `dailymirrorlk-90c9b923` | New labour laws to be introduced next year | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-90c9b923)
 - 2026-12-07 | `dailymirrorlk-8ce41f89` | School welfare programmes for 2027 outlined | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-8ce41f89)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-07 | `dailymirrorlk-847ba86e` | Justice Corea appointed Acting President of Court of Appeal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-847ba86e)
 - 2026-12-07 | `dailymirrorlk-8ae258c3` | Government assures to resume restoration of historic Deegavapi Stupa | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-8ae258c3)
 - 2026-12-07 | `dailymirrorlk-712d19d1` | Sports teacher arrested over alleged abuse of Grade 11 student | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-712d19d1)
-- 2026-12-07 | `dailymirrorlk-ad392eb6` | Sri Lankan Embassy provides five months of consular support in Anojan case | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-ad392eb6)
-- 2026-12-07 | `dailymirrorlk-4cdde1bc` | CBSL checks find control gaps at banks used to route NDB fraud funds: IMF | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-4cdde1bc)
-- 2026-12-07 | `dailymirrorlk-518bf6fd` | October private credit nearly halves from a year ago to Rs.128bn | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-07-dailymirrorlk-518bf6fd)
 
 ---
 

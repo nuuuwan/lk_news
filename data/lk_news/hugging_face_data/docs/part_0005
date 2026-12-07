@@ -134647,5 +134647,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796645792.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-89470ca8",
+    "num": "dailymirrorlk-89470ca8",
+    "date_str": "2026-12-07",
+    "description": "Lanka Metro Transit Park & Ride facility to open in Ekala tomorrow",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Lanka-Metro-Transit-Park-Ride-facility-to-open-in-Ekala-tomorrow/108-356661",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796646182.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-14204c63",
+    "num": "dailymirrorlk-14204c63",
+    "date_str": "2026-12-07",
+    "description": "Rabies eradication and dog registration bill passed in Parliament",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rabies-eradication-and-dog-registration-bill-passed-in-Parliament/108-356663",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796649508.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-c6e72865",
+    "num": "dailymirrorlk-c6e72865",
+    "date_str": "2026-12-07",
+    "description": "Mahinda\u2019s former residence to become national AI centre",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mahindas-former-residence-to-become-national-AI-centre/108-356664",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796649950.0
   }
 ]
