@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-07 09:55:21",
-  "n_docs": 138130,
+  "time_updated": "2026-12-07 12:03:09",
+  "n_docs": 138139,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138130,
+  "n_docs_with_text": 138139,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-07",
-  "dataset_size": 2132661123,
+  "dataset_size": 2132738345,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-07-dailymirrorlk-56f23c5a",
-    "num": "dailymirrorlk-56f23c5a",
+    "doc_id": "2026-12-07-dailymirrorlk-6451c6b0",
+    "num": "dailymirrorlk-6451c6b0",
     "date_str": "2026-12-07",
-    "description": "Water levels rise in Nilwala, Mahaweli rivers; public urged to remain vigilant",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Water-levels-rise-in-Nilwala-Mahaweli-rivers-public-urged-to-remain-vigilant/108-356585",
+    "description": "Health unions launch three-day protests from today over Budget 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Health-unions-launch-three-day-protests-from-today-over-Budget-2027/108-356600",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796616502.0
+    "time_ut": 1796623786.0
   }
 }

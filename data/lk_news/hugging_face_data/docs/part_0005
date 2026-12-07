@@ -134042,5 +134042,104 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796616502.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-a4e9de0c",
+    "num": "dailymirrorlk-a4e9de0c",
+    "date_str": "2026-12-07",
+    "description": "Houthis hit Saudi Arabia\u2019s first skyscraper as Middle East tensions mount",
+    "url_metadata": "https://www.dailymirror.lk/international/Houthis-hit-Saudi-Arabias-first-skyscraper-as-Middle-East-tensions-mount/107-356586",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796617646.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-9472f4df",
+    "num": "dailymirrorlk-9472f4df",
+    "date_str": "2026-12-07",
+    "description": "Part of historic Deeghawapi Maha Stupa collapses amid heavy rains",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Part-of-historic-Deeghawapi-Maha-Stupa-collapses-amid-heavy-rains/108-356587",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796619455.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-d206a966",
+    "num": "dailymirrorlk-d206a966",
+    "date_str": "2026-12-07",
+    "description": "Bay of Bengal depression to bring adverse weather for next three days",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bay-of-Bengal-depression-to-bring-adverse-weather-for-next-three-days/108-356588",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796621716.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-f5ecc80a",
+    "num": "dailymirrorlk-f5ecc80a",
+    "date_str": "2026-12-07",
+    "description": "Fighter jet downed near Hormuz was \u2019friendly fire\u2019 incident, US military says",
+    "url_metadata": "https://www.dailymirror.lk/international/Fighter-jet-downed-near-Hormuz-was-friendly-fire-incident-US-military-says/107-356591",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796622023.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-029524ee",
+    "num": "dailymirrorlk-029524ee",
+    "date_str": "2026-12-07",
+    "description": "Police urge holiday makers to keep their plans private",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-urge-holiday-makers-to-keep-their-plans-private/108-356593",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796622479.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-ce4227cc",
+    "num": "dailymirrorlk-ce4227cc",
+    "date_str": "2026-12-07",
+    "description": "Iran says women can ride motorcycles, but only if they wear hijab",
+    "url_metadata": "https://www.dailymirror.lk/international/Iran-says-women-can-ride-motorcycles-but-only-if-they-wear-hijab/107-356594",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796622640.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-def7209a",
+    "num": "dailymirrorlk-def7209a",
+    "date_str": "2026-12-07",
+    "description": "Imported dried chilli prices surge past Rs. 2,600 a kilo",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Imported-dried-chilli-prices-surge-past-Rs-2-600-a-kilo/108-356596",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796623008.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-3a9ef9ab",
+    "num": "dailymirrorlk-3a9ef9ab",
+    "date_str": "2026-12-07",
+    "description": "Bravo Vijitha Herath! You deserve credit",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bravo-Vijitha-Herath-You-deserve-credit/108-356598",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796623499.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-07-dailymirrorlk-6451c6b0",
+    "num": "dailymirrorlk-6451c6b0",
+    "date_str": "2026-12-07",
+    "description": "Health unions launch three-day protests from today over Budget 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Health-unions-launch-three-day-protests-from-today-over-Budget-2027/108-356600",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796623786.0
   }
 ]
