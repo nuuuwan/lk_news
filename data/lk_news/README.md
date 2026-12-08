@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--08_19:53:13-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--08_21:56:47-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,386** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-08**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,392** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-08**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-08-dailymirrorlk-209aeb51",
-    "num": "dailymirrorlk-209aeb51",
+    "doc_id": "2026-12-08-dailymirrorlk-13c809e3",
+    "num": "dailymirrorlk-13c809e3",
     "date_str": "2026-12-08",
-    "description": "Kowsalya Narenthiran replaces Archchuna as Jaffna MP",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kowsalya-Narenthiran-replaces-Archchuna-as-Jaffna-MP/108-356788",
+    "description": "Michael Jackson\u2019s Thriller jacket sells for $13.3m at auction",
+    "url_metadata": "https://www.dailymirror.lk/international/Michael-Jacksons-Thriller-jacket-sells-for-13-3m-at-auction/107-356797",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796738220.0
+    "time_ut": 1796746481.0
 }
 ```
 
@@ -41,6 +41,12 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-08 | `dailymirrorlk-13c809e3` | Michael Jackson’s Thriller jacket sells for $13.3m at auction | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-13c809e3)
+- 2026-12-08 | `dailymirrorlk-23af803c` | Ethiopian athletics star found dead at 20, husband named as prime suspect | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-23af803c)
+- 2026-12-08 | `dailymirrorlk-7a1b2748` | SriLankan Airlines cabin crew call off planned strike after talks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-7a1b2748)
+- 2026-12-08 | `dailymirrorlk-c2e36cab` | 40 major reservoirs and over 34 medium reservoirs spilling due to heavy rains | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-c2e36cab)
+- 2026-12-08 | `dailymirrorlk-ca290bf2` | Cyclone Kaani expected to hit Maldives on December 10 or 11 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-ca290bf2)
+- 2026-12-08 | `dailymirrorlk-246f4658` | Global airline profits tumble on soaring jet fuel costs, IATA says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-246f4658)
 - 2026-12-08 | `dailymirrorlk-209aeb51` | Kowsalya Narenthiran replaces Archchuna as Jaffna MP | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-209aeb51)
 - 2026-12-08 | `dailymirrorlk-c1c3fc4d` | Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-c1c3fc4d)
 - 2026-12-08 | `dailymirrorlk-faf198cf` | Metro Park & Ride facility opened in Ekala | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-faf198cf)
@@ -55,12 +61,6 @@ A collection of lk_news documents.
 - 2026-12-08 | `dailymirrorlk-8968a3fc` | Sri Lanka not in direct path of Cyclone Kaani, Met Department says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-8968a3fc)
 - 2026-12-08 | `virakesarilk-4e728692` | அரச மருத்துவ அதிகாரிகள் சங்கப் போராட்டத்திற்குப் பின்னால் அரசியல் குழு - நளிந்த ஜயதிஸ்ஸ குற்றச்சாட்டு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-4e728692)
 - 2026-12-08 | `virakesarilk-efba52d1` | சீரற்ற வானிலையால் திருகோணமலை மாவட்டம் பாதிப்பு.! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-efba52d1)
-- 2026-12-08 | `dailymirrorlk-e30eb00b` | Over 50,000 cusecs of water released into Deduru Oya as all eight spill gates opened | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-e30eb00b)
-- 2026-12-08 | `virakesarilk-fb7df01d` | பல்வேறு கோரிக்கைகளை முன்வைத்து மட்டக்களப்பில் தாதியர்கள் ஆர்ப்பாட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-fb7df01d)
-- 2026-12-08 | `virakesarilk-72e28949` | உலக உணவுத் திட்ட அமைப்பின் நிறைவேற்றுச் சபைக்கு முதன்முறையாக இலங்கை தெரிவு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-72e28949)
-- 2026-12-08 | `virakesarilk-872564f6` | பொருளாதார மீட்சியின் முக்கிய தூணாக மாறியுள்ள இலங்கையின் சுற்றுலாத்துறை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-872564f6)
-- 2026-12-08 | `dailymirrorlk-6fbf49a7` | Cabinet nod to import 3,000 MT of raw cashew | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-6fbf49a7)
-- 2026-12-08 | `dailymirrorlk-d81aa38f` | Padeniya-Daladagama road closed | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-d81aa38f)
 
 ---
 

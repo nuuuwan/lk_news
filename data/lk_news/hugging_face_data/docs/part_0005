@@ -136858,5 +136858,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796738220.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-246f4658",
+    "num": "dailymirrorlk-246f4658",
+    "date_str": "2026-12-08",
+    "description": "Global airline profits tumble on soaring jet fuel costs, IATA says",
+    "url_metadata": "https://www.dailymirror.lk/international/Global-airline-profits-tumble-on-soaring-jet-fuel-costs-IATA-says/107-356789",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796739035.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-ca290bf2",
+    "num": "dailymirrorlk-ca290bf2",
+    "date_str": "2026-12-08",
+    "description": "Cyclone Kaani expected to hit Maldives on December 10 or 11",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cyclone-Kaani-expected-to-hit-Maldives-on-December-10-or-11/108-356790",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796739141.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-c2e36cab",
+    "num": "dailymirrorlk-c2e36cab",
+    "date_str": "2026-12-08",
+    "description": "40 major reservoirs and over 34 medium reservoirs spilling due to heavy rains",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/40-major-reservoirs-and-over-34-medium-reservoirs-spilling-due-to-heavy-rains/108-356791",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796739285.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-7a1b2748",
+    "num": "dailymirrorlk-7a1b2748",
+    "date_str": "2026-12-08",
+    "description": "SriLankan Airlines cabin crew call off planned strike after talks",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-cabin-crew-call-off-planned-strike-after-talks/108-356792",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796741926.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-23af803c",
+    "num": "dailymirrorlk-23af803c",
+    "date_str": "2026-12-08",
+    "description": "Ethiopian athletics star found dead at 20, husband named as prime suspect",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Ethiopian-athletics-star-found-dead-at-20-husband-named-as-prime-suspect/108-356793",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796744079.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-13c809e3",
+    "num": "dailymirrorlk-13c809e3",
+    "date_str": "2026-12-08",
+    "description": "Michael Jackson\u2019s Thriller jacket sells for $13.3m at auction",
+    "url_metadata": "https://www.dailymirror.lk/international/Michael-Jacksons-Thriller-jacket-sells-for-13-3m-at-auction/107-356797",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796746481.0
   }
 ]

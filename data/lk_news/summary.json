@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-08 19:52:22",
-  "n_docs": 138386,
+  "time_updated": "2026-12-08 21:55:41",
+  "n_docs": 138392,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138386,
+  "n_docs_with_text": 138392,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-08",
-  "dataset_size": 2136266243,
+  "dataset_size": 2136327665,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "si",
+    "en",
     "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-08-dailymirrorlk-209aeb51",
-    "num": "dailymirrorlk-209aeb51",
+    "doc_id": "2026-12-08-dailymirrorlk-13c809e3",
+    "num": "dailymirrorlk-13c809e3",
     "date_str": "2026-12-08",
-    "description": "Kowsalya Narenthiran replaces Archchuna as Jaffna MP",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kowsalya-Narenthiran-replaces-Archchuna-as-Jaffna-MP/108-356788",
+    "description": "Michael Jackson\u2019s Thriller jacket sells for $13.3m at auction",
+    "url_metadata": "https://www.dailymirror.lk/international/Michael-Jacksons-Thriller-jacket-sells-for-13-3m-at-auction/107-356797",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796738220.0
+    "time_ut": 1796746481.0
   }
 }
