@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-08 11:58:01",
-  "n_docs": 138298,
+  "time_updated": "2026-12-08 13:57:16",
+  "n_docs": 138326,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138298,
+  "n_docs_with_text": 138326,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-08",
-  "dataset_size": 2134825816,
+  "dataset_size": 2135293810,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-08-virakesarilk-85131e8c",
-    "num": "virakesarilk-85131e8c",
+    "doc_id": "2026-12-08-dailymirrorlk-fe7d28aa",
+    "num": "dailymirrorlk-fe7d28aa",
     "date_str": "2026-12-08",
-    "description": "\u0b85\u0ba9\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4 \u0b9a\u0bc2\u0bb4\u0bb2\u0bbf\u0bb2\u0bcd \u0ba4\u0bca\u0bb4\u0bbf\u0bb1\u0bcd\u0b9a\u0b99\u0bcd\u0b95 \u0ba8\u0b9f\u0bb5\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bc8\u0b95\u0bb3\u0bbe\u0bb2\u0bcd \u0ba8\u0bcb\u0baf\u0bbe\u0bb3\u0bb0\u0bcd\u0b95\u0bb3\u0bc8 \u0ba8\u0bc6\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bc1 \u0b89\u0bb3\u0bcd\u0bb3\u0bbe\u0b95\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bbe\u0bae\u0bcd \u2013 \u0b9a\u0bc1\u0b95\u0bbe\u0ba4\u0bbe\u0bb0 \u0baa\u0bbf\u0bb0\u0ba4\u0bbf \u0b85\u0bae\u0bc8\u0b9a\u0bcd\u0b9a\u0bb0\u0bcd \u0b95\u0bcb\u0bb0\u0bbf\u0b95\u0bcd\u0b95\u0bc8",
-    "url_metadata": "https://www.virakesari.lk/article/269496",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1796710440.0
+    "description": "Sigiriya water gardens come alive with monsoon rains",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sigiriya-water-gardens-come-alive-with-monsoon-rains/108-356750",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796717030.0
   }
 }

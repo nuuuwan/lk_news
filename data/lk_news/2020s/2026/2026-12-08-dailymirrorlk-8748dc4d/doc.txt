@@ -1,0 +1,101 @@
+Billions lost  to the Treasury for want of 10,000 square feet?
+
+A digital vehicle-registration system was awarded in 2018 to Metropolitan Advanced Technologies (MATL)to bring traceability and control to the Department of Motor Traffic. Since then the State’s own investigators have uncovered billions of rupees lost to fraudulent registrations. The system has still not gone live, and the reason recorded in a Parliamentary report is a lack of office space.
+
+Sri Lanka has asked a great deal of its people since the economic crisis. Higher income taxes, higher utility tariffs and a cost of living that many households are struggling with. The justification has always been the same. The Government must raise revenue to meet its obligations and borrow less.
+
+Yet, one source of leakage has been documented again and again by the state’s own watchdogs. Between December 2023 and March 2025, the Bribery Commission and Parliament’s Committee on Public Accounts disclosed losses running into billions of rupees from fraudulent and irregular vehicle registrations. In June 2026, Parliament informed the matter to the Attorney General.
+
+Over the same period, a project designed to make vehicle registration traceable sat unused. The eMotoring project was awarded in 2018 after international competitive bidding. More than eight years later, it has still not gone live.
+
+According to a Parliamentary report, the Department of Motor Traffic (DMT) explained the delay by citing the unavailability of the roughly 10,000 square feet of operational space the project requires. How did a country’s revenue protection come to hinge on a floor of office space, and who is answerable for it? A system designed for traceability
+
+The eMotoring project was conceived as a full digital transformation of the DMT, not a simple computer upgrade. Vehicle registration is a chain of linked steps, from licensing importers to transferring ownership, with revenue collected along the way. A weak link affects owners, importers, banks, revenue authorities and the police.
+
+The Government defined what the system had to do before it called for bids. The tender included a Business Process Re-engineering (BPR) document setting out six processes: Registration of importers, manufacturers and vehicles Registration of the first owner. Ownership and vehicle-attribute changes, including objections and blacklisting Revenue collection, from receipting to transfers to the Treasury, Complaints, investigations and queries.
+
+Running through all of them are transaction histories, audit histories, user management and data security. By design, every action would be traceable to the user who took it, and revenue would be reconciled against the services that produced it.
+
+The contractor Metropolitan Advanced Technologies (MATL) did not decide these requirements alone. They worked them up with DMT officers into a detailed User Requirements Specification. On December 7, 2018, the Commissioner General of Motor Traffic and the Commissioner of ICT signed it off. DMT signed an addendum on November 29, 2019. Award, sign-off and a fast start.
+
+According to Metropolitan’s chronology, the procurement opened with a prequalification advertisement on September 15, 2016. It then ran through two stages of proposals, separate technical and financial envelopes and a Procurement Appeals Board hearing on April 20, 2018. Cabinet records show the award was approved on May 22, 2018, to a joint venture of Face Technologies of South Africa and Metropolitan. The Letter of Award followed on May 31, and the contract was signed on July 19, 2018.
+
+The arrangement was Build, Operate and Transfer, running for five years from go-live. According to Metropolitan, the contract makes it responsible for the software, hardware and technology, and makes DMT responsible for habitable operational premises with electricity, air-conditioning and furniture.
+
+By Metropolitan’s account, the early work moved quickly. Requirements workshops began in August 2018, and the specification was signed off within four months. It demonstrated prototypes between February 25 and March 18, 2019.
+
+On June 25, 2019, DMT approved a revised project plan with go-live set for March 31, 2020. The project has not gone live since.
+
+Under that allocation, premises were the Government’s responsibility. According to Metropolitan, they have never been provided a premises.
+
+The original plan used DMT’s head office at Narahenpita, and MATL drew up process floor plans for it. After a change of Government, the building came under the purview of the Urban Development Authority (UDA). Metropolitan’s records list the sites considered since: Castle Street, Colombo 8: proposed by the UDA. MATL drew up a layout plan, and the proposal was dropped.Werahera: a prefabricated building on DMT land, with about 15,000 square feet for eMotoring and another 25,000 for wider DMT operations. The Minister asked MATL to fund it and recover the cost through the transaction price, with the State owning the building after five years. MATL submitted a price on August 2, 2022.Near the SLBC: visited in August 2023.Gangaramaya Temple buildings: a four-storey building inspected in October 2023, then a building opposite of about 35,000 square feet. A DMT committee with a civil engineer and a Western Provincial Council team examined it. Metropolitan says it hired an architect and a construction firm to prepare proposals, at substantial cost. Fort Railway Goods Storage Yard, facing the Lotus Tower: several site visits were undertaken.
+
+None went ahead. The documents do not agree on how much space is needed: about 10,000 square feet in official records, 15,000 in the Werahera concept and 35,000 at the Gangaramaya building, each for a different scope. However, no space of any size has so far been provided.
+
+Official records acknowledge the problem. In a decision dated June 10, 2020, the then Cabinet acknowledged that difficulty in obtaining funds for infrastructure had delayed implementation, and it approved funding through the forthcoming Budget. The Auditor General’s report for 2023 noted that renting about 10,000 square feet had been considered without a final decision. A 2025 COPA report records DMT’s explanation that the space was unavailable.
+
+More than six years after that Cabinet decision, Metropolitan says the space has still not been provided.
+
+e-Motoring scrapped; new D-Motoring system to be rolled out within a year
+
+Sri Lanka’s long-delayed e-Motoring project has been discontinued, with a new digital vehicle registration and transfer system, named D-Motoring, expected to be implemented island-wide within a year, Sumudu Rathnayaka, Advisor to the Ministry of Digital Economy, said.
+
+Rathnayaka said the previous e-Motoring project, initiated in 2018, had failed to deliver a functioning system even by January 2025, leading to its cancellation following guidance from the Attorney General’s Department.
+
+“Nothing was delivered at the system level from 2018 to January 2025. When the Secretary to the Ministry of Transport asked us to demonstrate the system, we informed him that there was no system to show,” Rathnayaka said.
+
+He said a completely new vehicle registration and transfer system had subsequently been designed to meet national digital transformation requirements.
+
+While the search for a building went on, the project was reviewed repeatedly. In May 2020 MATL notified force majeure as COVID-19 and the economic crisis hit. According to Metropolitan’s chronology, the then President Gotabaya Rajapaksa referred the system to ICTA to check that its security concerns were met. ICTA sent its recommendations to the then State Minister Dilum Amunugama on 18 November 2021.
+
+In March 2022 the then State Minister added scope such as vehicle-modification certificates, support staff at the ports and digitisation of old files. MATL priced the extra work on April 21, 2022. On October 23, 2023, the Cabinet approved steps to amend the Motor Traffic Act to enable implementation. On December 8, 2023, the Ministry of Technology, University of Moratuwa experts and ICTA reviewed the technology stack. According to MATL, they supported proceeding.
+
+The partnership changed. According to Metropolitan, Face Technologies left the joint venture in 2022–23 after a change of ownership. MATL says it bought Face’s shares, paid its software-development costs and brought in Millennium IT. In April and May 2024 the Ministry sought the Attorney General’s advice on the contract and the new partner. MATL records that the Attorney General’s reply was that the work should continue.
+
+The price was renegotiated. Metropolitan sought a revision, citing exchange-rate and cost changes since 2018 and the scope the Government had added. A Cabinet-appointed negotiation committee and a procurement committee met MATL in August and September 2024. On September 4, 2024, MATL accepted the price proposed by the procurement committee. Metropolitan’s chronology anticipated a Cabinet paper around November.
+
+The new NPP Government took office in late 2024. MATL wrote to the new Transport Ministry on December 17, 2024 and has written repeatedly since. MATL says it is concerned that attention has shifted towards upgrading the existing registration system rather than implementing the platform awarded in 2018. As of yesterday, MATL says it has received no formal notice terminating the contract. It also alleges it has had no confirmation that decision-makers examined the developed solution with its team before a proposal went to Cabinet.
+
+Sri Lanka’s long-delayed e-Motoring project, awarded to Metropolitan in 2018, has been cancelled through a Cabinet decision, with the Government moving ahead with a new digital vehicle registration and transfer system named D-Motoring.
+
+A senior official of the Department of Motor Traffic (DMT) said the original e-Motoring project was no longer operational and that the new system was being developed internally under the Ministry of Digital Affairs without involving an external company.
+
+The new D-Motoring initiative includes a digital platform for vehicle registration and ownership transfers, which is currently under development.
+
+The D-Motoring system is Sri Lanka’s flagship digital transformation initiative for the Department of Motor Traffic, being spearheaded in coordination with the Ministry of Digital Economy and the Ministry of Transport.
+
+The system is designed to replace outdated manual records with a unified and automated digital platform to improve vehicle registration and licensing services, curb corruption and reduce lengthy queues at DMT offices, including those in Narahenpita and Werahera.
+
+A Transport Ministry official said the previous project was suspended as it did not align with the Government’s plan to bring licensing and card-based services under a single identification number.
+
+The official explained that maintaining separate projects with different card systems could cause inconvenience to the public and create administrative difficulties for government institutions.
+
+The original e-Motoring project was introduced to modernise the Department of Motor Traffic by replacing manual procedures with an integrated digital platform covering vehicle registration and related services.
+
+The contract was awarded in 2018 to a joint venture between South African company Face Technologies and Sri Lankan company Metropolitan under a Build, Operate and Transfer (BOT) arrangement.
+
+However, the project faced years of delays, technical issues and contractual disputes. Although it was expected to be completed within five years, it remained incomplete. Sources in the Ministry said they were however unsure why there had been no communication with Metropolitan over the cancellation of the project.
+
+These are not the estimates of a private company. They are findings of the country’s statutory investigative and oversight bodies.
+
+In December 2023, the Commission to Investigate Allegations of Bribery or Corruption (CIABOC) disclosed investigations into about 400 illegally registered vehicles, with reported losses exceeding Rs. 5 billion. Its investigations involve hundreds of vehicles allegedly registered without proper Customs clearance. In April 2024, the Commission reported a further Rs. 3 billion in losses from fraudulent registrations.
+
+In March 2025, Parliament’s Committee on Public Accounts (COPA) examined the DMT. Among its findings: Rs. 1.2 billion in revenue losses from fraudulent registrations involving 134 vehicles Rs. 122 million from the misuse of diplomatic vehicle registration numbers Rs. 78.15 million from irregular motorcycle registrations. Rs 6.2 million from the fraudulent issue of vehicle registration certificates
+
+On 9 June 2026, Parliament approved the referral of the COPA report on alleged financial fraud at the DMT to the Attorney General for legal action. Parliament described it as the first time a previously tabled committee report had been referred this way.
+
+These figures may include overlapping cases and should not simply be added together. Nor has anyone independently measured how much of the loss a working digital system could have prevented. Taken together, however, the findings point to serious weaknesses in vehicle registration, with billions of rupees in legitimate revenue reported lost or put at risk. Reform on paper, delay in practice
+
+The delay sits awkwardly beside the country’s reform commitments. The IMF’s Governance Diagnostic Assessment, published in September 2023, highlighted serious institutional weaknesses and the need for greater transparency and accountability. The IMF Revenue Administration Diagnostic of October 2026 called for a modern, digitally enabled, risk-based approach that relies on compliance, data and enforcement rather than ever-higher tax rates. Those recommendations are general, not a mandate for any one project. But they describe what this project was designed to deliver.
+
+Metropolitan says it has kept its side of the bargain. By its own assessment, about 80 per cent of the project is complete. It also says it has extended its Rs. 50 million performance guarantee at the Transport Ministry’s request, with validity until 2028.
+
+The partner change and the price revision have drawn public questions, and they should be answered in the open. That is an argument for a decision, not for drift. Each question can be settled with documents. The Attorney General’s advice, the negotiation committee’s report and the signed requirements.
+
+The public deserves answers to six questions: Why has a project awarded in 2018 still not gone live?Why was the premises problem left unresolved after the Cabinet approved funding in June 2020?What action was taken on MATL’s repeated written representations?What is the total revenue lost to fraudulent registrations since 2018?Has anyone assessed what timely implementation might have prevented?Who is administratively responsible for the delay?
+
+These questions accuse no particular Government or official. The delay spans every Government since 2018, including the present one.
+
+The present Government has made anti-corruption, digital transformation and the careful management of public resources central to its mandate. President Anura Kumara Dissanayake should order an independent review of the delay, assess the revenue exposure, fix responsibility and direct the authorities to resolve the outstanding issues within a set deadline. MATL says it is ready to present its contract, its implementation status and eight years of correspondence.
+
+Sri Lanka cannot keep investigating billions in losses while a system designed to address the weaknesses behind them waits for an office. Eight years is long enough.
