@@ -1,0 +1,61 @@
+Rs. 3,800 b stress test: Assessing Sri Lanka’s 2027 sovereign borrowing plan in Budget
+
+“The test of a first-rate fiscal policy is not the elegance of its headline deficit target, but the resilience of the domestic balance sheet required to finance it.”
+
+In public policy debates across Colombo, fiscal discussions routinely fixate on the headline Budget deficit. For the 2027 National Budget, that headline figure appears reassuringly contained: a projected net deficit of Rs. 1,753 billion, or 4.5% of GDP (inclusive of the Rs. 260 billion supplementary allocation for post-Cyclone Ditwah reconstruction), paired with a healthy primary surplus of Rs. 890 billion (2.3% of GDP).
+
+Yet for central bankers, treasury dealers, corporate treasurers and ordinary citizens alike, the true macroeconomic test lies beneath the headline deficit, in the Rs. 3,800 billion Gross Borrowing Requirement outlined in the Ministry of Finance’s 2027 Annual Borrowing Plan and underscored by President Anura Kumara Dissanayake.
+
+More than twice the size of the net Budget deficit, this Rs. 3.8 trillion financing envelope, representing roughly 9.75% of projected nominal GDP (), bridges the gap between Rs. 6,180 billion in projected revenue and grants and four massive expenditure commitments: Rs. 4,850 billion in total debt servicing (both interest and principal amortisation), Rs. 2,185 billion in public sector salaries and pensions, Rs. 2,000 billion in capital expenditure and Rs. 1,400 billion in social welfare and subsidies. Because Sri Lanka’s post-2023 statutory framework strictly prohibits monetary financing (“money printing”) by the Central Bank of Sri Lanka (CBSL), every rupee of this Rs. 3,800 billion must be raised from real savings, domestic or foreign. A rigorous assessment of this borrowing plan reveals a delicate balancing act between external insulation and domestic market absorption.
+
+The 2027 Annual Borrowing Plan marks a structural departure from Sri Lanka’s pre-crisis financing model. Rather than tapping volatile global commercial capital markets, the Treasury has opted for an overwhelmingly domestic strategy paired with official external concessional financing:
+
+n The rollover reality: Subtracting net financing (Rs. 1,753 billion) from gross borrowing (Rs. 3,800 billion) reveals that Rs. 2,047 billion, nearly 54% of all new debt raised in 2027, is dedicated purely to rolling over maturing debt principal. Specifically, Rs. 1,517 billion in domestic principal and Rs. 530 billion in foreign principal must be refinanced simply to stand still.
+
+nPrudent abstention from ISBs: Deferring a return to commercial International Sovereign Bonds (ISBs) insulates Sri Lanka from high global commercial yields, refinancing cliffs and sovereign spread volatility. In a post-restructuring environment, relying on official multilateral and bilateral lenders locks in longer maturities and lower interest rates.
+
+n The conditionality trade-off: Because Sri Lanka’s income classification limits access to pure grants (projected at just Rs. 30 billion), the Rs. 640 billion ($ 2 billion to $ 2.1 billion) external envelope relies heavily on policy-based and program-based loans from the World Bank and Asian Development Bank. External financing is therefore directly tethered to reform execution, meaning any slippage in State-owned enterprise (SOE) governance, revenue administration or structural benchmarks risks delaying foreign tranches and forcing the Treasury back onto the domestic market.
+
+(The author served as Special Adviser to the Office of the President of Namibia from 2006 to 2012 and was a Senior Consultant with the UNDP for 20 years. He was a Senior Economist with the Central Bank of Sri Lanka from 1972 to 1993. He can be reached via [email protected])
+
+2. The domestic liquidity stress test: Rs. 263 billion every month
+
+With 83.2% of gross borrowing concentrated locally, the domestic financial sector faces a formidable absorption test. Raising Rs. 3,160 billion through Treasury bills and Treasury Bonds translates into an average gross issuance of Rs. 263.3 billion per month, or more than Rs. 60 billion every single week throughout 2027.
+
+Under loanable funds theory and post-default banking dynamics, three vulnerabilities warrant close scrutiny:
+
+The crowding-out risk to private investment: As the economy pivots from stabilisation towards a medium-term growth target exceeding 7%, private enterprises and SMEs require affordable working capital and term credit. If the sovereign absorbs Rs. 263 billion monthly from commercial banks and superannuation funds (such as the Employees’ Provident Fund (EPF)), competition for domestic savings will place a structural floor under risk-free yields, keeping commercial lending rates elevated and dampening private sector capital formation.
+
+Deepening the sovereign-bank nexus: Sri Lanka’s commercial banks and State-owned financial institutions already carry substantial sovereign exposure following the Domestic Debt Optimisation (DDO) and post-crisis liquidity management. Absorbing another Rs. 1,643 billion in net new domestic debt in 2027 further binds banking sector liquidity and balance-sheet health to Treasury auction dynamics.
+
+More than twice the size of the net Budget deficit, this Rs. 3.8 trillion financing envelope, representing roughly 9.75% of projected nominal GDP (), bridges the gap between Rs. 6,180 billion in projected revenue and grants and four massive expenditure commitments: Rs. 4,850 billion in total debt servicing (both interest and principal amortisation), Rs. 2,185 billion in public sector salaries and pensions, Rs. 2,000 billion in capital expenditure and Rs. 1,400 billion in social welfare and subsidies
+
+The maturity mismatch trap (T-Bills vs. T-Bonds): Through the Public Debt Management Office (PDMO) and the CBSL, the Treasury faces a classic duration dilemma. Leaning heavily on short-term Treasury bills (91-, 182- and 364-day tenors) minimises immediate interest expenses but compounds intra-year rollover risk, creating recurring weekly auction pressure. Conversely, aggressively extending maturities via medium- and long-term Treasury Bonds reduces refinancing frequency, but requires offering higher term premiums to institutional investors wary of inflation or interest rate shifts.
+
+3. Fiscal rigidity and the vulnerability of the Rs. 2,000 billion capex push
+
+Examining the Rs. 3,800 billion borrowing plan alongside the expenditure commitments outlined by the President exposes extreme fiscal rigidity. Against Rs. 6,180 billion in projected revenue and grants, the Government’s core obligations leave virtually no unallocated margin:
+
+Debt servicing (Rs. 4,850 billion): Consumes 78.5% of total projected revenue. Even looking strictly at interest payments (Rs. 2,643 billion), interest alone absorbs 42.8% of every rupee collected by the State.
+
+Salaries, pensions and social welfare (Rs. 3,585 billion combined): Public sector salaries and pensions (Rs. 2,185 billion) plus social welfare, health, education and subsidies (Rs. 1,400 billion) absorb another 58% of total revenue.
+
+Capital expenditure (Rs. 2,000 billion): Representing a record 5.12% of GDP and vital for infrastructure, grid modernisation and post-Cyclone Ditwah recovery, this entire Rs. 2 trillion public investment program is effectively debt-financed.
+
+Because debt interest, public wages, pensions and social safety nets are legally or socially non-negotiable, capital expenditure becomes the sole fiscal shock absorber. If tax revenue falls short of the Rs. 6,180 billion target, whether due to external trade shocks, El Niño agricultural disruptions or the Rs. 28.4 billion in personal income tax and levy reliefs enacted in the 2027 Budget, the Treasury will be forced either to exceed its domestic borrowing ceiling or to slash capital expenditure mid-year, repeating Sri Lanka’s historical pattern of pro-cyclical underinvestment.
+
+To ensure that the Rs. 3,800 billion borrowing plan supports economic transformation without destabilising domestic interest rates or crowding out private enterprise, policymakers should prioritise five targeted actions:
+
+Establish a transparent quarterly issuance calendar via the PDMO: The PDMO should publish binding quarterly issuance calendars detailing exact T-bill versus T-bond ratios, prioritising a gradual shift towards three- to seven-year Treasury Bonds whenever liquidity conditions allow, thereby smoothing out weekly refinancing cliffs.
+
+Ring-fence policy-based external disbursements: Create a high-level inter-ministerial delivery unit reporting directly to the Ministry of Finance to track multilateral reform milestones (SOE restructuring, digital tax administration and energy pricing) 90 days ahead of scheduled World Bank and ADB tranche reviews, preventing external shortfalls from spilling over into domestic T-bill auctions.
+
+Protect growth-enhancing capital expenditure through ring-fenced project accounting: Separate foreign-funded and high-multiplier infrastructure projects (such as energy storage, transport connectivity and export-enabling logistics) from general budgetary rationing, so that mid-year fiscal adjustments trim low-priority recurrent overheads rather than productive public investment.
+
+Broaden the non-bank investor base: To reduce over-reliance on domestic commercial banks and the EPF, accelerate retail and institutional access to Government securities through digital primary dealer platforms, attracting corporate treasuries, unit trusts and non-resident Sri Lankan savings into rupee-denominated Bonds.
+
+Enforce strict tax buoyancy and PFMA guardrails: Maintain rigorous compliance with the Public Financial Management Act (PFMA) No. 44 of 2024 by offsetting targeted tax reliefs with aggressive digitalisation of VAT and income tax compliance, ensuring tax revenue climbs steadily towards the 16% of GDP statutory floor without inflating domestic borrowing.
+
+Sri Lanka’s 2027 Annual Borrowing Plan reflects a commendable strategic pivot away from commercial sovereign debt markets towards domestic savings and concessional multilateral partnerships. By keeping gross financing needs below 10% of GDP and avoiding International Sovereign Bonds, the Government has laid a disciplined foundation for post-restructuring stability.
+
+However, numbers of this magnitude leave no margin for complacency. Absorbing Rs. 3,160 billion from the domestic financial market, at a pace exceeding Rs. 263 billion per month, without driving up interest rates or starving the private sector of credit will test the depth of Sri Lanka’s banking system and the operational agility of the PDMO. Ultimately, the success of the 2027 Budget will be judged not by how smoothly the Government borrows Rs. 3.8 trillion, but by whether those borrowed rupees generate the (i) productivity, (ii) export earnings and (iii) private sector growth needed to ensure Sri Lanka never faces a borrowing wall of this scale again.
