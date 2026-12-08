@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-08 23:54:35",
-  "n_docs": 138394,
+  "time_updated": "2026-12-09 01:51:41",
+  "n_docs": 138409,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138394,
+  "n_docs_with_text": 138409,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-08",
-  "dataset_size": 2136373318,
+  "dataset_size": 2136538608,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "si",
-    "ta",
-    "en"
+    "en",
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-08-dailymirrorlk-536f34fa",
-    "num": "dailymirrorlk-536f34fa",
+    "doc_id": "2026-12-08-virakesarilk-b47de7e5",
+    "num": "virakesarilk-b47de7e5",
     "date_str": "2026-12-08",
-    "description": "What Does 212mm of Rain in a Day Mean for Kandy?",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/What-Does-212mm-of-Rain-in-a-Day-Mean-for-Kandy/108-356799",
-    "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796750822.0
+    "description": "\u0b9a\u0bc0\u0bb0\u0bb1\u0bcd\u0bb1 \u0b95\u0bbe\u0bb2\u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bbe\u0bb2\u0bcd \u0baa\u0bbe\u0ba4\u0bbf\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0ba4\u0bae\u0bcd\u0baa\u0bb2\u0b95\u0bbe\u0bae\u0bae\u0bcd \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0b9f\u0bc8\u0ba4\u0bcd\u0ba4\u0b99\u0bcd\u0b95\u0bb2\u0bcd \u0bae\u0bc1\u0b95\u0bbe\u0bae\u0bbf\u0bb2\u0bcd \u0ba4\u0b99\u0bcd\u0b95 \u0bb5\u0bc8\u0baa\u0bcd\u0baa\u0bc1",
+    "url_metadata": "https://www.virakesari.lk/article/269623",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1796752200.0
   }
 }
