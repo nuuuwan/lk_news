@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--08_15:52:21-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--08_17:54:30-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,340** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-08**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,377** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-08**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-08-dailymirrorlk-c0ed9b1c",
-    "num": "dailymirrorlk-c0ed9b1c",
+    "doc_id": "2026-12-08-virakesarilk-7e4e4ca7",
+    "num": "virakesarilk-7e4e4ca7",
     "date_str": "2026-12-08",
-    "description": "Sri Lanka elected to World Food Programme Executive Board for first time",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-elected-to-World-Food-Programme-Executive-Board-for-first-time/108-356766",
-    "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796724263.0
+    "description": "13 \u0b86\u0ba3\u0bcd\u0b9f\u0bc1\u0b95\u0bb3\u0bbf\u0bb2\u0bcd 100\u0b86\u0bb5\u0ba4\u0bc1 \u0bae\u0bc1\u0bb1\u0bc8\u0baf\u0bbe\u0b95 \u0b87\u0bb2\u0b99\u0bcd\u0b95\u0bc8\u0b95\u0bcd\u0b95\u0bc1 \u0b9a\u0bc1\u0bb1\u0bcd\u0bb1\u0bc1\u0bb2\u0bbe \u0bb5\u0ba8\u0bcd\u0ba4 \u0baa\u0bcb\u0bb2\u0ba8\u0bcd\u0ba4\u0bc1 \u0baa\u0bc6\u0ba3\u0bcd!",
+    "url_metadata": "https://www.virakesari.lk/article/269606",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1796732100.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
-- 2026-12-08 | `dailymirrorlk-c0ed9b1c` | Sri Lanka elected to World Food Programme Executive Board for first time | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-c0ed9b1c)
-- 2026-12-08 | `dailymirrorlk-91c30e69` | Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-91c30e69)
-- 2026-12-08 | `dailymirrorlk-5be66876` | Germany’s AfD bids for first far-right state government since World War Two | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-5be66876)
-- 2026-12-08 | `dailymirrorlk-1c7537a7` | Ceylon Steel Buys 9.99% Stake in Seylan Bank PLC from LOLC Group in Rs. 2.8Bn Deal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-1c7537a7)
-- 2026-12-08 | `dailymirrorlk-8dd517bf` | Four Murban crude oil shipments to be supplied in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-8dd517bf)
-- 2026-12-08 | `dailymirrorlk-0a8d612a` | Court of appeal petition seeks national framework for children with disabilities | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-0a8d612a)
-- 2026-12-08 | `dailymirrorlk-8ec34ee2` | Weligama fishermen report unusual 75-metre sea recession | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-8ec34ee2)
-- 2026-12-08 | `dailymirrorlk-507424ea` | Japan’s Taisei Corporation awarded BIA terminal expansion contract | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-507424ea)
-- 2026-12-08 | `dailymirrorlk-5946492e` | Land near Gregory Lake to be offered to international investors | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-5946492e)
-- 2026-12-08 | `dailymirrorlk-e3fda47c` | Rs. 212 Mn approved for 2nd phase of Pettah Bus Stand renovation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-e3fda47c)
-- 2026-12-08 | `dailymirrorlk-52836204` | Minor flood warning issued for Malwathu Oya basin | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-52836204)
-- 2026-12-08 | `dailymirrorlk-efe34f46` | Cabinet approves seven new cybersecurity projects | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-efe34f46)
-- 2026-12-08 | `dailymirrorlk-fe7d28aa` | Sigiriya water gardens come alive with monsoon rains | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-fe7d28aa)
-- 2026-12-08 | `dailymirrorlk-3f284185` | SriLankan Airlines may need outside experts to recalibrate turnaround plan: IMF | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-3f284185)
-- 2026-12-08 | `dailymirrorlk-897e947c` | EDB pitches Sri Lanka for export-led Chinese investment | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-897e947c)
-- 2026-12-08 | `dailymirrorlk-83b5674a` | Indian developers eye Sri Lanka property and infrastructure projects | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-83b5674a)
-- 2026-12-08 | `dailymirrorlk-32807164` | Yan Oya reservoir spill gate releases increased to 11,372 cusecs | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-32807164)
-- 2026-12-08 | `dailymirrorlk-f3e46f4f` | Private investment to slide to 18.5% of GDP in 2027 as IMF trims outlook | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-f3e46f4f)
-- 2026-12-08 | `dailymirrorlk-3080b6e0` | 28th Presidential Export Awards to be held today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-3080b6e0)
-- 2026-12-08 | `dailymirrorlk-2831aeed` | Indices close in red | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-2831aeed)
+- 2026-12-08 | `virakesarilk-7e4e4ca7` | 13 ஆண்டுகளில் 100ஆவது முறையாக இலங்கைக்கு சுற்றுலா வந்த போலந்து பெண்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-7e4e4ca7)
+- 2026-12-08 | `dailymirrorlk-a55bf67f` | Sri Lanka to acquire four Israeli-made drones for US$12.8 million | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-a55bf67f)
+- 2026-12-08 | `virakesarilk-727603f8` | திருகோணமலை வைத்தியசாலையில் குழந்தை உயிரிழப்பு ; இரு வைத்தியர்கள் பணி இடைநிறுத்தம் ; அரசாங்க மருத்துவ அதிகாரிகள் சங்கம் பதிலளிக்கவேண்டும் - சுகாதார அமைச்சர் வலியுறுத்தல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-727603f8)
+- 2026-12-08 | `dailymirrorlk-8968a3fc` | Sri Lanka not in direct path of Cyclone Kaani, Met Department says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-8968a3fc)
+- 2026-12-08 | `virakesarilk-4e728692` | அரச மருத்துவ அதிகாரிகள் சங்கப் போராட்டத்திற்குப் பின்னால் அரசியல் குழு - நளிந்த ஜயதிஸ்ஸ குற்றச்சாட்டு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-4e728692)
+- 2026-12-08 | `virakesarilk-efba52d1` | சீரற்ற வானிலையால் திருகோணமலை மாவட்டம் பாதிப்பு.! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-efba52d1)
+- 2026-12-08 | `dailymirrorlk-e30eb00b` | Over 50,000 cusecs of water released into Deduru Oya as all eight spill gates opened | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-e30eb00b)
+- 2026-12-08 | `virakesarilk-fb7df01d` | பல்வேறு கோரிக்கைகளை முன்வைத்து மட்டக்களப்பில் தாதியர்கள் ஆர்ப்பாட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-fb7df01d)
+- 2026-12-08 | `virakesarilk-72e28949` | உலக உணவுத் திட்ட அமைப்பின் நிறைவேற்றுச் சபைக்கு முதன்முறையாக இலங்கை தெரிவு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-72e28949)
+- 2026-12-08 | `virakesarilk-872564f6` | பொருளாதார மீட்சியின் முக்கிய தூணாக மாறியுள்ள இலங்கையின் சுற்றுலாத்துறை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-872564f6)
+- 2026-12-08 | `dailymirrorlk-6fbf49a7` | Cabinet nod to import 3,000 MT of raw cashew | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-6fbf49a7)
+- 2026-12-08 | `virakesarilk-b3f492fa` | மட்டக்களப்பு வெள்ளப் பாதிப்புக்கு நிரந்தரத் தீர்வு காண 2010ஆம் ஆண்டு முன்வைக்கப்பட்ட ஏழு யோசனைகளையும் நடைமுறைப்படுத்த வேண்டும் – சாணக்கியன் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-b3f492fa)
+- 2026-12-08 | `virakesarilk-f6274538` | புதிய கட்டுப்பாடுகளால் மந்தமடையும் வாகன இறக்குமதி நன்மைகள் நாட்டு மக்களிடையே பகிர்ந்தளிக்கப்படுமா? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-f6274538)
+- 2026-12-08 | `virakesarilk-79e4eac1` | இந்திய விமானப் படை  ஹெலிகொப்டர் பிரிவை வழிநடத்த முதல் முறையாக பெண் அதிகாரி நியமனம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-79e4eac1)
+- 2026-12-08 | `dailymirrorlk-56a0ec97` | No tsunami threat following unusual sea conditions in Weligama: DMC | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-56a0ec97)
+- 2026-12-08 | `virakesarilk-07105ab9` | சர்வதேச நாணய நிதியத்தின் எதிர்பார்ப்புக்கேற்ப  இலங்கை மேற்கொண்டுள்ள மறுசீரமைப்புகள் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-07105ab9)
+- 2026-12-08 | `dailymirrorlk-fccf0c7a` | First woman officer to command Indian Air Force helicopter unit | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-fccf0c7a)
+- 2026-12-08 | `virakesarilk-30ba4b3c` | இலங்கை மீனவர்கள் மீது இந்திய மீனவர்கள் தாக்கியதாக குற்றச்சாட்டு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-30ba4b3c)
+- 2026-12-08 | `dailymirrorlk-e0a9fb52` | President to chair high-level committee to transform Colombo under Clean Colombo initiative | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-e0a9fb52)
+- 2026-12-08 | `virakesarilk-264a5033` | மல்வத்து ஓயாவில் நீர்மட்டம் உயர்வு: நான்கு பிரதேச செயலாளர் பிரிவுகளுக்கு வெள்ள அபாய எச்சரிக்கை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-virakesarilk-264a5033)
 
 ---
 
