@@ -135362,5 +135362,93 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1796690086.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailyftlk-4cf34a77",
+    "num": "dailyftlk-4cf34a77",
+    "date_str": "2026-12-08",
+    "description": "Water tariffs are enough, except for the debt",
+    "url_metadata": "https://www.ft.lk/columns/Water-tariffs-are-enough-except-for-the-debt/4-801203",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796690433.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailyftlk-3716366c",
+    "num": "dailyftlk-3716366c",
+    "date_str": "2026-12-08",
+    "description": "BOC seeks to unlock Sri Lanka\u2019s export potential through expanded banking support",
+    "url_metadata": "https://www.ft.lk/business/BOC-seeks-to-unlock-Sri-Lanka-s-export-potential-through-expanded-banking-support/34-801207",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796691276.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailyftlk-980a809a",
+    "num": "dailyftlk-980a809a",
+    "date_str": "2026-12-08",
+    "description": "PRASL and SLPI launch Certificate in Public Relations and Corporate Communications 2.0",
+    "url_metadata": "https://www.ft.lk/business/PRASL-and-SLPI-launch-Certificate-in-Public-Relations-and-Corporate-Communications-2-0/34-801208",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796691305.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailyftlk-64d4e59c",
+    "num": "dailyftlk-64d4e59c",
+    "date_str": "2026-12-08",
+    "description": "Teen Academy and TV Supreme sign MoU to bring Teen Shark to Sri Lankan television",
+    "url_metadata": "https://www.ft.lk/business/Teen-Academy-and-TV-Supreme-sign-MoU-to-bring-Teen-Shark-to-Sri-Lankan-television/34-801213",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796692170.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-78a5641d",
+    "num": "dailymirrorlk-78a5641d",
+    "date_str": "2026-12-08",
+    "description": "Heavy rain forecast raises fresh flood fears in several provinces",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Heavy-rain-forecast-raises-fresh-flood-fears-in-several-provinces/108-356672",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796693835.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-21fe0670",
+    "num": "dailymirrorlk-21fe0670",
+    "date_str": "2026-12-08",
+    "description": "2026 O/L examination begins today",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/2026-OL-examination-begins-today/108-356673",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796694121.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-4802b57c",
+    "num": "dailymirrorlk-4802b57c",
+    "date_str": "2026-12-08",
+    "description": "Nasa publishes first images of the Universe from new space telescope",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Nasa-publishes-first-images-of-the-Universe-from-new-space-telescope/108-356674",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796694943.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-b89e46b4",
+    "num": "dailymirrorlk-b89e46b4",
+    "date_str": "2026-12-08",
+    "description": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/UK-to-provide-more-Storm-Shadow-missiles-to-Ukraine-as-Zelensky-meets-PM-and-Prince-William/108-356675",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796695232.0
   }
 ]
