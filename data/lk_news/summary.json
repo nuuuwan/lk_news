@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-08 13:57:16",
-  "n_docs": 138326,
+  "time_updated": "2026-12-08 15:51:39",
+  "n_docs": 138340,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138326,
+  "n_docs_with_text": 138340,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-08",
-  "dataset_size": 2135293810,
+  "dataset_size": 2135571846,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-08-dailymirrorlk-fe7d28aa",
-    "num": "dailymirrorlk-fe7d28aa",
+    "doc_id": "2026-12-08-dailymirrorlk-c0ed9b1c",
+    "num": "dailymirrorlk-c0ed9b1c",
     "date_str": "2026-12-08",
-    "description": "Sigiriya water gardens come alive with monsoon rains",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sigiriya-water-gardens-come-alive-with-monsoon-rains/108-356750",
+    "description": "Sri Lanka elected to World Food Programme Executive Board for first time",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-elected-to-World-Food-Programme-Executive-Board-for-first-time/108-356766",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796717030.0
+    "time_ut": 1796724263.0
   }
 }
