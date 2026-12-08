@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--08_07:56:40-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--08_09:52:43-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,258** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-08**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,262** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-08**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-08-dailymirrorlk-b89e46b4",
-    "num": "dailymirrorlk-b89e46b4",
+    "doc_id": "2026-12-08-dailymirrorlk-27bde0f8",
+    "num": "dailymirrorlk-27bde0f8",
     "date_str": "2026-12-08",
-    "description": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/UK-to-provide-more-Storm-Shadow-missiles-to-Ukraine-as-Zelensky-meets-PM-and-Prince-William/108-356675",
+    "description": "SLC elections likely to take three months: Eran",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SLC-elections-likely-to-take-three-months-Eran/108-356679",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796695232.0
+    "time_ut": 1796702323.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-08 | `dailymirrorlk-27bde0f8` | SLC elections likely to take three months: Eran | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-27bde0f8)
+- 2026-12-08 | `dailymirrorlk-9a6b2451` | Nachchaduwa Reservoir releases 4,941 cusecs into Malwathu Oya | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-9a6b2451)
+- 2026-12-08 | `dailymirrorlk-f00a288e` | CID to take over investigation into tusker Kavantissa’s death | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-f00a288e)
+- 2026-12-08 | `dailymirrorlk-b2c3a5ce` | Eight Deduru Oya spill gates opened | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-b2c3a5ce)
 - 2026-12-08 | `dailymirrorlk-b89e46b4` | UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-b89e46b4)
 - 2026-12-08 | `dailymirrorlk-4802b57c` | Nasa publishes first images of the Universe from new space telescope | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-4802b57c)
 - 2026-12-08 | `dailymirrorlk-21fe0670` | 2026 O/L examination begins today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailymirrorlk-21fe0670)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-08 | `dailyftlk-4db537aa` | Federalism must become a promise to all Sri Lankans | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailyftlk-4db537aa)
 - 2026-12-08 | `dailyftlk-496f2522` | First Capital earns regional recognition at SAFA Best Presented Annual Report Awards 2025 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailyftlk-496f2522)
 - 2026-12-08 | `dailyftlk-a892559a` | Hayleys Fentons Overall Winner at NIBM Best Innovative Business Model Awards 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailyftlk-a892559a)
-- 2026-12-08 | `dailyftlk-72b863b6` | Ariyaseela Wickramanayake wins AsiaOne Global Business Champions Leader award in London | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailyftlk-72b863b6)
-- 2026-12-08 | `dailyftlk-ba1184d4` | Magistrate Court terminates criminal proceedings against Thilakawardhana Textiles and Kandy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailyftlk-ba1184d4)
-- 2026-12-08 | `dailyftlk-26ca5bc0` | BOI investment promotion mission opens direct talks with leading Japanese corporations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailyftlk-26ca5bc0)
-- 2026-12-08 | `dailyftlk-02cb7a1f` | Lanka Ventures, LVL Energy Fund appoint Palitha Gamage to Board | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-08-dailyftlk-02cb7a1f)
 
 ---
 
