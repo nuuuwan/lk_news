@@ -136641,6 +136641,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-d81aa38f",
+    "num": "dailymirrorlk-d81aa38f",
+    "date_str": "2026-12-08",
+    "description": "Padeniya-Daladagama road closed",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Padeniya-Daladagama-road-closed/108-356776",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796730036.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-08-dailymirrorlk-6fbf49a7",
     "num": "dailymirrorlk-6fbf49a7",
     "date_str": "2026-12-08",
@@ -136759,5 +136770,93 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1796732100.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-293005bd",
+    "num": "dailymirrorlk-293005bd",
+    "date_str": "2026-12-08",
+    "description": "O/L exams scheduled for Dec. 9 and 10 postponed",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/OL-exams-scheduled-for-Dec-9-and-10-postponed/108-356781",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796732739.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-089ffa89",
+    "num": "dailymirrorlk-089ffa89",
+    "date_str": "2026-12-08",
+    "description": "Major flood risk along Mahaweli River within next 48 hours",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Major-flood-risk-along-Mahaweli-River-within-next-48-hours/108-356782",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796732819.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-63b86e29",
+    "num": "dailymirrorlk-63b86e29",
+    "date_str": "2026-12-08",
+    "description": "Tree falls on Kandy-Mahaiyawa railway line; clearance work underway",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Tree-falls-on-Kandy-Mahaiyawa-railway-line-clearance-work-underway/108-356783",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796732980.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-c64707cd",
+    "num": "dailymirrorlk-c64707cd",
+    "date_str": "2026-12-08",
+    "description": "Vishmi Gunaratne, Sandeepani nominated for ICC Women\u2019s player of the month",
+    "url_metadata": "https://www.dailymirror.lk/international/Vishmi-Gunaratne-Sandeepani-nominated-for-ICC-Womens-player-of-the-month/107-356784",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796733851.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-ef15ca8d",
+    "num": "dailymirrorlk-ef15ca8d",
+    "date_str": "2026-12-08",
+    "description": "Public warned of possible flooding in Yan Oya downstream areas",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Public-warned-of-possible-flooding-in-Yan-Oya-downstream-areas/108-356785",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796735552.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-faf198cf",
+    "num": "dailymirrorlk-faf198cf",
+    "date_str": "2026-12-08",
+    "description": "Metro Park & Ride facility opened in Ekala",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Metro-Park-Ride-facility-opened-in-Ekala/108-356786",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796736188.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-c1c3fc4d",
+    "num": "dailymirrorlk-c1c3fc4d",
+    "date_str": "2026-12-08",
+    "description": "Trump threatens to pull troops, Ukraine aid if Congress doesn\u2019t avoid government shutdown",
+    "url_metadata": "https://www.dailymirror.lk/international/Trump-threatens-to-pull-troops-Ukraine-aid-if-Congress-doesnt-avoid-government-shutdown/107-356787",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796736643.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-209aeb51",
+    "num": "dailymirrorlk-209aeb51",
+    "date_str": "2026-12-08",
+    "description": "Kowsalya Narenthiran replaces Archchuna as Jaffna MP",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kowsalya-Narenthiran-replaces-Archchuna-as-Jaffna-MP/108-356788",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796738220.0
   }
 ]
