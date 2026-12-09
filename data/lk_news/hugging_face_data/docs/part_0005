@@ -137199,5 +137199,148 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1796776311.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-e7bf9b09",
+    "num": "dailyftlk-e7bf9b09",
+    "date_str": "2026-12-09",
+    "description": "Alpha Fire Services acquires Maxaire for Rs. 129 m, accelerating transformation into integrated MEP engineering group",
+    "url_metadata": "https://www.ft.lk/business/Alpha-Fire-Services-acquires-Maxaire-for-Rs-129-m-accelerating-transformation-into-integrated-MEP-engineering-group/34-801242",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796778447.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-8c598b10",
+    "num": "dailyftlk-8c598b10",
+    "date_str": "2026-12-09",
+    "description": "Sri Lanka\u2013China Business Council launches \u201cSilk Road Dialogues\u201d with call to turn China +1 into export growth",
+    "url_metadata": "https://www.ft.lk/business/Sri-LankaChina-Business-Council-launches-Silk-Road-Dialogues-with-call-to-turn-China-1-into-export-growth/34-801243",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796778529.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-9e6d5b48",
+    "num": "dailyftlk-9e6d5b48",
+    "date_str": "2026-12-09",
+    "description": "Aditya Birla Global Trading secures four-month crude oil supply deal",
+    "url_metadata": "https://www.ft.lk/business/Aditya-Birla-Global-Trading-secures-four-month-crude-oil-supply-deal/34-801244",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796778565.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-aab659a3",
+    "num": "dailyftlk-aab659a3",
+    "date_str": "2026-12-09",
+    "description": "Shanghai Zhenhua Heavy Industries gets 15 hybrid straddle carriers contract for CECT",
+    "url_metadata": "https://www.ft.lk/business/Shanghai-Zhenhua-Heavy-Industries-gets-15-hybrid-straddle-carriers-contract-for-CECT/34-801245",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796778625.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-6b49855e",
+    "num": "dailyftlk-6b49855e",
+    "date_str": "2026-12-09",
+    "description": "Budget 2027: Making housing finance truly inclusive for Sri Lankan migrant workers",
+    "url_metadata": "https://www.ft.lk/columns/Budget-2027-Making-housing-finance-truly-inclusive-for-Sri-Lankan-migrant-workers/4-801247",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796779025.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-408080f9",
+    "num": "dailyftlk-408080f9",
+    "date_str": "2026-12-09",
+    "description": "Whither entrepreneurship: Extraordinary rewards impossible without risk-taking",
+    "url_metadata": "https://www.ft.lk/columns/Whither-entrepreneurship-Extraordinary-rewards-impossible-without-risk-taking/4-801248",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796779330.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-1c625f2e",
+    "num": "dailyftlk-1c625f2e",
+    "date_str": "2026-12-09",
+    "description": "Robotics professor urges President to back local drones over reported Israeli purchase",
+    "url_metadata": "https://www.ft.lk/opinion/Robotics-professor-urges-President-to-back-local-drones-over-reported-Israeli-purchase/14-801250",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796779462.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-dc04dba1",
+    "num": "dailyftlk-dc04dba1",
+    "date_str": "2026-12-09",
+    "description": "Due process and drama",
+    "url_metadata": "https://www.ft.lk/columns/Due-process-and-drama/4-801251",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796779715.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-2c7e6b0b",
+    "num": "dailyftlk-2c7e6b0b",
+    "date_str": "2026-12-09",
+    "description": "Govt. seeking non-debt IMF program after EFF ends in March: A response",
+    "url_metadata": "https://www.ft.lk/columns/Govt-seeking-non-debt-IMF-program-after-EFF-ends-in-March-A-response/4-801252",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796779832.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-eb430749",
+    "num": "dailymirrorlk-eb430749",
+    "date_str": "2026-12-09",
+    "description": "Cyclonic Kaani intensifies; Sri Lanka faces heavy rain and strong winds",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cyclonic-Kaani-intensifies-Sri-Lanka-faces-heavy-rain-and-strong-winds/108-356800",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796780502.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-af3cedff",
+    "num": "dailymirrorlk-af3cedff",
+    "date_str": "2026-12-09",
+    "description": "Cyclone Kaani affects over 23,000 people in 14 districts",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cyclone-Kaani-affects-over-23-000-people-in-14-districts/108-356801",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796781338.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-4db7a69e",
+    "num": "dailyftlk-4db7a69e",
+    "date_str": "2026-12-09",
+    "description": "Tea Imports for re-exports: A vital cog in Sri Lanka\u2019s tea value chain",
+    "url_metadata": "https://www.ft.lk/opinion/Tea-Imports-for-re-exports-A-vital-cog-in-Sri-Lanka-s-tea-value-chain/14-801253",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796782490.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailyftlk-6c65f593",
+    "num": "dailyftlk-6c65f593",
+    "date_str": "2026-12-09",
+    "description": "Reconciliation is not rehabilitation of terrorism",
+    "url_metadata": "https://www.ft.lk/columns/Reconciliation-is-not-rehabilitation-of-terrorism/4-801254",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796782869.0
   }
 ]
