@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-09 09:54:31",
-  "n_docs": 138438,
+  "time_updated": "2026-12-09 12:01:06",
+  "n_docs": 138459,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138438,
+  "n_docs_with_text": 138459,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-09",
-  "dataset_size": 2137311584,
+  "dataset_size": 2137409416,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-09-dailymirrorlk-bffa9ca8",
-    "num": "dailymirrorlk-bffa9ca8",
+    "doc_id": "2026-12-09-dailymirrorlk-172419f6",
+    "num": "dailymirrorlk-172419f6",
     "date_str": "2026-12-09",
-    "description": "83,000 bottles of fake SLS-certified water seized in Gampola",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/83-000-bottles-of-fake-SLS-certified-water-seized-in-Gampola/108-356808",
+    "description": "Former Minister Felix Perera passes away",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-Minister-Felix-Perera-passes-away/108-356831",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796789111.0
+    "time_ut": 1796797252.0
   }
 }
