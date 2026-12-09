@@ -1,0 +1,11 @@
+CBSL eases entry rules for fintech sandbox
+
+Applicants can file without a licensed financial institution as a partner
+
+System audit reports will be required only at live-testing stage
+
+Fintech developers can now apply to test their products under the Central Bank of Sri Lanka’s (CBSL) regulatory sandbox without first securing a partnership with a licensed financial institution, under revised rules aimed at encouraging financial technology innovation.
+
+The Central Bank said in a public notice that it had relaxed the entry conditions under the FinTech Regulatory Sandbox framework, first published in February 2020. The sandbox provides a controlled environment for testing new financial products and services under regulatory oversight.
+
+The revised rules also defer a system audit requirement until live testing. At that stage, applicants will have to submit either an independent internal audit report or a third-party audit report on their system. The Central Bank has also amended the framework’s addendum on anti-money laundering and countering the financing of terrorism. The notice did not specify the changes to those provisions. The revised framework and application form are available through the Central Bank.

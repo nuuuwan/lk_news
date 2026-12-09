@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-09 12:01:06",
-  "n_docs": 138459,
+  "time_updated": "2026-12-09 13:57:42",
+  "n_docs": 138488,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138459,
+  "n_docs_with_text": 138488,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-09",
-  "dataset_size": 2137409416,
+  "dataset_size": 2137601760,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
+    "ta",
     "en",
-    "ta"
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-09-dailymirrorlk-172419f6",
-    "num": "dailymirrorlk-172419f6",
+    "doc_id": "2026-12-09-dailymirrorlk-7ec2bcd6",
+    "num": "dailymirrorlk-7ec2bcd6",
     "date_str": "2026-12-09",
-    "description": "Former Minister Felix Perera passes away",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-Minister-Felix-Perera-passes-away/108-356831",
+    "description": "US grants Sri Lanka US$15 million for digital transformation",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/US-grants-Sri-Lanka-US-15-million-for-digital-transformation/108-356864",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796797252.0
+    "time_ut": 1796804391.0
   }
 }
