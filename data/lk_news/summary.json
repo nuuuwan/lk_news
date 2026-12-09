@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-09 13:57:42",
-  "n_docs": 138488,
+  "time_updated": "2026-12-09 15:54:38",
+  "n_docs": 138500,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138488,
+  "n_docs_with_text": 138500,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-09",
-  "dataset_size": 2137601760,
+  "dataset_size": 2137817180,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-09-dailymirrorlk-7ec2bcd6",
-    "num": "dailymirrorlk-7ec2bcd6",
+    "doc_id": "2026-12-09-dailymirrorlk-7293ab85",
+    "num": "dailymirrorlk-7293ab85",
     "date_str": "2026-12-09",
-    "description": "US grants Sri Lanka US$15 million for digital transformation",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/US-grants-Sri-Lanka-US-15-million-for-digital-transformation/108-356864",
+    "description": "Flagless vessel found washed ashore at Vakarai beach",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Flagless-vessel-found-washed-ashore-at-Vakarai-beach/108-356886",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796804391.0
+    "time_ut": 1796809524.0
   }
 }
