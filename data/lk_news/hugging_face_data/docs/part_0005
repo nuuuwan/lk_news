@@ -138412,6 +138412,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-5da0501c",
+    "num": "dailymirrorlk-5da0501c",
+    "date_str": "2026-12-09",
+    "description": "Cyclone Kaani expected to intensify into severe storm, move towards Maldives",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cyclone-Kaani-expected-to-intensify-into-severe-storm-move-towards-Maldives/108-356894",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796818396.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-09-virakesarilk-cca628f3",
     "num": "virakesarilk-cca628f3",
     "date_str": "2026-12-09",
@@ -138420,5 +138431,82 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1796818680.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-bee4c2ac",
+    "num": "dailymirrorlk-bee4c2ac",
+    "date_str": "2026-12-09",
+    "description": "Roads to Riverston closed due to adverse weather",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Roads-to-Riverston-closed-due-to-adverse-weather/108-356895",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796818842.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-826a7ba4",
+    "num": "dailymirrorlk-826a7ba4",
+    "date_str": "2026-12-09",
+    "description": "Rs. 23.4 billion supplementary estimate gets Public Finance Committee approval",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rs-23-4-billion-supplementary-estimate-gets-Public-Finance-Committee-approval/108-356896",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796819057.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-43d1bc88",
+    "num": "dailymirrorlk-43d1bc88",
+    "date_str": "2026-12-09",
+    "description": "Rs. 4 billion fertilizer subsidy approved for Maha season",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rs-4-billion-fertilizer-subsidy-approved-for-Maha-season/108-356897",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796819200.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-8b692dbb",
+    "num": "dailymirrorlk-8b692dbb",
+    "date_str": "2026-12-09",
+    "description": "CSE consolidates near 20,900 as selling pressure moderates",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-consolidates-near-20-900-as-selling-pressure-moderates/108-356898",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796822362.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-cf1fb02f",
+    "num": "dailymirrorlk-cf1fb02f",
+    "date_str": "2026-12-09",
+    "description": "CEA moves to regulate used EV batteries amid environmental concerns",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CEA-moves-to-regulate-used-EV-batteries-amid-environmental-concerns/108-356899",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796822525.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-e59d6fd9",
+    "num": "dailymirrorlk-e59d6fd9",
+    "date_str": "2026-12-09",
+    "description": "NWSDB assures public of safe drinking water supply",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/NWSDB-assures-public-of-safe-drinking-water-supply/108-356900",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796823415.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-e7a5638d",
+    "num": "dailymirrorlk-e7a5638d",
+    "date_str": "2026-12-09",
+    "description": "Earth embankment collapse blocks Bandarawela-Badulla main road",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Earth-embankment-collapse-blocks-Bandarawela-Badulla-main-road/108-356901",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796824588.0
   }
 ]
