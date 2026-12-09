@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-09 03:51:10",
-  "n_docs": 138409,
+  "time_updated": "2026-12-09 06:08:05",
+  "n_docs": 138417,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138409,
+  "n_docs_with_text": 138417,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
-  "date_str_max": "2026-12-08",
-  "dataset_size": 2136913701,
+  "date_str_max": "2026-12-09",
+  "dataset_size": 2136941277,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-08-virakesarilk-b47de7e5",
-    "num": "virakesarilk-b47de7e5",
-    "date_str": "2026-12-08",
-    "description": "\u0b9a\u0bc0\u0bb0\u0bb1\u0bcd\u0bb1 \u0b95\u0bbe\u0bb2\u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bbe\u0bb2\u0bcd \u0baa\u0bbe\u0ba4\u0bbf\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0ba4\u0bae\u0bcd\u0baa\u0bb2\u0b95\u0bbe\u0bae\u0bae\u0bcd \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0b9f\u0bc8\u0ba4\u0bcd\u0ba4\u0b99\u0bcd\u0b95\u0bb2\u0bcd \u0bae\u0bc1\u0b95\u0bbe\u0bae\u0bbf\u0bb2\u0bcd \u0ba4\u0b99\u0bcd\u0b95 \u0bb5\u0bc8\u0baa\u0bcd\u0baa\u0bc1",
-    "url_metadata": "https://www.virakesari.lk/article/269623",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1796752200.0
+    "doc_id": "2026-12-09-dailyftlk-ebf941e0",
+    "num": "dailyftlk-ebf941e0",
+    "date_str": "2026-12-09",
+    "description": "Harsha warns abrupt graphite value-addition push could scare off investors",
+    "url_metadata": "https://www.ft.lk/business/Harsha-warns-abrupt-graphite-value-addition-push-could-scare-off-investors/34-801241",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796776311.0
   }
 }
