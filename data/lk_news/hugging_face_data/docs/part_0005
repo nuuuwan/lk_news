@@ -137103,6 +137103,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-08-dailymirrorlk-eeb6cd88",
+    "num": "dailymirrorlk-eeb6cd88",
+    "date_str": "2026-12-08",
+    "description": "Update: What Does 300mm of Rain in a Day Mean for Kandy?",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Update-What-Does-300mm-of-Rain-in-a-Day-Mean-for-Kandy/108-356799",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796750822.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-08-virakesarilk-b47de7e5",
     "num": "virakesarilk-b47de7e5",
     "date_str": "2026-12-08",
@@ -137342,5 +137353,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1796782869.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-c67296ea",
+    "num": "dailymirrorlk-c67296ea",
+    "date_str": "2026-12-09",
+    "description": "Panwila records highest rainfall with 311.6mm in 24 hours",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Panwila-records-highest-rainfall-with-311-6mm-in-24-hours/108-356802",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796786442.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-6a206c82",
+    "num": "dailymirrorlk-6a206c82",
+    "date_str": "2026-12-09",
+    "description": "Navy promotes 663 personnel to mark 76th anniversary",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-promotes-663-personnel-to-mark-76th-anniversary/108-356803",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796786531.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-16797617",
+    "num": "dailymirrorlk-16797617",
+    "date_str": "2026-12-09",
+    "description": "Kaushalya Narendran to be sworn in as MP today",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kaushalya-Narendran-to-be-sworn-in-as-MP-today/108-356804",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796786863.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-531bb10b",
+    "num": "dailymirrorlk-531bb10b",
+    "date_str": "2026-12-09",
+    "description": "HRCSL warns public against fake human rights organisations",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/HRCSL-warns-public-against-fake-human-rights-organisations/108-356805",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796787383.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-b88d3cb4",
+    "num": "dailymirrorlk-b88d3cb4",
+    "date_str": "2026-12-09",
+    "description": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "url_metadata": "https://www.dailymirror.lk/international/Houthi-projectile-hits-Riyadh-skyscraper-injuring-at-least-13-Saudi-officials-say/107-356806",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796788450.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-d46f71f3",
+    "num": "dailymirrorlk-d46f71f3",
+    "date_str": "2026-12-09",
+    "description": "Case against Ranil Wickremesinghe to be taken up today",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Case-against-Ranil-Wickremesinghe-to-be-taken-up-today/108-356807",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796788552.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-09-dailymirrorlk-bffa9ca8",
+    "num": "dailymirrorlk-bffa9ca8",
+    "date_str": "2026-12-09",
+    "description": "83,000 bottles of fake SLS-certified water seized in Gampola",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/83-000-bottles-of-fake-SLS-certified-water-seized-in-Gampola/108-356808",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796789111.0
   }
 ]

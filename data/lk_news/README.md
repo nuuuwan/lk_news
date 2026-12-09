@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--09_07:56:04-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--09_09:55:13-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,430** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-09**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,438** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-09**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-09-dailyftlk-6c65f593",
-    "num": "dailyftlk-6c65f593",
+    "doc_id": "2026-12-09-dailymirrorlk-bffa9ca8",
+    "num": "dailymirrorlk-bffa9ca8",
     "date_str": "2026-12-09",
-    "description": "Reconciliation is not rehabilitation of terrorism",
-    "url_metadata": "https://www.ft.lk/columns/Reconciliation-is-not-rehabilitation-of-terrorism/4-801254",
+    "description": "83,000 bottles of fake SLS-certified water seized in Gampola",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/83-000-bottles-of-fake-SLS-certified-water-seized-in-Gampola/108-356808",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1796782869.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796789111.0
 }
 ```
 
@@ -41,6 +41,13 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-09 | `dailymirrorlk-bffa9ca8` | 83,000 bottles of fake SLS-certified water seized in Gampola | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailymirrorlk-bffa9ca8)
+- 2026-12-09 | `dailymirrorlk-d46f71f3` | Case against Ranil Wickremesinghe to be taken up today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailymirrorlk-d46f71f3)
+- 2026-12-09 | `dailymirrorlk-b88d3cb4` | Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailymirrorlk-b88d3cb4)
+- 2026-12-09 | `dailymirrorlk-531bb10b` | HRCSL warns public against fake human rights organisations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailymirrorlk-531bb10b)
+- 2026-12-09 | `dailymirrorlk-16797617` | Kaushalya Narendran to be sworn in as MP today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailymirrorlk-16797617)
+- 2026-12-09 | `dailymirrorlk-6a206c82` | Navy promotes 663 personnel to mark 76th anniversary | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailymirrorlk-6a206c82)
+- 2026-12-09 | `dailymirrorlk-c67296ea` | Panwila records highest rainfall with 311.6mm in 24 hours | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailymirrorlk-c67296ea)
 - 2026-12-09 | `dailyftlk-6c65f593` | Reconciliation is not rehabilitation of terrorism | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-6c65f593)
 - 2026-12-09 | `dailyftlk-4db7a69e` | Tea Imports for re-exports: A vital cog in Sri Lanka’s tea value chain | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-4db7a69e)
 - 2026-12-09 | `dailymirrorlk-af3cedff` | Cyclone Kaani affects over 23,000 people in 14 districts | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailymirrorlk-af3cedff)
@@ -54,13 +61,6 @@ A collection of lk_news documents.
 - 2026-12-09 | `dailyftlk-9e6d5b48` | Aditya Birla Global Trading secures four-month crude oil supply deal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-9e6d5b48)
 - 2026-12-09 | `dailyftlk-8c598b10` | Sri Lanka–China Business Council launches “Silk Road Dialogues” with call to turn China +1 into export growth | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-8c598b10)
 - 2026-12-09 | `dailyftlk-e7bf9b09` | Alpha Fire Services acquires Maxaire for Rs. 129 m, accelerating transformation into integrated MEP engineering group | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-e7bf9b09)
-- 2026-12-09 | `dailyftlk-ebf941e0` | Harsha warns abrupt graphite value-addition push could scare off investors | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-ebf941e0)
-- 2026-12-09 | `dailyftlk-02c99058` | Govt. must implement long-overdue flood mitigation plans: Shanakiyan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-02c99058)
-- 2026-12-09 | `dailyftlk-45c8e8af` | Ex-MPs find bipartisanship after partisan careers | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-45c8e8af)
-- 2026-12-09 | `dailyftlk-8067a709` | SLCSP condemns attacks on Christian places of worship in Occupied West Bank | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-8067a709)
-- 2026-12-09 | `dailyftlk-15fc3e2b` | Cabinet approves Rs. 187.12 m centralised e-ticketing system for top tourist attractions | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-15fc3e2b)
-- 2026-12-09 | `dailyftlk-14f72551` | Govt. questions GMOA’s political leanings, rejects ‘unfair’ demands amid strike | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-14f72551)
-- 2026-12-09 | `dailyftlk-d4c0a691` | Sri Lankan detained by ICE officials in Los Angeles | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-09-dailyftlk-d4c0a691)
 
 ---
 
