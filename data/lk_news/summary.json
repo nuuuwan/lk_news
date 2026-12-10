@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-10 12:02:48",
-  "n_docs": 138579,
+  "time_updated": "2026-12-10 13:59:21",
+  "n_docs": 138609,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138579,
+  "n_docs_with_text": 138609,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-10",
-  "dataset_size": 2139575824,
+  "dataset_size": 2139724431,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "en",
     "si",
-    "ta",
-    "en"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailymirrorlk-ae569bdc",
-    "num": "dailymirrorlk-ae569bdc",
+    "doc_id": "2026-12-10-dailymirrorlk-5a7a4831",
+    "num": "dailymirrorlk-5a7a4831",
     "date_str": "2026-12-10",
-    "description": "UNP slams government over new Sri Lanka Cricket Act",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/UNP-slams-government-over-new-Sri-Lanka-Cricket-Act/108-356943",
+    "description": "Judgment on Keheliya Rambukwella, 11 others fixed for January 29",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Judgment-on-Keheliya-Rambukwella-11-others-fixed-for-January-29/108-356970",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796883918.0
+    "time_ut": 1796889793.0
   }
 }
