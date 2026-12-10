@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-10 13:59:21",
-  "n_docs": 138609,
+  "time_updated": "2026-12-10 15:53:56",
+  "n_docs": 138622,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138609,
+  "n_docs_with_text": 138622,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-10",
-  "dataset_size": 2139724431,
+  "dataset_size": 2140023992,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailymirrorlk-5a7a4831",
-    "num": "dailymirrorlk-5a7a4831",
+    "doc_id": "2026-12-10-dailymirrorlk-e348f0b8",
+    "num": "dailymirrorlk-e348f0b8",
     "date_str": "2026-12-10",
-    "description": "Judgment on Keheliya Rambukwella, 11 others fixed for January 29",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Judgment-on-Keheliya-Rambukwella-11-others-fixed-for-January-29/108-356970",
+    "description": "THE PRICE OF A COMEBACK",
+    "url_metadata": "https://www.dailymirror.lk/opinion/THE-PRICE-OF-A-COMEBACK/231-356984",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796889793.0
+    "time_ut": 1796896709.0
   }
 }
