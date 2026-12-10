@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-10 19:54:30",
-  "n_docs": 138641,
+  "time_updated": "2026-12-10 21:54:49",
+  "n_docs": 138645,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138641,
+  "n_docs_with_text": 138645,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-10",
-  "dataset_size": 2140226500,
+  "dataset_size": 2140295034,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "en",
-    "si"
+    "si",
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailymirrorlk-d729e1b2",
-    "num": "dailymirrorlk-d729e1b2",
+    "doc_id": "2026-12-10-dailymirrorlk-309c7c37",
+    "num": "dailymirrorlk-309c7c37",
     "date_str": "2026-12-10",
-    "description": "Dayarathna Lankapura appointed new RTI Commission Chairman",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Dayarathna-Lankapura-appointed-new-RTI-Commission-Chairman/108-357007",
+    "description": "MAS to consolidate Kilinochchi operations, close Balangoda plant",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/MAS-to-consolidate-Kilinochchi-operations-close-Balangoda-plant/108-357011",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796911309.0
+    "time_ut": 1796919041.0
   }
 }

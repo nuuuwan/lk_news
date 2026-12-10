@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--10_19:55:11-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--10_21:55:25-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,641** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-10**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,645** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-10**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailymirrorlk-d729e1b2",
-    "num": "dailymirrorlk-d729e1b2",
+    "doc_id": "2026-12-10-dailymirrorlk-309c7c37",
+    "num": "dailymirrorlk-309c7c37",
     "date_str": "2026-12-10",
-    "description": "Dayarathna Lankapura appointed new RTI Commission Chairman",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Dayarathna-Lankapura-appointed-new-RTI-Commission-Chairman/108-357007",
+    "description": "MAS to consolidate Kilinochchi operations, close Balangoda plant",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/MAS-to-consolidate-Kilinochchi-operations-close-Balangoda-plant/108-357011",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796911309.0
+    "time_ut": 1796919041.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-10 | `dailymirrorlk-309c7c37` | MAS to consolidate Kilinochchi operations, close Balangoda plant | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-309c7c37)
+- 2026-12-10 | `dailymirrorlk-c937ce27` | South African jurist Navi Pillay receives 2026 Nobel Peace Prize in Oslo | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-c937ce27)
+- 2026-12-10 | `dailymirrorlk-bf17b1b4` | SriLankan Airlines monitors adverse weather conditions in Maldives | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-bf17b1b4)
+- 2026-12-10 | `dailymirrorlk-00c950b5` | China seeks logo for 70th anniversary of Sri Lanka ties | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-00c950b5)
 - 2026-12-10 | `dailymirrorlk-d729e1b2` | Dayarathna Lankapura appointed new RTI Commission Chairman | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-d729e1b2)
 - 2026-12-10 | `dailymirrorlk-3ee5ddd9` | Elephants join search for Indian tiger on the loose for six days | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-3ee5ddd9)
 - 2026-12-10 | `dailymirrorlk-752e5f75` | Maldives President calls emergency meeting as cyclone Kaani threatens islands | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-752e5f75)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-10 | `dailymirrorlk-c3dc4152` | Maldives braces for first cyclone in nearly 150 years | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-c3dc4152)
 - 2026-12-10 | `dailymirrorlk-7fd5edcf` | Army troops rescue 20 following landslide in Mathurata | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-7fd5edcf)
 - 2026-12-10 | `dailymirrorlk-0190f8d7` | President presents Integrity Tribute awards to seven | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-0190f8d7)
-- 2026-12-10 | `dailymirrorlk-485f9509` | Sri Lankans in Maldives urged to remain vigilant as ’Kaani’ approaches | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-485f9509)
-- 2026-12-10 | `dailymirrorlk-8c40a993` | Vankalai wetland offers vital habitat for migratory birds | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-8c40a993)
-- 2026-12-10 | `dailymirrorlk-bcdcb03d` | Public criticism rises as MP begins parliamentary career praising Prabhakaran | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-bcdcb03d)
-- 2026-12-10 | `dailymirrorlk-e348f0b8` | THE PRICE OF A COMEBACK | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-e348f0b8)
 
 ---
 

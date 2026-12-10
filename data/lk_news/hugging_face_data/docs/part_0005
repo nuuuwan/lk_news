@@ -139663,5 +139663,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796911309.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-00c950b5",
+    "num": "dailymirrorlk-00c950b5",
+    "date_str": "2026-12-10",
+    "description": "China seeks logo for 70th anniversary of Sri Lanka ties",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/China-seeks-logo-for-70th-anniversary-of-Sri-Lanka-ties/108-357008",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796913194.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-bf17b1b4",
+    "num": "dailymirrorlk-bf17b1b4",
+    "date_str": "2026-12-10",
+    "description": "SriLankan Airlines monitors adverse weather conditions in Maldives",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-monitors-adverse-weather-conditions-in-Maldives/108-357009",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796913740.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-c937ce27",
+    "num": "dailymirrorlk-c937ce27",
+    "date_str": "2026-12-10",
+    "description": "South African jurist Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+    "url_metadata": "https://www.dailymirror.lk/international/South-African-jurist-Navi-Pillay-receives-2026-Nobel-Peace-Prize-in-Oslo/107-357010",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796917847.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-309c7c37",
+    "num": "dailymirrorlk-309c7c37",
+    "date_str": "2026-12-10",
+    "description": "MAS to consolidate Kilinochchi operations, close Balangoda plant",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/MAS-to-consolidate-Kilinochchi-operations-close-Balangoda-plant/108-357011",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796919041.0
   }
 ]
