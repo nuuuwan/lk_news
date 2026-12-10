@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--10_07:59:35-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--10_09:58:47-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,567** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-10**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,573** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-10**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailyftlk-f9f526b7",
-    "num": "dailyftlk-f9f526b7",
+    "doc_id": "2026-12-10-dailymirrorlk-2a6adfc5",
+    "num": "dailymirrorlk-2a6adfc5",
     "date_str": "2026-12-10",
-    "description": "CWEIC brings business and diplomatic leaders together at Colombo luncheon",
-    "url_metadata": "https://www.ft.lk/business/CWEIC-brings-business-and-diplomatic-leaders-together-at-Colombo-luncheon/34-801328",
+    "description": "Final group of 244 Sri Lankan personnel leave for Haiti",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Final-group-of-244-Sri-Lankan-personnel-leave-for-Haiti/108-356932",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1796866958.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796874493.0
 }
 ```
 
@@ -41,6 +41,12 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-10 | `dailymirrorlk-2a6adfc5` | Final group of 244 Sri Lankan personnel leave for Haiti | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-2a6adfc5)
+- 2026-12-10 | `dailymirrorlk-071507ac` | Cyclone Kaani moves away from Sri Lanka; Fishing and naval activities warned against | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-071507ac)
+- 2026-12-10 | `dailymirrorlk-61f40ad5` | Nvidia cuts Jensen Huang’s salary to $1 and warns of potential fines after alleged China spy scandal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-61f40ad5)
+- 2026-12-10 | `dailymirrorlk-a8c24f8d` | Google ranks Sri Lanka third in India’s top travel searches | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-a8c24f8d)
+- 2026-12-10 | `dailymirrorlk-4104f4ea` | Batticaloa line train services restricted due to flooding | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-4104f4ea)
+- 2026-12-10 | `dailymirrorlk-2c2d060b` | Dinusha emerges as key selection for India tour | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-2c2d060b)
 - 2026-12-10 | `dailyftlk-f9f526b7` | CWEIC brings business and diplomatic leaders together at Colombo luncheon | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailyftlk-f9f526b7)
 - 2026-12-10 | `dailyftlk-5cde409a` | Cargills appoints Indira Malwatte as Co-Deputy Chairperson | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailyftlk-5cde409a)
 - 2026-12-10 | `dailyftlk-8f66f00c` | FACETS Sri Lanka 2027 to open global gem and jewellery calendar in Colombo | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailyftlk-8f66f00c)
@@ -55,12 +61,6 @@ A collection of lk_news documents.
 - 2026-12-10 | `virakesarilk-fde5aa93` | முல்லைத்தீவில் பண்ணையாளர்கள் கைது: வனவளத் திணைக்களத்தின் செயற்பாடுகள் குறித்து ரவிகரன் குற்றச்சாட்டு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-virakesarilk-fde5aa93)
 - 2026-12-10 | `dailyftlk-6fc7d287` | $ 350-400 m bottleneck: Why building logistics facility inside Port of Colombo is costly mistake – Part 2 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailyftlk-6fc7d287)
 - 2026-12-10 | `dailyftlk-5a901028` | ADB urges governments to prepare for 2027 food, fuel price pressures | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailyftlk-5a901028)
-- 2026-12-10 | `dailyftlk-582ef5a3` | Economic establishment and coming storm | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailyftlk-582ef5a3)
-- 2026-12-10 | `virakesarilk-0e68fc57` | டிஜிட்டல் அடையாளக் கட்டமைப்பால் அரச சேவைகளை இலகுவாகப் பெற முடியும் – இந்திய உயர்ஸ்தானிகர் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-virakesarilk-0e68fc57)
-- 2026-12-10 | `virakesarilk-82eafe94` | மக்களின் வாழ்க்கைத் தரமே நாட்டின் உண்மையான முன்னேற்றத்திற்கான அளவுகோல் – பிரதமர் ஹரிணி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-virakesarilk-82eafe94)
-- 2026-12-10 | `virakesarilk-fb104c64` | ஒலுவிலில் தீ விபத்து: 65க்கும் மேற்பட்ட மீனவ வாடிகள், மீன்பிடி உபகரணங்கள் தீக்கிரை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-virakesarilk-fb104c64)
-- 2026-12-10 | `virakesarilk-1d536ad1` | காங்கேசன்துறை துறைமுக நிர்மாணப் பணிகள் அடுத்த ஆண்டு ஆரம்பம் – அமைச்சர் அனுர கருணாதிலக்க | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-virakesarilk-1d536ad1)
-- 2026-12-10 | `virakesarilk-746566ff` | ‘கானி’ சூறாவளி மேலும் வலுப்பெற வாய்ப்பு ; டிசம்பர் 11ஆம் திகதி மாலைத்தீவைக் கடக்கலாம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-virakesarilk-746566ff)
 
 ---
 

@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-10 07:58:45",
-  "n_docs": 138567,
+  "time_updated": "2026-12-10 09:57:57",
+  "n_docs": 138573,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138567,
+  "n_docs_with_text": 138573,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-10",
-  "dataset_size": 2139437846,
+  "dataset_size": 2139526960,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailyftlk-f9f526b7",
-    "num": "dailyftlk-f9f526b7",
+    "doc_id": "2026-12-10-dailymirrorlk-2a6adfc5",
+    "num": "dailymirrorlk-2a6adfc5",
     "date_str": "2026-12-10",
-    "description": "CWEIC brings business and diplomatic leaders together at Colombo luncheon",
-    "url_metadata": "https://www.ft.lk/business/CWEIC-brings-business-and-diplomatic-leaders-together-at-Colombo-luncheon/34-801328",
+    "description": "Final group of 244 Sri Lankan personnel leave for Haiti",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Final-group-of-244-Sri-Lankan-personnel-leave-for-Haiti/108-356932",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1796866958.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796874493.0
   }
 }
