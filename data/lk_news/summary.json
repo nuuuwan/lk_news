@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-10 06:08:48",
-  "n_docs": 138558,
+  "time_updated": "2026-12-10 07:58:45",
+  "n_docs": 138567,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138558,
+  "n_docs_with_text": 138567,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-10",
-  "dataset_size": 2138912732,
+  "dataset_size": 2139437846,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "si",
+    "ta",
     "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailyftlk-9fd75d14",
-    "num": "dailyftlk-9fd75d14",
+    "doc_id": "2026-12-10-dailyftlk-f9f526b7",
+    "num": "dailyftlk-f9f526b7",
     "date_str": "2026-12-10",
-    "description": "After 17 IMF programs, who will fix cause of our foreign exchange crises?",
-    "url_metadata": "https://www.ft.lk/columns/After-17-IMF-programs-who-will-fix-cause-of-our-foreign-exchange-crises/4-801304",
+    "description": "CWEIC brings business and diplomatic leaders together at Colombo luncheon",
+    "url_metadata": "https://www.ft.lk/business/CWEIC-brings-business-and-diplomatic-leaders-together-at-Colombo-luncheon/34-801328",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1796862704.0
+    "time_ut": 1796866958.0
   }
 }
