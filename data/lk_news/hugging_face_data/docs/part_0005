@@ -139553,5 +139553,115 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796902645.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-7172cd8f",
+    "num": "dailymirrorlk-7172cd8f",
+    "date_str": "2026-12-10",
+    "description": "Sri Lanka, India hold final talks on KKS Port rehabilitation agreement",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-India-hold-final-talks-on-KKS-Port-rehabilitation-agreement/108-356997",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796905304.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-fab29ce1",
+    "num": "dailymirrorlk-fab29ce1",
+    "date_str": "2026-12-10",
+    "description": "Amana takaful lifts CSE turnover as market breadth stabilises",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Amana-takaful-lifts-CSE-turnover-as-market-breadth-stabilises/108-356998",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796905401.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-c52e24cc",
+    "num": "dailymirrorlk-c52e24cc",
+    "date_str": "2026-12-10",
+    "description": "Sri Lanka Expo 2027 promoted in Kathmandu",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Expo-2027-promoted-in-Kathmandu/108-356999",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796906385.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-8a30362a",
+    "num": "dailymirrorlk-8a30362a",
+    "date_str": "2026-12-10",
+    "description": "MP, Minister clash over vehicle data shared with Walana unit",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/MP-Minister-clash-over-vehicle-data-shared-with-Walana-unit/108-357000",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796906890.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-c359535d",
+    "num": "dailymirrorlk-c359535d",
+    "date_str": "2026-12-10",
+    "description": "Cockroach found in pittu parcel; legal action against Mannar eatery",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cockroach-found-in-pittu-parcel-legal-action-against-Mannar-eatery/108-357001",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796907130.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-523d5101",
+    "num": "dailymirrorlk-523d5101",
+    "date_str": "2026-12-10",
+    "description": "Changi Airport Group probing cyberattack; passport information of 1.7 million passengers exposed",
+    "url_metadata": "https://www.dailymirror.lk/international/Changi-Airport-Group-probing-cyberattack-passport-information-of-1-7-million-passengers-exposed/107-357002",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796907326.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-aa05f787",
+    "num": "dailymirrorlk-aa05f787",
+    "date_str": "2026-12-10",
+    "description": "Yoshitha failed to submit educational certificates at Navy interviews, court told",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Yoshitha-failed-to-submit-educational-certificates-at-Navy-interviews-court-told/108-357003",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796907453.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-752e5f75",
+    "num": "dailymirrorlk-752e5f75",
+    "date_str": "2026-12-10",
+    "description": "Maldives President calls emergency meeting as cyclone Kaani threatens islands",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Maldives-President-calls-emergency-meeting-as-cyclone-Kaani-threatens-islands/108-357004",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796908280.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-3ee5ddd9",
+    "num": "dailymirrorlk-3ee5ddd9",
+    "date_str": "2026-12-10",
+    "description": "Elephants join search for Indian tiger on the loose for six days",
+    "url_metadata": "https://www.dailymirror.lk/international/Elephants-join-search-for-Indian-tiger-on-the-loose-for-six-days/107-357006",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796910763.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-d729e1b2",
+    "num": "dailymirrorlk-d729e1b2",
+    "date_str": "2026-12-10",
+    "description": "Dayarathna Lankapura appointed new RTI Commission Chairman",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Dayarathna-Lankapura-appointed-new-RTI-Commission-Chairman/108-357007",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796911309.0
   }
 ]

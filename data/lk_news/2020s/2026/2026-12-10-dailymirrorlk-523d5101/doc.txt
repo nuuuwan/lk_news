@@ -1,0 +1,21 @@
+Changi Airport Group probing cyberattack; passport information of 1.7 million passengers exposed
+
+The Star - Changi Airport Group (CAG) is investigating after the personal data of about 1.7 million passengers was exposed following a cybersecurity incident.
+
+CAG said in a statement on Thursday (Dec 10) that the incident involved unauthorised access to one of its cloud-based computing environments, which was detected on Dec 6.
+
+The environment hosts support systems, and no critical airport systems have been affected by the incident.
+
+Initial checks confirmed that personal data tied to flight bookings, including passport information of about 1.7 million passengers, was extracted, CAG said.
+
+It added that no credit card or banking details were compromised.
+
+“We have taken immediate steps to contain the incident including isolating affected systems,” CAG said, adding that it has informed the authorities.
+
+“Our internal cybersecurity team is being supported by external specialists,” it said.
+
+Flight operations are continuing as normal, and there is no impact on flight safety and passenger travel.
+
+“While our investigations are ongoing, passengers are advised to remain vigilant against potential identity fraud and phishing attempts,” CAG said.
+
+The group also apologised to passengers and customers for the inconvenience caused.

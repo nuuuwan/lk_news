@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--10_18:01:16-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--10_19:55:11-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,631** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-10**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,641** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-10**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailymirrorlk-85d9f36d",
-    "num": "dailymirrorlk-85d9f36d",
+    "doc_id": "2026-12-10-dailymirrorlk-d729e1b2",
+    "num": "dailymirrorlk-d729e1b2",
     "date_str": "2026-12-10",
-    "description": "UNP accuses Govt. of misrepresenting SLC Act, calls for sports law repeal",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/UNP-accuses-Govt-of-misrepresenting-SLC-Act-calls-for-sports-law-repeal/108-356996",
+    "description": "Dayarathna Lankapura appointed new RTI Commission Chairman",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Dayarathna-Lankapura-appointed-new-RTI-Commission-Chairman/108-357007",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796902645.0
+    "time_ut": 1796911309.0
 }
 ```
 
@@ -41,6 +41,16 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-10 | `dailymirrorlk-d729e1b2` | Dayarathna Lankapura appointed new RTI Commission Chairman | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-d729e1b2)
+- 2026-12-10 | `dailymirrorlk-3ee5ddd9` | Elephants join search for Indian tiger on the loose for six days | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-3ee5ddd9)
+- 2026-12-10 | `dailymirrorlk-752e5f75` | Maldives President calls emergency meeting as cyclone Kaani threatens islands | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-752e5f75)
+- 2026-12-10 | `dailymirrorlk-aa05f787` | Yoshitha failed to submit educational certificates at Navy interviews, court told | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-aa05f787)
+- 2026-12-10 | `dailymirrorlk-523d5101` | Changi Airport Group probing cyberattack; passport information of 1.7 million passengers exposed | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-523d5101)
+- 2026-12-10 | `dailymirrorlk-c359535d` | Cockroach found in pittu parcel; legal action against Mannar eatery | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-c359535d)
+- 2026-12-10 | `dailymirrorlk-8a30362a` | MP, Minister clash over vehicle data shared with Walana unit | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-8a30362a)
+- 2026-12-10 | `dailymirrorlk-c52e24cc` | Sri Lanka Expo 2027 promoted in Kathmandu | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-c52e24cc)
+- 2026-12-10 | `dailymirrorlk-fab29ce1` | Amana takaful lifts CSE turnover as market breadth stabilises | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-fab29ce1)
+- 2026-12-10 | `dailymirrorlk-7172cd8f` | Sri Lanka, India hold final talks on KKS Port rehabilitation agreement | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-7172cd8f)
 - 2026-12-10 | `dailymirrorlk-85d9f36d` | UNP accuses Govt. of misrepresenting SLC Act, calls for sports law repeal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-85d9f36d)
 - 2026-12-10 | `dailymirrorlk-2a8b1340` | No leopard attacks on humans reported in Bulathkohupitiya: Wildlife officials | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-2a8b1340)
 - 2026-12-10 | `dailymirrorlk-4aabfc2b` | Airbus deal: Court to deliver order on Namal’s bail bid on Dec. 15 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-4aabfc2b)
@@ -51,16 +61,6 @@ A collection of lk_news documents.
 - 2026-12-10 | `dailymirrorlk-8c40a993` | Vankalai wetland offers vital habitat for migratory birds | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-8c40a993)
 - 2026-12-10 | `dailymirrorlk-bcdcb03d` | Public criticism rises as MP begins parliamentary career praising Prabhakaran | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-bcdcb03d)
 - 2026-12-10 | `dailymirrorlk-e348f0b8` | THE PRICE OF A COMEBACK | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-e348f0b8)
-- 2026-12-10 | `dailymirrorlk-c6013bda` | Five-year-old boy drowns after falling into water-filled pit in Medagama | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-c6013bda)
-- 2026-12-10 | `dailymirrorlk-2282a0ce` | NPP passes Norwood PS 2027 budget with 13 votes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-2282a0ce)
-- 2026-12-10 | `dailymirrorlk-196b3d70` | Government expedites digital television transition, eyes completion by end of 2028 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-196b3d70)
-- 2026-12-10 | `dailymirrorlk-d12bca6f` | O/L examination to resume tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-d12bca6f)
-- 2026-12-10 | `dailymirrorlk-3c6577db` | Indonesia, Sri Lanka renew search and rescue cooperation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-3c6577db)
-- 2026-12-10 | `dailymirrorlk-210ee4e9` | AIDAstella arrives in Colombo with over 2,100 tourists | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-210ee4e9)
-- 2026-12-10 | `dailymirrorlk-a46605f6` | Diana’s iconic ’revenge dress’ sells for $5.8m at New York auction | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-a46605f6)
-- 2026-12-10 | `dailymirrorlk-063d38cb` | Only 3% of Digital Ministry’s capital budget spent: Namal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-063d38cb)
-- 2026-12-10 | `dailymirrorlk-ace09a41` | Sleeping position, lifestyle changes key to managing gastritis: Gastroenterologist | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-ace09a41)
-- 2026-12-10 | `dailymirrorlk-5a7a4831` | Judgment on Keheliya Rambukwella, 11 others fixed for January 29 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-10-dailymirrorlk-5a7a4831)
 
 ---
 
