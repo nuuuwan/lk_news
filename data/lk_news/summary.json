@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-10 03:51:43",
-  "n_docs": 138536,
+  "time_updated": "2026-12-10 06:08:48",
+  "n_docs": 138558,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138536,
+  "n_docs_with_text": 138558,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
-  "date_str_max": "2026-12-09",
-  "dataset_size": 2138709529,
+  "date_str_max": "2026-12-10",
+  "dataset_size": 2138912732,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "ta",
-    "en",
-    "si"
+    "si",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-09-dailymirrorlk-e7a5638d",
-    "num": "dailymirrorlk-e7a5638d",
-    "date_str": "2026-12-09",
-    "description": "Earth embankment collapse blocks Bandarawela-Badulla main road",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Earth-embankment-collapse-blocks-Bandarawela-Badulla-main-road/108-356901",
+    "doc_id": "2026-12-10-dailyftlk-9fd75d14",
+    "num": "dailyftlk-9fd75d14",
+    "date_str": "2026-12-10",
+    "description": "After 17 IMF programs, who will fix cause of our foreign exchange crises?",
+    "url_metadata": "https://www.ft.lk/columns/After-17-IMF-programs-who-will-fix-cause-of-our-foreign-exchange-crises/4-801304",
     "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796824588.0
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796862704.0
   }
 }
