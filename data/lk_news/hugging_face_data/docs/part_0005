@@ -138915,5 +138915,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796874493.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-412a3f67",
+    "num": "dailymirrorlk-412a3f67",
+    "date_str": "2026-12-10",
+    "description": "Sri Lankan man dies in paragliding accident in Australia",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-man-dies-in-paragliding-accident-in-Australia/108-356936",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796878209.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-31a82e8e",
+    "num": "dailymirrorlk-31a82e8e",
+    "date_str": "2026-12-10",
+    "description": "Traffic restricted to one lane on Hatton\u2013Nuwara Eliya road",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Traffic-restricted-to-one-lane-on-HattonNuwara-Eliya-road/108-356937",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796879317.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-0dce5e14",
+    "num": "dailymirrorlk-0dce5e14",
+    "date_str": "2026-12-10",
+    "description": "Compensation announced for farmers affected by floods",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Compensation-announced-for-farmers-affected-by-floods/108-356938",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796880018.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-a1499b87",
+    "num": "dailymirrorlk-a1499b87",
+    "date_str": "2026-12-10",
+    "description": "Legal action to be taken against MP Kowshalya Narendran",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Legal-action-to-be-taken-against-MP-Kowshalya-Narendran/108-356939",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796880946.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-97d47a69",
+    "num": "dailymirrorlk-97d47a69",
+    "date_str": "2026-12-10",
+    "description": "Is govt. siding with finance companies, ignoring people\u2019s plight? Cassilingam questions",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Is-govt-siding-with-finance-companies-ignoring-peoples-plight-Cassilingam-questions/108-356941",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796883250.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-ae569bdc",
+    "num": "dailymirrorlk-ae569bdc",
+    "date_str": "2026-12-10",
+    "description": "UNP slams government over new Sri Lanka Cricket Act",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/UNP-slams-government-over-new-Sri-Lanka-Cricket-Act/108-356943",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796883918.0
   }
 ]

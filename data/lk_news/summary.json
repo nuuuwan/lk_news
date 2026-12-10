@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-10 09:57:57",
-  "n_docs": 138573,
+  "time_updated": "2026-12-10 12:02:48",
+  "n_docs": 138579,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138573,
+  "n_docs_with_text": 138579,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-10",
-  "dataset_size": 2139526960,
+  "dataset_size": 2139575824,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailymirrorlk-2a6adfc5",
-    "num": "dailymirrorlk-2a6adfc5",
+    "doc_id": "2026-12-10-dailymirrorlk-ae569bdc",
+    "num": "dailymirrorlk-ae569bdc",
     "date_str": "2026-12-10",
-    "description": "Final group of 244 Sri Lankan personnel leave for Haiti",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Final-group-of-244-Sri-Lankan-personnel-leave-for-Haiti/108-356932",
+    "description": "UNP slams government over new Sri Lanka Cricket Act",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/UNP-slams-government-over-new-Sri-Lanka-Cricket-Act/108-356943",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796874493.0
+    "time_ut": 1796883918.0
   }
 }
