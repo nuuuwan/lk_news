@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-10 15:53:56",
-  "n_docs": 138622,
+  "time_updated": "2026-12-10 18:00:26",
+  "n_docs": 138631,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138622,
+  "n_docs_with_text": 138631,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-10",
-  "dataset_size": 2140023992,
+  "dataset_size": 2140152737,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "si",
-    "ta"
+    "ta",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-10-dailymirrorlk-e348f0b8",
-    "num": "dailymirrorlk-e348f0b8",
+    "doc_id": "2026-12-10-dailymirrorlk-85d9f36d",
+    "num": "dailymirrorlk-85d9f36d",
     "date_str": "2026-12-10",
-    "description": "THE PRICE OF A COMEBACK",
-    "url_metadata": "https://www.dailymirror.lk/opinion/THE-PRICE-OF-A-COMEBACK/231-356984",
+    "description": "UNP accuses Govt. of misrepresenting SLC Act, calls for sports law repeal",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/UNP-accuses-Govt-of-misrepresenting-SLC-Act-calls-for-sports-law-repeal/108-356996",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796896709.0
+    "time_ut": 1796902645.0
   }
 }

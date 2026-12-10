@@ -139454,5 +139454,104 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796896709.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-bcdcb03d",
+    "num": "dailymirrorlk-bcdcb03d",
+    "date_str": "2026-12-10",
+    "description": "Public criticism rises as MP begins parliamentary career praising Prabhakaran",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Public-criticism-rises-as-MP-begins-parliamentary-career-praising-Prabhakaran/108-356986",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796897705.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-8c40a993",
+    "num": "dailymirrorlk-8c40a993",
+    "date_str": "2026-12-10",
+    "description": "Vankalai wetland offers vital habitat for migratory birds",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vankalai-wetland-offers-vital-habitat-for-migratory-birds/108-356987",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796898083.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-485f9509",
+    "num": "dailymirrorlk-485f9509",
+    "date_str": "2026-12-10",
+    "description": "Sri Lankans in Maldives urged to remain vigilant as \u2019Kaani\u2019 approaches",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankans-in-Maldives-urged-to-remain-vigilant-as-Kaani-approaches/108-356988",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796898219.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-0190f8d7",
+    "num": "dailymirrorlk-0190f8d7",
+    "date_str": "2026-12-10",
+    "description": "President presents Integrity Tribute awards to seven",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/President-presents-Integrity-Tribute-awards-to-seven/110-356989",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796899002.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-7fd5edcf",
+    "num": "dailymirrorlk-7fd5edcf",
+    "date_str": "2026-12-10",
+    "description": "Army troops rescue 20 following landslide in Mathurata",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Army-troops-rescue-20-following-landslide-in-Mathurata/108-356990",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796899261.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-c3dc4152",
+    "num": "dailymirrorlk-c3dc4152",
+    "date_str": "2026-12-10",
+    "description": "Maldives braces for first cyclone in nearly 150 years",
+    "url_metadata": "https://www.dailymirror.lk/international/Maldives-braces-for-first-cyclone-in-nearly-150-years/107-356991",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796900023.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-4aabfc2b",
+    "num": "dailymirrorlk-4aabfc2b",
+    "date_str": "2026-12-10",
+    "description": "Airbus deal: Court to deliver order on Namal\u2019s bail bid on Dec. 15",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Airbus-deal-Court-to-deliver-order-on-Namals-bail-bid-on-Dec-15/108-356993",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796900840.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-2a8b1340",
+    "num": "dailymirrorlk-2a8b1340",
+    "date_str": "2026-12-10",
+    "description": "No leopard attacks on humans reported in Bulathkohupitiya: Wildlife officials",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/No-leopard-attacks-on-humans-reported-in-Bulathkohupitiya-Wildlife-officials/108-356995",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796902469.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailymirrorlk-85d9f36d",
+    "num": "dailymirrorlk-85d9f36d",
+    "date_str": "2026-12-10",
+    "description": "UNP accuses Govt. of misrepresenting SLC Act, calls for sports law repeal",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/UNP-accuses-Govt-of-misrepresenting-SLC-Act-calls-for-sports-law-repeal/108-356996",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796902645.0
   }
 ]
