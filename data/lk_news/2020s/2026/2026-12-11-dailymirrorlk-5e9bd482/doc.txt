@@ -1,0 +1,45 @@
+Sri Lanka’s immigration system among six countries exposed to major cybersecurity flaws
+
+Colombo, Dec 11 (Daily Mirror) - Sri Lanka’s immigration system was among the border control platforms of six countries found to have serious cybersecurity vulnerabilities that could have exposed sensitive personal information of millions of international travellers, including government officials, royalty and prominent business executives, according to an international security investigation, according to the Wired.
+
+Independent security researcher Eaton Zveare found vulnerabilities in passport, visa and immigration systems in Sri Lanka, Ethiopia, Fiji, Ghana, Nigeria and Zambia, which could have allowed unauthorised access to extensive databases containing sensitive traveller information.
+
+The findings are due to be presented by Zveare at the Black Hat Europe cybersecurity conference in London.
+
+In Sri Lanka, the vulnerabilities were identified in the Readmission Case Management System (RCMS), which is used to process repatriation requests through a European Union-backed programme and the International Organization for Migration (IOM).
+
+According to Zveare, the security flaws could have enabled an attacker to access approximately 40,000 deportation and repatriation applications submitted by European agencies and other organisations worldwide.
+
+The exposed applications contained sensitive information, including travel document numbers, details of immigration violations and, in some cases, fingerprints. The vulnerabilities could also have allowed an attacker to obtain elevated system privileges to modify or revoke applications.
+
+Zveare further found evidence of a previous compromise of Sri Lanka’s RCMS, where a hacker had left messages inside the system claiming responsibility for gaining access.
+
+The researcher said the vulnerabilities identified across the six countries stemmed largely from basic security oversights, including missing authentication checks, which left critical government systems accessible through the internet.
+
+In Nigeria, the vulnerabilities could have enabled attackers to gain extensive control over multiple border management platforms and access information relating to more than 800,000 international passports and over 700,000 visas and electronic visas.
+
+The Ethiopian systems exposed approximately 1.3 million electronic visa applications issued since October 2022, while the vulnerabilities could also have allowed unauthorised users to approve or reject visa applications and change visa durations.
+
+In Ghana, up to 1.5 million visa applications containing passport details, visa numbers, criminal and travel histories and financial information were potentially accessible. The system also exposed administrator accounts that could have been used to approve or reject visa applications.
+
+Meanwhile, vulnerabilities in Fiji's systems could have exposed around 26,000 permit and visa applications, as well as email logs accessible through administrator-level accounts.
+
+In Zambia, an unauthenticated application programming interface (API) could have allowed attackers to search records of people who had visited the country, including their names, nationalities, dates of birth, passport details and photographs.
+
+The exposures affected travellers from numerous countries, including state leaders, government officials and members of royal families from the United States, United Kingdom, Germany, France, Denmark and Sweden.
+
+The researcher also found that information relating to employees of several major international companies had been exposed, including OpenAI Chief Executive Officer Sam Altman. OpenAI confirmed that Altman was affected and said he had replaced his passport.
+
+Zveare said that although the affected systems had since been secured, some vulnerabilities appeared to have remained in place for years.
+
+He also identified indications that unauthorised parties had accessed at least two of the systems before his investigation, including Nigeria's Border Management Information System, where records suggested that its AI assistant feature had been misused to download visas.
+
+The Nigerian authorities acknowledged updates to their systems in December 2025, describing them as routine maintenance, while Ghana replaced the affected platform with a new electronic visa system in May.
+
+Fiji-CERT also confirmed to WIRED that matters requiring attention following Zveare's findings had been addressed.
+
+However, the authorities in Sri Lanka, Ethiopia, Ghana, Nigeria and Zambia did not respond to WIRED's requests for comment on the findings. It was also unclear whether individuals whose personal information had been exposed would be notified.
+
+Zveare said the findings highlighted a wider problem in the security of government immigration infrastructure, warning that the vulnerabilities involved well-known web and API security weaknesses rather than sophisticated or previously unknown hacking techniques.
+
+He said the findings raised concerns about the potential for other actors, including foreign intelligence services, to have discovered and exploited similar weaknesses.

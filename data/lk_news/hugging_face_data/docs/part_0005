@@ -139872,5 +139872,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1796955247.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-19549f59",
+    "num": "dailymirrorlk-19549f59",
+    "date_str": "2026-12-11",
+    "description": "India dominate Sri Lanka across ODIs and T20Is",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/India-dominate-Sri-Lanka-across-ODIs-and-T20Is/108-357017",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796958276.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-5e9bd482",
+    "num": "dailymirrorlk-5e9bd482",
+    "date_str": "2026-12-11",
+    "description": "Sri Lanka\u2019s immigration system among six countries exposed to major cybersecurity flaws",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-immigration-system-among-six-countries-exposed-to-major-cybersecurity-flaws/108-357018",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796959772.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-01d10c20",
+    "num": "dailymirrorlk-01d10c20",
+    "date_str": "2026-12-11",
+    "description": "Major drug trafficker arrested at Katunayake Airport after deportation from Dubai",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Major-drug-trafficker-arrested-at-Katunayake-Airport-after-deportation-from-Dubai/108-357019",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796961509.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-d1be9244",
+    "num": "dailymirrorlk-d1be9244",
+    "date_str": "2026-12-11",
+    "description": "Navy seizes Indian trawler, 11 fishermen south of Mannar",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-seizes-Indian-trawler-11-fishermen-south-of-Mannar/108-357020",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796961637.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-51871d1f",
+    "num": "dailymirrorlk-51871d1f",
+    "date_str": "2026-12-11",
+    "description": "Closing date extended for eight public service examinations",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Closing-date-extended-for-eight-public-service-examinations/108-357021",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796961928.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-02287e19",
+    "num": "dailymirrorlk-02287e19",
+    "date_str": "2026-12-11",
+    "description": "Sri Lanka to introduce number portability within nine months",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-introduce-number-portability-within-nine-months/108-357023",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796962114.0
   }
 ]
