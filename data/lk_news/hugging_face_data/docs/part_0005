@@ -139938,5 +139938,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796962114.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-891b6c29",
+    "num": "dailymirrorlk-891b6c29",
+    "date_str": "2026-12-11",
+    "description": "COVID-19 procurement scams: Health Ministry urged to break silence",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/COVID-19-procurement-scams-Health-Ministry-urged-to-break-silence/108-357025",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796963403.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-6e96a86e",
+    "num": "dailymirrorlk-6e96a86e",
+    "date_str": "2026-12-11",
+    "description": "For the first time, the UK has banned citizens of an entire country from visiting",
+    "url_metadata": "https://www.dailymirror.lk/international/For-the-first-time-the-UK-has-banned-citizens-of-an-entire-country-from-visiting/107-357027",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796963540.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-921b88c1",
+    "num": "dailymirrorlk-921b88c1",
+    "date_str": "2026-12-11",
+    "description": "US-Sri Lanka partnership trains police to tackle online child predators",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/US-Sri-Lanka-partnership-trains-police-to-tackle-online-child-predators/108-357028",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796963692.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-c12b00e4",
+    "num": "dailymirrorlk-c12b00e4",
+    "date_str": "2026-12-11",
+    "description": "Resign!",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Resign/108-357030",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796966338.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-d77112a4",
+    "num": "dailymirrorlk-d77112a4",
+    "date_str": "2026-12-11",
+    "description": "Low-pressure area likely to form in Southern deep sea next week: Met Department warns",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Low-pressure-area-likely-to-form-in-Southern-deep-sea-next-week-Met-Department-warns/108-357033",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796970065.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-e10508f3",
+    "num": "dailymirrorlk-e10508f3",
+    "date_str": "2026-12-11",
+    "description": "Court to decide on CIABOC bid to suspend Chamara Sampath\u2019s bail",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Court-to-decide-on-CIABOC-bid-to-suspend-Chamara-Sampaths-bail/108-357034",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796970219.0
   }
 ]
