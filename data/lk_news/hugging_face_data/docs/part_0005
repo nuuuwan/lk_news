@@ -140499,5 +140499,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797012597.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-76d0b345",
+    "num": "dailyftlk-76d0b345",
+    "date_str": "2026-12-12",
+    "description": "A \u2018balanced\u2019 perspective? A short commentary on the documentary, Teardrop Nation",
+    "url_metadata": "https://www.ft.lk/columns/A-balanced-perspective-A-short-commentary-on-the-documentary-Teardrop-Nation/4-801417",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797026334.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-5c323b52",
+    "num": "dailyftlk-5c323b52",
+    "date_str": "2026-12-12",
+    "description": "The ghosts of Balasingham, 20 years on",
+    "url_metadata": "https://www.ft.lk/columns/The-ghosts-of-Balasingham-20-years-on/4-801418",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797026790.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-fd075864",
+    "num": "dailyftlk-fd075864",
+    "date_str": "2026-12-12",
+    "description": "Open letter to United Nations High Commissioner For Human Rights",
+    "url_metadata": "https://www.ft.lk/opinion/Open-letter-to-United-Nations-High-Commissioner-For-Human-Rights/14-801419",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797027000.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-d4cd668b",
+    "num": "dailyftlk-d4cd668b",
+    "date_str": "2026-12-12",
+    "description": "Forgotten youth of Sri Lanka",
+    "url_metadata": "https://www.ft.lk/columns/Forgotten-youth-of-Sri-Lanka/4-801420",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797027291.0
   }
 ]

@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--12_01:54:24-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--12_03:52:21-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,717** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-11**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,721** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-12**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-11-dailymirrorlk-8cd1cf2d",
-    "num": "dailymirrorlk-8cd1cf2d",
-    "date_str": "2026-12-11",
-    "description": "Do you need a TIN? Here are the 17 categories that must register",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Do-you-need-a-TIN-Here-are-the-17-categories-that-must-register/108-357099",
+    "doc_id": "2026-12-12-dailyftlk-d4cd668b",
+    "num": "dailyftlk-d4cd668b",
+    "date_str": "2026-12-12",
+    "description": "Forgotten youth of Sri Lanka",
+    "url_metadata": "https://www.ft.lk/columns/Forgotten-youth-of-Sri-Lanka/4-801420",
     "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797012597.0
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797027291.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-12 | `dailyftlk-d4cd668b` | Forgotten youth of Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-d4cd668b)
+- 2026-12-12 | `dailyftlk-fd075864` | Open letter to United Nations High Commissioner For Human Rights | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-fd075864)
+- 2026-12-12 | `dailyftlk-5c323b52` | The ghosts of Balasingham, 20 years on | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-5c323b52)
+- 2026-12-12 | `dailyftlk-76d0b345` | A ‘balanced’ perspective? A short commentary on the documentary, Teardrop Nation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-76d0b345)
 - 2026-12-11 | `dailymirrorlk-8cd1cf2d` | Do you need a TIN? Here are the 17 categories that must register | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-8cd1cf2d)
 - 2026-12-11 | `dailymirrorlk-daaaf9e6` | TIN no longer mandatory for all adults: new gazette lists who must register | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-daaaf9e6)
 - 2026-12-11 | `dailymirrorlk-65b95423` | President calls for faster relief as weather-hit communities struggle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-65b95423)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-11 | `dailymirrorlk-42a0960c` | Tamil leaders must prioritise people’s livelihoods over politics of LTTE glorification: Namal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-42a0960c)
 - 2026-12-11 | `dailymirrorlk-0f36d042` | Japanese court orders govt. to pay 26Mn yen over death of detained Sri Lankan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-0f36d042)
 - 2026-12-11 | `dailymirrorlk-1289695f` | Chilli prices to come down soon as containers are cleared: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-1289695f)
-- 2026-12-11 | `dailymirrorlk-586b9665` | Colombo Shopping Festival | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-586b9665)
-- 2026-12-11 | `dailymirrorlk-da5a0ada` | Newly sworn Jaffna MP appoints Archchuna as personal secretary and driver | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-da5a0ada)
-- 2026-12-11 | `dailymirrorlk-5da6d368` | Parliamentary Committee approves Civil Procedure Code Amendment Bill allowing remote witness testimony | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-5da6d368)
-- 2026-12-11 | `dailymirrorlk-241046a3` | President visits Deegawapi Stupa after third dome collapse | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-241046a3)
 
 ---
 
