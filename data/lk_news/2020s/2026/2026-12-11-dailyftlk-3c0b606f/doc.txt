@@ -1,0 +1,59 @@
+Counting the cost, not yet the value
+
+Sri Lanka's second tax expenditure statement measures more, but still evaluates little
+
+When Sri Lanka published its first Tax Expenditure Statement in 2025, it marked an important step towards fiscal transparency. Publishing what tax concessions cost was welcome, but disclosure is not evaluation. The real test is whether the Government begins to ask whether those concessions work. A fair way to judge the second edition, therefore, is a simple question: has even one major tax expenditure been evaluated?
+
+The Tax Expenditure Statement 2025/2026, issued on 12 November 2026 under Section 20(2)(h) of the Public Financial Management Act, No. 44 of 2024, is a clear step in the right direction. The framework is stronger, the methodology is more transparent, and the Ministry is open about its own limitations. The evaluations, however, are still a promise.
+
+The new Statement sets out a clearer benchmark for each tax and separates structural features of the tax system from policy-driven concessions. It classifies each measure by its form and its policy rationale, and introduces year-on-year comparisons. It also compares Sri Lanka's reporting with that of Indonesia, Australia, Canada and the United Kingdom, and is candid about where we fall short.
+
+It also reports that cost-benefit evaluations have begun for incentives granted to Strategic Development Projects and Colombo Port City businesses, and notes that recent amendments now limit how long such incentives can be granted. The Statement also records the recovery of luxury tax concessions from permit holders who failed to register their vehicles on time. These are genuine institutional advances, and the Department of Fiscal Policy deserves recognition for them.
+
+The estimates are substantial even when each tax is read on its own. Value Added Tax expenditure amounted to Rs. 419 billion in calendar year 2025 and the Social Security Contribution Levy to Rs. 216 billion, while Customs Import Duty concessions cost Rs. 144 billion. On the income tax side, Corporate Income Tax expenditure reached Rs. 186 billion in the 2024/25 year of assessment. Because income taxes are reported by year of assessment and indirect taxes by calendar year, these figures should not simply be added together. That is precisely why the Statement should, in future, present a consolidated view on a consistent basis.
+
+To put this in perspective, SSCL tax expenditure for the first half of 2026, at about Rs. 135 billion, is roughly equal to the SSCL actually collected over the same period according to publicly available fiscal data. For every rupee the levy collects, it gives up about another rupee. The Ministry itself cautions that its VAT and SSCL figures are a conservative minimum, because comprehensive Supply and Use Tables are not yet available.
+
+Tax expenditure is revenue forgone, not revenue that would automatically be recovered if a relief were withdrawn. Behaviour changes, and some reliefs prevent cascading or protect essential consumption. But a program of this size, run through direct spending, would face scrutiny line by line in Parliament. Through the tax system, it largely does not.
+
+The Statement's inventory lists dozens of VAT and SSCL exemptions, from wheat flour and electricity to healthcare, education and export-linked supplies. Almost all of them show no individual cost estimate. Costs are reported only by sector, with wholesale and retail alone accounting for about Rs. 188 billion of non-BOI VAT tax expenditure in 2025. Without measure-level costing, neither policymakers nor the public can tell which exemption is driving the number, and therefore which deserves review.
+
+Some figures also need reconciliation. In the corporate tax inventory, the concessionary-rate line under the Inland Revenue Act appears to include amounts reported separately as BOI concessions. Within BOI non-SDP projects, concessionary-rate costs fall sharply while exemptions rise from nil to about Rs. 53 billion, which looks like a reclassification rather than a real change in policy. Exemptions under Section 17 of the repealed Inland Revenue Act, No. 10 of 2006 rose from Rs. 4.7 billion to Rs. 67.6 billion, which shows how long legacy incentives continue to cost.
+
+The most striking figure concerns personal income tax. PIT tax expenditure rose by 247 percent, from Rs. 10.5 billion in the 2023/24 year of assessment to Rs. 36.3 billion in 2024/25.
+
+It would be natural to link this to recent changes in personal relief and tax bands. That link does not hold. Both years compared were taxed under the same regime: a personal relief of Rs. 1.2 million and Rs. 500,000 bands rising from 6 to 36 percent. The increase in personal relief to Rs. 1.8 million applies only from 1 April 2025. More fundamentally, the Statement treats personal relief and the progressive rate schedule as part of the benchmark tax system, so no change to them, past or proposed, will ever show up as a tax expenditure.
+
+The named reliefs actually fell. Rent relief dropped from Rs. 7.3 billion to Rs. 2.0 billion, and donation-related deductions and solar relief also declined. The entire increase comes from a single category, “exempted or excluded income”, which rose from Rs. 2.3 billion to Rs. 32.4 billion and now makes up 89 percent of PIT tax expenditure. No corresponding entry in the inventory explains what this income is.
+
+Whether this reflects reclassification, better data capture or a genuine expansion of exempt income, the Statement does not say. A thirty-billion-rupee movement in personal taxation deserves a sentence of explanation. It also raises a broader point: decisions on the personal relief threshold are among the most significant revenue choices a government makes, yet a benchmark-based statement will never show their cost.
+
+Customs Import Duty expenditure is dominated by waivers under Section 19A of the Customs Ordinance, which amounted to about Rs. 131 billion in 2025, or 91 percent of the total, largely on fuel and essential imports. These may well be justified on cost-of-living grounds. But they are discretionary, granted outside the annual Budget vote, and deserve the same transparency on approvals, beneficiaries and duration that the PFMA expects of public spending.
+
+The Statement rightly describes itself as a first step. Building on its foundations, the following improvements would turn a disclosure document into a genuine tool for policy decisions.
+
+1.Present a headline total and context. Show aggregate tax expenditure, with consistent reporting periods, as a share of GDP, total tax revenue and the revenue of each tax. A reader should be able to see the overall scale at a glance.
+
+2.Cost each measure individually. Every significant VAT and SSCL exemption should carry its own estimate, even an approximate one with a stated confidence range. Building Supply and Use Tables and consumption data should be a funded priority, not a footnote.
+
+3.Widen the coverage. Levies such as the Ports and Airports Development Levy, CESS and the Special Commodity Levy, as well as stamp duty, are not yet covered. Reliefs that are harder to quantify should still be listed, with a note on why no estimate is given.
+
+4.Explain significant movements and reconcile overlaps. Any change above a set threshold, such as the PIT “exempted or excluded income” line or the BOI reclassification, should come with a short explanation. Overlapping lines in the corporate inventory should be reconciled so that figures are not counted twice.
+
+5.Be transparent about benchmark choices. The benchmark used for each year's estimates should be the one in force in that year. Where judgement is involved, for example in treating the flat rate on dividends or gains on investment assets as structural, the Statement should explain the choice and, ideally, show what the cost would be under an alternative benchmark.
+
+6.Identify beneficiaries correctly. Several measures describe the beneficiary as the “final consumer” even where the relief clearly goes to a project, an airline or an investor. Accurate labelling is the starting point for any discussion of fairness.
+
+7.Publish evaluation findings on a rolling schedule. The SDP and Port City reviews should be published, at least in summary. Beyond that, the Ministry could commit to reviewing the largest tax expenditures over a three-year cycle, with each review asking whether the measure meets its stated objective and at what cost per job, per rupee of investment or per rupee of exports.
+
+8.Add forward estimates and compare forecasts with outcomes. Following Canada and the United Kingdom, the Statement should project costs over the medium term and compare earlier forecasts with actual costs. Every new incentive in a Budget, including those proposed in Budget 2027, should be costed when announced and tracked thereafter.
+
+9.Analyse distribution and beneficiaries. Following Australia and Indonesia, show who benefits by income group, sector, firm size and region. For large project-specific incentives, publish aggregate beneficiary information within the limits of taxpayer confidentiality, consistent with the Statement's own stated intent.
+
+10.Link it to the Budget and to Parliament. Publish the Statement in time to inform Budget debates, set tax expenditures alongside related direct spending programs, and release the data in an open, machine-readable format. Parliamentary committees could then review major tax expenditures as they review spending estimates, with sunset dates and legacy incentives under the repealed Inland Revenue Act brought onto a clear phase-out path.
+
+None of these improvements is beyond reach. Several are already listed in the Statement's own “way forward”, which shows that the Ministry understands the task. What is needed now is a timetable.
+
+Sri Lanka has taken two important steps: it has made tax expenditures visible, and it has begun to classify them carefully. The third step, asking whether each concession delivers value for the revenue given up, is the one that matters most to taxpayers. With VAT concessions exceeding Rs. 400 billion in a single year, these are not small reliefs at the edges of the tax system. They are a large part of fiscal policy. Measuring them was the right start; evaluating them is the real test. With the right improvements, the Tax Expenditure Statement could become one of the most valuable tools in Sri Lanka's fiscal toolkit.
+
+(The views and opinions expressed in this article are those of the author in her personal capacity)

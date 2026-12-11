@@ -1,0 +1,33 @@
+Why climate disclosure matters for  Sri Lanka’s financial sector development
+
+Climate change is no longer a distant environmental theme confined to conservation policy, but a direct macroeconomic and financial variable shaping how an economy achieves durable growth. Sri Lanka faces recurring extreme weather, coastal erosion, ecosystem degradation, and substantial exposure to climate related losses, even as it pursues national priorities such as carbon neutrality by 2050, higher renewable electricity generation, and stronger forest conservation. When climate hazards disrupt agriculture, supply chains, power systems, transport infrastructure, and household livelihoods, those real economic shocks transmit directly onto corporate balance sheets, collateral valuations, and bank loan portfolios.
+
+Against that backdrop, structured climate related financial disclosure has become central to Sri Lanka’s financial sector development. Financial institutions are increasingly guided to embed environmental, social, and governance considerations into risk assessment, lending decisions, and capital allocation under the Central Bank of Sri Lanka’s Sustainable Finance Roadmap from 2025 to 2029 and the Sri Lanka Green Finance Taxonomy. Working alongside those policy tools are the national sustainability disclosure standards issued by the national accounting standard setter and aligned with the International Sustainability Standards Board’s general and climate sustainability disclosure standards. The general sustainability standard sets requirements for disclosing material sustainability related risks and opportunities that could reasonably be expected to affect an enterprise’s cash flows, access to finance, or cost of capital over the short, medium, and long term. The climate standard focuses specifically on climate related physical and transition risks and opportunities across four core pillars: governance, strategy, risk management, and metrics and targets.
+
+How the sustainability disclosure standards and climate disclosure shape financial sector development
+
+Rather than serving merely as another compliance exercise, consistent sustainability and climate disclosure under these standards strengthens financial intermediation and market discipline in several analytical ways:
+
+Better risk pricing and credit quality: Climate shocks affect borrowers through both acute or chronic physical hazards, such as floods, droughts, landslides, and water stress, and transition pressures, such as shifting energy prices, evolving regulatory mandates, and changing export or low carbon market preferences. When corporates measure and disclose these exposures and financial institutions integrate them into credit underwriting, lenders can differentiate risk more accurately, price credit spreads and insurance coverage closer to underlying risk, and detect portfolio vulnerabilities before defaults cluster.
+
+Stronger capital market credibility and green capital access: Mobilising long term financing for national climate and development goals requires substantial domestic and international capital. Common reporting standards, supported by the Sri Lanka Green Finance Taxonomy and the sustainability disclosure standards, establish clearer definitions and comparable disclosures. This reduces information asymmetry and greenwashing concerns, helping banks, corporates, and project sponsors substantiate green or sustainability linked financing and tap investors who demand credible, decision useful reporting.
+
+Smarter capital allocation across real economy sectors: Financial development depends on channeling scarce savings toward high return, productive investments rather than mispriced or fragile exposures. Transparent reporting on emissions, energy and water efficiency, supply chain dependencies, and climate adaptation plans helps banks, insurers, and asset managers direct capital toward renewable energy integration, resilient infrastructure, and climate adaptive enterprises while curbing concentration in vulnerable assets.
+
+Gradual, proportionate capability building: High quality climate and value chain reporting cannot mature overnight across an entire economy. Phased implementation across listed and qualifying entities, combined with transitional reliefs, proportionate timelines, and progressive assurance readiness, gives institutions room to upgrade data collection, board and executive oversight, and analytical skills without imposing sudden compliance shocks on smaller businesses or emerging issuers.
+
+For Sri Lanka, the strategic value of these disclosure standards lies in how they reshape everyday financial decisions across credit appraisal, insurance underwriting, corporate capital budgeting, and capital market pricing. Frameworks and quantitative metrics only advance financial development when they rest on verifiable data, disciplined materiality assessments, strong board accountability, and sound internal controls. If Sri Lanka pairs its Sustainable Finance Roadmap from 2025 to 2029 and disclosure rollout with sustained technical capacity building across banks, corporates, insurers, and regulators, climate disclosure can serve as a durable pillar of financial stability, market depth, and sustainable economic growth.
+
+(The author, is a Senior Lecturer and the Head of the Department of Finance, Faculty of Management and Finance, University of Colombo, with a PhD in Finance from the University of Otago, New Zealand, and research interests in asset pricing, capital structure, financial markets, climate finance and ESG.)
+
+Central Bank of Sri Lanka – Sustainable Finance Roadmap 2.0 (2025–2029).
+
+Central Bank of Sri Lanka – Sri Lanka Green Finance Taxonomy (2022).
+
+CA Sri Lanka – SLFRS S1: General Requirements for Disclosure of Sustainability-related Financial Information.
+
+Central Bank of Sri Lanka – Financial Sector Readiness for Climate Challenges.
+
+Asian Development Bank – Mainstreaming Climate Risk into Development: Challenges and Recommendations (2024).
+
+Asian Development Bank and World Bank – Climate Risk Country Profile: Sri Lanka (2020).
