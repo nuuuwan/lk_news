@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--11_15:53:27-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--11_17:58:55-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,706** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-11**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,709** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-11**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-11-dailymirrorlk-15336c94",
-    "num": "dailymirrorlk-15336c94",
+    "doc_id": "2026-12-11-dailymirrorlk-dc674b25",
+    "num": "dailymirrorlk-dc674b25",
     "date_str": "2026-12-11",
-    "description": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "url_metadata": "https://www.dailymirror.lk/international/Cyclone-lashes-Maldives-after-triggering-floods-in-Sri-Lanka/107-357085",
+    "description": "Punch the monkey, who went viral for cuddling stuffed orangutan, dies aged just one",
+    "url_metadata": "https://www.dailymirror.lk/international/Punch-the-monkey-who-went-viral-for-cuddling-stuffed-orangutan-dies-aged-just-one/107-357088",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796983748.0
+    "time_ut": 1796990011.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-11 | `dailymirrorlk-dc674b25` | Punch the monkey, who went viral for cuddling stuffed orangutan, dies aged just one | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-dc674b25)
+- 2026-12-11 | `dailymirrorlk-904be694` | Minor earthquake reported in Wasgamuwa area | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-904be694)
+- 2026-12-11 | `dailymirrorlk-e03e845f` | CMC opens two Ayurvedic wellness centres offering free treatments | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-e03e845f)
 - 2026-12-11 | `dailymirrorlk-15336c94` | Cyclone lashes Maldives after triggering floods in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-15336c94)
 - 2026-12-11 | `dailymirrorlk-4c81f342` | Tourism activities in Yala Zone II and Kumana National Parks suspended | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-4c81f342)
 - 2026-12-11 | `dailymirrorlk-42a0960c` | Tamil leaders must prioritise people’s livelihoods over politics of LTTE glorification: Namal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-42a0960c)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-11 | `dailymirrorlk-bd939c60` | MAS to close Balangoda plant | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-bd939c60)
 - 2026-12-11 | `dailymirrorlk-8d3bb08b` | CMA CGM tops 1mn TEUs at Colombo Port | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-8d3bb08b)
 - 2026-12-11 | `dailymirrorlk-ee54defc` | Rubber makers turn to imports as Colombo auction supply falls 29% | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-ee54defc)
-- 2026-12-11 | `dailymirrorlk-9805863f` | Investors on the sidelines ahead of today’s T-Bond auction | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-9805863f)
-- 2026-12-11 | `dailymirrorlk-2831aeed` | Indices close in red | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-2831aeed)
-- 2026-12-11 | `dailymirrorlk-f840461a` | Aitken Spence Shipping welcomes AIDAstella on her call to Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-f840461a)
 
 ---
 

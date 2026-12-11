@@ -140378,5 +140378,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796983748.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-e03e845f",
+    "num": "dailymirrorlk-e03e845f",
+    "date_str": "2026-12-11",
+    "description": "CMC opens two Ayurvedic wellness centres offering free treatments",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CMC-opens-two-Ayurvedic-wellness-centres-offering-free-treatments/108-357086",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796986318.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-904be694",
+    "num": "dailymirrorlk-904be694",
+    "date_str": "2026-12-11",
+    "description": "Minor earthquake reported in Wasgamuwa area",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Minor-earthquake-reported-in-Wasgamuwa-area/108-357087",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796987451.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-dc674b25",
+    "num": "dailymirrorlk-dc674b25",
+    "date_str": "2026-12-11",
+    "description": "Punch the monkey, who went viral for cuddling stuffed orangutan, dies aged just one",
+    "url_metadata": "https://www.dailymirror.lk/international/Punch-the-monkey-who-went-viral-for-cuddling-stuffed-orangutan-dies-aged-just-one/107-357088",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796990011.0
   }
 ]
