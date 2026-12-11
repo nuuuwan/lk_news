@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--11_13:57:47-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--11_15:53:27-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,697** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-11**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,706** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-11**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-11-dailymirrorlk-5da6d368",
-    "num": "dailymirrorlk-5da6d368",
+    "doc_id": "2026-12-11-dailymirrorlk-15336c94",
+    "num": "dailymirrorlk-15336c94",
     "date_str": "2026-12-11",
-    "description": "Parliamentary Committee approves Civil Procedure Code Amendment Bill allowing remote witness testimony",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Parliamentary-Committee-approves-Civil-Procedure-Code-Amendment-Bill-allowing-remote-witness-testimony/108-357065",
+    "description": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "url_metadata": "https://www.dailymirror.lk/international/Cyclone-lashes-Maldives-after-triggering-floods-in-Sri-Lanka/107-357085",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796976830.0
+    "time_ut": 1796983748.0
 }
 ```
 
@@ -41,6 +41,13 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-11 | `dailymirrorlk-15336c94` | Cyclone lashes Maldives after triggering floods in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-15336c94)
+- 2026-12-11 | `dailymirrorlk-4c81f342` | Tourism activities in Yala Zone II and Kumana National Parks suspended | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-4c81f342)
+- 2026-12-11 | `dailymirrorlk-42a0960c` | Tamil leaders must prioritise people’s livelihoods over politics of LTTE glorification: Namal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-42a0960c)
+- 2026-12-11 | `dailymirrorlk-0f36d042` | Japanese court orders govt. to pay 26Mn yen over death of detained Sri Lankan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-0f36d042)
+- 2026-12-11 | `dailymirrorlk-1289695f` | Chilli prices to come down soon as containers are cleared: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-1289695f)
+- 2026-12-11 | `dailymirrorlk-586b9665` | Colombo Shopping Festival | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-586b9665)
+- 2026-12-11 | `dailymirrorlk-da5a0ada` | Newly sworn Jaffna MP appoints Archchuna as personal secretary and driver | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-da5a0ada)
 - 2026-12-11 | `dailymirrorlk-5da6d368` | Parliamentary Committee approves Civil Procedure Code Amendment Bill allowing remote witness testimony | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-5da6d368)
 - 2026-12-11 | `dailymirrorlk-241046a3` | President visits Deegawapi Stupa after third dome collapse | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-241046a3)
 - 2026-12-11 | `dailymirrorlk-4130bb47` | 3.8 acres earmarked for animal genetic conservation centre in Kahapola | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-4130bb47)
@@ -54,13 +61,6 @@ A collection of lk_news documents.
 - 2026-12-11 | `dailymirrorlk-9805863f` | Investors on the sidelines ahead of today’s T-Bond auction | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-9805863f)
 - 2026-12-11 | `dailymirrorlk-2831aeed` | Indices close in red | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-2831aeed)
 - 2026-12-11 | `dailymirrorlk-f840461a` | Aitken Spence Shipping welcomes AIDAstella on her call to Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-f840461a)
-- 2026-12-11 | `dailymirrorlk-886d24f5` | Sampath Bank Private Banking recognised with ‘Best Private Banking for Customer Service in Sri Lanka 2026’ | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-886d24f5)
-- 2026-12-11 | `dailymirrorlk-a657bbeb` | Bank of Ceylon crowned ‘Bank of the Year - Sri Lanka 2026’ by The Banker, UK | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-a657bbeb)
-- 2026-12-11 | `dailymirrorlk-c8f932c8` | CDS and Lanka Milk Foods sign agreement on Registrar and Corporate Solutions | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-c8f932c8)
-- 2026-12-11 | `dailymirrorlk-885285e3` | JXG strengthens insurance portfolio with Amana Takaful stake | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-885285e3)
-- 2026-12-11 | `dailymirrorlk-3f1b98b3` | Northwood makes Sri Lanka its first Global Hub; eyes region after one-year pilot | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-3f1b98b3)
-- 2026-12-11 | `dailymirrorlk-5a4bb611` | Hilton Colombo ranks 1st in LMD’s 2026 Customer Excellence Survey | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-5a4bb611)
-- 2026-12-11 | `dailymirrorlk-73e0173b` | Seylan Bank enters strategic alliance with CR & FC | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-73e0173b)
 
 ---
 

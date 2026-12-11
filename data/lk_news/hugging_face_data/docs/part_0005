@@ -139072,6 +139072,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-10-dailyftlk-1d7a424d",
+    "num": "dailyftlk-1d7a424d",
+    "date_str": "2026-12-10",
+    "description": "Cargills appoints Indira Malwatte as Non-Executive Co-Deputy Chairperson",
+    "url_metadata": "https://www.ft.lk/business/Cargills-appoints-Indira-Malwatte-as-Non-Executive-Co-Deputy-Chairperson/34-801327",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1796866814.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-10-dailyftlk-5cde409a",
     "num": "dailyftlk-5cde409a",
     "date_str": "2026-12-10",
@@ -140139,6 +140150,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-c8b7515b",
+    "num": "dailymirrorlk-c8b7515b",
+    "date_str": "2026-12-11",
+    "description": "People\u2019s Bank clinches four top honours at Gazet International Awards 2026",
+    "url_metadata": "https://www.dailymirror.lk/business/Peoples-Bank-clinches-four-top-honours-at-Gazet-International-Awards-2026/215-357046",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796974449.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-11-dailymirrorlk-f840461a",
     "num": "dailymirrorlk-f840461a",
     "date_str": "2026-12-11",
@@ -140279,5 +140301,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796976830.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-da5a0ada",
+    "num": "dailymirrorlk-da5a0ada",
+    "date_str": "2026-12-11",
+    "description": "Newly sworn Jaffna MP appoints Archchuna as personal secretary and driver",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Newly-sworn-Jaffna-MP-appoints-Archchuna-as-personal-secretary-and-driver/108-357070",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796977199.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-586b9665",
+    "num": "dailymirrorlk-586b9665",
+    "date_str": "2026-12-11",
+    "description": "Colombo Shopping Festival",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Colombo-Shopping-Festival/110-357072",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796979573.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-1289695f",
+    "num": "dailymirrorlk-1289695f",
+    "date_str": "2026-12-11",
+    "description": "Chilli prices to come down soon as containers are cleared: Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Chilli-prices-to-come-down-soon-as-containers-are-cleared-Minister/108-357077",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796980403.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-0f36d042",
+    "num": "dailymirrorlk-0f36d042",
+    "date_str": "2026-12-11",
+    "description": "Japanese court orders govt. to pay 26Mn yen over death of detained Sri Lankan",
+    "url_metadata": "https://www.dailymirror.lk/international/Japanese-court-orders-govt-to-pay-26Mn-yen-over-death-of-detained-Sri-Lankan/107-357078",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796980844.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-42a0960c",
+    "num": "dailymirrorlk-42a0960c",
+    "date_str": "2026-12-11",
+    "description": "Tamil leaders must prioritise people\u2019s livelihoods over politics of LTTE glorification: Namal",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Tamil-leaders-must-prioritise-peoples-livelihoods-over-politics-of-LTTE-glorification-Namal/108-357082",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796982497.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-4c81f342",
+    "num": "dailymirrorlk-4c81f342",
+    "date_str": "2026-12-11",
+    "description": "Tourism activities in Yala Zone II and Kumana National Parks suspended",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Tourism-activities-in-Yala-Zone-II-and-Kumana-National-Parks-suspended/108-357083",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796982588.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-15336c94",
+    "num": "dailymirrorlk-15336c94",
+    "date_str": "2026-12-11",
+    "description": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "url_metadata": "https://www.dailymirror.lk/international/Cyclone-lashes-Maldives-after-triggering-floods-in-Sri-Lanka/107-357085",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796983748.0
   }
 ]
