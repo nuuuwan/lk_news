@@ -1,0 +1,49 @@
+Harry and Meghan among millions whose passport data apparently hacked
+
+CBS NEWS - A self-described ethical hacker says he has published the passports of celebrities, world leaders and public figures, including OpenAI chief Sam Altman and Prince Harry and his wife Meghan, after accessing millions of personal records on immigration systems in six countries.
+
+The Nigerian government confirmed there had been a large-scale breach of its migration database.
+
+Cybersecurity researcher Eaton Zveare posted the images on his blog, saying he obtained them by hacking the immigration systems of Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana, gaining access to the data of visitors and visa applicants. He said he was making them public to expose vulnerabilities in passport systems that hold the personal data of billions of people.
+
+The British government said it was urgently investigating the apparent leak of the passports of U.K. nationals, including Harry and former Prime Ministers Tony Blair and Boris Johnson.
+
+A spokesperson for Harry and Meghan declined to comment. Blair's office also had no comment.
+
+The Nigerian government said the "cyberattack" occurred in 2025 while it was updating and maintaining its immigration system. Nigeria has been merging records that were once held in separate immigration systems. There have also been concerns about inadequate coordination among the agencies that manage migration and citizen data.
+
+"The attack exposed vulnerabilities in the border control system. Following the incident, the service took steps to address the identified vulnerabilities and introduced multiple layers of security to strengthen its border control systems," the Nigerian Immigration Service said.
+
+Sri Lanka said it was investigating whether data had been compromised. The other countries had no immediate response.
+
+Figures whose passport or visa details feature in a blog post by Zveare include Hollywood star Angelina Jolie, Microsoft founder Bill Gates, Indian Prime Minister Narendra Modi, French President Emmanuel Macron, Queen Mary of Denmark and German President Frank-Walter Steinmeier.
+
+Some details are blurred out in the published images, the authenticity of which has not been verified by The Associated Press.
+
+A person is photographed looking at a computer displaying passport pages on the screen, where a hacker published the passports of world leaders and public figures, including Prince Harry and Meghan, in London, Dec. 11, 2026.
+
+"This is the result of more than a year of effort in helping secure the world's borders against newly discovered API vulnerabilities that, in a nutshell, gave me control over the borders of multiple countries," Zveare said in his report, referring to the tools that control how pieces of software communicate.
+
+Zveare said that through the six countries' systems he gained access to millions of passport and visa applications. In some cases, he said, he had the power to approve or refuse visa applications.
+
+He said he reported the vulnerabilities to the affected countries as much as a year ago, before revealing his findings at a conference in London this week and on his blog.
+
+Zveare did not respond immediately to an emailed request for comment from the AP.
+
+The apparent leak comes as governments and companies around the world warn of the fast-escalating cybersecurity risk fueled by artificial intelligence.
+
+In recent weeks, cyberattacks have targeted a number of government-related departments and organizations around the world, including the CIA, a key European Union institution, the Canadian and Greek governments and Britain's welfare department. Just this week, unemployment websites and the underlying systems for several U.S. states were experiencing outages, officials said, amid concerns they may have been targeted in artificial intelligence cyberattacks.
+
+The ability of new, powerful AI models to detect vulnerabilities has set off a scramble to patch software before organizations can be hacked. Updates pushed onto sometimes brittle software, in turn, can lead to a different set of glitches.
+
+A recent report said technology disruptions caused by software glitches and cyberattacks are now a bigger driver of economic losses than labor strikes and even major natural disasters.
+
+Zveare said he did not use AI to access the data. He said he published the passports, with the personal details of prominent people, to "show how the impact is not theoretical."
+
+"This is very real," he told the BBC. "This is what's exposed. This is what normal people could have been exposed to."
+
+U.K. defense chief Wes Streeting said the breach was a reminder that "when it comes to cybersecurity we are only as strong as our weakest links.
+
+"These details purporting to be of prominent individuals on the front pages — they weren't gained from U.K. systems, but it is a reminder of the importance of security," he told Sky News.
+
+The U.K. government said it is "urgently investigating a potential breach of British nationals' data from international databases. While that investigation continues, it would be inappropriate to comment further."

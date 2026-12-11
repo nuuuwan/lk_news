@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--11_19:55:29-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--11_21:56:36-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,713** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-11**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,715** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-11**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-11-dailymirrorlk-89787435",
-    "num": "dailymirrorlk-89787435",
+    "doc_id": "2026-12-11-dailymirrorlk-65b95423",
+    "num": "dailymirrorlk-65b95423",
     "date_str": "2026-12-11",
-    "description": "Sajith seeks clarification on preventing raising question in Parliament",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sajith-seeks-clarification-on-preventing-raising-question-in-Parliament/108-357092",
+    "description": "President calls for faster relief as weather-hit communities struggle",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-calls-for-faster-relief-as-weather-hit-communities-struggle/108-357095",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796996435.0
+    "time_ut": 1796999463.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-11 | `dailymirrorlk-65b95423` | President calls for faster relief as weather-hit communities struggle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-65b95423)
+- 2026-12-11 | `dailymirrorlk-c738f008` | Harry and Meghan among millions whose passport data apparently hacked | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-c738f008)
 - 2026-12-11 | `dailymirrorlk-89787435` | Sajith seeks clarification on preventing raising question in Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-89787435)
 - 2026-12-11 | `dailymirrorlk-9eb08f4d` | President orders swift restoration of Deegavapi Stupa after partial collapse | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-9eb08f4d)
 - 2026-12-11 | `dailymirrorlk-2f89ab6c` | Sri Lanka to probe security breach that may have exposed 40,000 immigration files | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-2f89ab6c)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-11 | `dailymirrorlk-241046a3` | President visits Deegawapi Stupa after third dome collapse | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-241046a3)
 - 2026-12-11 | `dailymirrorlk-4130bb47` | 3.8 acres earmarked for animal genetic conservation centre in Kahapola | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-4130bb47)
 - 2026-12-11 | `dailymirrorlk-c27dc666` | SL’s civic freedom score slips ahead of crucial GSP+ reapplication | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-c27dc666)
-- 2026-12-11 | `dailymirrorlk-f317b504` | Weak tourism earnings cloud Sri Lanka’s 2027 recovery: ADB | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-f317b504)
-- 2026-12-11 | `dailymirrorlk-1f1fedd8` | Russian strikes kill four in Ukraine | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-1f1fedd8)
 
 ---
 
