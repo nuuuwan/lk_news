@@ -140411,5 +140411,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1796990011.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-691851d3",
+    "num": "dailymirrorlk-691851d3",
+    "date_str": "2026-12-11",
+    "description": "Weight reduction injections for MPs",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Weight-reduction-injections-for-MPs/108-357089",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796992201.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-2f89ab6c",
+    "num": "dailymirrorlk-2f89ab6c",
+    "date_str": "2026-12-11",
+    "description": "Sri Lanka to probe security breach that may have exposed 40,000 immigration files",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-probe-security-breach-that-may-have-exposed-40-000-immigration-files/108-357090",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796995154.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-9eb08f4d",
+    "num": "dailymirrorlk-9eb08f4d",
+    "date_str": "2026-12-11",
+    "description": "President orders swift restoration of Deegavapi Stupa after partial collapse",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-orders-swift-restoration-of-Deegavapi-Stupa-after-partial-collapse/108-357091",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796995255.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-89787435",
+    "num": "dailymirrorlk-89787435",
+    "date_str": "2026-12-11",
+    "description": "Sajith seeks clarification on preventing raising question in Parliament",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sajith-seeks-clarification-on-preventing-raising-question-in-Parliament/108-357092",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796996435.0
   }
 ]

@@ -1,0 +1,21 @@
+Sri Lanka to probe security breach that may have exposed 40,000 immigration files
+
+Colombo, December 11 (Daily Mirror) - In light of reports of a potential security breach involving immigration systems in six countries, Sri Lankan authorities have launched an investigation into vulnerabilities in the country’s Repatriation Case Management System (RCMS), which may have exposed approximately 40,000 files.
+
+The Department of Immigration and Emigration and the Sri Lanka Computer Emergency Readiness Team (Sri Lanka CERT) are jointly examining the reported vulnerabilities, Controller General of Immigration and Emigration Chaminda Pathiraja confirmed.
+
+The investigation follows an international report by technology publication WIRED, highlighted by Newswire yesterday, which identified Sri Lanka among six countries whose immigration systems were affected by security vulnerabilities involving sensitive passport-related information.
+
+According to the report, cybersecurity researcher Eaton Zveare discovered signs of system defacement, including messages allegedly left by a hacker claiming to have gained unauthorised access.
+
+However, it remains unclear whether any sensitive personal information was actually downloaded or stolen during the reported breach.
+
+Pathiraja clarified that the vulnerabilities were related to the Readmission Case Management System (RCMS) and did not involve the Immigration Department’s main passport database.
+
+Meanwhile, a fresh report published today by the Associated Press (AP) said the Nigerian government had confirmed a major breach of its immigration database, while the British government had launched an urgent investigation into the possible exposure of British nationals’ personal information.
+
+The international investigation identified security vulnerabilities in immigration systems operated by Sri Lanka, Nigeria, Ghana, Ethiopia, Fiji and Zambia.
+
+Among the prominent individuals whose passport or visa-related information was reportedly exposed were Indian Prime Minister Narendra Modi, French President Emmanuel Macron, Prince Harry, Meghan Markle, Microsoft co-founder Bill Gates, actress Angelina Jolie and OpenAI Chief Executive Officer Sam Altman.
+
+Zveare, who presented his findings at the Black Hat Europe cybersecurity conference in London, said the identified vulnerabilities across all six countries had since been addressed.

@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-11 17:58:05",
-  "n_docs": 138709,
+  "time_updated": "2026-12-11 19:54:39",
+  "n_docs": 138713,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138709,
+  "n_docs_with_text": 138713,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-11",
-  "dataset_size": 2141113913,
+  "dataset_size": 2141137072,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "ta",
+    "en",
     "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-11-dailymirrorlk-dc674b25",
-    "num": "dailymirrorlk-dc674b25",
+    "doc_id": "2026-12-11-dailymirrorlk-89787435",
+    "num": "dailymirrorlk-89787435",
     "date_str": "2026-12-11",
-    "description": "Punch the monkey, who went viral for cuddling stuffed orangutan, dies aged just one",
-    "url_metadata": "https://www.dailymirror.lk/international/Punch-the-monkey-who-went-viral-for-cuddling-stuffed-orangutan-dies-aged-just-one/107-357088",
+    "description": "Sajith seeks clarification on preventing raising question in Parliament",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sajith-seeks-clarification-on-preventing-raising-question-in-Parliament/108-357092",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1796990011.0
+    "time_ut": 1796996435.0
   }
 }
