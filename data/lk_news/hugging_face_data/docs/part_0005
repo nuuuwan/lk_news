@@ -140656,6 +140656,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-11-dailymirrorlk-2ae2ca6b",
+    "num": "dailymirrorlk-2ae2ca6b",
+    "date_str": "2026-12-11",
+    "description": "Three reforms our democracy can no longer postpone",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Three-reforms-our-democracy-can-no-longer-postpone/108-357093",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1796997180.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-11-dailymirrorlk-c738f008",
     "num": "dailymirrorlk-c738f008",
     "date_str": "2026-12-11",
@@ -141016,5 +141027,104 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797041049.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-e1bfcbba",
+    "num": "dailymirrorlk-e1bfcbba",
+    "date_str": "2026-12-12",
+    "description": "Ryanair reports data breach, affecting half a million passengers",
+    "url_metadata": "https://www.dailymirror.lk/international/Ryanair-reports-data-breach-affecting-half-a-million-passengers/107-357104",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797044554.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-04b8493d",
+    "num": "dailymirrorlk-04b8493d",
+    "date_str": "2026-12-12",
+    "description": "159 officers graduate from Defence Services Command and Staff College",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/159-officers-graduate-from-Defence-Services-Command-and-Staff-College/108-357105",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797044907.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-d7acfc93",
+    "num": "dailymirrorlk-d7acfc93",
+    "date_str": "2026-12-12",
+    "description": "Eritrea threatens UK with \u2019reciprocal measures\u2019 over visa ban",
+    "url_metadata": "https://www.dailymirror.lk/international/Eritrea-threatens-UK-with-reciprocal-measures-over-visa-ban/107-357106",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797045152.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-fe73e12d",
+    "num": "dailymirrorlk-fe73e12d",
+    "date_str": "2026-12-12",
+    "description": "Move over, James Bond: Canada finally gets its own real-life spies",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Move-over-James-Bond-Canada-finally-gets-its-own-real-life-spies/108-357107",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797045617.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-virakesarilk-99f59344",
+    "num": "virakesarilk-99f59344",
+    "date_str": "2026-12-12",
+    "description": "5 \u0ba8\u0bbe\u0b9f\u0bcd\u0b95\u0bb3\u0bbe\u0b95 \u0bae\u0bc2\u0b9f\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4 \u0baa\u0bca\u0bb2\u0ba9\u0bcd\u0ba9\u0bb1\u0bc1\u0bb5\u0bc8 \u2013 \u0bae\u0b9f\u0bcd\u0b9f\u0b95\u0bcd\u0b95\u0bb3\u0baa\u0bcd\u0baa\u0bc1 \u0baa\u0bbf\u0bb0\u0ba4\u0bbe\u0ba9 \u0bb5\u0bc0\u0ba4\u0bbf \u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0ba4\u0bbf\u0bb1\u0baa\u0bcd\u0baa\u0bc1",
+    "url_metadata": "https://www.virakesari.lk/article/270018",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797046440.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-virakesarilk-ba3025aa",
+    "num": "virakesarilk-ba3025aa",
+    "date_str": "2026-12-12",
+    "description": "\u0b95\u0bca\u0bb4\u0bc1\u0bae\u0bcd\u0baa\u0bc1 \u0ba4\u0bc1\u0bb1\u0bc8\u0bae\u0bc1\u0b95 \u0ba8\u0b95\u0bb0 \u0b95\u0b9f\u0bb2\u0bbf\u0bb2\u0bcd \u0ba4\u0bb5\u0bb1\u0bbf \u0bb5\u0bc0\u0bb4\u0bcd\u0ba8\u0bcd\u0ba4 \u0ba8\u0baa\u0bb0\u0bcd \u0b89\u0baf\u0bbf\u0bb0\u0bbf\u0bb4\u0baa\u0bcd\u0baa\u0bc1!",
+    "url_metadata": "https://www.virakesari.lk/article/270019",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797046560.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-9cd512f6",
+    "num": "dailymirrorlk-9cd512f6",
+    "date_str": "2026-12-12",
+    "description": "Wild honey hunt turns into flood ordeal for seven",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Wild-honey-hunt-turns-into-flood-ordeal-for-seven/108-357108",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797047429.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-virakesarilk-2d88457e",
+    "num": "virakesarilk-2d88457e",
+    "date_str": "2026-12-12",
+    "description": "\u0b9a\u0bcb\u0bae\u0bbe\u0bb5\u0ba4\u0bbf \u0bb5\u0ba9\u0baa\u0bcd\u0baa\u0b95\u0bc1\u0ba4\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0bb5\u0bc6\u0bb3\u0bcd\u0bb3\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0b9a\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0baf 7 \u0baa\u0bc7\u0bb0\u0bcd \u0baa\u0bbe\u0ba4\u0bc1\u0b95\u0bbe\u0baa\u0bcd\u0baa\u0bbe\u0b95 \u0bae\u0bc0\u0b9f\u0bcd\u0baa\u0bc1!",
+    "url_metadata": "https://www.virakesari.lk/article/270020",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797047640.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-virakesarilk-03ec3845",
+    "num": "virakesarilk-03ec3845",
+    "date_str": "2026-12-12",
+    "description": "\u0b89\u0bb3\u0bcd\u0ba8\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1 \u0b9f\u0bbf\u0ba9\u0bcd \u0bae\u0bc0\u0ba9\u0bcd \u0b89\u0bb1\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0bbf\u0b95\u0bcd\u0b95\u0bbe\u0ba9 \u0bb5\u0bc6\u0bb1\u0bcd \u0bb5\u0bb0\u0bbf\u0baf\u0bc8 \u0ba8\u0bc0\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bbe\u0bb1\u0bc1 \u0b85\u0bb0\u0b9a\u0bbe\u0b99\u0bcd\u0b95\u0ba4\u0bcd\u0ba4\u0bbf\u0b9f\u0bae\u0bcd \u0b95\u0bcb\u0bb0\u0bbf\u0b95\u0bcd\u0b95\u0bc8",
+    "url_metadata": "https://www.virakesari.lk/article/270021",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797048360.0
   }
 ]

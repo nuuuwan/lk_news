@@ -1,0 +1,55 @@
+Ryanair reports data breach, affecting half a million passengers
+
+BBC - Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.
+
+The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.
+
+UK sales platform Gumtree also reported a "cyber-security incident" on Friday affecting private customer information.
+
+The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.
+
+This week alone Woolworths in Australia and Australia Post experienced cyber-attacks affecting millions of customers.
+
+Changi airport in Singapore said the personal data of about 1.7 million passengers had been stolen.
+
+Hungarian low-cost airline Wizz Air has confirmed several customer accounts were affected in a security incident on Thursday.
+
+Food manufacturer Nestle also confirmed on Thursday that hackers had accessed some of its data, including information about staff and customers.
+
+In the UK there have been data breaches at the investment platform Hargreaves Lansdow and, builders merchant Travis Perkins. On Thursday some customers of Tesco's Whoosh service were told a third-party delivery partner had experienced a data breach affecting personal information but not payment details or passwords.
+
+On Friday Ryanair said the incident had taken place within the third-party payment platform, APEXX, and it had put a halt to the processing of payments "pending a full resolution".
+
+The compromised data includes names, contact details, and booking reference numbers of around 500,000 passengers, but no payment details and had not affected Ryanair's IT systems, the airline said.
+
+"We are notifying all affected customers and implementing measures to protect these bookings from unauthorised interference," the company said.
+
+Gumtree said "some data was copied" including contact details and account passwords in a protected format, but no financial or payment information.
+
+Gumtree said it advised customers to change their passwords "as a precaution".
+
+Wizz Air, another one of Europe's biggest budget airlines, said an "unauthorised third party had accessed the email addresses" linked to wizzair.com customer accounts.
+
+The airline said it "acted immediately to secure the affected system and stop the unauthorised access".
+
+It has asked customers affected to change their account passwords and to be aware of "any unexpected emails, calls or text messages claiming to be from Wizz Air".
+
+A growing reliance on digital technology means there are more opportunities for hackers to exploit, potentially made worse by failures to maintain security infrastructure. Many observers are also pointing to the rise of artificial intelligence (AI), which can increasingly help to identify weaknesses in organisations' systems.
+
+However, an "ethical hacker" who grabbed headlines on Friday by showing he had gained copies of the passports of members of the UK royal family and other high profile individuals, said he had not needed to use AI to access the private documents.
+
+The flood of recent incidents has illustrated how vulnerable many organisations are.
+
+David Knott, the chief technology officer for the government until last year, told the BBC that even if passwords or payment details are not compromised, breaches can still increase risks for customers.
+
+He said con-artists could use relatively trivial information, such as about your cycle rides, hobbies or family, to construct scams.
+
+"Sadly we now live in a world where that information does matter," he said.
+
+"There has been a really rapid rise in online scams, which impersonate people," he told the BBC's PM programme.
+
+The personal details could be used to build a "very, very convincing" imposter, he said.
+
+"You might get a phone call, which sounds like you, appears to have some personal details about you, that is made to a loved one, relative or a friend, telling them that you're in distress and you desperately need a payment."
+
+"The more data an attacker has about you, the more convincing they can make that kind of attack," he said.
