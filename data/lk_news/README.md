@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--12_03:52:21-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--12_06:08:34-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,721** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-12**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,732** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-12**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-12-dailyftlk-d4cd668b",
-    "num": "dailyftlk-d4cd668b",
+    "doc_id": "2026-12-12-dailymirrorlk-dde5637a",
+    "num": "dailymirrorlk-dde5637a",
     "date_str": "2026-12-12",
-    "description": "Forgotten youth of Sri Lanka",
-    "url_metadata": "https://www.ft.lk/columns/Forgotten-youth-of-Sri-Lanka/4-801420",
+    "description": "England drawn with Colombia for 2027 Women\u2019s World Cup",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/England-drawn-with-Colombia-for-2027-Womens-World-Cup/108-357100",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1797027291.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797033749.0
 }
 ```
 
@@ -41,6 +41,17 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-12 | `dailymirrorlk-dde5637a` | England drawn with Colombia for 2027 Women’s World Cup | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-dde5637a)
+- 2026-12-12 | `dailyftlk-c5a9e471` | Bar releases AI guidelines for legal profession | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-c5a9e471)
+- 2026-12-12 | `dailyftlk-e1f5520d` | Sri Lanka Expo 2027 showcases in Kathmandu | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-e1f5520d)
+- 2026-12-12 | `dailyftlk-6afe08ef` | Cinnamon Colombo Hotels and City of Dreams Sri Lanka woo New Zealanders | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-6afe08ef)
+- 2026-12-12 | `dailyftlk-47aef1f6` | Sri Lanka participates at FoodAg 2026 in Pakistan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-47aef1f6)
+- 2026-12-12 | `dailyftlk-eec67f1a` | Heritage of Ceylon Tea celebrated in Netherlands to mark 75 years of diplomatic ties | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-eec67f1a)
+- 2026-12-12 | `dailyftlk-38418570` | French – Sri Lankan RCMS a ‘flagship’ of cooperation: Richou | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-38418570)
+- 2026-12-12 | `dailyftlk-c790d452` | Capacity building program for 40 Lankan civil service officers in India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-c790d452)
+- 2026-12-12 | `dailyftlk-c65e7a0d` | Pathfinder Foundation discusses ways to boost Australia-SL ties with envoy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-c65e7a0d)
+- 2026-12-12 | `dailyftlk-19279ef5` | US and Sri Lanka strengthen cooperation to combat maritime drug trafficking | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-19279ef5)
+- 2026-12-12 | `dailyftlk-7bef5f99` | How Ajay Banga is refreshing World Bank to make it count | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-7bef5f99)
 - 2026-12-12 | `dailyftlk-d4cd668b` | Forgotten youth of Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-d4cd668b)
 - 2026-12-12 | `dailyftlk-fd075864` | Open letter to United Nations High Commissioner For Human Rights | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-fd075864)
 - 2026-12-12 | `dailyftlk-5c323b52` | The ghosts of Balasingham, 20 years on | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailyftlk-5c323b52)
@@ -50,17 +61,6 @@ A collection of lk_news documents.
 - 2026-12-11 | `dailymirrorlk-65b95423` | President calls for faster relief as weather-hit communities struggle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-65b95423)
 - 2026-12-11 | `dailymirrorlk-c738f008` | Harry and Meghan among millions whose passport data apparently hacked | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-c738f008)
 - 2026-12-11 | `dailymirrorlk-89787435` | Sajith seeks clarification on preventing raising question in Parliament | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-89787435)
-- 2026-12-11 | `dailymirrorlk-9eb08f4d` | President orders swift restoration of Deegavapi Stupa after partial collapse | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-9eb08f4d)
-- 2026-12-11 | `dailymirrorlk-2f89ab6c` | Sri Lanka to probe security breach that may have exposed 40,000 immigration files | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-2f89ab6c)
-- 2026-12-11 | `dailymirrorlk-691851d3` | Weight reduction injections for MPs | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-691851d3)
-- 2026-12-11 | `dailymirrorlk-dc674b25` | Punch the monkey, who went viral for cuddling stuffed orangutan, dies aged just one | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-dc674b25)
-- 2026-12-11 | `dailymirrorlk-904be694` | Minor earthquake reported in Wasgamuwa area | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-904be694)
-- 2026-12-11 | `dailymirrorlk-e03e845f` | CMC opens two Ayurvedic wellness centres offering free treatments | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-e03e845f)
-- 2026-12-11 | `dailymirrorlk-15336c94` | Cyclone lashes Maldives after triggering floods in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-15336c94)
-- 2026-12-11 | `dailymirrorlk-4c81f342` | Tourism activities in Yala Zone II and Kumana National Parks suspended | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-4c81f342)
-- 2026-12-11 | `dailymirrorlk-42a0960c` | Tamil leaders must prioritise people’s livelihoods over politics of LTTE glorification: Namal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-42a0960c)
-- 2026-12-11 | `dailymirrorlk-0f36d042` | Japanese court orders govt. to pay 26Mn yen over death of detained Sri Lankan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-0f36d042)
-- 2026-12-11 | `dailymirrorlk-1289695f` | Chilli prices to come down soon as containers are cleared: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-11-dailymirrorlk-1289695f)
 
 ---
 

@@ -140543,5 +140543,126 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1797027291.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-7bef5f99",
+    "num": "dailyftlk-7bef5f99",
+    "date_str": "2026-12-12",
+    "description": "How Ajay Banga is refreshing World Bank to make it count",
+    "url_metadata": "https://www.ft.lk/columns/How-Ajay-Banga-is-refreshing-World-Bank-to-make-it-count/4-801422",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797027574.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-19279ef5",
+    "num": "dailyftlk-19279ef5",
+    "date_str": "2026-12-12",
+    "description": "US and Sri Lanka strengthen cooperation to combat maritime drug trafficking",
+    "url_metadata": "https://www.ft.lk/news/US-and-Sri-Lanka-strengthen-cooperation-to-combat-maritime-drug-trafficking/56-801433",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797029179.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-c65e7a0d",
+    "num": "dailyftlk-c65e7a0d",
+    "date_str": "2026-12-12",
+    "description": "Pathfinder Foundation discusses ways to boost Australia-SL ties with envoy",
+    "url_metadata": "https://www.ft.lk/news/Pathfinder-Foundation-discusses-ways-to-boost-Australia-SL-ties-with-envoy/56-801434",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797029328.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-c790d452",
+    "num": "dailyftlk-c790d452",
+    "date_str": "2026-12-12",
+    "description": "Capacity building program for 40 Lankan civil service officers in India",
+    "url_metadata": "https://www.ft.lk/news/Capacity-building-program-for-40-Lankan-civil-service-officers-in-India/56-801435",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797029452.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-38418570",
+    "num": "dailyftlk-38418570",
+    "date_str": "2026-12-12",
+    "description": "French \u2013 Sri Lankan RCMS a \u2018flagship\u2019 of cooperation: Richou",
+    "url_metadata": "https://www.ft.lk/news/French-Sri-Lankan-RCMS-a-flagship-of-cooperation-Richou/56-801436",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797029620.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-eec67f1a",
+    "num": "dailyftlk-eec67f1a",
+    "date_str": "2026-12-12",
+    "description": "Heritage of Ceylon Tea celebrated in Netherlands to mark 75 years of diplomatic ties",
+    "url_metadata": "https://www.ft.lk/business/Heritage-of-Ceylon-Tea-celebrated-in-Netherlands-to-mark-75-years-of-diplomatic-ties/34-801437",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797029968.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-47aef1f6",
+    "num": "dailyftlk-47aef1f6",
+    "date_str": "2026-12-12",
+    "description": "Sri Lanka participates at FoodAg 2026 in Pakistan",
+    "url_metadata": "https://www.ft.lk/business/Sri-Lanka-participates-at-FoodAg-2026-in-Pakistan/34-801438",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797030046.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-6afe08ef",
+    "num": "dailyftlk-6afe08ef",
+    "date_str": "2026-12-12",
+    "description": "Cinnamon Colombo Hotels and City of Dreams Sri Lanka woo New Zealanders",
+    "url_metadata": "https://www.ft.lk/business/Cinnamon-Colombo-Hotels-and-City-of-Dreams-Sri-Lanka-woo-New-Zealanders/34-801439",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797030167.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-e1f5520d",
+    "num": "dailyftlk-e1f5520d",
+    "date_str": "2026-12-12",
+    "description": "Sri Lanka Expo 2027 showcases in Kathmandu",
+    "url_metadata": "https://www.ft.lk/business/Sri-Lanka-Expo-2027-showcases-in-Kathmandu/34-801440",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797030264.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailyftlk-c5a9e471",
+    "num": "dailyftlk-c5a9e471",
+    "date_str": "2026-12-12",
+    "description": "Bar releases AI guidelines for legal profession",
+    "url_metadata": "https://www.ft.lk/news/Bar-releases-AI-guidelines-for-legal-profession/56-801441",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797030404.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-dde5637a",
+    "num": "dailymirrorlk-dde5637a",
+    "date_str": "2026-12-12",
+    "description": "England drawn with Colombia for 2027 Women\u2019s World Cup",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/England-drawn-with-Colombia-for-2027-Womens-World-Cup/108-357100",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797033749.0
   }
 ]
