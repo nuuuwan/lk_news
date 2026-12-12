@@ -141756,6 +141756,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-12-virakesarilk-03ba6ed3",
+    "num": "virakesarilk-03ba6ed3",
+    "date_str": "2026-12-12",
+    "description": "\u0b9c\u0ba9\u0bbe\u0ba4\u0bbf\u0baa\u0ba4\u0bbf \u0b85\u0ba8\u0bc1\u0bb0\u0b95\u0bc1\u0bae\u0bbe\u0bb0 \u0ba4\u0bbf\u0bb8\u0bbe\u0ba8\u0bbe\u0baf\u0b95\u0bcd\u0b95 \u0baa\u0bbf\u0bb0\u0bc7\u0b9a\u0bbf\u0bb2\u0bcd \u0bb5\u0bbf\u0b9c\u0baf\u0bae\u0bcd : \u0b87\u0bb0\u0bc1 \u0ba8\u0bbe\u0b9f\u0bc1\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0b87\u0b9f\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0bb5\u0bbf\u0bb5\u0b9a\u0bbe\u0baf\u0baa\u0bcd \u0baa\u0bc1\u0bb0\u0bbf\u0ba8\u0bcd\u0ba4\u0bc1\u0ba3\u0bb0\u0bcd\u0bb5\u0bc1 \u0b92\u0baa\u0bcd\u0baa\u0ba8\u0bcd\u0ba4\u0bae\u0bcd \u0b95\u0bc8\u0b9a\u0bcd\u0b9a\u0bbe\u0ba4\u0bcd\u0ba4\u0bc1!",
+    "url_metadata": "https://www.virakesari.lk/article/270066",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797063180.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-12-virakesarilk-681680f7",
     "num": "virakesarilk-681680f7",
     "date_str": "2026-12-12",
@@ -142086,6 +142097,50 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-12-virakesarilk-0ae2679b",
+    "num": "virakesarilk-0ae2679b",
+    "date_str": "2026-12-12",
+    "description": "\u0b9a\u0bb0\u0bcd\u0bb5\u0ba4\u0bc7\u0b9a \u0ba8\u0bbe\u0ba3\u0baf \u0ba8\u0bbf\u0ba4\u0bbf\u0baf\u0bae\u0bbf\u0ba9\u0bcd\u0bb1\u0bbf \u0b85\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0b86\u0ba3\u0bcd\u0b9f\u0bc1 2.2 \u0b85\u0bae\u0bc6\u0bb0\u0bbf\u0b95\u0bcd\u0b95  \u0baa\u0bbf\u0bb2\u0bcd\u0bb2\u0bbf\u0baf\u0ba9\u0bcd \u0b9f\u0bca\u0bb2\u0bb0\u0bcd   \u0ba4\u0bbf\u0bb0\u0b9f\u0bcd\u0b9f \u0ba8\u0bc7\u0bb0\u0bbf\u0b9f\u0bc1\u0bae\u0bcd  : \u0bb9\u0bb0\u0bcd\u0bb7 \u0b9f\u0bbf \u0b9a\u0bbf\u0bb2\u0bcd\u0bb5\u0bbe \u0b8e\u0b9a\u0bcd\u0b9a\u0bb0\u0bbf\u0b95\u0bcd\u0b95\u0bc8!",
+    "url_metadata": "https://www.virakesari.lk/article/270103",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797075960.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-virakesarilk-0a1605d9",
+    "num": "virakesarilk-0a1605d9",
+    "date_str": "2026-12-12",
+    "description": "\u0b95\u0bc1\u0bb0\u0bcd\u0b86\u0ba9\u0bbf\u0ba9\u0bcd \u0b95\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bcd\u0b95\u0bb3\u0bc8\u0ba4\u0bcd \u0ba4\u0bbf\u0bb0\u0bbf\u0baa\u0bc1\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bbf \u0b85\u0bb0\u0b9a\u0bbf\u0baf\u0bb2\u0bcd \u0b87\u0bb2\u0bbe\u0baa\u0ba4\u0bcd\u0ba4\u0bbf\u0bb1\u0bcd\u0b95\u0bc1\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0b95\u0bcd\u0b95\u0bc2\u0b9f\u0bbe\u0ba4\u0bc1 \u2013 \u0bae\u0bc1\u0b9c\u0bbf\u0baa\u0bc1\u0bb0\u0bcd \u0bb0\u0bb9\u0bcd\u0bae\u0bbe\u0ba9\u0bcd!",
+    "url_metadata": "https://www.virakesari.lk/article/270104",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797076080.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-virakesarilk-00b33921",
+    "num": "virakesarilk-00b33921",
+    "date_str": "2026-12-12",
+    "description": "\u0b87\u0bb2\u0b99\u0bcd\u0b95\u0bc8 \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b89\u0baf\u0bbf\u0bb0\u0bbf\u0baf\u0bb2\u0bcd \u0ba4\u0bb0\u0bb5\u0bc1\u0b95\u0bb3\u0bc8 \u0b87\u0ba8\u0bcd\u0ba4\u0bbf\u0baf\u0bbe\u0bb5\u0bbf\u0b9f\u0bae\u0bcd \u0b95\u0bc8\u0baf\u0bb3\u0bbf\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf \u2013 \u0bb5\u0b9a\u0ba8\u0bcd\u0ba4 \u0bae\u0bc1\u0ba4\u0bb2\u0bbf\u0b95\u0bc7 \u0b95\u0bc1\u0bb1\u0bcd\u0bb1\u0b9a\u0bcd\u0b9a\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1",
+    "url_metadata": "https://www.virakesari.lk/article/270105",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797076320.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-virakesarilk-0785bda2",
+    "num": "virakesarilk-0785bda2",
+    "date_str": "2026-12-12",
+    "description": "\u0b9c\u0ba9\u0bbe\u0ba4\u0bbf\u0baa\u0ba4\u0bbf \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0baa\u0bca\u0ba4\u0bc1\u0ba4\u0bcd \u0ba4\u0bc7\u0bb0\u0bcd\u0ba4\u0bb2\u0bcd\u0b95\u0bb3\u0bc8 \u0b92\u0bb0\u0bc7 \u0ba8\u0bc7\u0bb0\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0ba8\u0b9f\u0ba4\u0bcd\u0ba4 \u0baf\u0bcb\u0b9a\u0ba9\u0bc8 : \u0baa\u0bbe\u0bb0\u0bbe\u0bb3\u0bc1\u0bae\u0ba9\u0bcd\u0bb1\u0b95\u0bcd \u0b95\u0bc1\u0bb4\u0bc1\u0bb5\u0bbf\u0bb2\u0bcd \u0bb5\u0bbf\u0bb5\u0bbe\u0ba4\u0bae\u0bcd!",
+    "url_metadata": "https://www.virakesari.lk/article/270106",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797076440.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-12-dailymirrorlk-c375aaae",
     "num": "dailymirrorlk-c375aaae",
     "date_str": "2026-12-12",
@@ -142116,5 +142171,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797091317.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-93d77799",
+    "num": "dailymirrorlk-93d77799",
+    "date_str": "2026-12-12",
+    "description": "At least 11 dead, hundreds injured, in Serbian explosives factory blast",
+    "url_metadata": "https://www.dailymirror.lk/international/At-least-11-dead-hundreds-injured-in-Serbian-explosives-factory-blast/107-357174",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797094367.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-1c16da4f",
+    "num": "dailymirrorlk-1c16da4f",
+    "date_str": "2026-12-12",
+    "description": "No compromise on drinking water quality, NWSDB says",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/No-compromise-on-drinking-water-quality-NWSDB-says/108-357175",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797095206.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-3518607a",
+    "num": "dailymirrorlk-3518607a",
+    "date_str": "2026-12-12",
+    "description": "Belgium\u2019s prime minister resigns after failed budget negotiations",
+    "url_metadata": "https://www.dailymirror.lk/international/Belgiums-prime-minister-resigns-after-failed-budget-negotiations/107-357176",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797095383.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-55e296bb",
+    "num": "dailymirrorlk-55e296bb",
+    "date_str": "2026-12-12",
+    "description": "Residents in Seruvila, Muttur told to evacuate",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Residents-in-Seruvila-Muttur-told-to-evacuate/108-357177",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797095682.0
   }
 ]

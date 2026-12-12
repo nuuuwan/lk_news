@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-12 21:51:53",
-  "n_docs": 138864,
+  "time_updated": "2026-12-12 23:54:20",
+  "n_docs": 138873,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138864,
+  "n_docs_with_text": 138873,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-12",
-  "dataset_size": 2143377071,
+  "dataset_size": 2143777571,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "si",
     "ta",
-    "en",
-    "si"
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-12-dailymirrorlk-eba234d7",
-    "num": "dailymirrorlk-eba234d7",
+    "doc_id": "2026-12-12-dailymirrorlk-55e296bb",
+    "num": "dailymirrorlk-55e296bb",
     "date_str": "2026-12-12",
-    "description": "Avengers: Doomsday: More than half of Colombo\u2019s opening-day seats gone, five days before release",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Avengers-Doomsday-More-than-half-of-Colombos-opening-day-seats-gone-five-days-before-release/108-357171",
+    "description": "Residents in Seruvila, Muttur told to evacuate",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Residents-in-Seruvila-Muttur-told-to-evacuate/108-357177",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797091317.0
+    "time_ut": 1797095682.0
   }
 }
