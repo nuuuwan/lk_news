@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--12_17:56:10-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--12_19:53:07-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,845** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-12**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,846** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-12**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-12-dailymirrorlk-67fc2334",
-    "num": "dailymirrorlk-67fc2334",
+    "doc_id": "2026-12-12-dailymirrorlk-c375aaae",
+    "num": "dailymirrorlk-c375aaae",
     "date_str": "2026-12-12",
-    "description": "Former Sri Lankan Ambassador congratulates Kenya on 63rd Independence Anniversary",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-Sri-Lankan-Ambassador-congratulates-Kenya-on-63rd-Independence-Anniversary/108-357167",
+    "description": "Vavuniya to get IT Park, new housing projects under Rs. 5.4 billion urban development plan",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vavuniya-to-get-IT-Park-new-housing-projects-under-Rs-5-4-billion-urban-development-plan/108-357169",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797075848.0
+    "time_ut": 1797083008.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-12 | `dailymirrorlk-c375aaae` | Vavuniya to get IT Park, new housing projects under Rs. 5.4 billion urban development plan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-c375aaae)
 - 2026-12-12 | `dailymirrorlk-67fc2334` | Former Sri Lankan Ambassador congratulates Kenya on 63rd Independence Anniversary | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-67fc2334)
 - 2026-12-12 | `dailymirrorlk-483dd182` | Bus catches fire near Kahathuduwa entrance to Southern Expressway | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-483dd182)
 - 2026-12-12 | `dailymirrorlk-7c93be2f` | Pope Leo XIV expected to visit Asia in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-7c93be2f)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-12 | `virakesarilk-ae45067a` | ஏலத்தில் சாதனை விலைக்கு விற்பனையான நெப்போலியனின் வரலாற்றுச் சிறப்புமிக்க வாள் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-ae45067a)
 - 2026-12-12 | `virakesarilk-74cef4e1` | மக்களின் வாழ்க்கையில் நெருக்கடி தொடர்கிறது : உலகளாவிய பொருளாதார அதிர்ச்சிகளுக்கு மத்தியில் இலங்கையின் பணவீக்கத்தைக் கட்டுப்படுத்துவது அவசியம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-74cef4e1)
 - 2026-12-12 | `virakesarilk-13bf83aa` | இலங்கை கிரிக்கெட் சட்டமூலத்திற்கு சபாநாயகர் சான்றுரையளிப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-13bf83aa)
-- 2026-12-12 | `virakesarilk-f0998e2f` | பிரதமர் மோடியின் கனடா விஜயத்தை முன்னிட்டு இந்திய தேசியக் கொடியின் வர்ணங்களில் ஒளிரூட்டப்பட்ட நயாகரா நீர்வீழ்ச்சி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-f0998e2f)
 
 ---
 
