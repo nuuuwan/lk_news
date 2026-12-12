@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--12_11:57:45-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--12_13:56:56-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,790** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-12**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,816** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-12**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-12-virakesarilk-ebda3932",
-    "num": "virakesarilk-ebda3932",
+    "doc_id": "2026-12-12-dailymirrorlk-a7fdde8d",
+    "num": "dailymirrorlk-a7fdde8d",
     "date_str": "2026-12-12",
-    "description": "\u0b95\u0ba8\u0bcd\u0ba4\u0baa\u0bcd\u0baa\u0bb3\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0bae\u0bcb\u0b9f\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd \u0b9a\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb3\u0bcd - \u0b9a\u0bbf\u0bb1\u0bbf\u0baf \u0bb2\u0bca\u0bb1\u0bbf \u0ba8\u0bc7\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0ba8\u0bc7\u0bb0\u0bcd \u0bae\u0bcb\u0ba4\u0bbf \u0bb5\u0bbf\u0baa\u0ba4\u0bcd\u0ba4\u0bc1",
-    "url_metadata": "https://www.virakesari.lk/article/270050",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1797055980.0
+    "description": "Ceylon Chamber welcomes progress on Sri Lanka\u2019s National Digital Identity Programme",
+    "url_metadata": "https://www.dailymirror.lk/business/Ceylon-Chamber-welcomes-progress-on-Sri-Lankas-National-Digital-Identity-Programme/215-357139",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797061571.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
-- 2026-12-12 | `virakesarilk-ebda3932` | கந்தப்பளையில் மோட்டார் சைக்கிள் - சிறிய லொறி நேருக்கு நேர் மோதி விபத்து | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-ebda3932)
-- 2026-12-12 | `virakesarilk-0b43292f` | புளூ ஸ்டார் கழகத்தை வீழ்த்தும் குறிக்கோளுடன் களம் இறங்குகிறது கலம்போ எவ்சி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-0b43292f)
-- 2026-12-12 | `virakesarilk-d68ab41e` | கொழும்புத் துறைமுகத்தில் 323 கொள்கலன்கள் விடுவிக்கப்பட்ட விவகாரம்: பாராளுமன்ற செயற்குழுவின் காலம் நீடிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-d68ab41e)
-- 2026-12-12 | `virakesarilk-925fe538` | ஹம்பாந்தோட்டையில் குழிக்குள் வீழ்ந்த காட்டு யானை பாதுகாப்பாக மீட்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-925fe538)
-- 2026-12-12 | `virakesarilk-e31b5ba1` | கட்டுநாயக்க விமான நிலையத்தில் போதைப்பொருட்களுடன் மலேசியப் பெண் கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-e31b5ba1)
-- 2026-12-12 | `virakesarilk-f5db35ce` | மாகாண சபைத் தேர்தலை மேலும் ஒத்திவைப்பது மக்களின் வாக்குரிமையை மீறும் செயல் – சஜித் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-f5db35ce)
-- 2026-12-12 | `virakesarilk-2692b774` | அமெரிக்காவின் மில்வாக்கி இஸ்லாமிய மையத்தில் துப்பாக்கிச் சூடு: இருவர் உயிரிழப்பு; ஒருவர் காயம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-2692b774)
-- 2026-12-12 | `virakesarilk-6ad24cfe` | மாகாண சபைத் தேர்தல் முறைமை தொடர்பான பாராளுமன்ற விசேட செயற்குழுவின் காலம் நீடிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-6ad24cfe)
-- 2026-12-12 | `virakesarilk-b6b1e210` | காட்டு யானையிடமிருந்து தப்பிக்க வாவிக்குள் குதித்தவர் உயிரிழப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-b6b1e210)
-- 2026-12-12 | `virakesarilk-e52267ef` | நுகர்வோர் உரிமை மற்றும் உணவுப் பாதுகாப்பு விதிமீறல்: கொழும்பிலுள்ள சீன உணவகத்திற்கு நீதிமன்றம் அபராதம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-e52267ef)
-- 2026-12-12 | `dailymirrorlk-394bddd0` | Six Food Act violations shut down Vavuniya Hospital canteen until December 28 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-394bddd0)
-- 2026-12-12 | `virakesarilk-bc5fa65b` | நாட்டின் பல பகுதிகளில் பொலிஸார் அதிரடி நடவடிக்கை: ஐஸ் போதைப்பொருளுடன் நால்வர் சிக்கினர் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-bc5fa65b)
-- 2026-12-12 | `virakesarilk-0708d47c` | மன்னார் சாந்திபுரத்தில் பாதுகாப்பற்ற முறையில் வீசப்படும் இறந்த மிருகங்களின் உடல்கள் – மக்கள் விசனம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-0708d47c)
-- 2026-12-12 | `dailymirrorlk-437b03f8` | Sri Lanka Cricket Bill becomes law | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-437b03f8)
-- 2026-12-12 | `virakesarilk-1fc48692` | உலக சந்தையில் எண்ணெய் விலை வீழ்ச்சி: இலங்கையின் எரிபொருள் இறக்குமதிச் செலவுகள் குறைய வாய்ப்பு ? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-1fc48692)
-- 2026-12-12 | `virakesarilk-cd109a72` | மத்துகமவில் மர்மமான முறையில் கொலை செய்யப்பட்ட 30 வயது நபர் – சந்தேகநபர்களைத் தேடும் பொலிஸார் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-cd109a72)
-- 2026-12-12 | `virakesarilk-03ec3845` | உள்நாட்டு டின் மீன் உற்பத்திக்கான வெற் வரியை நீக்குமாறு அரசாங்கத்திடம் கோரிக்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-03ec3845)
-- 2026-12-12 | `virakesarilk-2d88457e` | சோமாவதி வனப்பகுதியில் வெள்ளத்தில் சிக்கிய 7 பேர் பாதுகாப்பாக மீட்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-2d88457e)
-- 2026-12-12 | `dailymirrorlk-9cd512f6` | Wild honey hunt turns into flood ordeal for seven | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-9cd512f6)
-- 2026-12-12 | `virakesarilk-ba3025aa` | கொழும்பு துறைமுக நகர கடலில் தவறி வீழ்ந்த நபர் உயிரிழப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-ba3025aa)
+- 2026-12-12 | `dailymirrorlk-a7fdde8d` | Ceylon Chamber welcomes progress on Sri Lanka’s National Digital Identity Programme | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-a7fdde8d)
+- 2026-12-12 | `dailymirrorlk-d1d09cb5` | Sri Lanka and Italy to strengthen business ties through new MoU | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-d1d09cb5)
+- 2026-12-12 | `dailymirrorlk-c3c21698` | India-Sri Lanka infrastructure and urban development study tour opens new investment opportunities | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-c3c21698)
+- 2026-12-12 | `dailymirrorlk-ff35c24e` | Tea offerings rise; low-grown prices hold firm | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-ff35c24e)
+- 2026-12-12 | `dailymirrorlk-1c11626e` | Sunshine Holdings takes 75% effective stake in agri-exporter JAPC | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-1c11626e)
+- 2026-12-12 | `dailymirrorlk-6d744406` | Secondary market remains exceptionally dormant amid T-bond auction | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-6d744406)
+- 2026-12-12 | `dailymirrorlk-6ea77ed8` | Parliament grants extensions to three select committees | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-6ea77ed8)
+- 2026-12-12 | `dailymirrorlk-dd76ffb4` | Week ends in green | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-dd76ffb4)
+- 2026-12-12 | `dailymirrorlk-6d66e158` | Melsta Hospitals holds 1st major health camp for plantation families | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-6d66e158)
+- 2026-12-12 | `dailymirrorlk-2840ebd6` | ComBank-employees rebuild cyclone-ravaged school | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-2840ebd6)
+- 2026-12-12 | `dailymirrorlk-f635766e` | Cloud Security Alliance appoints new board for Sri Lanka Chapter | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-f635766e)
+- 2026-12-12 | `dailymirrorlk-94e95a62` | Amana Bank rewards Grade 5 Scholarship exam island 1st | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-94e95a62)
+- 2026-12-12 | `dailymirrorlk-44519f78` | Elegant Smockers partners with OrphanCare | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-44519f78)
+- 2026-12-12 | `dailymirrorlk-aabd76bc` | Roshan and Umaria renew commitment as SOS Children’s Villages Sri Lanka Ambassadors | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-aabd76bc)
+- 2026-12-12 | `dailymirrorlk-685f2e74` | WCIC Santa’s Village 2026 brings Christmas cheer with a purpose | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-685f2e74)
+- 2026-12-12 | `dailymirrorlk-8aa47a89` | Northeast monsoon reactivates; fresh rainfall expected from Dec. 18 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-8aa47a89)
+- 2026-12-12 | `dailymirrorlk-80c26349` | Ceylinco Life Toastmasters Club wins ‘Golden Club Award’ for 2nd consecutive year | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-80c26349)
+- 2026-12-12 | `dailymirrorlk-66272393` | ‘Sounds of the Season 02’ - An evening of music, fellowship and spirit of giving | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-66272393)
+- 2026-12-12 | `dailymirrorlk-a425d24b` | Christmas by the Coast, New Year by the Sea at Pullman Bentota Resort & Spa | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-a425d24b)
+- 2026-12-12 | `dailymirrorlk-e6bd793d` | Goldi Sands Hotel lights up the magic of Christmas | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-e6bd793d)
 
 ---
 
