@@ -141830,5 +141830,82 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1797069360.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-48348844",
+    "num": "dailymirrorlk-48348844",
+    "date_str": "2026-12-12",
+    "description": "Registered political parties propose holding presidential, general elections together",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Registered-political-parties-propose-holding-presidential-general-elections-together/108-357161",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797071052.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-74e86f12",
+    "num": "dailymirrorlk-74e86f12",
+    "date_str": "2026-12-12",
+    "description": "Sri Lanka\u2019s real economic growth is only 4.4%: Harsha claims",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-real-economic-growth-is-only-4-4-Harsha-claims/108-357162",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797072599.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-ae022229",
+    "num": "dailymirrorlk-ae022229",
+    "date_str": "2026-12-12",
+    "description": "Presidential and General Elections could be held together to cut costs",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Presidential-and-General-Elections-could-be-held-together-to-cut-costs/108-357163",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797073108.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-7ab92fa6",
+    "num": "dailymirrorlk-7ab92fa6",
+    "date_str": "2026-12-12",
+    "description": "Showers expected in several provinces as misty conditions likely tomorrow morning",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Showers-expected-in-several-provinces-as-misty-conditions-likely-tomorrow-morning/108-357164",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797073943.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-7c93be2f",
+    "num": "dailymirrorlk-7c93be2f",
+    "date_str": "2026-12-12",
+    "description": "Pope Leo XIV expected to visit Asia in 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Pope-Leo-XIV-expected-to-visit-Asia-in-2027/108-357165",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797074160.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-483dd182",
+    "num": "dailymirrorlk-483dd182",
+    "date_str": "2026-12-12",
+    "description": "Bus catches fire near Kahathuduwa entrance to Southern Expressway",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bus-catches-fire-near-Kahathuduwa-entrance-to-Southern-Expressway/108-357166",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797074844.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-67fc2334",
+    "num": "dailymirrorlk-67fc2334",
+    "date_str": "2026-12-12",
+    "description": "Former Sri Lankan Ambassador congratulates Kenya on 63rd Independence Anniversary",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-Sri-Lankan-Ambassador-congratulates-Kenya-on-63rd-Independence-Anniversary/108-357167",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797075848.0
   }
 ]
