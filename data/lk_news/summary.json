@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-13 06:09:54",
-  "n_docs": 138873,
+  "time_updated": "2026-12-13 07:58:53",
+  "n_docs": 138875,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138873,
+  "n_docs_with_text": 138875,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
-  "date_str_max": "2026-12-12",
-  "dataset_size": 2143939140,
+  "date_str_max": "2026-12-13",
+  "dataset_size": 2143942828,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-12-dailymirrorlk-55e296bb",
-    "num": "dailymirrorlk-55e296bb",
-    "date_str": "2026-12-12",
-    "description": "Residents in Seruvila, Muttur told to evacuate",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Residents-in-Seruvila-Muttur-told-to-evacuate/108-357177",
+    "doc_id": "2026-12-13-dailymirrorlk-375ed3ae",
+    "num": "dailymirrorlk-375ed3ae",
+    "date_str": "2026-12-13",
+    "description": "Kusal Mendis withdraws from IPL auction after record PSL deal",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kusal-Mendis-withdraws-from-IPL-auction-after-record-PSL-deal/108-357179",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797095682.0
+    "time_ut": 1797128507.0
   }
 }

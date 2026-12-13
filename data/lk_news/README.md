@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--13_06:10:27-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--13_07:59:36-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,873** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-12**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,875** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-13**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-12-dailymirrorlk-55e296bb",
-    "num": "dailymirrorlk-55e296bb",
-    "date_str": "2026-12-12",
-    "description": "Residents in Seruvila, Muttur told to evacuate",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Residents-in-Seruvila-Muttur-told-to-evacuate/108-357177",
+    "doc_id": "2026-12-13-dailymirrorlk-375ed3ae",
+    "num": "dailymirrorlk-375ed3ae",
+    "date_str": "2026-12-13",
+    "description": "Kusal Mendis withdraws from IPL auction after record PSL deal",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kusal-Mendis-withdraws-from-IPL-auction-after-record-PSL-deal/108-357179",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797095682.0
+    "time_ut": 1797128507.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-13 | `dailymirrorlk-375ed3ae` | Kusal Mendis withdraws from IPL auction after record PSL deal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-375ed3ae)
+- 2026-12-13 | `dailymirrorlk-32b25afe` | New Metro bus service connects Biyagama and Rathmalana | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-32b25afe)
 - 2026-12-12 | `dailymirrorlk-55e296bb` | Residents in Seruvila, Muttur told to evacuate | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-55e296bb)
 - 2026-12-12 | `dailymirrorlk-3518607a` | Belgium’s prime minister resigns after failed budget negotiations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-3518607a)
 - 2026-12-12 | `dailymirrorlk-1c16da4f` | No compromise on drinking water quality, NWSDB says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-1c16da4f)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-12 | `virakesarilk-7503d75b` | “கானி” சூறாவளி  வலுவிழந்தது – வளிமண்டலவியல் திணைக்களம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-7503d75b)
 - 2026-12-12 | `dailymirrorlk-483dd182` | Bus catches fire near Kahathuduwa entrance to Southern Expressway | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-483dd182)
 - 2026-12-12 | `virakesarilk-295b28ac` | இந்தோனேசியாவில் உள்ள தமிழ் அகதிகளை மூன்றாவது நாட்டுக்கு அனுப்ப நடவடிக்கை எடுக்க வேண்டும் – செல்வம் அடைக்கலநாதன் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-295b28ac)
-- 2026-12-12 | `virakesarilk-0faf2c34` | சிவனொளிபாதமலை யாத்திரைக் காலத்தை முன்னிட்டு பொதுச் சுகாதாரப் பரிசோதகர்கள் அதிரடிச் சோதனை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-0faf2c34)
-- 2026-12-12 | `virakesarilk-94ef76e3` | முகநூலில் உயிர்மாய்க்கப் போவதாக  மிரட்டல் விடுத்தவர் கைது! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-94ef76e3)
 
 ---
 
