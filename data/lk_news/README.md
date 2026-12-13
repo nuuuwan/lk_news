@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--13_07:59:36-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--13_09:54:39-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,875** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-13**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,877** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-13**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-13-dailymirrorlk-375ed3ae",
-    "num": "dailymirrorlk-375ed3ae",
+    "doc_id": "2026-12-13-dailymirrorlk-e03c44e6",
+    "num": "dailymirrorlk-e03c44e6",
     "date_str": "2026-12-13",
-    "description": "Kusal Mendis withdraws from IPL auction after record PSL deal",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kusal-Mendis-withdraws-from-IPL-auction-after-record-PSL-deal/108-357179",
+    "description": "Japanese national remanded over unruly behaviour at Katunayake Airport",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Japanese-national-remanded-over-unruly-behaviour-at-Katunayake-Airport/108-357181",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797128507.0
+    "time_ut": 1797133664.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-13 | `dailymirrorlk-e03c44e6` | Japanese national remanded over unruly behaviour at Katunayake Airport | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-e03c44e6)
+- 2026-12-13 | `dailymirrorlk-30a0ef8a` | President Anura Kumara Dissanayake to be chief guest at India’s Republic Day 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-30a0ef8a)
 - 2026-12-13 | `dailymirrorlk-375ed3ae` | Kusal Mendis withdraws from IPL auction after record PSL deal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-375ed3ae)
 - 2026-12-13 | `dailymirrorlk-32b25afe` | New Metro bus service connects Biyagama and Rathmalana | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-32b25afe)
 - 2026-12-12 | `dailymirrorlk-55e296bb` | Residents in Seruvila, Muttur told to evacuate | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-55e296bb)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-12 | `virakesarilk-18c9c4fb` | மன்னார் நகர சபை தவிசாளர் இரு பதவிகளிலிருந்தும் நீக்கம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-18c9c4fb)
 - 2026-12-12 | `virakesarilk-fd307b93` | குழாய் மூலம் விநியோகிக்கப்படும் குடிநீரின் தரத்தில் எவ்விதப் பிரச்சினையும் இல்லை : நீர் வழங்கல் சபை உறுதி! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-fd307b93)
 - 2026-12-12 | `virakesarilk-7503d75b` | “கானி” சூறாவளி  வலுவிழந்தது – வளிமண்டலவியல் திணைக்களம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-7503d75b)
-- 2026-12-12 | `dailymirrorlk-483dd182` | Bus catches fire near Kahathuduwa entrance to Southern Expressway | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-dailymirrorlk-483dd182)
-- 2026-12-12 | `virakesarilk-295b28ac` | இந்தோனேசியாவில் உள்ள தமிழ் அகதிகளை மூன்றாவது நாட்டுக்கு அனுப்ப நடவடிக்கை எடுக்க வேண்டும் – செல்வம் அடைக்கலநாதன் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-12-virakesarilk-295b28ac)
 
 ---
 

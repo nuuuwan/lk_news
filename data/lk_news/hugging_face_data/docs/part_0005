@@ -142237,5 +142237,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797128507.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-30a0ef8a",
+    "num": "dailymirrorlk-30a0ef8a",
+    "date_str": "2026-12-13",
+    "description": "President Anura Kumara Dissanayake to be chief guest at India\u2019s Republic Day 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-Anura-Kumara-Dissanayake-to-be-chief-guest-at-Indias-Republic-Day-2027/108-357180",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797129658.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-e03c44e6",
+    "num": "dailymirrorlk-e03c44e6",
+    "date_str": "2026-12-13",
+    "description": "Japanese national remanded over unruly behaviour at Katunayake Airport",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Japanese-national-remanded-over-unruly-behaviour-at-Katunayake-Airport/108-357181",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797133664.0
   }
 ]
