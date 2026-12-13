@@ -143018,5 +143018,38 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1797177360.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-31762882",
+    "num": "dailymirrorlk-31762882",
+    "date_str": "2026-12-13",
+    "description": "Mendis, Rathnayake centuries power Sri Lanka to record chase against India",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mendis-Rathnayake-centuries-power-Sri-Lanka-to-record-chase-against-India/108-357200",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797179621.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-9209abb0",
+    "num": "dailymirrorlk-9209abb0",
+    "date_str": "2026-12-13",
+    "description": "Entire US police department quits after officer tases 70-year-old woman",
+    "url_metadata": "https://www.dailymirror.lk/international/Entire-US-police-department-quits-after-officer-tases-70-year-old-woman/107-357201",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797181814.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-1d6118e8",
+    "num": "dailymirrorlk-1d6118e8",
+    "date_str": "2026-12-13",
+    "description": "Navy steps up flood relief operations",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Navy-steps-up-flood-relief-operations/110-357202",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797182250.0
   }
 ]
