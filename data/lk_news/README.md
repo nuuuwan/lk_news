@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--13_15:52:50-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--13_17:58:33-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,926** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-13**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,929** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-13**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-13-dailymirrorlk-d233597f",
-    "num": "dailymirrorlk-d233597f",
+    "doc_id": "2026-12-13-dailymirrorlk-1f01f45c",
+    "num": "dailymirrorlk-1f01f45c",
     "date_str": "2026-12-13",
-    "description": "Over 13,400 people affected by floods in Trincomalee",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-13-400-people-affected-by-floods-in-Trincomalee/108-357195",
+    "description": "CAA conducts 1,597 raids in 20 days, imposes Rs. 8.84 million in fines",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CAA-conducts-1-597-raids-in-20-days-imposes-Rs-8-84-million-in-fines/108-357198",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797153999.0
+    "time_ut": 1797163131.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-13 | `dailymirrorlk-1f01f45c` | CAA conducts 1,597 raids in 20 days, imposes Rs. 8.84 million in fines | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-1f01f45c)
+- 2026-12-13 | `dailymirrorlk-a4e321c4` | Imprisonment cannot break political leader’s backbone, says Mahinda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-a4e321c4)
+- 2026-12-13 | `dailymirrorlk-ba58a2c7` | The AI Brief: Can AI Run a Business? Meta’s New AI Gadget | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-ba58a2c7)
 - 2026-12-13 | `dailymirrorlk-d233597f` | Over 13,400 people affected by floods in Trincomalee | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-d233597f)
 - 2026-12-13 | `dailymirrorlk-55930ca5` | Sri Lanka elect to bowl as Nissanka returns for India ODI | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-55930ca5)
 - 2026-12-13 | `dailymirrorlk-7437347a` | Cardinal calls for halt to Katunayake cement factory construction | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-7437347a)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-13 | `virakesarilk-fd019706` | 100 செல்வாக்குமிக்க ஆளுமைகள் பட்டியலில் இடம்பிடித்த நயன்தாரா : சமந்தா, சாய் பல்லவி உள்ளிட்ட முன்னணிப் பெண்களுக்கும் கௌரவம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-fd019706)
 - 2026-12-13 | `virakesarilk-355cbfa7` | பெல்ஜியம் பிரதமர் பார்ட் டி வெவர் பதவி விலகினார் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-355cbfa7)
 - 2026-12-13 | `virakesarilk-7413d99a` | யாழ்ப்பாணத்தில் அரசாங்கத்தின் தொழிற்சங்க அடக்குமுறைகளுக்கு எதிராக ஆசிரியர் சங்கம் கவனயீர்ப்புப் போராட்டம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-7413d99a)
-- 2026-12-13 | `virakesarilk-1e4fc620` | சீரற்ற வானிலையால் 23 மாவட்டங்களைச் சேர்ந்த 90,000 பாதிப்பு ; ஒருவர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-1e4fc620)
-- 2026-12-13 | `dailymirrorlk-a54d58d9` | Sri Lanka and Indonesian navies hold first staff talks in Jakarta | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-a54d58d9)
-- 2026-12-13 | `dailymirrorlk-70bb5a22` | Unnichchai records highest rainfall of 94 mm in 24 hours | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-70bb5a22)
 
 ---
 

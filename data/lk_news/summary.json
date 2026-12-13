@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-13 15:51:44",
-  "n_docs": 138926,
+  "time_updated": "2026-12-13 17:57:43",
+  "n_docs": 138929,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 138926,
+  "n_docs_with_text": 138929,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-13",
-  "dataset_size": 2144688638,
+  "dataset_size": 2144714405,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-13-dailymirrorlk-d233597f",
-    "num": "dailymirrorlk-d233597f",
+    "doc_id": "2026-12-13-dailymirrorlk-1f01f45c",
+    "num": "dailymirrorlk-1f01f45c",
     "date_str": "2026-12-13",
-    "description": "Over 13,400 people affected by floods in Trincomalee",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-13-400-people-affected-by-floods-in-Trincomalee/108-357195",
+    "description": "CAA conducts 1,597 raids in 20 days, imposes Rs. 8.84 million in fines",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CAA-conducts-1-597-raids-in-20-days-imposes-Rs-8-84-million-in-fines/108-357198",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797153999.0
+    "time_ut": 1797163131.0
   }
 }

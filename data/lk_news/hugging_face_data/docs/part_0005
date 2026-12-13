@@ -142798,5 +142798,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797153999.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-ba58a2c7",
+    "num": "dailymirrorlk-ba58a2c7",
+    "date_str": "2026-12-13",
+    "description": "The AI Brief: Can AI Run a Business? Meta\u2019s New AI Gadget",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/The-AI-Brief-Can-AI-Run-a-Business-Metas-New-AI-Gadget/108-357196",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797160280.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-a4e321c4",
+    "num": "dailymirrorlk-a4e321c4",
+    "date_str": "2026-12-13",
+    "description": "Imprisonment cannot break political leader\u2019s backbone, says Mahinda",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Imprisonment-cannot-break-political-leaders-backbone-says-Mahinda/108-357197",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797161233.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-1f01f45c",
+    "num": "dailymirrorlk-1f01f45c",
+    "date_str": "2026-12-13",
+    "description": "CAA conducts 1,597 raids in 20 days, imposes Rs. 8.84 million in fines",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CAA-conducts-1-597-raids-in-20-days-imposes-Rs-8-84-million-in-fines/108-357198",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797163131.0
   }
 ]
