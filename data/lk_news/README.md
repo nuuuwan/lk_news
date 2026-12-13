@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--13_23:53:45-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--14_01:52:49-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,949** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-13**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,967** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-14**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-13-dailymirrorlk-1d6118e8",
-    "num": "dailymirrorlk-1d6118e8",
-    "date_str": "2026-12-13",
-    "description": "Navy steps up flood relief operations",
-    "url_metadata": "https://www.dailymirror.lk/caption-story/Navy-steps-up-flood-relief-operations/110-357202",
+    "doc_id": "2026-12-14-dailyftlk-f3775b90",
+    "num": "dailyftlk-f3775b90",
+    "date_str": "2026-12-14",
+    "description": "Parties propose top vote-winner takes Presidency, runner-up gets PM post",
+    "url_metadata": "https://www.ft.lk/news/Parties-propose-top-vote-winner-takes-Presidency-runner-up-gets-PM-post/56-801488",
     "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797182250.0
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797192699.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-14 | `dailyftlk-f3775b90` | Parties propose top vote-winner takes Presidency, runner-up gets PM post | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-f3775b90)
+- 2026-12-14 | `dailyftlk-f0861e85` | Republic of Korea Embassy Defence Attaché calls on Navy Commander | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-f0861e85)
+- 2026-12-14 | `dailyftlk-f813a9b9` | 97 years of service above self and now pinnacle: Rotary Institute 2026 in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-f813a9b9)
+- 2026-12-14 | `dailyftlk-6b5b0117` | Israel unseats Netanyahu,  Opposition Leader Eisenkot new PM | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-6b5b0117)
+- 2026-12-14 | `dailyftlk-4be871c0` | SriLankan Airlines FlySmiLes and Uber partner to unlock new benefits for travellers | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-4be871c0)
+- 2026-12-14 | `dailyftlk-a7dd3c09` | From tourist destination to luxury brands and experiences | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-a7dd3c09)
+- 2026-12-14 | `dailyftlk-65d6ed5b` | BMW delivers premium travel experience to Aitken Spence Travels through new fleet partnership | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-65d6ed5b)
+- 2026-12-14 | `dailyftlk-6097122b` | Nawaloka Hospitals PLC, Colombo, honoured with three national recognitions at CMA Excellence Awards 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-6097122b)
+- 2026-12-14 | `dailyftlk-678c0cb8` | RIUNIT expands international investment outreach through strategic engagement in UK and India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-678c0cb8)
+- 2026-12-14 | `dailyftlk-8be1284d` | OPA examines National Budget 2027: Path from economic stabilisation  to structural transformation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-8be1284d)
+- 2026-12-14 | `dailyftlk-c2b2958e` | How banks can shape future  of Sri Lanka’s financial ecosystem | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-c2b2958e)
+- 2026-12-14 | `dailyftlk-5091b6eb` | Fitch lifts world growth forecasts on AI boom as monetary tightening gathers pace | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-5091b6eb)
+- 2026-12-14 | `dailyftlk-6170e975` | Power sector reforms: Did Sri Lanka put structure before strategy? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-6170e975)
+- 2026-12-13 | `dailyftlk-a9bf8a0e` | Sri Lanka should seek IMF support once again | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailyftlk-a9bf8a0e)
+- 2026-12-13 | `dailyftlk-ed180d9d` | Credible fiscal adjustment can bring down rates; delay invites market-imposed pain: IMF | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailyftlk-ed180d9d)
+- 2026-12-13 | `dailyftlk-b3daefe7` | Sri Lanka still rated ‘repressed’ as activists, protesters detained and expression restricted across Asia in 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailyftlk-b3daefe7)
+- 2026-12-13 | `dailyftlk-1b7be5ed` | Lakshman Balasuriya and voids that never get filled | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailyftlk-1b7be5ed)
+- 2026-12-13 | `dailyftlk-00418b0b` | As Treasury moves in opposite direction, CBSL should expand monetary policy arsenal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailyftlk-00418b0b)
 - 2026-12-13 | `dailymirrorlk-1d6118e8` | Navy steps up flood relief operations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-1d6118e8)
 - 2026-12-13 | `dailymirrorlk-9209abb0` | Entire US police department quits after officer tases 70-year-old woman | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-9209abb0)
-- 2026-12-13 | `dailymirrorlk-31762882` | Mendis, Rathnayake centuries power Sri Lanka to record chase against India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-31762882)
-- 2026-12-13 | `virakesarilk-68d4d6a8` | இலக்கிய ஆளுமைகளுடன் நிகழ்ந்த ஐந்தாவது இலக்கியச் சந்திப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-68d4d6a8)
-- 2026-12-13 | `virakesarilk-3faf79e4` | டிஜிட்டல் தேசிய அடையாள அட்டைத் திட்டம்: இலங்கை மக்களின் தரவுகளை இந்தியாவிடம் ஒப்படைக்க முயற்சி – சீலரத்ன தேரர் குற்றச்சாட்டு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-3faf79e4)
-- 2026-12-13 | `virakesarilk-726c05eb` | வரவு செலவுத் திட்ட இறுதி விவாதத்துக்கு எதிராக திங்கட்கிழமை தொழிற்சங்கங்கள் போராட்டம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-726c05eb)
-- 2026-12-13 | `virakesarilk-dbd44d7d` | கனடாவுக்கு அனுப்புவதாகக் கூறி பண மோசடி: இருவருக்கு ஒன்றரை வருட கடூழிய சிறைத்தண்டனை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-dbd44d7d)
-- 2026-12-13 | `virakesarilk-b86d98f5` | இந்திய விமானப்படை அகாடமி பயிற்சி நிறைவு விழாவில் பிரதம விருந்தினராக இலங்கை விமானப்படைத் தளபதி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-b86d98f5)
-- 2026-12-13 | `dailymirrorlk-1f01f45c` | CAA conducts 1,597 raids in 20 days, imposes Rs. 8.84 million in fines | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-1f01f45c)
-- 2026-12-13 | `virakesarilk-9e8023ca` | வாழ்க்கைச் செலவு உயர்வு மற்றும் நெசவுத் தொழில் வீழ்ச்சி : சஜித் பிரேமதாச கடும் விமர்சனம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-9e8023ca)
-- 2026-12-13 | `virakesarilk-da6e64e9` | சீமெந்து தொழிற்சாலைக்கு எதிராக கர்தினால் மெல்கம் ரஞ்சித் ஆண்டகை தலைமையில் ஆர்ப்பாட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-da6e64e9)
-- 2026-12-13 | `virakesarilk-a3c9dd67` | பல்கலைக்கழக வெற்றிடங்களை நிரப்புதல் மற்றும் ஒரே நாளில் புதிய கல்வியாண்டை ஆரம்பிப்பது குறித்து பாராளுமன்ற உபகுழுவில் கவனம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-a3c9dd67)
-- 2026-12-13 | `dailymirrorlk-a4e321c4` | Imprisonment cannot break political leader’s backbone, says Mahinda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-a4e321c4)
-- 2026-12-13 | `dailymirrorlk-ba58a2c7` | The AI Brief: Can AI Run a Business? Meta’s New AI Gadget | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-ba58a2c7)
-- 2026-12-13 | `virakesarilk-5694b89e` | நாட்டின் பல மாவட்டங்களுக்கு மின்னல் தாக்கம் தொடர்பில் எச்சரிக்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-5694b89e)
-- 2026-12-13 | `virakesarilk-3d954b17` | வெள்ளத்தில் சிக்கிய வேதத்தீவு மக்கள் கடற்படையினரால் படகுகள் மூலம் பாதுகாப்பாக மீட்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-3d954b17)
-- 2026-12-13 | `virakesarilk-12eb38dc` | யாழ்ப்பாண மாநகரசபையின் செயற்பாடுகள் சந்தேகத்தை ஏற்படுத்தும் விதமாக இருப்பதாக உறுப்பினர்கள் குற்றச்சாட்டு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-12eb38dc)
-- 2026-12-13 | `virakesarilk-ba2ebe46` | களனியில் 189 கி.கி ஹெரோயின் கைப்பற்றல்;  பின்னணியில் 'தெஹிபாலே மல்லி' : உறவினர்கள் உட்பட 7 பேர் கைது! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-ba2ebe46)
-- 2026-12-13 | `virakesarilk-a2049c45` | இரண்டு மாதங்களில் கிலோவுக்கு 1,500 ரூபாவுக்கு மேல் அதிகரித்த செத்தல் மிளகாய் விலை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-a2049c45)
-- 2026-12-13 | `virakesarilk-208e2d02` | சாய்ந்தமருது, கல்முனை தேர்தல்கள் ; கட்சிகள் தீவிர வியூகம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-208e2d02)
 
 ---
 

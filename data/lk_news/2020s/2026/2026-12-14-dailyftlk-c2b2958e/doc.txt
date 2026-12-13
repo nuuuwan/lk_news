@@ -1,0 +1,77 @@
+How banks can shape future  of Sri Lanka’s financial ecosystem
+
+Sri Lanka has made considerable progress in bringing more people into the formal banking system. However, having a bank account does not necessarily mean that people are making full use of the financial services available to them
+
+A country's financial strength is not determined by the size of its banking sector, the profitability of its institutions or how advanced its technology is. It also depends on how well these institutions work together to support economic activity and create opportunities for individuals and businesses.
+
+For much of Sri Lanka’s economic history, banks have played a central role in connecting savings with investment. They have mobilised deposits, financed businesses, facilitated trade and supported the country's economic development. These functions remain important, but the role of banks is evolving as the financial services sector changes.
+
+The growth of capital markets, financial technology companies and digital payment systems is changing the way financial services are delivered. Customers no longer see banking, payments and investment as entirely separate activities. They increasingly expect to access these services easily, even when they are provided by different institutions. For banks, this creates an opportunity to look beyond traditional banking and work with other players in the financial sector to offer services that better meet customers' needs.
+
+Sri Lanka has made considerable progress in bringing more people into the formal banking system. However, having a bank account does not necessarily mean that people are making full use of the financial services available to them.
+
+The World Bank’s Global Findex 2025 data indicate that 80% of adult women and 83% of adult men in Sri Lanka had a financial account in 2024. Yet only 42% of women and 54% of men had used digital payments during the preceding year. The figures point to an important challenge: the next stage of financial inclusion should focus not just on access, but on whether people are using the financial services available to them.
+
+A salaried employee should be able to explore suitable investment opportunities without having to navigate unnecessarily complicated procedures. Similarly, a small business should be able to receive payments, manage its cash flow and access financing through services that work together.
+
+This calls for financial institutions to look beyond their own products and services and consider the wider financial needs of their customers. Banks are well placed to support this shift, given their established customer relationships, extensive distribution networks and experience in managing financial risk.
+
+Sri Lanka’s experience in developing payment infrastructure shows how collaboration between financial institutions can benefit the wider economy.
+
+Introduced in 2015, the Common Electronic Fund Transfer Switch (CEFTS) enabled customers to transfer funds between participating financial institutions in real time. Since then, initiatives such as LANKAQR, JustPay and GovPay have expanded the use of shared payment infrastructure to cover merchant payments, mobile transactions and payments to Government institutions. According to the Central Bank of Sri Lanka, CEFTS accounted for 55% of the total value of retail payments in 2025, up from 50% in the previous year.
+
+These developments are important for more than the growth in transaction volumes and values. They show how shared infrastructure and common standards can make the financial system work more efficiently. Similar principles could also be applied to other areas of Sri Lanka’s financial sector, including capital markets, insurance and investment management.
+
+Closer integration between these segments could reduce administrative inefficiencies, improve access to financial services and encourage greater participation in different forms of investment and financial activity. Banks would not need to take on the functions of other financial institutions to make this possible. Instead, they could work with other institutions, drawing on their respective areas of expertise to develop services that benefit customers and the wider economy.
+
+Across the world, financial institutions are increasingly working towards better interoperability, stronger collaboration and services that are more responsive to customer needs.
+
+Brazil offers a useful example. Its Open Finance framework allows customers to authorise the sharing of their financial information across regulated institutions, covering areas such as banking, credit, investments and foreign exchange. According to the Central Bank of Brazil, more than 700 institutions participate in the framework. By August 2026, it had recorded 145 million data-sharing authorisations.
+
+The idea is to give customers access to services and expertise from different financial institutions without limiting them to the offerings of a single provider. Sri Lanka does not need to adopt these models in their entirety. Differences in market size, regulatory frameworks, technological readiness and consumer behaviour must be considered when introducing international practices. However, the principles behind these models, including interoperability, customer choice, transparent information sharing and institutional accountability, are equally relevant to our financial sector.
+
+Banks have a responsibility to keep abreast of these developments, assess how they could be adapted to the local market and work with regulators and industry partners to introduce them responsibly.
+
+Digital transformation is often measured by the number of digital platforms introduced, customers registered or transactions shifted from physical channels. While these are useful indicators, they do not tell us how much value customers actually gain from these changes.
+
+A better measure would be whether digital services save customers time, make financial transactions simpler and provide the information they need to make decisions. Moving an inefficient process online does not automatically make it more efficient. In some cases, it simply shifts the administrative burden from the bank to the customer.
+
+Improving the customer experience requires banks to rethink how financial services are designed, delivered and connected. It also means recognising that customers have different needs and levels of digital literacy, financial knowledge and access to technology.
+
+Physical banking infrastructure and human interaction will continue to have an important place alongside digital channels, particularly in a country like Sri Lanka. The objective should be to provide customers with greater choice and convenience without compromising security, accessibility or the quality of service.
+
+Sri Lanka’s next phase of financial sector development will depend on the strength of individual institutions and how effectively they work together. As banks, we have a responsibility to help build a financial system that is more connected, efficient and responsive to the needs of the people and businesses it serves. The success of individual institutions should ultimately contribute to the strength of the wider financial system and the country's economic progress
+
+In Sri Lanka, where businesses have traditionally relied heavily on bank financing, a well-developed capital market can provide alternative sources of funding and support long-term economic growth.
+
+At the end of 2025, the market capitalisation of the Colombo Stock Exchange stood at Rs. 8.07 trillion, equivalent to 24.6% of GDP. Annual market turnover more than doubled to Rs. 1.23 trillion, while the number of CDS accounts surpassed one million for the first time.
+
+Capital markets also offer individuals opportunities to diversify their savings, build long-term wealth and invest in the growth of businesses. Their role therefore extends beyond helping companies raise capital .
+
+For banks, supporting capital market development is another way to strengthen the wider financial system. Their extensive customer networks and digital capabilities can help more people participate in the market by reducing procedural barriers and making regulated investment services easier to access.
+
+However, greater accessibility must go hand in hand with financial literacy and investor protection. The objective should be to empower individuals to make informed financial decisions that reflect their financial circumstances, long-term aspirations and appetite for risk.
+
+At People’s Bank, our operating philosophy is anchored in three interconnected priorities: putting the nation first, exercising leadership in digital banking and delivering a superior customer experience.
+
+Our nation-first approach requires us to consider the wider economic value of our institutional capabilities. Commercial success and national development are not competing objectives when a bank’s resources are deployed responsibly and productively. Similarly, we view digital leadership as a responsibility to introduce relevant innovations and make their benefits accessible to a broad cross-section of society.
+
+Our recent collaboration with Lanka Securities to integrate equity trading facilities into the People’s Pay application is one example of this approach. Customers can now access banking and equity investment services through a single platform, with the ability to open CDS accounts, transfer funds and view their investment portfolios. By bringing these services together, we are making it easier for customers to access different financial services while creating opportunities for further collaboration across the industry.
+
+Sri Lanka’s next phase of financial sector development will depend on the strength of individual institutions and how effectively they work together. As banks, we have a responsibility to help build a financial system that is more connected, efficient and responsive to the needs of the people and businesses it serves. The success of individual institutions should ultimately contribute to the strength of the wider financial system and the country's economic progress.
+
+(The writer is the Chief Executive Officer/General Manager, People’s Bank. He can be reached via [email protected])
+
+1. World Bank (2025). The Global Findex Database 2025: Connectivity and Financial Inclusion in the Digital Economy – Sri Lanka. https://microdata.worldbank.org/catalog/7979
+
+2. World Bank (2025). Digital Financial Services – Sri Lanka Country Profile. https://digitalfinance.worldbank.org/country/sri-lanka
+
+3. Central Bank of Sri Lanka (2026). Annual Economic Review 2025 – Condition of the Financial System. https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/publications/aer/2025/en/Full_Text.pdf
+
+4. Central Bank of Sri Lanka (2026). Financial Statements and Operations 2025 – Payments and Settlements. https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/publications/fsor/2025/en/financial_statements_operations_2025_e.pdf
+
+5. Banco Central do Brasil (2026). Open Finance – Framework, International Practices and Adoption Statistics. https://www.bcb.gov.br/en/financialstability/open_banking
+
+6. Ministry of Finance, Planning and Economic Development, Sri Lanka (2026). Final Budget Position Report 2025 – Chapter 2, Table 2.17: Movements in the Capital Market. https://www.treasury.gov.lk/api/file/078b4101-6964-4b72-b271-2cf60e3b56a1
+
+7. Colombo Stock Exchange (2026). Annual Report 2025 – Market Performance and Investor Participation. https://cdn.cse.lk/pdf/annual-reports/Annual-Report-2025.pdf
