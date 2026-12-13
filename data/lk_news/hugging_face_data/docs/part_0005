@@ -142460,6 +142460,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-80b6cf35",
+    "num": "dailymirrorlk-80b6cf35",
+    "date_str": "2026-12-13",
+    "description": "Over 90,000 affected by adverse weather in 23 districts",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-90-000-affected-by-adverse-weather-in-23-districts/108-357185",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797138611.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-13-dailymirrorlk-d102ad5b",
     "num": "dailymirrorlk-d102ad5b",
     "date_str": "2026-12-13",
@@ -142743,5 +142754,49 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1797147420.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-6b4dd8a0",
+    "num": "dailymirrorlk-6b4dd8a0",
+    "date_str": "2026-12-13",
+    "description": "Escaped tiger recaptured alive in India after a week on loose",
+    "url_metadata": "https://www.dailymirror.lk/international/Escaped-tiger-recaptured-alive-in-India-after-a-week-on-loose/107-357192",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797150313.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-7437347a",
+    "num": "dailymirrorlk-7437347a",
+    "date_str": "2026-12-13",
+    "description": "Cardinal calls for halt to Katunayake cement factory construction",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cardinal-calls-for-halt-to-Katunayake-cement-factory-construction/108-357193",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797151657.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-55930ca5",
+    "num": "dailymirrorlk-55930ca5",
+    "date_str": "2026-12-13",
+    "description": "Sri Lanka elect to bowl as Nissanka returns for India ODI",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-elect-to-bowl-as-Nissanka-returns-for-India-ODI/108-357194",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797153411.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-13-dailymirrorlk-d233597f",
+    "num": "dailymirrorlk-d233597f",
+    "date_str": "2026-12-13",
+    "description": "Over 13,400 people affected by floods in Trincomalee",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-13-400-people-affected-by-floods-in-Trincomalee/108-357195",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797153999.0
   }
 ]

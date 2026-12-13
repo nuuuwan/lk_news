@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--13_13:54:46-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--13_15:52:50-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,921** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-13**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**138,926** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-13**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-13-virakesarilk-f6dea6d7",
-    "num": "virakesarilk-f6dea6d7",
+    "doc_id": "2026-12-13-dailymirrorlk-d233597f",
+    "num": "dailymirrorlk-d233597f",
     "date_str": "2026-12-13",
-    "description": "\u0b95\u0bbe\u0bb2\u0bbf \u0b9a\u0bbf\u0bb1\u0bc8\u0b9a\u0bcd\u0b9a\u0bbe\u0bb2\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0ba8\u0bbf\u0bb2\u0bb5\u0bc1\u0bae\u0bcd \u0b87\u0b9f\u0ba8\u0bc6\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0b9f\u0bbf\u0baf\u0bc8\u0b95\u0bcd \u0b95\u0bc1\u0bb1\u0bc8\u0b95\u0bcd\u0b95 450 \u0b95\u0bc8\u0ba4\u0bbf\u0b95\u0bb3\u0bcd \u0baa\u0bc2\u0bb8\u0bbe \u0b9a\u0bbf\u0bb1\u0bc8\u0b9a\u0bcd\u0b9a\u0bbe\u0bb2\u0bc8\u0b95\u0bcd\u0b95\u0bc1 \u0b87\u0b9f\u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0bae\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/270144",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1797147420.0
+    "description": "Over 13,400 people affected by floods in Trincomalee",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-13-400-people-affected-by-floods-in-Trincomalee/108-357195",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797153999.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-13 | `dailymirrorlk-d233597f` | Over 13,400 people affected by floods in Trincomalee | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-d233597f)
+- 2026-12-13 | `dailymirrorlk-55930ca5` | Sri Lanka elect to bowl as Nissanka returns for India ODI | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-55930ca5)
+- 2026-12-13 | `dailymirrorlk-7437347a` | Cardinal calls for halt to Katunayake cement factory construction | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-7437347a)
+- 2026-12-13 | `dailymirrorlk-6b4dd8a0` | Escaped tiger recaptured alive in India after a week on loose | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-6b4dd8a0)
 - 2026-12-13 | `virakesarilk-f6dea6d7` | காலி சிறைச்சாலையில் நிலவும் இடநெருக்கடியைக் குறைக்க 450 கைதிகள் பூஸா சிறைச்சாலைக்கு இடமாற்றம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-f6dea6d7)
 - 2026-12-13 | `virakesarilk-5e793f1c` | கொட்டாவையில் சொகுசு வாகனத்தில் 252 கிராம் ஐஸ் போதைப்பொருளுடன் சந்தேகநபர் கைது! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-5e793f1c)
 - 2026-12-13 | `virakesarilk-ddd55572` | விமான நிலையத்தில் குழப்பம் விளைவித்த ஜப்பானியப் பிரஜை கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-ddd55572)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-13 | `virakesarilk-1e4fc620` | சீரற்ற வானிலையால் 23 மாவட்டங்களைச் சேர்ந்த 90,000 பாதிப்பு ; ஒருவர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-1e4fc620)
 - 2026-12-13 | `dailymirrorlk-a54d58d9` | Sri Lanka and Indonesian navies hold first staff talks in Jakarta | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-a54d58d9)
 - 2026-12-13 | `dailymirrorlk-70bb5a22` | Unnichchai records highest rainfall of 94 mm in 24 hours | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-dailymirrorlk-70bb5a22)
-- 2026-12-13 | `virakesarilk-4fc80b9b` | கௌசல்யா எம்.பி.க்கு எதி­ராக  நட­வ­டிக்கை எடுக்­கப்­ப­டுமா? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-4fc80b9b)
-- 2026-12-13 | `virakesarilk-7c7401d7` | நீரில் மூழ்கிய 03 வெளிநாட்டவர்கள் பொலிஸ் உயிர்காப்புப் பிரிவினரால் மீட்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-7c7401d7)
-- 2026-12-13 | `virakesarilk-75145a55` | க.பொ.த உயர்தரப் பரீட்சைப் பெறுபேறுகள் இரண்டு வாரங்களுக்குள் வெளியாகும் - பரீட்சைகள் திணைக்களம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-75145a55)
-- 2026-12-13 | `virakesarilk-2603ce5a` | எதிர்காலத்தை புதைக்கும் கிழக்குக்கரை அகழ்வுத்திட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-13-virakesarilk-2603ce5a)
 
 ---
 
