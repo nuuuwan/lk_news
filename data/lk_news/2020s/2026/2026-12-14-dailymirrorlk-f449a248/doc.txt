@@ -1,0 +1,69 @@
+SEC plans mid-2027 act amendment to bring virtual assets into regulated market
+
+First virtual asset class, likely tokenised equities, expected within about a year
+
+Top 50 companies sounded out on readiness; Malaysia to serve as benchmark
+
+SEC Chief says high tax rates hinder business as proposed crypto CGT draws criticism
+
+The Securities and Exchange Commission of Sri Lanka (SEC) is preparing to amend its governing legislation by mid-2027 to bring virtual assets within the regulated capital market, with tokenised equities expected to be the first such product, SEC Chairman Senior Professor Hareendra Dissabandara announced.
+
+Speaking at the SEC’s annual media event in Colombo last week, Prof. Dissabandara told reporters he expects at least one class of virtual asset to be introduced within roughly the next year.
+
+He explained that the current SEC Act does not allow the commission to introduce virtual assets.
+
+“I have a plan to amend the act in mid-2027 because we are in the process of working on that,” he noted. The amendment will bring virtual assets, commodities and a multi-asset class derivatives exchange within the regulatory perimeter, since the law cannot be revised every time a new instrument emerges.
+
+The SEC and Digital Economy Ministry are weighing whether to amend the SEC Act or enact a standalone law. The groundwork was laid on July 27, when the Cabinet named the SEC as the regulator of virtual assets and their service providers, working alongside the Central Bank of Sri Lanka (CBSL), Financial Intelligence Unit and Inland Revenue Department.
+
+The first draft of the legislation is now with the Legal Draftsman’s Department and Digital Economy Deputy Minister Eranga Weeraratne expects the proposed regulatory body to be fully operational by the third quarter of 2027.
+
+The commission will focus first on tokenisation, in which a security such as a listed share is represented as a digital token on a distributed ledger or what Prof. Dissabandara called “the same share in a virtual form”.
+
+Rather than prescribing products, the regulator has written to 50 companies, selected by extending the S&P Sri Lanka 20 index criteria, to gauge their readiness as potential issuers. The Colombo Stock Exchange (CSE) has also been asked which products it would list and trade.
+
+“Products are not the regulator’s products. Products are the company’s products,” Prof. Dissabandara stressed.
+
+Malaysia will serve as the benchmark, as Sri Lanka’s SEC Act is broadly similar to Malaysia’s, though he tempered expectations.
+
+“At a stretch, you can’t be seven-star. First at least two-star, three-star,” he explained, adding that virtual assets have not taken off in a big way even there.
+
+The shift will also require the CSE to migrate its market infrastructure onto blockchain, a sizeable capital outlay. On cybersecurity risks, he defended the measured pace.
+
+“You have to study first. That is why I am taking some time,” he reasoned.
+
+“We are not designing this programme for this generation. I think the target here should not be us but our next generation,” Prof. Dissabandara noted, adding that the 12 key capital market development projects were drawn up with Generation Alpha in mind.
+
+The challenge, he pointed out, is convincing young people, many of whom already trade crypto, to choose regulated capital market products instead. He acknowledged that the CSE’s mobile app does not yet match the experience the crypto platforms offer.
+
+The SEC must also build supervisory capacity it has not had before, he observed and the commission plans to bring in more IT expertise, including accountants and lawyers with IT skills.
+
+He also drew a clear line between virtual currencies, which fall under the CBSL and virtual assets, which come under the SEC.
+
+“I don’t have a mandate. And that is money,” he remarked of virtual currencies, describing them as a matter for the banking sector.
+
+The SEC’s preparations come as Sri Lanka lags several regional peers in bringing crypto into the regulated financial system. Resident cardholders are still barred from using debit or credit cards for virtual currency transactions under a 2021 direction.
+
+In remarks to Parliament, Deputy Finance Minister Dr. Anil Jayantha Fernando made clear that Sri Lanka recognises crypto assets neither as an asset class nor as a financial instrument.
+
+CBSL Governor Dr. Nandalal Weerasinghe has, however, acknowledged that owning crypto as an asset is not an offence.
+
+That stance is set to shift, as Weeraratne has indicated that the first phase of regulation will recognise virtual assets as an asset class, though not as a payment instrument.
+
+Elsewhere in the region, the regulators have moved towards licensing. Pakistan set up a statutory crypto regulator under its Virtual Assets Act in March 2026 and the banks there can now serve the licensed crypto firms after the central bank scrapped a 2018 ban.
+
+Vietnam is running a five-year pilot to license the crypto exchanges, with five firms picked for the first phase, while Malaysia saw the turnover on the regulated digital asset exchanges climb 23 percent to RM17.14 billion in 2025.
+
+However, India and Bangladesh sit at the more restrictive end. The Reserve Bank of India argued before a parliamentary committee in July 2026 against legalising virtual digital assets, while a Bangladesh Bank spokesman has signalled that the central bank is not warming to crypto for now.
+
+Asked whether a 30 percent tax on crypto gains was too high, Prof. Dissabandara was unequivocal.
+
+“Not only crypto, with a 30 percent tax you can’t do anything. To put it very simply, you can’t do business that way,” he replied.
+
+Budget 2027 seeks to bring digital and virtual assets, including cryptocurrencies, into the capital gains tax net from April 1, 2027. Individuals currently pay capital gains tax at a concessionary 15 percent, while companies pay 30 percent.
+
+The proposal has drawn criticism from several quarters. Opposition SLPP MP Namal Rajapaksa used a parliamentary debate last week to argue that taxing crypto gains at 30 percent before rules are in place could drive young traders and investors offshore.
+
+KPMG Sri Lanka Head of Tax and Regulatory Suresh Perera has also contended that adding crypto to the capital asset definition is no substitute for dedicated legislation.
+
+India taxes such gains at a flat 30 percent, while Thailand has exempted individuals’ crypto gains from tax until end-2029 for trades on licensed platforms.

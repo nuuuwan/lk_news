@@ -1,0 +1,17 @@
+CB Governor flags transparency test for AI in policymaking
+
+Central Bank of Sri Lanka (CBSL) Governor Dr. Nandalal Weerasinghe has signalled a growing role for artificial intelligence (AI) and machine learning in economic analysis and policymaking.
+
+He flagged transparency and accountability as the key test for bringing such tools into policy frameworks.
+
+Delivering the inaugural address at the CBSL’s 15th Annual International Research Conference in Colombo on December 11, Dr. Weerasinghe noted that the advances in machine learning and AI “are creating new possibilities for economic analysis and policy formulation”.
+
+He pointed out that tools such as text analytics and alternative data sources could complement conventional data sets. They could offer more timely insights into economic developments, better forecasting and earlier detection of economic vulnerabilities.
+
+The traditional econometric approaches, he stressed, would continue to provide the essential analytical foundation.
+
+Dr. Weerasinghe, however, framed the shift as one that raises important questions. He asked how the policymakers should distinguish signal from noise in data-rich environments and how AI and machine learning could be integrated into policy frameworks “while preserving transparency, accountability and robustness”.
+
+“The value of research ultimately lies not in methodological sophistication alone but in its ability to deepen our understanding of complex economic phenomena and improve policy outcomes,” he told the gathering. The conference programme reflected the shift. Two of the eight papers lined up for the day’s technical sessions applied the machine learning methods. One set out an explainable machine learning framework for assessing macroeconomic vulnerability, while the other used deep learning to forecast stock price direction in a frontier market. A third drew on alternative data, examining the link between digital search interest and tourism demand for Sri Lanka.
+
+Dr. Weerasinghe’s remarks follow a cautious line the Central Bank has taken on AI before. At its inaugural Reserve Management Conference in September, the CBSL took the view that the decisions should stay in human hands, arguing that the technology cannot do away with uncertainty or stand in for reserve managers. Its Financial Stability Review 2026, published in October, devoted a special note to AI adoption among the banks.  World Bank Deputy Chief Economist Dr. Ayhan Kose, who delivered the keynote address, struck a more sceptical note. Discussing the weak growth and jobs outlook for the developing economies, he observed that there is a growing idea that AI may “solve all of these problems”, before adding, “But there are questions there”. (NF)

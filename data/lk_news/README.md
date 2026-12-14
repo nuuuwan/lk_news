@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--14_12:08:17-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--14_13:57:26-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**138,985** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-14**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,007** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-14**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-14-dailymirrorlk-e007c61d",
-    "num": "dailymirrorlk-e007c61d",
+    "doc_id": "2026-12-14-dailymirrorlk-f857211e",
+    "num": "dailymirrorlk-f857211e",
     "date_str": "2026-12-14",
-    "description": "Trump to host new Israeli PM in Florida next week",
-    "url_metadata": "https://www.dailymirror.lk/international/Trump-to-host-new-Israeli-PM-in-Florida-next-week/107-357215",
+    "description": "Former State Timber Corporation Chairman arrested",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-State-Timber-Corporation-Chairman-arrested/108-357246",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797229118.0
+    "time_ut": 1797235361.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
-- 2026-12-14 | `dailymirrorlk-e007c61d` | Trump to host new Israeli PM in Florida next week | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-e007c61d)
-- 2026-12-14 | `dailymirrorlk-fded8d5c` | IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-fded8d5c)
-- 2026-12-14 | `dailymirrorlk-ad2c98e0` | Two Police Sergeants, businessman arrested over Rs. 15,000 bribe | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-ad2c98e0)
-- 2026-12-14 | `dailymirrorlk-00597b0b` | Meta apps experience disruptions as users report problems | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-00597b0b)
-- 2026-12-14 | `dailymirrorlk-82f8e7b6` | House of ‘Loku Patty’s’ slain brother set on fire | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-82f8e7b6)
-- 2026-12-14 | `dailymirrorlk-cbf25ee6` | At least 37 people killed after magnitude-5.8 earthquake strikes China | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-cbf25ee6)
-- 2026-12-14 | `dailymirrorlk-8c6a9fd2` | Atmospheric disturbance may develop into low-pressure system near Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-8c6a9fd2)
-- 2026-12-14 | `dailyftlk-f3775b90` | Parties propose top vote-winner takes Presidency, runner-up gets PM post | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-f3775b90)
-- 2026-12-14 | `dailyftlk-f0861e85` | Republic of Korea Embassy Defence Attaché calls on Navy Commander | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-f0861e85)
-- 2026-12-14 | `dailyftlk-f813a9b9` | 97 years of service above self and now pinnacle: Rotary Institute 2026 in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-f813a9b9)
-- 2026-12-14 | `dailyftlk-6b5b0117` | Israel unseats Netanyahu,  Opposition Leader Eisenkot new PM | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-6b5b0117)
-- 2026-12-14 | `dailyftlk-4be871c0` | SriLankan Airlines FlySmiLes and Uber partner to unlock new benefits for travellers | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-4be871c0)
-- 2026-12-14 | `dailyftlk-a7dd3c09` | From tourist destination to luxury brands and experiences | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-a7dd3c09)
-- 2026-12-14 | `dailyftlk-65d6ed5b` | BMW delivers premium travel experience to Aitken Spence Travels through new fleet partnership | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-65d6ed5b)
-- 2026-12-14 | `dailyftlk-6097122b` | Nawaloka Hospitals PLC, Colombo, honoured with three national recognitions at CMA Excellence Awards 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-6097122b)
-- 2026-12-14 | `dailyftlk-678c0cb8` | RIUNIT expands international investment outreach through strategic engagement in UK and India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-678c0cb8)
-- 2026-12-14 | `dailyftlk-8be1284d` | OPA examines National Budget 2027: Path from economic stabilisation  to structural transformation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-8be1284d)
-- 2026-12-14 | `dailyftlk-c2b2958e` | How banks can shape future  of Sri Lanka’s financial ecosystem | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-c2b2958e)
-- 2026-12-14 | `dailyftlk-5091b6eb` | Fitch lifts world growth forecasts on AI boom as monetary tightening gathers pace | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-5091b6eb)
-- 2026-12-14 | `dailyftlk-6170e975` | Power sector reforms: Did Sri Lanka put structure before strategy? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailyftlk-6170e975)
+- 2026-12-14 | `dailymirrorlk-f857211e` | Former State Timber Corporation Chairman arrested | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-f857211e)
+- 2026-12-14 | `dailymirrorlk-49ed219e` | Indian Ocean currents carry subcontinent arsenic to Sri Lanka’s coast - expert | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-49ed219e)
+- 2026-12-14 | `dailymirrorlk-f449a248` | SEC plans mid-2027 act amendment to bring virtual assets into regulated market | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-f449a248)
+- 2026-12-14 | `dailymirrorlk-fe6c7a1f` | Asia Asset Finance raises Rs.3bn as senior debentures oversubscribed | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-fe6c7a1f)
+- 2026-12-14 | `dailymirrorlk-337c98f2` | SEC’s Rs.250mn SME listing fund to operate as a revolving loan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-337c98f2)
+- 2026-12-14 | `dailymirrorlk-066305b6` | SEC Chief questions corporate citizenship of cash-rich firms shunning bourse | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-066305b6)
+- 2026-12-14 | `dailymirrorlk-7b241161` | Doctors among biggest scam victims; one sinks Rs.30mn: SEC Chief | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-7b241161)
+- 2026-12-14 | `dailymirrorlk-b6aace98` | SL an ‘innocent bystander’ in global imbalances but investment is bigger test: WB economist | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-b6aace98)
+- 2026-12-14 | `dailymirrorlk-3a7933b8` | President AKD’s Republic Day invitation should close chapter on JVP’s anti-India politics | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-3a7933b8)
+- 2026-12-14 | `dailymirrorlk-dfb789b0` | CB Governor flags transparency test for AI in policymaking | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-dfb789b0)
+- 2026-12-14 | `dailymirrorlk-d8f4ce73` | Rates ease despite policy hike as Treasury refuses costly borrowing | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-d8f4ce73)
+- 2026-12-14 | `dailymirrorlk-a195a3c4` | Malwatte Valley bets on high-density planting to rethink plantation model | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-a195a3c4)
+- 2026-12-14 | `dailymirrorlk-450f8fac` | The tax bill has arrived; But have we understood the debt problem? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-450f8fac)
+- 2026-12-14 | `dailymirrorlk-46ce2ea0` | Fitch assigns NDB Wealth Money Fund first-time ‘AA+f(lka)’ rating | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-46ce2ea0)
+- 2026-12-14 | `dailymirrorlk-9eb89848` | Alliance Finance-Micro Cars make vehicle ownership more accessible | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-9eb89848)
+- 2026-12-14 | `dailymirrorlk-104cfb05` | Singer-Hikvision offer 4G and solar camera solutions | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-104cfb05)
+- 2026-12-14 | `dailymirrorlk-b3309df2` | ComBank pledges catalytic role in  Sri Lanka’s transition to sustainability | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-b3309df2)
+- 2026-12-14 | `dailymirrorlk-9bc8f2d2` | Hemas Holdings among Forbes Asia’s Best Under a Billion again | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-9bc8f2d2)
+- 2026-12-14 | `dailymirrorlk-e0048092` | Campaign Agency of the Year Awards 2026 Media Factory wins Silver on its debut | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-e0048092)
+- 2026-12-14 | `dailymirrorlk-70393e13` | Dialog introduces Meari smart camera portfolio | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-70393e13)
 
 ---
 
