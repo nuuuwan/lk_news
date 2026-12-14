@@ -143887,5 +143887,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797247134.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-b79161f9",
+    "num": "dailymirrorlk-b79161f9",
+    "date_str": "2026-12-14",
+    "description": "Namal\u2019s bail revision petition: High Court issues notices to respondents",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Namals-bail-revision-petition-High-Court-issues-notices-to-respondents/108-357267",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797253874.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-dc19a342",
+    "num": "dailymirrorlk-dc19a342",
+    "date_str": "2026-12-14",
+    "description": "Dr. Chamal urges CID to probe MP Kaushalya\u2019s \u2018Eelam State\u2019 remarks",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Dr-Chamal-urges-CID-to-probe-MP-Kaushalyas-Eelam-State-remarks/108-357268",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797254278.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-ef4e1151",
+    "num": "dailymirrorlk-ef4e1151",
+    "date_str": "2026-12-14",
+    "description": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "url_metadata": "https://www.dailymirror.lk/international/China-earthquake-kills-61-as-rescuers-search-for-survivors-in-freezing-weather/107-357269",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797254744.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-7539aedb",
+    "num": "dailymirrorlk-7539aedb",
+    "date_str": "2026-12-14",
+    "description": "Batticaloa patients suffer without vascular surgeon",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Batticaloa-patients-suffer-without-vascular-surgeon/108-357270",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797255027.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-31551aa7",
+    "num": "dailymirrorlk-31551aa7",
+    "date_str": "2026-12-14",
+    "description": "I thought Kabir would wind up Budget debate for Opposition: President",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/I-thought-Kabir-would-wind-up-Budget-debate-for-Opposition-President/108-357271",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797255469.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-dcc0a15f",
+    "num": "dailymirrorlk-dcc0a15f",
+    "date_str": "2026-12-14",
+    "description": "Arjun Aloysius, father, another Mendis director remanded over Rs. 21 million bribe",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Arjun-Aloysius-father-another-Mendis-director-remanded-over-Rs-21-million-bribe/108-357272",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797255672.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-f5623e3c",
+    "num": "dailymirrorlk-f5623e3c",
+    "date_str": "2026-12-14",
+    "description": "Budget third reading approved by 99-vote majority",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Budget-third-reading-approved-by-99-vote-majority/108-357273",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797255824.0
   }
 ]
