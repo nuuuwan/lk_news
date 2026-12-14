@@ -1,0 +1,17 @@
+IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage
+
+NEW DELHI, Dec 14 (Reuters) - IndiGo cancelled more than 230 flights and delayed about 870 more on Monday, according to FlightAware data, which India’s largest airline blamed on a global Microsoft service outage that affected its reservation system.
+
+The cancellations and delays stranded passengers at some of the country’s major airports. FlightAware data showed about 400 flights across all airlines were cancelled or delayed at Delhi and Mumbai, India’s two busiest airports.
+
+The disruptions came during a busy year-end travel period, highlighting India’s reliance on IndiGo, which accounts for nearly two-thirds of domestic passenger traffic at a time when one of its smaller rivals, SpiceJet, is fighting for survival and has suspended flights due to financial troubles.
+
+India’s civil aviation ministry said in a post on X that it was monitoring the situation, which it said had led to the cancellation of about 12% of IndiGo’s scheduled flights on Monday.
+
+"The Ministry has from time to time advised airlines to keep backup systems and contingency plans ready to minimise disruption to passengers," it said in the post.
+
+IndiGo said its systems were back "up and running" and that its services were "progressively stabilizing."
+
+The airline first warned of disruptions due to a "global Microsoft service outage" early on Monday, saying its teams were working with its reservation system provider to restore normal services.
+
+"We’re working to fix an issue that is preventing some Azure customers from accessing their storage. This is not a cyberattack and customer data is not at risk of being lost," a Microsoft spokesperson said in a statement.

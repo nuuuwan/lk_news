@@ -143392,5 +143392,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797219963.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-82f8e7b6",
+    "num": "dailymirrorlk-82f8e7b6",
+    "date_str": "2026-12-14",
+    "description": "House of \u2018Loku Patty\u2019s\u2019 slain brother set on fire",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/House-of-Loku-Pattys-slain-brother-set-on-fire/108-357210",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797221495.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-00597b0b",
+    "num": "dailymirrorlk-00597b0b",
+    "date_str": "2026-12-14",
+    "description": "Meta apps experience disruptions as users report problems",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Meta-apps-experience-disruptions-as-users-report-problems/108-357212",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797223681.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-ad2c98e0",
+    "num": "dailymirrorlk-ad2c98e0",
+    "date_str": "2026-12-14",
+    "description": "Two Police Sergeants, businessman arrested over Rs. 15,000 bribe",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-Police-Sergeants-businessman-arrested-over-Rs-15-000-bribe/108-357213",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797225882.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-fded8d5c",
+    "num": "dailymirrorlk-fded8d5c",
+    "date_str": "2026-12-14",
+    "description": "IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/IndiGo-cancels-over-230-flights-delays-870-due-to-Microsoft-service-outage/108-357214",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797227690.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-e007c61d",
+    "num": "dailymirrorlk-e007c61d",
+    "date_str": "2026-12-14",
+    "description": "Trump to host new Israeli PM in Florida next week",
+    "url_metadata": "https://www.dailymirror.lk/international/Trump-to-host-new-Israeli-PM-in-Florida-next-week/107-357215",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797229118.0
   }
 ]
