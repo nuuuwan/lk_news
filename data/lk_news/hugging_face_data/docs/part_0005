@@ -143799,5 +143799,93 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797243256.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-57c2768d",
+    "num": "dailymirrorlk-57c2768d",
+    "date_str": "2026-12-14",
+    "description": "BOI union urges Government to seek flexibility from IMF on investment incentives",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/BOI-union-urges-Government-to-seek-flexibility-from-IMF-on-investment-incentives/108-357259",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797243391.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-054b4391",
+    "num": "dailymirrorlk-054b4391",
+    "date_str": "2026-12-14",
+    "description": "Govt not married to IMF: Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Govt-not-married-to-IMF-Minister/108-357260",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797244110.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-980bcbb7",
+    "num": "dailymirrorlk-980bcbb7",
+    "date_str": "2026-12-14",
+    "description": "Passengers with disabilities can call 1971 for train travel assistance: Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Passengers-with-disabilities-can-call-1971-for-train-travel-assistance-Minister/108-357261",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797244185.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-64133e85",
+    "num": "dailymirrorlk-64133e85",
+    "date_str": "2026-12-14",
+    "description": "Arjun Aloysius\u2019 father among those arrested in bribery probe",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Arjun-Aloysius-father-among-those-arrested-in-bribery-probe/108-357262",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797244809.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-43a21093",
+    "num": "dailymirrorlk-43a21093",
+    "date_str": "2026-12-14",
+    "description": "Sri Lanka tourism revenue rises to US$ 271.6 million in November",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-tourism-revenue-rises-to-US-271-6-million-in-November/108-357263",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797245806.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-9fcb1957",
+    "num": "dailymirrorlk-9fcb1957",
+    "date_str": "2026-12-14",
+    "description": "Somalia\u2019s national airline takes off again after 35 years on the ground",
+    "url_metadata": "https://www.dailymirror.lk/international/Somalias-national-airline-takes-off-again-after-35-years-on-the-ground/107-357264",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797246441.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-f42694a5",
+    "num": "dailymirrorlk-f42694a5",
+    "date_str": "2026-12-14",
+    "description": "SLAF Chief attends Indian graduation parade",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/SLAF-Chief-attends-Indian-graduation-parade/110-357265",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797246950.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-1e9dfbd3",
+    "num": "dailymirrorlk-1e9dfbd3",
+    "date_str": "2026-12-14",
+    "description": "Exam duty payments come under tax net, CTU complain",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Exam-duty-payments-come-under-tax-net-CTU-complain/108-357266",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797247134.0
   }
 ]

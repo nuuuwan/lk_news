@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--14_15:53:42-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--14_17:58:17-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,017** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-14**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,025** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-14**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-14-dailymirrorlk-ea3c2a5b",
-    "num": "dailymirrorlk-ea3c2a5b",
+    "doc_id": "2026-12-14-dailymirrorlk-1e9dfbd3",
+    "num": "dailymirrorlk-1e9dfbd3",
     "date_str": "2026-12-14",
-    "description": "Sri Lankan Embassy in Riyadh recovers record Rs. 241 mn for workers and families",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-Embassy-in-Riyadh-recovers-record-Rs-241-mn-for-workers-and-families/108-357258",
+    "description": "Exam duty payments come under tax net, CTU complain",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Exam-duty-payments-come-under-tax-net-CTU-complain/108-357266",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797243256.0
+    "time_ut": 1797247134.0
 }
 ```
 
@@ -41,6 +41,14 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-14 | `dailymirrorlk-1e9dfbd3` | Exam duty payments come under tax net, CTU complain | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-1e9dfbd3)
+- 2026-12-14 | `dailymirrorlk-f42694a5` | SLAF Chief attends Indian graduation parade | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-f42694a5)
+- 2026-12-14 | `dailymirrorlk-9fcb1957` | Somalia’s national airline takes off again after 35 years on the ground | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-9fcb1957)
+- 2026-12-14 | `dailymirrorlk-43a21093` | Sri Lanka tourism revenue rises to US$ 271.6 million in November | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-43a21093)
+- 2026-12-14 | `dailymirrorlk-64133e85` | Arjun Aloysius’ father among those arrested in bribery probe | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-64133e85)
+- 2026-12-14 | `dailymirrorlk-980bcbb7` | Passengers with disabilities can call 1971 for train travel assistance: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-980bcbb7)
+- 2026-12-14 | `dailymirrorlk-054b4391` | Govt not married to IMF: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-054b4391)
+- 2026-12-14 | `dailymirrorlk-57c2768d` | BOI union urges Government to seek flexibility from IMF on investment incentives | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-57c2768d)
 - 2026-12-14 | `dailymirrorlk-ea3c2a5b` | Sri Lankan Embassy in Riyadh recovers record Rs. 241 mn for workers and families | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-ea3c2a5b)
 - 2026-12-14 | `dailymirrorlk-59be3bfb` | China donates entire school uniform requirement for 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-59be3bfb)
 - 2026-12-14 | `dailymirrorlk-a4d6c057` | Around 40 miners feared trapped after explosion at Indian coal mine | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-a4d6c057)
@@ -53,14 +61,6 @@ A collection of lk_news documents.
 - 2026-12-14 | `dailymirrorlk-f857211e` | Former State Timber Corporation Chairman arrested | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-f857211e)
 - 2026-12-14 | `dailymirrorlk-49ed219e` | Indian Ocean currents carry subcontinent arsenic to Sri Lanka’s coast - expert | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-49ed219e)
 - 2026-12-14 | `dailymirrorlk-f449a248` | SEC plans mid-2027 act amendment to bring virtual assets into regulated market | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-f449a248)
-- 2026-12-14 | `dailymirrorlk-ff7c7759` | Remittances top 2025 record by November but IMF sees decline in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-ff7c7759)
-- 2026-12-14 | `dailymirrorlk-fe6c7a1f` | Asia Asset Finance raises Rs.3bn as senior debentures oversubscribed | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-fe6c7a1f)
-- 2026-12-14 | `dailymirrorlk-337c98f2` | SEC’s Rs.250mn SME listing fund to operate as a revolving loan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-337c98f2)
-- 2026-12-14 | `dailymirrorlk-066305b6` | SEC Chief questions corporate citizenship of cash-rich firms shunning bourse | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-066305b6)
-- 2026-12-14 | `dailymirrorlk-7b241161` | Doctors among biggest scam victims; one sinks Rs.30mn: SEC Chief | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-7b241161)
-- 2026-12-14 | `dailymirrorlk-b6aace98` | SL an ‘innocent bystander’ in global imbalances but investment is bigger test: WB economist | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-b6aace98)
-- 2026-12-14 | `dailymirrorlk-3a7933b8` | President AKD’s Republic Day invitation should close chapter on JVP’s anti-India politics | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-3a7933b8)
-- 2026-12-14 | `dailymirrorlk-dfb789b0` | CB Governor flags transparency test for AI in policymaking | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-dfb789b0)
 
 ---
 
