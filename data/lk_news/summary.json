@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-14 13:56:52",
-  "n_docs": 139007,
+  "time_updated": "2026-12-14 15:53:01",
+  "n_docs": 139017,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139007,
+  "n_docs_with_text": 139017,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-14",
-  "dataset_size": 2146024147,
+  "dataset_size": 2146284115,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-14-dailymirrorlk-f857211e",
-    "num": "dailymirrorlk-f857211e",
+    "doc_id": "2026-12-14-dailymirrorlk-ea3c2a5b",
+    "num": "dailymirrorlk-ea3c2a5b",
     "date_str": "2026-12-14",
-    "description": "Former State Timber Corporation Chairman arrested",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-State-Timber-Corporation-Chairman-arrested/108-357246",
+    "description": "Sri Lankan Embassy in Riyadh recovers record Rs. 241 mn for workers and families",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-Embassy-in-Riyadh-recovers-record-Rs-241-mn-for-workers-and-families/108-357258",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797235361.0
+    "time_ut": 1797243256.0
   }
 }
