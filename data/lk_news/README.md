@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--14_19:55:27-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--14_21:56:37-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,032** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-14**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,034** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-14**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-14-dailymirrorlk-f5623e3c",
-    "num": "dailymirrorlk-f5623e3c",
+    "doc_id": "2026-12-14-dailymirrorlk-6986160c",
+    "num": "dailymirrorlk-6986160c",
     "date_str": "2026-12-14",
-    "description": "Budget third reading approved by 99-vote majority",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Budget-third-reading-approved-by-99-vote-majority/108-357273",
+    "description": "Speaker endorses Appropriation Bill for 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Speaker-endorses-Appropriation-Bill-for-2027/108-357280",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797255824.0
+    "time_ut": 1797261103.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-14 | `dailymirrorlk-6986160c` | Speaker endorses Appropriation Bill for 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-6986160c)
+- 2026-12-14 | `dailymirrorlk-6f679d68` | Opposition lodges complaint against Speaker to IPU, CPU | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-6f679d68)
 - 2026-12-14 | `dailymirrorlk-f5623e3c` | Budget third reading approved by 99-vote majority | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-f5623e3c)
 - 2026-12-14 | `dailymirrorlk-dcc0a15f` | Arjun Aloysius, father, another Mendis director remanded over Rs. 21 million bribe | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-dcc0a15f)
 - 2026-12-14 | `dailymirrorlk-31551aa7` | I thought Kabir would wind up Budget debate for Opposition: President | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-31551aa7)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-14 | `dailymirrorlk-ea3c2a5b` | Sri Lankan Embassy in Riyadh recovers record Rs. 241 mn for workers and families | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-ea3c2a5b)
 - 2026-12-14 | `dailymirrorlk-59be3bfb` | China donates entire school uniform requirement for 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-59be3bfb)
 - 2026-12-14 | `dailymirrorlk-a4d6c057` | Around 40 miners feared trapped after explosion at Indian coal mine | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-a4d6c057)
-- 2026-12-14 | `dailymirrorlk-90d1a65c` | Boats for whale watching, safari jeeps in SL not up to standards: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-90d1a65c)
-- 2026-12-14 | `dailymirrorlk-24db8676` | WRO SRI LANKA 2027 - A Gateway to Global Opportunities for Young Innovators | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-24db8676)
 
 ---
 

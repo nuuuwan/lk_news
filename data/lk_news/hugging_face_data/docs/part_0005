@@ -143964,5 +143964,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797255824.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-6f679d68",
+    "num": "dailymirrorlk-6f679d68",
+    "date_str": "2026-12-14",
+    "description": "Opposition lodges complaint against Speaker to IPU, CPU",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Opposition-lodges-complaint-against-Speaker-to-IPU-CPU/108-357275",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797260020.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-14-dailymirrorlk-6986160c",
+    "num": "dailymirrorlk-6986160c",
+    "date_str": "2026-12-14",
+    "description": "Speaker endorses Appropriation Bill for 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Speaker-endorses-Appropriation-Bill-for-2027/108-357280",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797261103.0
   }
 ]
