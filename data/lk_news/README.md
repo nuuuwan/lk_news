@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--15_07:57:38-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--15_09:56:08-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,083** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-15**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,090** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-15**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-15-dailyftlk-44f8a10e",
-    "num": "dailyftlk-44f8a10e",
+    "doc_id": "2026-12-15-dailymirrorlk-bccc1bce",
+    "num": "dailymirrorlk-bccc1bce",
     "date_str": "2026-12-15",
-    "description": "India Exim Bank releases research publication on strengthening Sri Lanka\u2013India trade and investment cooperation",
-    "url_metadata": "https://www.ft.lk/business/India-Exim-Bank-releases-research-publication-on-strengthening-Sri-LankaIndia-trade-and-investment-cooperation/34-801548",
+    "description": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "url_metadata": "https://www.dailymirror.lk/international/Billionaire-Warren-Buffett-leaves-millions-for-longtime-employees/107-357287",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1797295673.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797307975.0
 }
 ```
 
@@ -41,6 +41,13 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-15 | `dailymirrorlk-bccc1bce` | Billionaire Warren Buffett leaves millions for longtime employees | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-bccc1bce)
+- 2026-12-15 | `dailymirrorlk-bc3fe71b` | Foreign Minister Vijitha Herath to visit Russia from December 16 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-bc3fe71b)
+- 2026-12-15 | `dailymirrorlk-a349a019` | What triggered the fuel shortage at CPC stations? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-a349a019)
+- 2026-12-15 | `dailymirrorlk-30d12194` | Malaysian woman arrested at BIA with kush | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-30d12194)
+- 2026-12-15 | `dailymirrorlk-9944df43` | Thai jobs deal sparks storm over SLBFE board member’s alleged interference | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-9944df43)
+- 2026-12-15 | `dailymirrorlk-f15b929e` | Sri Lankan worker injured in explosion in Serbia; Ministry monitoring situation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-f15b929e)
+- 2026-12-15 | `dailymirrorlk-1ddfec4a` | Trump says US working on deal to send oil to China | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-1ddfec4a)
 - 2026-12-15 | `dailyftlk-44f8a10e` | India Exim Bank releases research publication on strengthening Sri Lanka–India trade and investment cooperation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-44f8a10e)
 - 2026-12-15 | `dailyftlk-3cfdcf64` | CIABOC arrests Aloysius over alleged Rs. 21 m bribe to cut W.M. Mendis tax bill | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-3cfdcf64)
 - 2026-12-15 | `dailyftlk-4e8312f1` | Deputy Minister Weeraratne dares critics to take Metro Bus deal to CIABOC | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-4e8312f1)
@@ -54,13 +61,6 @@ A collection of lk_news documents.
 - 2026-12-15 | `virakesarilk-5528b04f` | கல்மெட்டியாவ குளத்தின் நீர்மட்டம் 42.5 அடியாக உயர்வு – வான் பாய்ந்து வருகிறது! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-virakesarilk-5528b04f)
 - 2026-12-15 | `virakesarilk-d11687fb` | தமிழ் மக்களின் அரசியல் பிரச்சினைகளுக்கு இரண்டு ஆண்டுகளாக தீர்வில்லை; அரசாங்கமே எங்களை வரவு செலவுத் திட்டத்திற்கு எதிராக வாக்களிக்கத் தள்ளியது – சாணக்கியன் இராசமாணிக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-virakesarilk-d11687fb)
 - 2026-12-15 | `virakesarilk-cb702de6` | செம்மணி மனித எலும்புக்கூடுகளுக்கு டி.என்.ஏ பரிசோதனைக்கான ஆரம்பகட்ட செயன்முறையைத் தயாரிக்க யாழ்.நீதிவான் அனுமதி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-virakesarilk-cb702de6)
-- 2026-12-15 | `virakesarilk-a398aec8` | வீடுகளுக்கே சென்று மருத்துவப் பராமரிப்பு வழங்கும் நடமாடும் சேவையை 2027ஆம் ஆண்டில் ஆரம்பிக்க நடவடிக்கை எடுக்க வேண்டும் - சத்தியலிங்கம் எம்பி கோரிக்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-virakesarilk-a398aec8)
-- 2026-12-15 | `dailyftlk-70b65234` | Sri Lanka Business Forum in Bursa strengthens economic ties with Türkiye | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-70b65234)
-- 2026-12-15 | `virakesarilk-435c8b2a` | அமைச்சர் உபாலி பன்னிலகேயின் பாராளுமன்ற உறுப்பினர் தகுதி தொடர்பான ரிட் மனு பெப்ரவரி 9ஆம் திகதி பரிசீலனை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-virakesarilk-435c8b2a)
-- 2026-12-15 | `virakesarilk-65a2179d` | மரக்கூட்டுத்தாபன முன்னாள் தலைவர் சிறிபால அமரசிங்க பிணையில் விடுதலை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-virakesarilk-65a2179d)
-- 2026-12-15 | `dailyftlk-469781a0` | EDB holds SME Awareness Forum in Badulla to help Uva entrepreneurs go global | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-469781a0)
-- 2026-12-15 | `dailyftlk-20b64c21` | David Pieris Group wins two recognitions at JASTECA National Awards | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-20b64c21)
-- 2026-12-15 | `dailyftlk-964d6770` | Häcker Kitchens celebrates  7 years of German innovation and luxury kitchen design excellence in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-964d6770)
 
 ---
 

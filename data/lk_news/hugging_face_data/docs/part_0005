@@ -144525,5 +144525,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1797295673.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-1ddfec4a",
+    "num": "dailymirrorlk-1ddfec4a",
+    "date_str": "2026-12-15",
+    "description": "Trump says US working on deal to send oil to China",
+    "url_metadata": "https://www.dailymirror.lk/international/Trump-says-US-working-on-deal-to-send-oil-to-China/107-357281",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797302022.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-f15b929e",
+    "num": "dailymirrorlk-f15b929e",
+    "date_str": "2026-12-15",
+    "description": "Sri Lankan worker injured in explosion in Serbia; Ministry monitoring situation",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-worker-injured-in-explosion-in-Serbia-Ministry-monitoring-situation/108-357282",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797302691.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-9944df43",
+    "num": "dailymirrorlk-9944df43",
+    "date_str": "2026-12-15",
+    "description": "Thai jobs deal sparks storm over SLBFE board member\u2019s alleged interference",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Thai-jobs-deal-sparks-storm-over-SLBFE-board-members-alleged-interference/108-357283",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797303107.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-30d12194",
+    "num": "dailymirrorlk-30d12194",
+    "date_str": "2026-12-15",
+    "description": "Malaysian woman arrested at BIA with kush",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Malaysian-woman-arrested-at-BIA-with-kush/108-357284",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797303688.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-a349a019",
+    "num": "dailymirrorlk-a349a019",
+    "date_str": "2026-12-15",
+    "description": "What triggered the fuel shortage at CPC stations?",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/What-triggered-the-fuel-shortage-at-CPC-stations/108-357285",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797305117.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-bc3fe71b",
+    "num": "dailymirrorlk-bc3fe71b",
+    "date_str": "2026-12-15",
+    "description": "Foreign Minister Vijitha Herath to visit Russia from December 16",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Foreign-Minister-Vijitha-Herath-to-visit-Russia-from-December-16/108-357286",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797306559.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-bccc1bce",
+    "num": "dailymirrorlk-bccc1bce",
+    "date_str": "2026-12-15",
+    "description": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "url_metadata": "https://www.dailymirror.lk/international/Billionaire-Warren-Buffett-leaves-millions-for-longtime-employees/107-357287",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797307975.0
   }
 ]
