@@ -144602,5 +144602,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797307975.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-326790e8",
+    "num": "dailymirrorlk-326790e8",
+    "date_str": "2026-12-15",
+    "description": "Pathum Nissanka signs US$1.2 million deal with Karachi Kings",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Pathum-Nissanka-signs-US-1-2-million-deal-with-Karachi-Kings/108-357288",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797308329.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-15d6bcd1",
+    "num": "dailymirrorlk-15d6bcd1",
+    "date_str": "2026-12-15",
+    "description": "Nalaka Godahewa appears before Bribery Commission",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Nalaka-Godahewa-appears-before-Bribery-Commission/108-357289",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797310934.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-22275627",
+    "num": "dailymirrorlk-22275627",
+    "date_str": "2026-12-15",
+    "description": "Retain investment or risk a deeper crisis",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Retain-investment-or-risk-a-deeper-crisis/108-357290",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797312336.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-e97157e8",
+    "num": "dailymirrorlk-e97157e8",
+    "date_str": "2026-12-15",
+    "description": "Govt. to scrap Rs.70 diesel subsidy from January under IMF condition",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Govt-to-scrap-Rs-70-diesel-subsidy-from-January-under-IMF-condition/108-357291",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797312541.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-ba7aede2",
+    "num": "dailymirrorlk-ba7aede2",
+    "date_str": "2026-12-15",
+    "description": "Two men electrocuted by illegal electric trap in paddy field",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-men-electrocuted-by-illegal-electric-trap-in-paddy-field/108-357292",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797312803.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-c2edd0cf",
+    "num": "dailymirrorlk-c2edd0cf",
+    "date_str": "2026-12-15",
+    "description": "US signs trade deals with Vietnam and India at G20",
+    "url_metadata": "https://www.dailymirror.lk/international/US-signs-trade-deals-with-Vietnam-and-India-at-G20/107-357293",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797312928.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-fe4f2ed1",
+    "num": "dailymirrorlk-fe4f2ed1",
+    "date_str": "2026-12-15",
+    "description": "Former Siriliya Saviya secretary agrees to make statement before court over CIABOC probe",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-Siriliya-Saviya-secretary-agrees-to-make-statement-before-court-over-CIABOC-probe/108-357295",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797315470.0
   }
 ]
