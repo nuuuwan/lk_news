@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-15 06:11:45",
-  "n_docs": 139042,
+  "time_updated": "2026-12-15 07:57:06",
+  "n_docs": 139083,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139042,
+  "n_docs_with_text": 139083,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-15",
-  "dataset_size": 2146505741,
+  "dataset_size": 2146867766,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "en",
     "si",
-    "ta",
-    "en"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-15-dailyftlk-70b65234",
-    "num": "dailyftlk-70b65234",
+    "doc_id": "2026-12-15-dailyftlk-44f8a10e",
+    "num": "dailyftlk-44f8a10e",
     "date_str": "2026-12-15",
-    "description": "Sri Lanka Business Forum in Bursa strengthens economic ties with T\u00fcrkiye",
-    "url_metadata": "https://www.ft.lk/business/Sri-Lanka-Business-Forum-in-Bursa-strengthens-economic-ties-with-T\u00fcrkiye/34-801531",
+    "description": "India Exim Bank releases research publication on strengthening Sri Lanka\u2013India trade and investment cooperation",
+    "url_metadata": "https://www.ft.lk/business/India-Exim-Bank-releases-research-publication-on-strengthening-Sri-LankaIndia-trade-and-investment-cooperation/34-801548",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1797292891.0
+    "time_ut": 1797295673.0
   }
 }
