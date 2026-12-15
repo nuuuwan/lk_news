@@ -144671,6 +144671,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-0bc47ea7",
+    "num": "dailymirrorlk-0bc47ea7",
+    "date_str": "2026-12-15",
+    "description": "Nalaka Godahewa arrested by Bribery Commission",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Nalaka-Godahewa-arrested-by-Bribery-Commission/108-357294",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797313502.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-15-dailymirrorlk-fe4f2ed1",
     "num": "dailymirrorlk-fe4f2ed1",
     "date_str": "2026-12-15",
@@ -144921,5 +144932,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797322454.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-c8af8e08",
+    "num": "dailymirrorlk-c8af8e08",
+    "date_str": "2026-12-15",
+    "description": "Sri Lanka should have introduced electric buses instead of conventional buses: Hemantha Withanage",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-should-have-introduced-electric-buses-instead-of-conventional-buses-Hemantha-Withanage/108-357326",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797323385.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-7599ac23",
+    "num": "dailymirrorlk-7599ac23",
+    "date_str": "2026-12-15",
+    "description": "Government pays pensions to more than 1,200 persons aged over 100",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-pays-pensions-to-more-than-1-200-persons-aged-over-100/108-357327",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797324156.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-cc648a78",
+    "num": "dailymirrorlk-cc648a78",
+    "date_str": "2026-12-15",
+    "description": "Army recalls Colonel over viral audio recordings of alleged abuse",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Army-recalls-Colonel-over-viral-audio-recordings-of-alleged-abuse/108-357328",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797325774.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-613d0c6b",
+    "num": "dailymirrorlk-613d0c6b",
+    "date_str": "2026-12-15",
+    "description": "Namal granted bail in Airbus bribery case",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Namal-granted-bail-in-Airbus-bribery-case/108-357331",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797328075.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-e19a747a",
+    "num": "dailymirrorlk-e19a747a",
+    "date_str": "2026-12-15",
+    "description": "SriLankan Aviation College launches programme to prepare pilots for airline careers",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SriLankan-Aviation-College-launches-programme-to-prepare-pilots-for-airline-careers/108-357335",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797329335.0
   }
 ]
