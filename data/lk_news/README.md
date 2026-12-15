@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--15_19:56:51-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--15_21:58:19-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,145** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-15**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,147** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-15**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-15-dailymirrorlk-99d59784",
-    "num": "dailymirrorlk-99d59784",
+    "doc_id": "2026-12-15-dailymirrorlk-39b9cbba",
+    "num": "dailymirrorlk-39b9cbba",
     "date_str": "2026-12-15",
-    "description": "Rs. 688Mn contracts awarded to upgrade Colombo\u2013Katunayake Expressway lighting",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rs-688Mn-contracts-awarded-to-upgrade-ColomboKatunayake-Expressway-lighting/108-357364",
+    "description": "Government websites to be standardised for AI-Powered information service",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-websites-to-be-standardised-for-AI-Powered-information-service/108-357366",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797341603.0
+    "time_ut": 1797345078.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-15 | `dailymirrorlk-39b9cbba` | Government websites to be standardised for AI-Powered information service | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-39b9cbba)
+- 2026-12-15 | `dailymirrorlk-dc422728` | Aswesuma allowances for disabled, kidney patients increased to Rs. 12,500 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-dc422728)
 - 2026-12-15 | `dailymirrorlk-99d59784` | Rs. 688Mn contracts awarded to upgrade Colombo–Katunayake Expressway lighting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-99d59784)
 - 2026-12-15 | `dailymirrorlk-8488cf41` | Oklahoma town reels after police force quits following violent traffic stop | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-8488cf41)
 - 2026-12-15 | `dailymirrorlk-c6c24af1` | Vishmi Gunaratne named Women’s Player of the Month for November | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-c6c24af1)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-15 | `dailymirrorlk-951de283` | Pinnawala Zoo plans Rs. 13 million meerkat enclosure for 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-951de283)
 - 2026-12-15 | `dailymirrorlk-a044bf90` | GMOA suspends trade union action until December 18 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-a044bf90)
 - 2026-12-15 | `dailymirrorlk-1d18a468` | Korean language education in Sri Lankan schools to be strengthened | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-1d18a468)
-- 2026-12-15 | `dailymirrorlk-e0dada59` | CIABOC offers to drop charges against neurosurgeon’s daughter if she apologises in open court | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-e0dada59)
-- 2026-12-15 | `dailymirrorlk-e19a747a` | SriLankan Aviation College launches programme to prepare pilots for airline careers | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-e19a747a)
 
 ---
 

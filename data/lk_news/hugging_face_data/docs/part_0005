@@ -145207,5 +145207,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797341603.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-dc422728",
+    "num": "dailymirrorlk-dc422728",
+    "date_str": "2026-12-15",
+    "description": "Aswesuma allowances for disabled, kidney patients increased to Rs. 12,500",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Aswesuma-allowances-for-disabled-kidney-patients-increased-to-Rs-12-500/108-357365",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797344977.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-39b9cbba",
+    "num": "dailymirrorlk-39b9cbba",
+    "date_str": "2026-12-15",
+    "description": "Government websites to be standardised for AI-Powered information service",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-websites-to-be-standardised-for-AI-Powered-information-service/108-357366",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797345078.0
   }
 ]
