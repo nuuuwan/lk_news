@@ -145229,5 +145229,16 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797345078.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-212ba124",
+    "num": "dailymirrorlk-212ba124",
+    "date_str": "2026-12-16",
+    "description": "Hasaranga joins Gladiators as Pathirana chooses IPL over PSL",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Hasaranga-joins-Gladiators-as-Pathirana-chooses-IPL-over-PSL/108-357367",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797361686.0
   }
 ]

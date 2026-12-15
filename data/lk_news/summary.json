@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-15 23:59:09",
-  "n_docs": 139147,
+  "time_updated": "2026-12-16 01:53:47",
+  "n_docs": 139148,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139147,
+  "n_docs_with_text": 139148,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
-  "date_str_max": "2026-12-15",
-  "dataset_size": 2149864214,
+  "date_str_max": "2026-12-16",
+  "dataset_size": 2149867205,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "si",
     "en",
-    "ta",
-    "si"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-15-dailymirrorlk-39b9cbba",
-    "num": "dailymirrorlk-39b9cbba",
-    "date_str": "2026-12-15",
-    "description": "Government websites to be standardised for AI-Powered information service",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-websites-to-be-standardised-for-AI-Powered-information-service/108-357366",
+    "doc_id": "2026-12-16-dailymirrorlk-212ba124",
+    "num": "dailymirrorlk-212ba124",
+    "date_str": "2026-12-16",
+    "description": "Hasaranga joins Gladiators as Pathirana chooses IPL over PSL",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Hasaranga-joins-Gladiators-as-Pathirana-chooses-IPL-over-PSL/108-357367",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797345078.0
+    "time_ut": 1797361686.0
   }
 }
