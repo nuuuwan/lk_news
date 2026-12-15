@@ -145163,5 +145163,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797336990.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-85a527d7",
+    "num": "dailymirrorlk-85a527d7",
+    "date_str": "2026-12-15",
+    "description": "\u2018Hasti Sena\u2019 operation launched to capture high-risk elephants in Meegalewa",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Hasti-Sena-operation-launched-to-capture-high-risk-elephants-in-Meegalewa/108-357361",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797338043.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-c6c24af1",
+    "num": "dailymirrorlk-c6c24af1",
+    "date_str": "2026-12-15",
+    "description": "Vishmi Gunaratne named Women\u2019s Player of the Month for November",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vishmi-Gunaratne-named-Womens-Player-of-the-Month-for-November/108-357362",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797338840.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-8488cf41",
+    "num": "dailymirrorlk-8488cf41",
+    "date_str": "2026-12-15",
+    "description": "Oklahoma town reels after police force quits following violent traffic stop",
+    "url_metadata": "https://www.dailymirror.lk/international/Oklahoma-town-reels-after-police-force-quits-following-violent-traffic-stop/107-357363",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797339457.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailymirrorlk-99d59784",
+    "num": "dailymirrorlk-99d59784",
+    "date_str": "2026-12-15",
+    "description": "Rs. 688Mn contracts awarded to upgrade Colombo\u2013Katunayake Expressway lighting",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rs-688Mn-contracts-awarded-to-upgrade-ColomboKatunayake-Expressway-lighting/108-357364",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797341603.0
   }
 ]
