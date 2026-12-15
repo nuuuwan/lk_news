@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--15_03:57:07-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--15_06:12:52-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,034** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-14**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,042** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.1 GB**), from **2021-09-12** to **2026-12-15**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-14-dailymirrorlk-6986160c",
-    "num": "dailymirrorlk-6986160c",
-    "date_str": "2026-12-14",
-    "description": "Speaker endorses Appropriation Bill for 2027",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Speaker-endorses-Appropriation-Bill-for-2027/108-357280",
+    "doc_id": "2026-12-15-dailyftlk-70b65234",
+    "num": "dailyftlk-70b65234",
+    "date_str": "2026-12-15",
+    "description": "Sri Lanka Business Forum in Bursa strengthens economic ties with T\u00fcrkiye",
+    "url_metadata": "https://www.ft.lk/business/Sri-Lanka-Business-Forum-in-Bursa-strengthens-economic-ties-with-T\u00fcrkiye/34-801531",
     "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797261103.0
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797292891.0
 }
 ```
 
@@ -41,6 +41,14 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-15 | `dailyftlk-70b65234` | Sri Lanka Business Forum in Bursa strengthens economic ties with Türkiye | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-70b65234)
+- 2026-12-15 | `dailyftlk-469781a0` | EDB holds SME Awareness Forum in Badulla to help Uva entrepreneurs go global | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-469781a0)
+- 2026-12-15 | `dailyftlk-20b64c21` | David Pieris Group wins two recognitions at JASTECA National Awards | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-20b64c21)
+- 2026-12-15 | `dailyftlk-964d6770` | Häcker Kitchens celebrates  7 years of German innovation and luxury kitchen design excellence in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-964d6770)
+- 2026-12-15 | `dailyftlk-dbbaae58` | Häfele strengthens retail footprint in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-dbbaae58)
+- 2026-12-15 | `dailyftlk-9fa15314` | Beyond price: Building global trust in Sri Lankan rubber products | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-9fa15314)
+- 2026-12-15 | `dailyftlk-4b226ed0` | Power of a receipt | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-4b226ed0)
+- 2026-12-15 | `dailyftlk-9280cca3` | Strengthening political stability: Building trust, good governance and sustainable democracy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailyftlk-9280cca3)
 - 2026-12-14 | `dailymirrorlk-6986160c` | Speaker endorses Appropriation Bill for 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-6986160c)
 - 2026-12-14 | `dailymirrorlk-6f679d68` | Opposition lodges complaint against Speaker to IPU, CPU | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-6f679d68)
 - 2026-12-14 | `dailymirrorlk-f5623e3c` | Budget third reading approved by 99-vote majority | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-f5623e3c)
@@ -53,14 +61,6 @@ A collection of lk_news documents.
 - 2026-12-14 | `dailymirrorlk-1e9dfbd3` | Exam duty payments come under tax net, CTU complain | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-1e9dfbd3)
 - 2026-12-14 | `dailymirrorlk-f42694a5` | SLAF Chief attends Indian graduation parade | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-f42694a5)
 - 2026-12-14 | `dailymirrorlk-9fcb1957` | Somalia’s national airline takes off again after 35 years on the ground | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-9fcb1957)
-- 2026-12-14 | `dailymirrorlk-43a21093` | Sri Lanka tourism revenue rises to US$ 271.6 million in November | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-43a21093)
-- 2026-12-14 | `dailymirrorlk-64133e85` | Arjun Aloysius’ father among those arrested in bribery probe | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-64133e85)
-- 2026-12-14 | `dailymirrorlk-980bcbb7` | Passengers with disabilities can call 1971 for train travel assistance: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-980bcbb7)
-- 2026-12-14 | `dailymirrorlk-054b4391` | Govt not married to IMF: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-054b4391)
-- 2026-12-14 | `dailymirrorlk-57c2768d` | BOI union urges Government to seek flexibility from IMF on investment incentives | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-57c2768d)
-- 2026-12-14 | `dailymirrorlk-ea3c2a5b` | Sri Lankan Embassy in Riyadh recovers record Rs. 241 mn for workers and families | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-ea3c2a5b)
-- 2026-12-14 | `dailymirrorlk-59be3bfb` | China donates entire school uniform requirement for 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-59be3bfb)
-- 2026-12-14 | `dailymirrorlk-a4d6c057` | Around 40 miners feared trapped after explosion at Indian coal mine | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-14-dailymirrorlk-a4d6c057)
 
 ---
 

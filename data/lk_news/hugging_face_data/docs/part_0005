@@ -143986,5 +143986,93 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797261103.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailyftlk-9280cca3",
+    "num": "dailyftlk-9280cca3",
+    "date_str": "2026-12-15",
+    "description": "Strengthening political stability: Building trust, good governance and sustainable democracy",
+    "url_metadata": "https://www.ft.lk/columns/Strengthening-political-stability-Building-trust-good-governance-and-sustainable-democracy/4-801521",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797291321.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailyftlk-4b226ed0",
+    "num": "dailyftlk-4b226ed0",
+    "date_str": "2026-12-15",
+    "description": "Power of a receipt",
+    "url_metadata": "https://www.ft.lk/columns/Power-of-a-receipt/4-801523",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797291604.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailyftlk-9fa15314",
+    "num": "dailyftlk-9fa15314",
+    "date_str": "2026-12-15",
+    "description": "Beyond price: Building global trust in Sri Lankan rubber products",
+    "url_metadata": "https://www.ft.lk/columns/Beyond-price-Building-global-trust-in-Sri-Lankan-rubber-products/4-801526",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797292208.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailyftlk-dbbaae58",
+    "num": "dailyftlk-dbbaae58",
+    "date_str": "2026-12-15",
+    "description": "H\u00e4fele strengthens retail footprint in Sri Lanka",
+    "url_metadata": "https://www.ft.lk/business/H\u00e4fele-strengthens-retail-footprint-in-Sri-Lanka/34-801527",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797292486.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailyftlk-964d6770",
+    "num": "dailyftlk-964d6770",
+    "date_str": "2026-12-15",
+    "description": "H\u00e4cker Kitchens celebrates  7 years of German innovation and luxury kitchen design excellence in Sri Lanka",
+    "url_metadata": "https://www.ft.lk/business/H\u00e4cker-Kitchens-celebrates-7-years-of-German-innovation-and-luxury-kitchen-design-excellence-in-Sri-Lanka/34-801528",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797292570.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailyftlk-20b64c21",
+    "num": "dailyftlk-20b64c21",
+    "date_str": "2026-12-15",
+    "description": "David Pieris Group wins two recognitions at JASTECA National Awards",
+    "url_metadata": "https://www.ft.lk/business/David-Pieris-Group-wins-two-recognitions-at-JASTECA-National-Awards/34-801529",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797292667.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailyftlk-469781a0",
+    "num": "dailyftlk-469781a0",
+    "date_str": "2026-12-15",
+    "description": "EDB holds SME Awareness Forum in Badulla to help Uva entrepreneurs go global",
+    "url_metadata": "https://www.ft.lk/business/EDB-holds-SME-Awareness-Forum-in-Badulla-to-help-Uva-entrepreneurs-go-global/34-801530",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797292734.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-15-dailyftlk-70b65234",
+    "num": "dailyftlk-70b65234",
+    "date_str": "2026-12-15",
+    "description": "Sri Lanka Business Forum in Bursa strengthens economic ties with T\u00fcrkiye",
+    "url_metadata": "https://www.ft.lk/business/Sri-Lanka-Business-Forum-in-Bursa-strengthens-economic-ties-with-T\u00fcrkiye/34-801531",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797292891.0
   }
 ]
