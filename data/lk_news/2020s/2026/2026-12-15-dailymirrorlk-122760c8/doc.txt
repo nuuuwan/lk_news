@@ -1,0 +1,17 @@
+Purple Software expands into advanced AI Engineering to enable global enterprises
+
+From left: Thisaru Mahadurage (Founder & CEO), Shazeen Siraj (Founder & COO), Bimal Sirisena (Project Manager) and Venura Pussella (CTO)
+
+As artificial intelligence reshapes industries worldwide, technology firm Purple Software (Pvt) Ltd is expanding its engineering capabilities to address complex challenges for global organisations spanning telecommunications, power generation, financial services, and enterprise operations.
+
+Moving beyond conventional software development, the company is positioning itself as a key enabler of advanced data science, machine learning, and intelligent systems engineering.
+
+Headquartered in Colombo with a presence in the United States, Purple Software serves clients across Sri Lanka, the Asia-Pacific, the Middle East, Europe, and North America. This expansion underscores the firm’s commitment to providing international enterprises with the specialised engineering capabilities required to compete in the modern
+
+Purple Software’s product offering now encompasses five interconnected disciplines: Custom Software Development, Data Engineering, Analytics & Business Intelligence, Machine Learning Engineering, and Generative AI & AI Agents. These capabilities empower the company to address systemic challenges across the technology lifecycle. By transforming fragmented operational data into reliable pipelines, building predictive models, and integrating intelligent decision-support systems, Purple Software creates cohesive infrastructure driving business value.
+
+“Building meaningful AI systems involves considerably more than connecting a language model to an application,” said Thisaru Mahadurage, Chief Executive Officer of Purple Software. “The real engineering challenge is understanding the underlying data, designing reliable models, validating their decisions, and integrating everything into operational systems. Our focus is on solving difficult problems where engineering depth genuinely matters and enabling our global partners to operate intelligently.”
+
+“Different industries present entirely different engineering problems,” noted Venura Pussella, Chief Technology Officer. “A telecommunications network, an energy producer, and a financial institution operate on very different data and constraints. Our responsibility is to build the right data systems, select and validate suitable models, and ensure the results are practical, traceable, and reliable for the people making decisions.” This strategic leap into advanced AI builds on Purple Software’s robust track record of delivering enterprise-grade solutions. Having executed over 70 projects for local and international organisations, the company’s portfolio includes an order management system for Red Bull Sri Lanka, financial governance platforms for the Legal Aid Commission of Sri Lanka, and judicial case management systems involving USAID. The firm also built an AI-powered funding pipeline management platform for the International Water Management Institute.
+
+Collectively, these solutions have automated over 40 business processes, saving clients more than 1,600 hours of manual work every month. As AI integration becomes a global differentiator, Purple Software aims to keep building dependable data infrastructure and specialised machine learning systems that solve meaningful challenges, giving global organisations the freedom to focus on
