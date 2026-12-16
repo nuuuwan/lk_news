@@ -145361,5 +145361,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1797373125.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-d954c030",
+    "num": "dailymirrorlk-d954c030",
+    "date_str": "2026-12-16",
+    "description": "Van Niekerk backs SL\u2019s pace attack for World Cup challenge",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Van-Niekerk-backs-SLs-pace-attack-for-World-Cup-challenge/108-357368",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797381928.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-f796f49c",
+    "num": "dailymirrorlk-f796f49c",
+    "date_str": "2026-12-16",
+    "description": "India face Sri Lanka challenge as series history beckons",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/India-face-Sri-Lanka-challenge-as-series-history-beckons/108-357369",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797382867.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-1d9c18f2",
+    "num": "dailymirrorlk-1d9c18f2",
+    "date_str": "2026-12-16",
+    "description": "Sri Lanka faces another economic crisis by April 2027: Joint Opposition",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-faces-another-economic-crisis-by-April-2027-Joint-Opposition/108-357370",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797383245.0
   }
 ]

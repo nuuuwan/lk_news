@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--16_06:07:20-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--16_07:57:25-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,159** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-16**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,162** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-16**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-16-dailyftlk-c8ced045",
-    "num": "dailyftlk-c8ced045",
+    "doc_id": "2026-12-16-dailymirrorlk-1d9c18f2",
+    "num": "dailymirrorlk-1d9c18f2",
     "date_str": "2026-12-16",
-    "description": "Datacentres and other discontents-in-waiting",
-    "url_metadata": "https://www.ft.lk/opinion/Datacentres-and-other-discontents-in-waiting/14-801577",
+    "description": "Sri Lanka faces another economic crisis by April 2027: Joint Opposition",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-faces-another-economic-crisis-by-April-2027-Joint-Opposition/108-357370",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1797373125.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797383245.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-16 | `dailymirrorlk-1d9c18f2` | Sri Lanka faces another economic crisis by April 2027: Joint Opposition | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-1d9c18f2)
+- 2026-12-16 | `dailymirrorlk-f796f49c` | India face Sri Lanka challenge as series history beckons | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-f796f49c)
+- 2026-12-16 | `dailymirrorlk-d954c030` | Van Niekerk backs SL’s pace attack for World Cup challenge | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-d954c030)
 - 2026-12-16 | `dailyftlk-c8ced045` | Datacentres and other discontents-in-waiting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailyftlk-c8ced045)
 - 2026-12-16 | `dailyftlk-2dce7151` | Beyond IMF stabilisation: Urgent need for national production and productivity agenda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailyftlk-2dce7151)
 - 2026-12-16 | `dailyftlk-3e66ec77` | Beyond remittances: Sri Lanka’s new strategy to reconnect global diaspora and empower migrant workers | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailyftlk-3e66ec77)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-15 | `dailymirrorlk-99d59784` | Rs. 688Mn contracts awarded to upgrade Colombo–Katunayake Expressway lighting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-99d59784)
 - 2026-12-15 | `dailymirrorlk-8488cf41` | Oklahoma town reels after police force quits following violent traffic stop | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-8488cf41)
 - 2026-12-15 | `dailymirrorlk-c6c24af1` | Vishmi Gunaratne named Women’s Player of the Month for November | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-c6c24af1)
-- 2026-12-15 | `dailymirrorlk-85a527d7` | ‘Hasti Sena’ operation launched to capture high-risk elephants in Meegalewa | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-85a527d7)
-- 2026-12-15 | `dailymirrorlk-85f1b590` | Parliament to take up Civil Procedure Code (Amendment) Bill, Welfare Benefits (Amendment) Bill in January | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-85f1b590)
-- 2026-12-15 | `dailymirrorlk-6a602a05` | CSE extends recovery as ASPI tests 21,000 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-15-dailymirrorlk-6a602a05)
 
 ---
 
