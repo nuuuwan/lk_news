@@ -145394,5 +145394,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797383245.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-0996b7f5",
+    "num": "dailymirrorlk-0996b7f5",
+    "date_str": "2026-12-16",
+    "description": "89.3% back proposed tobacco ban for next generation",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/89-3-back-proposed-tobacco-ban-for-next-generation/108-357372",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797395067.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-4d862a41",
+    "num": "dailymirrorlk-4d862a41",
+    "date_str": "2026-12-16",
+    "description": "Committee on Ethics, Privileges postpones MP Kowsalya\u2019s probe",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Committee-on-Ethics-Privileges-postpones-MP-Kowsalyas-probe/108-357374",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797395373.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-af921b43",
+    "num": "dailymirrorlk-af921b43",
+    "date_str": "2026-12-16",
+    "description": "New Colombo Dockyard vessel to undertake deep-sea cable repairs worldwide",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/New-Colombo-Dockyard-vessel-to-undertake-deep-sea-cable-repairs-worldwide/108-357380",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797398547.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-36736508",
+    "num": "dailymirrorlk-36736508",
+    "date_str": "2026-12-16",
+    "description": "Billion-dollar profit payout from FDI ventures!",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Billion-dollar-profit-payout-from-FDI-ventures/108-357383",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797400501.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-52ba9dd5",
+    "num": "dailymirrorlk-52ba9dd5",
+    "date_str": "2026-12-16",
+    "description": "Businessman beaten to death with iron rod following three-wheeler collision",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Businessman-beaten-to-death-with-iron-rod-following-three-wheeler-collision/108-357386",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797401746.0
   }
 ]
