@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--16_17:52:55-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--16_19:52:52-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,237** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-16**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,245** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-16**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-16-virakesarilk-60297377",
-    "num": "virakesarilk-60297377",
+    "doc_id": "2026-12-16-dailymirrorlk-881e1514",
+    "num": "dailymirrorlk-881e1514",
     "date_str": "2026-12-16",
-    "description": "\u0b95\u0bcb\u0bb4\u0bbf \u0b87\u0bb1\u0bc8\u0b9a\u0bcd\u0b9a\u0bbf \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0bae\u0bc1\u0b9f\u0bcd\u0b9f\u0bc8 \u0b89\u0bb1\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0bbe\u0bb3\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba4\u0bbf\u0bb0\u0bcd\u0ba8\u0bcb\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0baa\u0bbf\u0bb0\u0b9a\u0bcd\u0b9a\u0bbf\u0ba9\u0bc8\u0b95\u0bb3\u0bcd \u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0baa\u0bbf\u0bb2\u0bcd \u0b9c\u0ba9\u0bbe\u0ba4\u0bbf\u0baa\u0ba4\u0bbf \u0ba4\u0bb2\u0bc8\u0bae\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b95\u0bb2\u0ba8\u0bcd\u0ba4\u0bc1\u0bb0\u0bc8\u0baf\u0bbe\u0b9f\u0bb2\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/270536",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1797423120.0
+    "description": "Wind turbine collapses during repair work in Norochcholai",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Wind-turbine-collapses-during-repair-work-in-Norochcholai/108-357447",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797426064.0
 }
 ```
 
@@ -41,6 +41,13 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-16 | `dailymirrorlk-881e1514` | Wind turbine collapses during repair work in Norochcholai | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-881e1514)
+- 2026-12-16 | `dailymirrorlk-af8a324f` | Access engineering lifts CSE turnover as ASPI holds near 21,000 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-af8a324f)
+- 2026-12-16 | `dailymirrorlk-5da515ad` | President calls for urgent action to reduce poultry production costs | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-5da515ad)
+- 2026-12-16 | `dailymirrorlk-4e2631eb` | Point at which humans can no longer keep pace with AI has begun, Anthropic says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-4e2631eb)
+- 2026-12-16 | `dailymirrorlk-c73dba13` | President calls for dedicated export processing zone to boost coconut industry | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-c73dba13)
+- 2026-12-16 | `dailymirrorlk-0d09953e` | MoU to boost jobs in Thailand | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-0d09953e)
+- 2026-12-16 | `dailymirrorlk-2715acbd` | Government to seek legal advice on Hamilton Reserve Bank case | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-2715acbd)
 - 2026-12-16 | `virakesarilk-60297377` | கோழி இறைச்சி மற்றும் முட்டை உற்பத்தியாளர்கள் எதிர்நோக்கும் பிரச்சினைகள் தொடர்பில் ஜனாதிபதி தலைமையில் கலந்துரையாடல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-60297377)
 - 2026-12-16 | `virakesarilk-16007998` | அட்டன் – கொழும்பு பிரதான வீதி குயில்வத்தை பகுதியில் கார் - மோட்டார் சைக்கிள் விபத்து : ஒருவர் காயம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-16007998)
 - 2026-12-16 | `virakesarilk-0cdb14f8` | தமிழ் மக்களின் கவனத்தைத் திசைதிருப்பும் வகையில் அரசாங்கம் செயற்படுகிறது – சுவிற்ஸர்லாந்து தூதுவரிடம் தமிழரசுக் கட்சி சுட்டிக்காட்டல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-0cdb14f8)
@@ -54,13 +61,6 @@ A collection of lk_news documents.
 - 2026-12-16 | `virakesarilk-e257dd6a` | திருகோணமலை மாநகர சபையின் 2027ஆம் ஆண்டுக்கான வரவு – செலவுத் திட்டம் 17 வாக்குகளால் நிறைவேற்றம்..! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-e257dd6a)
 - 2026-12-16 | `virakesarilk-20ce03f0` | ஜனாதிபதியின் வரவு செலவுத் திட்ட உரை வெற்றி; நாட்டின் பொருளாதாரம் பாதிப்பு – நிரோஷன் பாதுக்க | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-20ce03f0)
 - 2026-12-16 | `virakesarilk-13464196` | நடிகர் சமுத்திரக்கனி நடிக்கும் 'ஸ்கூல் பஸ் வாய்ஸஸ்' படத்தின் ஃபர்ஸ்ட் சிங்கிள் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-13464196)
-- 2026-12-16 | `virakesarilk-49bb38f5` | நடிகர் ஹம்ரேஷ் நடிக்கும் 'ஜட்ஜ்மெண்ட் டே' படத்தொடக்க விழா | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-49bb38f5)
-- 2026-12-16 | `virakesarilk-ccd1cb3c` | சத்தீஸ்கர் மாநில சட்டப் பேரவையை சூறையாடிய மாநில பழங்குடி இன போராட்டக்காரர்கள்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-ccd1cb3c)
-- 2026-12-16 | `virakesarilk-14dd0695` | மட்டக்களப்பில் 13 வயது மகள் மீது பாலியல் துஷ்பிரயோகம் ; தந்தைக்கு கடூழிய சிறை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-14dd0695)
-- 2026-12-16 | `dailymirrorlk-b3c14bc9` | Bangladesh’s Struggle for Independence: A Monk Who Asked Colombo to Listen | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-b3c14bc9)
-- 2026-12-16 | `dailymirrorlk-0e0ed79a` | MAS rejects claims of shifting manufacturing operations to India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-0e0ed79a)
-- 2026-12-16 | `virakesarilk-60dc6856` | 80'களில் ஜொலித்த நட்சத்திரங்களின் சங்கமம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-60dc6856)
-- 2026-12-16 | `virakesarilk-233d268b` | பண்டிகைக் காலத்தில் செயற்கை நுண்ணறிவு மூலம் முன்னெடுக்கப்படும் இணையவழி வணிக மோசடிகள் குறித்து எச்சரிக்கை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-233d268b)
 
 ---
 

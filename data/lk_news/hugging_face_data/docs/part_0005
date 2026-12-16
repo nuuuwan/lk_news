@@ -145958,6 +145958,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-f0eb356d",
+    "num": "dailymirrorlk-f0eb356d",
+    "date_str": "2026-12-16",
+    "description": "Art and sculpture exhibition",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Art-and-sculpture-exhibition/110-357436",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797413734.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-16-dailymirrorlk-7ca3ab61",
     "num": "dailymirrorlk-7ca3ab61",
     "date_str": "2026-12-16",
@@ -146219,5 +146230,82 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1797423120.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-2715acbd",
+    "num": "dailymirrorlk-2715acbd",
+    "date_str": "2026-12-16",
+    "description": "Government to seek legal advice on Hamilton Reserve Bank case",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-to-seek-legal-advice-on-Hamilton-Reserve-Bank-case/108-357441",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797423627.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-0d09953e",
+    "num": "dailymirrorlk-0d09953e",
+    "date_str": "2026-12-16",
+    "description": "MoU to boost jobs in Thailand",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/MoU-to-boost-jobs-in-Thailand/110-357442",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797424412.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-c73dba13",
+    "num": "dailymirrorlk-c73dba13",
+    "date_str": "2026-12-16",
+    "description": "President calls for dedicated export processing zone to boost coconut industry",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-calls-for-dedicated-export-processing-zone-to-boost-coconut-industry/108-357443",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797424828.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-4e2631eb",
+    "num": "dailymirrorlk-4e2631eb",
+    "date_str": "2026-12-16",
+    "description": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "url_metadata": "https://www.dailymirror.lk/international/Point-at-which-humans-can-no-longer-keep-pace-with-AI-has-begun-Anthropic-says/107-357444",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797425122.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-5da515ad",
+    "num": "dailymirrorlk-5da515ad",
+    "date_str": "2026-12-16",
+    "description": "President calls for urgent action to reduce poultry production costs",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-calls-for-urgent-action-to-reduce-poultry-production-costs/108-357445",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797425507.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-af8a324f",
+    "num": "dailymirrorlk-af8a324f",
+    "date_str": "2026-12-16",
+    "description": "Access engineering lifts CSE turnover as ASPI holds near 21,000",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Access-engineering-lifts-CSE-turnover-as-ASPI-holds-near-21-000/108-357446",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797425637.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-881e1514",
+    "num": "dailymirrorlk-881e1514",
+    "date_str": "2026-12-16",
+    "description": "Wind turbine collapses during repair work in Norochcholai",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Wind-turbine-collapses-during-repair-work-in-Norochcholai/108-357447",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797426064.0
   }
 ]
