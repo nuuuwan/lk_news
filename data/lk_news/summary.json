@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-16 15:51:16",
-  "n_docs": 139204,
+  "time_updated": "2026-12-16 17:52:20",
+  "n_docs": 139237,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139204,
+  "n_docs_with_text": 139237,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-16",
-  "dataset_size": 2150540348,
+  "dataset_size": 2150802592,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-16-dailymirrorlk-7ca3ab61",
-    "num": "dailymirrorlk-7ca3ab61",
+    "doc_id": "2026-12-16-virakesarilk-60297377",
+    "num": "virakesarilk-60297377",
     "date_str": "2026-12-16",
-    "description": "Two Colombo\u2013Rambukkana trains to resume operations from tomorrow",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-ColomboRambukkana-trains-to-resume-operations-from-tomorrow/108-357437",
-    "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797414977.0
+    "description": "\u0b95\u0bcb\u0bb4\u0bbf \u0b87\u0bb1\u0bc8\u0b9a\u0bcd\u0b9a\u0bbf \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0bae\u0bc1\u0b9f\u0bcd\u0b9f\u0bc8 \u0b89\u0bb1\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0bbe\u0bb3\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba4\u0bbf\u0bb0\u0bcd\u0ba8\u0bcb\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0baa\u0bbf\u0bb0\u0b9a\u0bcd\u0b9a\u0bbf\u0ba9\u0bc8\u0b95\u0bb3\u0bcd \u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0baa\u0bbf\u0bb2\u0bcd \u0b9c\u0ba9\u0bbe\u0ba4\u0bbf\u0baa\u0ba4\u0bbf \u0ba4\u0bb2\u0bc8\u0bae\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b95\u0bb2\u0ba8\u0bcd\u0ba4\u0bc1\u0bb0\u0bc8\u0baf\u0bbe\u0b9f\u0bb2\u0bcd",
+    "url_metadata": "https://www.virakesari.lk/article/270536",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797423120.0
   }
 }
