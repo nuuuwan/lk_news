@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-16 13:55:14",
-  "n_docs": 139198,
+  "time_updated": "2026-12-16 15:51:16",
+  "n_docs": 139204,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139198,
+  "n_docs_with_text": 139204,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-16",
-  "dataset_size": 2150317198,
+  "dataset_size": 2150540348,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "si",
-    "en"
+    "en",
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-16-dailymirrorlk-c403607e",
-    "num": "dailymirrorlk-c403607e",
+    "doc_id": "2026-12-16-dailymirrorlk-7ca3ab61",
+    "num": "dailymirrorlk-7ca3ab61",
     "date_str": "2026-12-16",
-    "description": "Severe lightning, 70 kmph winds expected in several areas",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Severe-lightning-70-kmph-winds-expected-in-several-areas/108-357414",
+    "description": "Two Colombo\u2013Rambukkana trains to resume operations from tomorrow",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-ColomboRambukkana-trains-to-resume-operations-from-tomorrow/108-357437",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797407504.0
+    "time_ut": 1797414977.0
   }
 }

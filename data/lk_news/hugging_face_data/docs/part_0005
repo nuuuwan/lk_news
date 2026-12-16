@@ -145790,5 +145790,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797407504.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-bfa2ba1f",
+    "num": "dailymirrorlk-bfa2ba1f",
+    "date_str": "2026-12-16",
+    "description": "Trump says his \u2019gut\u2019 tells him Zelenskyy doesn\u2019t want deal to end war but Putin does",
+    "url_metadata": "https://www.dailymirror.lk/international/Trump-says-his-gut-tells-him-Zelenskyy-doesnt-want-deal-to-end-war-but-Putin-does/107-357425",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797409236.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-07091084",
+    "num": "dailymirrorlk-07091084",
+    "date_str": "2026-12-16",
+    "description": "Public officials must unite to rebuild economy: Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Public-officials-must-unite-to-rebuild-economy-Minister/108-357427",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797410148.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-5ebfe40a",
+    "num": "dailymirrorlk-5ebfe40a",
+    "date_str": "2026-12-16",
+    "description": "EPF payments initially withheld on migrating visa eligibility subsequently released following court case",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/EPF-payments-initially-withheld-on-migrating-visa-eligibility-subsequently-released-following-court-case/108-357428",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797410684.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-b8ab7116",
+    "num": "dailymirrorlk-b8ab7116",
+    "date_str": "2026-12-16",
+    "description": "Customs warns public against fraudulent recruitment scheme",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Customs-warns-public-against-fraudulent-recruitment-scheme/108-357429",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797410944.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-413b3d47",
+    "num": "dailymirrorlk-413b3d47",
+    "date_str": "2026-12-16",
+    "description": "Padukka railway station master wins poetry award",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Padukka-railway-station-master-wins-poetry-award/110-357430",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797412015.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-16-dailymirrorlk-7ca3ab61",
+    "num": "dailymirrorlk-7ca3ab61",
+    "date_str": "2026-12-16",
+    "description": "Two Colombo\u2013Rambukkana trains to resume operations from tomorrow",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-ColomboRambukkana-trains-to-resume-operations-from-tomorrow/108-357437",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797414977.0
   }
 ]
