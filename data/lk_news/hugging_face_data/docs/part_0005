@@ -142163,6 +142163,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-12-dailymirrorlk-8f625f88",
+    "num": "dailymirrorlk-8f625f88",
+    "date_str": "2026-12-12",
+    "description": "Avengers: Doomsday: Two-thirds of Colombo\u2019s opening-day seats gone as the first shows begin",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Avengers-Doomsday-Two-thirds-of-Colombos-opening-day-seats-gone-as-the-first-shows-begin/108-357171",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797091317.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-12-dailymirrorlk-eba234d7",
     "num": "dailymirrorlk-eba234d7",
     "date_str": "2026-12-12",
