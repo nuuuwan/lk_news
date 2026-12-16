@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--16_21:54:25-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--16_23:54:08-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,247** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-16**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,266** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-16**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-16-dailymirrorlk-33402755",
-    "num": "dailymirrorlk-33402755",
+    "doc_id": "2026-12-16-virakesarilk-251f9c65",
+    "num": "virakesarilk-251f9c65",
     "date_str": "2026-12-16",
-    "description": "Two minor tremors recorded in Hali-Ela",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-minor-tremors-recorded-in-Hali-Ela/108-357449",
-    "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797433468.0
+    "description": "19\u0b87\u0ba9\u0bcd \u0b95\u0bc0\u0bb4\u0bcd \u0bae\u0b95\u0bb3\u0bbf\u0bb0\u0bcd \u0b92\u0bb0\u0bc1\u0ba8\u0bbe\u0bb3\u0bcd \u0b95\u0bbf\u0bb0\u0bbf\u0b95\u0bcd\u0b95\u0bc6\u0b9f\u0bcd\u0b9f\u0bbf\u0bb2\u0bcd \u0bb2\u0bbf\u0bae\u0ba9\u0bcd\u0b9a\u0bbe \u0b95\u0ba9\u0bcd\u0ba9\u0bbf \u0b85\u0bb0\u0bc8\u0b9a\u0bcd \u0b9a\u0ba4\u0bae\u0bcd, \u0ba8\u0bc7\u0baa\u0bbe\u0bb3\u0ba4\u0bcd\u0ba4\u0bc8 \u0b87\u0bb2\u0b95\u0bb5\u0bbe\u0b95 \u0bb5\u0bc6\u0bb1\u0bcd\u0bb1\u0bbf\u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0ba4\u0bc1 \u0b87\u0bb2\u0b99\u0bcd\u0b95\u0bc8",
+    "url_metadata": "https://www.virakesari.lk/article/270550",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797444900.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-16 | `virakesarilk-251f9c65` | 19இன் கீழ் மகளிர் ஒருநாள் கிரிக்கெட்டில் லிமன்சா கன்னி அரைச் சதம், நேபாளத்தை இலகவாக வெற்றிகொண்டது இலங்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-251f9c65)
+- 2026-12-16 | `virakesarilk-906e33dd` | வருமான வரி அறிக்கைகளை விரைவில் சமர்ப்பிக்குமாறு வரி செலுத்துவோருக்கு அறிவுறுத்தல்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-906e33dd)
+- 2026-12-16 | `dailymirrorlk-f4648b2d` | Sri Lanka’s late resistance falls short in Bengaluru | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-f4648b2d)
+- 2026-12-16 | `virakesarilk-201664b3` | பதுளை மாவட்டத்தில் உணரப்பட்ட நில அதிர்வு : மக்கள் அச்சமடையத் தேவையில்லை - அனர்த்த முகாமைத்துவ நிலையம் அறிவிப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-201664b3)
+- 2026-12-16 | `virakesarilk-a5817144` | ஹாலி - எலாவுக்கு அருகில் இரண்டு சிறிய நில அதிர்வுகள் பதிவாகியுள்ளன | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-a5817144)
+- 2026-12-16 | `virakesarilk-f39abd9f` | தடுத்து வைக்கப்பட்ட அல்குர்ஆன் மொழிபெயர்ப்பு பிரதிகளை தாமதமின்றி பகிர்ந்தளிக்க வேண்டும் – ரவூப் ஹக்கீம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-f39abd9f)
+- 2026-12-16 | `virakesarilk-e64726e6` | சட்டவிரோத மீன்பிடி மற்றும் ஆமை கடத்தல்: 22 பேர் கைது; 8 படகுகள், முச்சக்கரவண்டி பறிமுதல்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-e64726e6)
 - 2026-12-16 | `dailymirrorlk-33402755` | Two minor tremors recorded in Hali-Ela | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-33402755)
+- 2026-12-16 | `virakesarilk-ae552cdb` | பிரித்தானிய அரச கடற்படையின் துணைக் கப்பலான ‘RFA LYMEBAY’ இலங்கைக்கு வருகை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-ae552cdb)
 - 2026-12-16 | `dailymirrorlk-0dfdb706` | Court says it had not ordered Namal Rajapaksa to be remanded in Krrish case | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-0dfdb706)
+- 2026-12-16 | `virakesarilk-37a6b405` | ஹமில்டன் ரிசேர்வ் வங்கிக்கு 370 மில்லியன் டொலர்களைச் செலுத்த இலங்கைக்கு நீதிமன்றம் உத்தரவு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-37a6b405)
 - 2026-12-16 | `dailymirrorlk-881e1514` | Wind turbine collapses during repair work in Norochcholai | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-881e1514)
 - 2026-12-16 | `dailymirrorlk-af8a324f` | Access engineering lifts CSE turnover as ASPI holds near 21,000 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-af8a324f)
 - 2026-12-16 | `dailymirrorlk-5da515ad` | President calls for urgent action to reduce poultry production costs | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-5da515ad)
+- 2026-12-16 | `virakesarilk-1c536745` | சாதனை படைத்து வரும் நடிகர் ஷாருக்கானின் 'கிங் ' பட முன்னோட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-1c536745)
+- 2026-12-16 | `virakesarilk-aa6bb648` | சொகுசு வாகன இறக்குமதிக்கு 3.8 பில்லியன் செலவழிப்பது கேலிக்கூத்து – ஜீ.எல். பீரிஸ் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-aa6bb648)
+- 2026-12-16 | `virakesarilk-96905037` | 'ரெபல் ஸ்டார்' பிரபாஸை இயக்கும் இயக்குநர் ஜித்து மாதவன் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-96905037)
+- 2026-12-16 | `virakesarilk-695933a1` | பல்கலைக்கழகங்களில் பகிடிவதை மற்றும் வன்முறைகளைத் தடுக்க பயனுள்ள நிறுவன ரீதியான நடவடிக்கைகள் அவசியம் – பிரதமர் ஹரிணி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-695933a1)
+- 2026-12-16 | `virakesarilk-f06b3a90` | திண்மக் கழிவு முகாமைத்துவத் துறையில் பணியாற்றும் 201 பேருக்கு தேசிய தொழிற்றகைமைச் சான்றிதழ்கள் வழங்கிவைப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-f06b3a90)
 - 2026-12-16 | `dailymirrorlk-4e2631eb` | Point at which humans can no longer keep pace with AI has begun, Anthropic says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-4e2631eb)
-- 2026-12-16 | `dailymirrorlk-c73dba13` | President calls for dedicated export processing zone to boost coconut industry | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-c73dba13)
-- 2026-12-16 | `dailymirrorlk-0d09953e` | MoU to boost jobs in Thailand | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-0d09953e)
-- 2026-12-16 | `dailymirrorlk-2715acbd` | Government to seek legal advice on Hamilton Reserve Bank case | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-2715acbd)
-- 2026-12-16 | `virakesarilk-60297377` | கோழி இறைச்சி மற்றும் முட்டை உற்பத்தியாளர்கள் எதிர்நோக்கும் பிரச்சினைகள் தொடர்பில் ஜனாதிபதி தலைமையில் கலந்துரையாடல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-60297377)
-- 2026-12-16 | `virakesarilk-16007998` | அட்டன் – கொழும்பு பிரதான வீதி குயில்வத்தை பகுதியில் கார் - மோட்டார் சைக்கிள் விபத்து : ஒருவர் காயம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-16007998)
-- 2026-12-16 | `virakesarilk-0cdb14f8` | தமிழ் மக்களின் கவனத்தைத் திசைதிருப்பும் வகையில் அரசாங்கம் செயற்படுகிறது – சுவிற்ஸர்லாந்து தூதுவரிடம் தமிழரசுக் கட்சி சுட்டிக்காட்டல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-0cdb14f8)
-- 2026-12-16 | `virakesarilk-df9c4c00` | மொஸ்கோவில் நடைபெற்ற சர்வதேச MICE மாநாட்டில் இலங்கையின் சுற்றுலாத் திறன்கள் காட்சிப்படுத்தல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-df9c4c00)
-- 2026-12-16 | `virakesarilk-b288ab55` | தெங்கு செய்கையை ஏற்றுமதியை மையமாகக் கொண்ட தொழில்துறையாக ஊக்குவிப்பது குறித்து ஜனாதிபதி தலைமையில் கலந்துரையாடல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-b288ab55)
-- 2026-12-16 | `virakesarilk-02579d75` | பயங்கரவாதத்திலிருந்து அரசை பாதுகாப்பதற்கான புதிய சட்டமூலம் தொடர்பில் நீதி அமைச்சர் இலங்கைக்கான ஐரோப்பிய ஒன்றியத் தூதுவருக்கு விளக்கமளிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-02579d75)
-- 2026-12-16 | `virakesarilk-f13b2415` | பங்கஸ் தொற்றுள்ள ஐஸ் பழம் உற்பத்தி  நிறுவனத்திற்கு 24 ஆயிரம் ரூபா தண்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-f13b2415)
-- 2026-12-16 | `virakesarilk-e4603085` | வெள்ளத்தால் சேதமடைந்த விளைநிலங்களுக்கு ஹெக்டயருக்கு ஒரு இலட்சம் ரூபா வரை இழப்பீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-e4603085)
-- 2026-12-16 | `virakesarilk-bf7aaef0` | நடிகர் விஜய் சத்யா நடிக்கும் 'காக்கி முருகன்' படத்தின் படப்பிடிப்பு தொடக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-bf7aaef0)
-- 2026-12-16 | `virakesarilk-038e4767` | இரத்மலானை விமான நிலையத்தை சர்வதேச தரத்திற்கு உயர்த்த நடவடிக்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-038e4767)
-- 2026-12-16 | `virakesarilk-e257dd6a` | திருகோணமலை மாநகர சபையின் 2027ஆம் ஆண்டுக்கான வரவு – செலவுத் திட்டம் 17 வாக்குகளால் நிறைவேற்றம்..! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-e257dd6a)
 
 ---
 
