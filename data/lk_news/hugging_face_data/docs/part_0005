@@ -147443,6 +147443,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-1877ac54",
+    "num": "dailymirrorlk-1877ac54",
+    "date_str": "2026-12-17",
+    "description": "Sri Lanka confirms willingness to buy Russian oil",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-confirms-willingness-to-buy-Russian-oil/108-357537",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797510701.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-17-dailymirrorlk-bbf574e1",
     "num": "dailymirrorlk-bbf574e1",
     "date_str": "2026-12-17",
@@ -147473,5 +147484,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797512703.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-fe1d537d",
+    "num": "dailymirrorlk-fe1d537d",
+    "date_str": "2026-12-17",
+    "description": "Britain\u2019s prime minister unveils plan to replace centuries-old House of Lords with elected senate",
+    "url_metadata": "https://www.dailymirror.lk/international/Britains-prime-minister-unveils-plan-to-replace-centuries-old-House-of-Lords-with-elected-senate/107-357541",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797517474.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-ed122451",
+    "num": "dailymirrorlk-ed122451",
+    "date_str": "2026-12-17",
+    "description": "Development Officer arrested over Rs. 50,000 bribe for Cyclone Ditwah compensation",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Development-Officer-arrested-over-Rs-50-000-bribe-for-Cyclone-Ditwah-compensation/108-357542",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797520036.0
   }
 ]
