@@ -1,0 +1,95 @@
+Sri Lanka’s Digital ID: Modernisation must not outrun privacy, democracy and public trust
+
+Digital Economy Deputy Minister Eng. Eranga Weeraratne (right) with Indian High Commissioner Santosh Jha at the announcement of the Government signing an agreement with India’s Infosys Ltd., to serve as Master System Integrator for the Sri Lanka Unique Digital Identity Program last week
+
+The Government should not interpret its electoral mandate as unlimited authority to collect and centralise citizens' sensitive personal information without meaningful public engagement. Before nationwide implementation, there must be an informed national discussion about the purpose, necessity, cost, security and long-term implications of the proposed system. Digital modernisation must empower citizens, not increase their vulnerability. Technology must serve democracy, not weaken it. National sovereignty must extend beyond geographical boundaries to include the protection of citizens' personal information. The Government must earn public trust before asking millions of Sri Lankans to entrust it with their most sensitive and irreplaceable personal information. Privacy is not an obstacle to progress. It is a fundamental condition of a free, democratic and dignified society
+
+Sri Lanka’s agreement with Infosys Ltd., of India to implement the Sri Lanka Unique Digital Identity (SLUDI) program represents a significant decision concerning the country's technological future, national sovereignty and citizens’ fundamental rights. The program is expected to provide digital identities to approximately 17.5 million citizens aged 15 and above by 2030. Built on the Modular Open Source Identity Platform (MOSIP), the program is intended to integrate identity verification with a wide range of Government and private-sector services.
+
+While digital transformation is undoubtedly necessary for Sri Lanka’s economic development, administrative efficiency and international competitiveness, modernisation must not come at the expense of individual privacy, democratic accountability or national sovereignty. The fundamental question is whether Sri Lankan citizens have been adequately informed about the depth, purpose, implications and long-term consequences of this ambitious national initiative.
+
+Sri Lanka already operates a National Identity Card (NIC) system through the Department for Registration of Persons. For decades, this system has served as the primary means of identifying citizens for Government services, banking, employment, elections and numerous other transactions. There is certainly room to modernise this system, eliminate fraudulent identities, improve administrative efficiency and introduce secure electronic verification. However, there is a considerable difference between digitising an existing identity card and establishing a comprehensive digital identity infrastructure that can potentially connect individuals across numerous Government and commercial institutions.
+
+The Government must explain why the existing NIC system cannot be modernised through a less intrusive and more economical alternative. Has a comprehensive cost-benefit analysis been undertaken? Have alternative technological models been evaluated? Has an independent assessment established that collecting extensive biometric information from millions of citizens is necessary and proportionate? These are legitimate questions that should have been publicly addressed before entering into a major international technology agreement.
+
+Sri Lanka could learn an important lesson from Australia's experience nearly four decades ago. In 1985, the Australian Labor Government under Prime Minister Bob Hawke proposed introducing a national identification system known as the Australia Card.
+
+The Government argued that the proposed card would improve administrative efficiency, combat tax evasion, prevent welfare fraud and strengthen identification processes. Despite these apparently reasonable objectives, the proposal eventually encountered widespread public opposition.
+
+Civil liberties organisations, privacy advocates, legal professionals, opposition political parties and ordinary Australians expressed serious concerns about the potential concentration of personal information and the expansion of Government surveillance capabilities.
+
+Many Australians feared that a national identification system could fundamentally change the relationship between the citizen and the State. The Australian Privacy Foundation was established in 1987 as part of the campaign opposing the proposal. Public debate intensified, and the legislation encountered repeated resistance in the Australian Senate. Eventually, in 1987, the Australia Card proposal was abandoned following public opposition, parliamentary resistance and legislative complications. The Australian Parliament's historical records acknowledge the substantial public opposition and concerns surrounding privacy, cost and the effectiveness of the proposed system.
+
+The significance of this historical experience is not that Australians were opposed to technological progress. Rather, they were unwilling to surrender important privacy protections merely because the Government promised greater administrative efficiency. The Australian experience demonstrated that Governments must earn public confidence before introducing systems capable of fundamentally transforming how citizens are identified and monitored.
+
+It would, however, be incorrect to suggest that Australia has rejected all forms of digital identity.
+
+Australia subsequently introduced a modern digital identity framework under the Digital ID Act 2024. Importantly, this framework was developed through legislative scrutiny, consultation and specific privacy safeguards. Australia's current Digital ID framework differs fundamentally from the abandoned Australia Card proposal in several respects. Participation is generally voluntary for individuals, subject to statutory exceptions. Alternative methods of identity verification are generally required for participating Government services. The framework incorporates consent requirements, additional privacy safeguards, accreditation standards and independent regulatory oversight. The Australian Competition and Consumer Commission serves as the Digital ID regulator, while the Office of the Australian Information Commissioner performs important privacy oversight functions. Citizens are not generally required to obtain a Digital ID simply to continue accessing Government services through the Australian Government Digital ID System. Australia's approach demonstrates that a country can embrace technological advancement without necessarily imposing a compulsory, universal digital identity mechanism upon its population.
+
+Sri Lanka should examine these safeguards carefully rather than simply adopting a technological model developed elsewhere.
+
+The introduction of a unique digital identification system was included in the NPP Government's election policy. Therefore, it would not be entirely accurate to claim that digital identity was never presented to the electorate. However, an electoral mandate to govern and modernise public administration cannot automatically be interpreted as informed public consent to every aspect of a comprehensive national biometric identity program.
+
+Voting for a political party is not the equivalent of consenting to the collection, storage, processing and potential sharing of highly sensitive personal information. Have Sri Lankan citizens been adequately informed about precisely what information will be collected, who will have access to it, how long it will be retained and under what circumstances it may be shared? Has there been sufficient nationwide consultation involving civil society organisations, professional associations, legal experts, cybersecurity specialists, minority communities and ordinary citizens?
+
+Although the project has been discussed publicly and in Parliament, it is important for the Government to demonstrate whether comprehensive nationwide consultation on its detailed privacy and governance arrangements was completed before the agreement was signed. A project affecting approximately 17.5 million people deserves considerably more than official announcements and technical presentations. Democratic governance requires meaningful participation, transparency and the opportunity for citizens to challenge decisions that could permanently affect their rights.
+
+One of the most concerning aspects of the proposed system is the collection and management of biometric information. Biometric technologies such as fingerprint, facial and iris recognition raise particular concerns. Unlike passwords, bank cards or conventional identification numbers, biometric characteristics cannot easily be replaced if compromised. A stolen password can be changed. A compromised bank card can be cancelled. A person's fingerprints and iris patterns cannot simply be reissued. The consequences of a serious biometric data breach could therefore extend throughout an individual's lifetime.
+
+The concentration of sensitive information also creates an attractive target for cybercriminals, hostile intelligence organisations and individuals seeking unauthorised access. Even technologically advanced countries and multinational corporations with substantial cybersecurity budgets have experienced serious data breaches.
+
+Sri Lanka must demonstrate that it possesses not only the technology but also the institutional capacity, financial resources, cybersecurity expertise and independent oversight necessary to protect such sensitive information over several decades.
+
+The involvement of Infosys and the financial assistance provided by the Government of India raise additional questions regarding national data sovereignty. India has considerable technological expertise, and cooperation with India can deliver substantial benefits to Sri Lanka. The nationality of a technology provider should not, by itself, determine whether a system is trustworthy. Nevertheless, national identity information is among the most sensitive strategic assets of any sovereign country.
+
+The Sri Lankan Government has stated that the country will retain control of its identity management system. There is currently no established evidence that Sri Lankan citizens' biometric information will be transferred to the Indian Government. However, physically storing information on servers within Sri Lanka does not, by itself, guarantee complete technological sovereignty.
+
+Questions remain regarding remote maintenance, software updates, administrative privileges, encryption keys, subcontractors, technical support and long-term dependence on foreign technology providers. Who will ultimately control the system's highest administrative privileges? Will foreign contractors have access to identifiable citizen information during development or maintenance? Can Sri Lanka independently operate, maintain and modify the system once the original contract expires?
+
+Furthermore, will Sri Lankan cybersecurity professionals be permitted to conduct independent assessments of the software and its operational infrastructure? These questions require transparent and verifiable answers rather than political assurances alone.
+
+There is also a historical political dimension that deserves consideration.
+
+The Janatha Vimukthi Peramuna historically expressed strong opposition to Indian intervention in Sri Lankan affairs, particularly during the period surrounding the 1987 Indo-Lanka Accord. Today, a Government led by the NPP, in which the JVP plays a central role, has entrusted a significant component of Sri Lanka's national digital identity infrastructure to an Indian technology company. The circumstances and nature of these two forms of Indian involvement are different. Nevertheless, the contrast raises legitimate questions regarding the Government's approach to national sovereignty and technological independence.
+
+The Government must explain why this arrangement is appropriate, what safeguards have been negotiated and how Sri Lanka's long-term technological autonomy will be guaranteed. Transparency would help prevent legitimate public concerns from developing into unnecessary geopolitical suspicion.
+
+For Tamil and Muslim communities, particularly those living in the Northern and Eastern Provinces, concerns about centralised identity information must also be understood within Sri Lanka's historical context. Decades of conflict, security-related identification procedures, surveillance, displacement and emergency regulations have affected public confidence in State institutions. A comprehensive digital identity system without adequate safeguards could deepen these existing concerns. This does not mean that the proposed system is necessarily intended to facilitate surveillance or discrimination. However, technology introduced for administrative purposes can subsequently be used for purposes beyond its original intention unless effective legal restrictions are established. This phenomenon is commonly described as function creep.
+
+Citizens must be protected against the unauthorised use of their personal information for political profiling, ethnic discrimination, religious identification or surveillance. The protection of minority communities should be incorporated into the system's legal and operational framework from its inception.
+
+Sri Lanka enacted the Personal Data Protection Act No. 9 of 2022, establishing a framework for the management and protection of personal information. The Government must clarify the commencement dates of the relevant provisions and ensure that privacy protections are legally enforceable before extensive biometric enrolment begins. Legislation alone is insufficient if the regulatory authority lacks independence, funding, technical expertise or enforcement capacity. Citizens must have access to effective complaint mechanisms, independent investigations, correction procedures and appropriate legal remedies when their information is misused.
+
+Government institutions themselves must be subject to meaningful oversight. No ministry, security establishment or private contractor should be permitted unrestricted access to citizens' personal information.
+
+Sri Lanka continues to face substantial economic and social challenges. Healthcare, education, drinking water, agriculture, public transport, employment creation, rural infrastructure and regional economic development all require considerable investment. The digital identity initiative must therefore be subjected to transparent financial scrutiny. While foreign grant assistance can reduce the immediate financial burden, it does not eliminate future operating expenses, maintenance costs, cybersecurity requirements, software upgrades and institutional expenditure. Could a more limited modernisation of the existing NIC system deliver many of the same benefits at a lower cost and with fewer privacy risks? Could Sri Lanka adopt a phased approach that initially prioritises voluntary digital identity services? These alternatives deserve independent evaluation before the country becomes financially and technologically committed to a particular system.
+
+The Government should undertake the following measures before proceeding with nationwide biometric enrolment:
+
+1. Publish a comprehensive explanation of the project's objectives, architecture and intended applications.
+
+2. Conduct nationwide public consultations in Sinhala, Tamil and English.
+
+3. Publish an independent privacy and human rights impact assessment.
+
+4. Release the relevant data-protection and sovereignty provisions of the Infosys agreement.
+
+5. Explain why modernising the existing NIC system alone is considered insufficient.
+
+7. Guarantee strict restrictions on foreign contractor access to identifiable personal information.
+
+8. Provide alternative identification mechanisms for citizens who cannot or do not wish to use digital services.
+
+9. Establish enforceable restrictions against unauthorised surveillance, political profiling and ethnic discrimination.
+
+10. Publish a comprehensive cost-benefit analysis, including long-term operational expenditure and alternative technological models.
+
+These measures should not be regarded as obstacles to digital development. They are essential foundations for a trustworthy national digital infrastructure.
+
+Sri Lanka must embrace technological advancement to remain economically competitive in an increasingly digital world. Digital identity can improve Government efficiency, reduce fraud, facilitate commercial transactions and create opportunities for economic development. However, citizens are not merely data records within a national computer system. They are individuals with fundamental rights, personal dignity and legitimate expectations of privacy.
+
+Australia's rejection of the Australia Card in 1987 demonstrated the importance of public resistance, parliamentary accountability and democratic scrutiny when Governments propose far-reaching national identification systems. Australia's subsequent adoption of a generally voluntary digital identity framework demonstrates that technological advancement and individual freedom need not be incompatible.
+
+The Government should not interpret its electoral mandate as unlimited authority to collect and centralise citizens' sensitive personal information without meaningful public engagement. Before nationwide implementation, there must be an informed national discussion about the purpose, necessity, cost, security and long-term implications of the proposed system. Digital modernisation must empower citizens, not increase their vulnerability. Technology must serve democracy, not weaken it. National sovereignty must extend beyond geographical boundaries to include the protection of citizens' personal information. The Government must earn public trust before asking millions of Sri Lankans to entrust it with their most sensitive and irreplaceable personal information. Privacy is not an obstacle to progress. It is a fundamental condition of a free, democratic and dignified society.
+
+(The author is an economic development advocate and political/policy commentator whose work centres on Northern Sri Lanka's industrial revival, diaspora engagement, governance, and regional investment)

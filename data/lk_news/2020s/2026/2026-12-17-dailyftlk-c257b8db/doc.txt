@@ -1,0 +1,73 @@
+The two-tier toll booth: How banks reward rich while squeezing ordinary savers, small businesses
+
+Banks exist to mobilise savings and fuel national enterprise—not to operate as toll booths that tax ordinary citizens for storing their money and penalise young entrepreneurs before they even begin
+
+Following "The All-Weather Money Machine," (see https://www.ft.lk/columns/All-weather-money-machine-How-Sri-Lanka-s-commercial-banks-harvest-windfall-profits-while-starving-real-economy/4-800871)  this second installment examines how ordinary savers and small businesses pay the price at the branch counter to subsidise large corporate clients
+
+After recording windfall profits during the economic crisis, Sri Lanka’s commercial banks are operating a quiet two-tier system. If you are a large corporation with billions in the bank, you receive VIP treatment—higher interest on your idle cash and cheaper rates on your loans. If you are an ordinary retiree or a young entrepreneur trying to build a small business, you get squeezed on both sides.
+
+Across Sri Lanka’s banking sector, commercial banks hold roughly Rs. 18 to 19 trillion in total deposits. Current and Savings Accounts (CASA)—the cheapest funding pool—make up an estimated Rs. 7.0 to 7.2 trillion of that total.
+
+Banks rely heavily on these accounts because they pay almost nothing:
+
+Ordinary Passbook Savings: Pays just 2% to 3% a year (and current accounts pay 0%).
+
+Many retired teachers, public servants, and elderly parents leave their hard-earned EPF or gratuity payouts in ordinary savings passbooks simply because they are unaware of better options or find digital banking apps confusing. Rarely does anyone at the counter advise them to move those funds into higher-yielding accounts.
+
+The math of market power: Assuming an estimated Rs. 7.2 trillion sits in low-yield savings and demand accounts, underpaying savers by even 1% hands banks Rs. 72 billion a year in extra net interest income. That single figure exposes a glaring flaw in the banking model: much of the sector’s headline profit comes not from superior management efficiency, but from capturing cheap deposits and charging wide spreads.
+
+What a retiree loses: If a retired principal leaves Rs. 3.5 million in a 2.5% savings account instead of a 10% fixed deposit, they lose Rs. 262,500 a year (over Rs. 21,800 a month)—before the 10% withholding tax on interest even takes its cut. With headline inflation reaching 9.4% in November 2026, money sitting in a 2.5% passbook loses purchasing power every single day.
+
+Big business vs. the ordinary family (and the international test)
+
+In Sri Lankan banking, pricing often works in reverse: the wealthier you are, the more the bank pays you and the less it charges you.
+
+Compare two customers walking into the exact same bank—a large Colombo corporation versus a retired father with Rs. 3.5 million in life savings who wants to borrow Rs. 4 million so his son can launch a small workshop:
+
+In Colombo, "relationship banking" means a large company’s finance director can lower a loan rate with one phone call, while a pensioner has to fill out three forms just to ask why their savings barely grew all year.
+
+Because the son’s startup does not have three years of audited tax records, the bank refuses to lend to him on the strength of his business plan. The father must mortgage the family home—or borrow against his own savings. If he pledges his own cash as security, he earns 2.5% on his money while paying the bank 14% to borrow it back.
+
+The South Asian branch challenge: This reliance on captive domestic savers also explains why Sri Lankan commercial banks face a steep hurdle when competing on a level playing field abroad—even right next door in South Asia. In open regional markets where customers compare rates transparently and rival banks fight aggressively for deposits and small-business loans, a bank cannot survive by paying 2.5% on passbooks and charging 15% on secured loans. Challenge any major domestic bank to open and profitably run full-service retail branches across South Asia without relying on captive local spreads, and the difference between genuine management skill and local pricing power becomes clear.
+
+The "3.5% margin" smoke screen and how high loan rates kill jobs
+
+When questioned about wide interest gaps, banks frequently point to their reported Net Interest Margin (NIM) of roughly 3.5% to 4.2% as evidence that their margins are modest. That headline accounting ratio masks the retail reality. Banks calculate NIM across all assets—including lower-yielding Government securities—and blend high interest paid to wealthy fixed-deposit holders alongside ~11% prime loans granted to large corporations. Once you strip out VIP discounts and isolate the gap between an ordinary 2.5% passbook and a 13% to 16%+ small-business loan, the real retail spread is 10.5% to 13.5%+—nearly triple the reported margin.
+
+Small and Medium Enterprises (SMEs) generate 45% of all jobs and over half of Sri Lanka’s economic output. Yet while large corporations borrow around 11%, small businesses pay an average of ~13%—and often 15.5% or more for overdrafts and machinery leases.
+
+If a small factory borrows Rs. 15 million at 14.5% to purchase machinery:
+
+It must pay Rs. 2.17 million a year (over Rs. 181,000 a month) in interest before paying a single rupee toward staff wages, electricity, or loan principal.
+
+Most small enterprises cannot generate enough operating profit to carry that burden. Instead of expanding and hiring, they stall—working merely to service the bank.
+
+Even when interest gaps narrow slightly, banks protect their bottom lines through rising fee income and Parate Execution—a legal power allowing banks to auction off a borrower’s mortgaged family property without going to court. Consequently, major banks continue to deliver 18% to 20%+ returns on equity for shareholders while the productive real economy struggles.
+
+Every year, banks publish glossy reports highlighting Corporate Social Responsibility (CSR)—donating computer labs to rural schools, planting trees, or sponsoring community events.
+
+n In 2025, Sri Lanka’s banking sector recorded Rs. 369 billion in profit after tax (and leading individual institutions like Commercial Bank Group alone posted Rs. 35.42 billion in net profit after tax in just the first half of 2026).
+
+n Most banks spend less than 1% of their profits on charity. For every Rs. 1 spent on a publicised CSR project, banks quietly extract Rs. 15 to Rs. 25 from ordinary citizens through low passbook rates, high SME lending rates, and routine fees.
+
+Donating a Rs. 2 million computer lab to a village school while paying the parents 2.5% on their life savings and charging the local mill owner 15% on a loan is not charity—it is advertising funded by the customers.
+
+The most meaningful social responsibility a bank can practice requires no ribbon-cutting ceremony: pay a fair return to ordinary savers, price small-business credit reasonably, and eliminate petty fees.
+
+Moral suasion and voluntary guidelines from the Central Bank of Sri Lanka (CBSL) are not enough to reform a system this profitable. To protect ordinary citizens and small enterprises, the regulator should enforce five concrete rules:
+
+1. Automatically upgrade idle savings: Require banks to automatically sweep any ordinary savings balance exceeding Rs. 250,000 into higher-interest tiers, and mandate counter disclosures whenever retirees deposit EPF or gratuity lump sums into low-interest passbooks.
+
+2. Enforce a "2-Down, 3-Up" interest rate corridor: Rather than allowing banks to widen retail spreads at will, CBSL should anchor savings and SME lending rates directly to its Overnight Policy Rate (9.00% as of November 2026)—similar to how India’s Reserve Bank links MSME loans to its Repo Rate and Bangladesh caps productive lending spreads. Under a Policy-Anchored Spread Corridor, banks must pay ordinary savers at least 2% below the policy rate (7.00%) and charge secured SME and startup borrowers no more than 3% above it (12.00%)—capping the deposit-to-SME spread at a fair 5.00%. Because several banks already lend to select SMEs near 13%, a 12% ceiling delivers genuine relief to small builders while requiring banks to earn their profits through operational efficiency rather than wide spreads.
+
+3. Eliminate petty fees: Prohibit monthly charges for basic SMS transaction alerts, cap loan documentation and valuation charges at transparent flat rates, and remove early-settlement penalties on floating-rate loans.
+
+4. Protect small businesses from sudden auctions: Require banks to allocate a meaningful share of credit based on verified business cash flow rather than 150% property deeds alone, and mandate a 90-day structured mediation window before Parate auction notices can be published.
+
+5. Publish a monthly bank fairness scorecard: Release a clear monthly comparison ranking every licensed bank’s passbook savings rate, average SME loan rate, fee load, and customer complaint resolution record so the public can see who treats them fairly.
+
+Banks exist to mobilise savings and fuel national enterprise—not to operate as toll booths that tax ordinary citizens for storing their money and penalise young entrepreneurs before they even begin.
+
+(The author is a retired banker and a social entrepreneur. He is a Fellow of the Institute of Bankers of Sri Lanka and its past board member)
+
+Author’s Note and Methodology: Macroeconomic figures—including CBSL’s 9.00% Overnight Policy Rate (November 2026), 9.4% November 2026 CCPI headline inflation, sector deposit totals (~Rs. 18–19 trillion), and 2025/2026 published bank profit figures—are drawn from Central Bank of Sri Lanka releases and interim bank financial statements. Where consolidated sector-wide splits are not separately published by CBSL, analytical assumptions (such as an estimated ~Rs. 7.0–7.2 trillion Current and Savings Account pool based on prevailing 36%–39% industry CASA ratios) are explicitly stated.
