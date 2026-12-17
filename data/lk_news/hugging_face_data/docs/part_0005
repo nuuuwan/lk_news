@@ -146736,5 +146736,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1797467546.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-2e14ee0e",
+    "num": "dailymirrorlk-2e14ee0e",
+    "date_str": "2026-12-17",
+    "description": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Four-UN-peacekeepers-killed-by-Israeli-artillery-in-southern-Syria-agency-says/108-357452",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797478744.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-086f2a31",
+    "num": "dailymirrorlk-086f2a31",
+    "date_str": "2026-12-17",
+    "description": "Do the recent tremors signal a bigger earthquake risk?",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Do-the-recent-tremors-signal-a-bigger-earthquake-risk/108-357453",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797478900.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-d38db0d0",
+    "num": "dailymirrorlk-d38db0d0",
+    "date_str": "2026-12-17",
+    "description": "Google to pay record $1bn over \u2019pushing\u2019 AI tools on children and schools",
+    "url_metadata": "https://www.dailymirror.lk/international/Google-to-pay-record-1bn-over-pushing-AI-tools-on-children-and-schools/107-357454",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797479133.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-3342504e",
+    "num": "dailymirrorlk-3342504e",
+    "date_str": "2026-12-17",
+    "description": "500 Sri Lankans to get jobs in Russia by 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/500-Sri-Lankans-to-get-jobs-in-Russia-by-2027/108-357455",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797479134.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-cec3612d",
+    "num": "dailymirrorlk-cec3612d",
+    "date_str": "2026-12-17",
+    "description": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+    "url_metadata": "https://www.dailymirror.lk/international/Chinese-companies-hunt-for-access-to-AI-chips-in-cat-and-mouse-game-with-US/107-357456",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797480650.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-7d0faf82",
+    "num": "dailymirrorlk-7d0faf82",
+    "date_str": "2026-12-17",
+    "description": "Patient falls onto three-wheeler at National Hospital",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Patient-falls-onto-three-wheeler-at-National-Hospital/108-357458",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797480781.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-1e4ee652",
+    "num": "dailymirrorlk-1e4ee652",
+    "date_str": "2026-12-17",
+    "description": "MI convinced Pathirana was worth \u20b928 crore after Mumbai training camp: Akash Ambani",
+    "url_metadata": "https://www.dailymirror.lk/international/MI-convinced-Pathirana-was-worth-28-crore-after-Mumbai-training-camp-Akash-Ambani/107-357461",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797480913.0
   }
 ]

@@ -1,0 +1,39 @@
+Chinese companies hunt for access to AI chips in cat-and-mouse game with US
+
+Reuters - In the wake of US concerns about chipmaker Nvidia (NVDA.O) and new restrictions on China's access to ​AI chips that followed, Chinese companies have been seeking avenues — legal or illegal — to obtain the computing power they need for their AI models.
+
+Tencent (0700.HK) and Alibaba (9988.HK) have both looked into using US ‌data centers, which can still legally rent the Chinese tech companies cutting-edge computing power through remote access, according to two people familiar with the matter. A US rule published last month limits how much computing power overseas data centers can provide Chinese customers without US approval.
+
+"Chinese companies have been saying, 'We can't do it in Southeast Asia, so let's move to Northern Virginia,'" said a third person familiar with the matter.
+
+Tencent and Alibaba did not immediately respond to requests for comment.
+
+US data centers may be only a short-term solution, however, as policymakers ​push to close that loophole in the not-too-distant future. US Representative John Moolenaar, the Michigan Republican who is chair of the House Select Committee on China, sent a letter to Commerce Secretary Howard Lutnick ​this week, saying Congress is working to pass legislation to rein in Chinese remote access to US-based data centers, among others, and that he was ready to work with ⁠Lutnick to enact it.
+
+The Commerce Department did not immediately respond to a request for comment.
+
+Companies have also developed chip-smuggling routes through Europe and South Korea, three other people familiar with the matter said, as ​the US began requiring licenses for shipments of advanced chips to several Southeast Asian countries over concerns that chips sent there would be diverted to China. The new routes include Poland and countries in Eastern Europe, two of the ​people said.
+
+A spokesperson for the Chinese embassy in Washington did not immediately respond to a request for comment.
+
+Reuters reviewed on Wednesday WeChat postings advertising Nvidia's Blackwell chips for sale in recent days, including two postings showing the banned chips available in Hong Kong and Shenzhen.
+
+The US issued a rule last month to crack down on China's access to the best US AI chips after Nvidia CEO Jensen Huang acknowledged having an affair with a former executive at Megaspeed, a Singapore cloud company that worked with Alibaba and that the US ​also suspects of illegally diverting Nvidia chips to China. US officials have accused the former executive, Alice Huang, of having links to Chinese intelligence, an allegation China denies. Reuters has been unable to reach her for comment.
+
+Megaspeed said in ​a statement last month that it conducts "legitimate and lawful business." Nvidia said earlier this month it works to resolve allegations of diversion and halt would-be smugglers.
+
+The rule is the latest move in the cat-and-mouse game between the US ‌and China over ⁠prized AI chips, which began in 2022, when the United States restricted exports of advanced chips to China. The aim was to keep the technology from aiding Beijing's military modernization and to preserve the US lead in AI. But Chinese companies found another route to the chips: a growing network of data centers in Malaysia, Thailand and Singapore offering remote access to the cutting-edge chips they could no longer readily buy.
+
+"Chinese companies are very smart about evading rules," said Michelle Nie Duncan, a visiting fellow with the Technology and National Security Program at the Center for a New American Security, a Washington-based think tank. "It's kind of like whack-a-mole. As soon as you close one loophole, they find a way to ​exploit another."
+
+For example, Duncan said, with the remote access ​rule, exporters are expected to check whether a ⁠customer is controlled by a Chinese company. But the rule does not define control and does not count financial ties such as debt, she said.
+
+And Chinese firms use shell companies, nominee shareholders and layered offshore structures to obscure their true ownership, Moolenaar said in his letter.
+
+"This rule could be hugely disruptive, or almost not at all," said Kate Koren, ​a former US Commerce Department official. "They gave themselves a lot of latitude in how they implement it."
+
+The US took action against seven companies it identified as national ​security risks last month when it ⁠added Megaspeed, an Alibaba subsidiary and five related companies to a US trade blacklist. If the companies had been on the blacklist, known as the Entity List, earlier, they would have effectively been banned from buying Nvidia's chips. Instead, Megaspeed recorded $13.3 billion in contracts for Nvidia AI hardware subject to US export controls on China, according to internal documents reviewed by Reuters. Dozens of other companies the US identified last year on national security grounds still have not been placed on the list.
+
+Diversion of advanced ⁠AI chips to ​China is not easy to police. The Commerce Department has only about 25 export-control officers stationed overseas. With unilateral controls, it is hard ​to track items going from, say, Malaysia to China. Most servers with Nvidia chips are not shipped from the US.
+
+Smuggled chips will account for the largest share of China's AI computing capacity, or 38%, at the end of 2026, according to a report from the Center for Technology ​and Statecraft, a Washington-based policy research initiative. About a fifth will be legal imports, it said.

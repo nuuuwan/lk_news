@@ -1,0 +1,33 @@
+Google to pay record $1bn over ’pushing’ AI tools on children and schools
+
+BBC - Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.
+
+The penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998. The previous record settlement came last summer against TikTok.
+
+Google also said it would allow schools to use a version of its search engine that does not have AI features and parents would be able to turn off those features in their children's accounts at home.
+
+Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection, called the settlement historic.
+
+Mufarrige said Google "had pushed" its AI tools and features onto children. He accused the company of embedding those tools so completely into its widely used search engine that they became impossible for parents to disable.
+
+"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies," he said.
+
+When Google announced changes to its AI tools for schools last month, it said schools that banned AI would no longer be able to use its search engine.
+
+The announcement prompted an outcry from some schools and parents, as well as Google employees. The Los Angeles Unified School District, one of the largest in the US, had already restricted the use of AI in its schools.
+
+Inside Google, roughly 1,000 workers last month signed a petition urging the company to give schools the ability to use its search tools without having to accept AI features.
+
+"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students," Chris Phillips, Google's vice-president and general manager for education, said on Wednesday.
+
+Schools and families around the world will be able to disable certain AI features in Google Search "in the coming months", the company said.
+
+School administrators and parents will have a choice between the current default version of Google Search and a version that omits Google's newer AI Overviews, AI Mode and Lens features.
+
+A mock-up provided by the company shows that the more restricted version will closely resemble Google's search engine from just a few years ago.
+
+Since OpenAI released its AI chatbot ChatGPT at the end of 2022, major tech companies have been in an industry-wide race to develop new AI tools and models.
+
+At Google, that means users are given AI-generated summaries at the top of search results, or they can choose AI Mode, which provides conversational answers to their queries. Lens is Google's AI-powered visual search tool.
+
+Google's AI chatbot, Gemini, is now widely available and a standard part of its new devices, including its smartphones and tablets.
