@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--17_06:03:46-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--17_07:57:03-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,282** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-17**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,284** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-17**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-17-dailyftlk-a63f12a1",
-    "num": "dailyftlk-a63f12a1",
+    "doc_id": "2026-12-17-dailyftlk-43a6cb40",
+    "num": "dailyftlk-43a6cb40",
     "date_str": "2026-12-17",
-    "description": "Winners don\u2019t do different things; they do things differently",
-    "url_metadata": "https://www.ft.lk/news/Winners-don-t-do-different-things-they-do-things-differently/56-801650",
+    "description": "PMAC to file bribery complaint over Immigration data breach",
+    "url_metadata": "https://www.ft.lk/business/PMAC-to-file-bribery-complaint-over-Immigration-data-breach/34-801652",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1797467375.0
+    "time_ut": 1797467546.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-17 | `dailyftlk-43a6cb40` | PMAC to file bribery complaint over Immigration data breach | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailyftlk-43a6cb40)
+- 2026-12-17 | `dailyftlk-54be5ee0` | Justice Minister briefs EU envoy on proposed replacement for PTA | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailyftlk-54be5ee0)
 - 2026-12-17 | `dailyftlk-a63f12a1` | Winners don’t do different things; they do things differently | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailyftlk-a63f12a1)
 - 2026-12-17 | `dailyftlk-f53eced9` | Home Lands crowned ‘Best Developer – Sri Lanka’ for record fourth year at PropertyGuru  Asia Property Awards 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailyftlk-f53eced9)
 - 2026-12-17 | `dailyftlk-0ee37c9c` | MAS Holdings strongly rejects claims of a shift to Tamil Nadu, reiterates continued commitment to Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailyftlk-0ee37c9c)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-16 | `virakesarilk-251f9c65` | 19இன் கீழ் மகளிர் ஒருநாள் கிரிக்கெட்டில் லிமன்சா கன்னி அரைச் சதம், நேபாளத்தை இலகவாக வெற்றிகொண்டது இலங்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-251f9c65)
 - 2026-12-16 | `virakesarilk-906e33dd` | வருமான வரி அறிக்கைகளை விரைவில் சமர்ப்பிக்குமாறு வரி செலுத்துவோருக்கு அறிவுறுத்தல்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-906e33dd)
 - 2026-12-16 | `dailymirrorlk-f4648b2d` | Sri Lanka’s late resistance falls short in Bengaluru | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-dailymirrorlk-f4648b2d)
-- 2026-12-16 | `virakesarilk-201664b3` | பதுளை மாவட்டத்தில் உணரப்பட்ட நில அதிர்வு : மக்கள் அச்சமடையத் தேவையில்லை - அனர்த்த முகாமைத்துவ நிலையம் அறிவிப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-201664b3)
-- 2026-12-16 | `virakesarilk-a5817144` | ஹாலி - எலாவுக்கு அருகில் இரண்டு சிறிய நில அதிர்வுகள் பதிவாகியுள்ளன | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-16-virakesarilk-a5817144)
 
 ---
 

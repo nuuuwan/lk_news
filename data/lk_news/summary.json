@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-17 06:02:56",
-  "n_docs": 139282,
+  "time_updated": "2026-12-17 07:56:12",
+  "n_docs": 139284,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139282,
+  "n_docs_with_text": 139284,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-17",
-  "dataset_size": 2151998048,
+  "dataset_size": 2152248550,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "si",
     "ta",
-    "en",
-    "si"
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-17-dailyftlk-a63f12a1",
-    "num": "dailyftlk-a63f12a1",
+    "doc_id": "2026-12-17-dailyftlk-43a6cb40",
+    "num": "dailyftlk-43a6cb40",
     "date_str": "2026-12-17",
-    "description": "Winners don\u2019t do different things; they do things differently",
-    "url_metadata": "https://www.ft.lk/news/Winners-don-t-do-different-things-they-do-things-differently/56-801650",
+    "description": "PMAC to file bribery complaint over Immigration data breach",
+    "url_metadata": "https://www.ft.lk/business/PMAC-to-file-bribery-complaint-over-Immigration-data-breach/34-801652",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1797467375.0
+    "time_ut": 1797467546.0
   }
 }
