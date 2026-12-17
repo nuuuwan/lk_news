@@ -146813,5 +146813,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797480913.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-a5df49ca",
+    "num": "dailymirrorlk-a5df49ca",
+    "date_str": "2026-12-17",
+    "description": "Dry rations for rain-hit families",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Dry-rations-for-rain-hit-families/110-357475",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797481873.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-a0338ef1",
+    "num": "dailymirrorlk-a0338ef1",
+    "date_str": "2026-12-17",
+    "description": "US Senate passes Chinese car ban through at least 2042",
+    "url_metadata": "https://www.dailymirror.lk/international/US-Senate-passes-Chinese-car-ban-through-at-least-2042/107-357477",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797482117.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-ac4f7c2a",
+    "num": "dailymirrorlk-ac4f7c2a",
+    "date_str": "2026-12-17",
+    "description": "Philippine VP Duterte faces impeachment trial verdict",
+    "url_metadata": "https://www.dailymirror.lk/international/Philippine-VP-Duterte-faces-impeachment-trial-verdict/107-357493",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797485416.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-81a39f98",
+    "num": "dailymirrorlk-81a39f98",
+    "date_str": "2026-12-17",
+    "description": "Consumers entitled to six-month warranty on electronic products: CAA",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Consumers-entitled-to-six-month-warranty-on-electronic-products-CAA/108-357494",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797485618.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-b3ef040c",
+    "num": "dailymirrorlk-b3ef040c",
+    "date_str": "2026-12-17",
+    "description": "Man arrested over alleged assault on two-and-a-half-year-old girl",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Man-arrested-over-alleged-assault-on-two-and-a-half-year-old-girl/108-357495",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797486221.0
   }
 ]
