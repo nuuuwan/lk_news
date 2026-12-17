@@ -146794,6 +146794,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-b3e50d12",
+    "num": "dailymirrorlk-b3e50d12",
+    "date_str": "2026-12-17",
+    "description": "CMA Sri Lanka raises corporate reporting bar",
+    "url_metadata": "https://www.dailymirror.lk/business/CMA-Sri-Lanka-raises-corporate-reporting-bar/215-357457",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797480654.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-17-dailymirrorlk-7d0faf82",
     "num": "dailymirrorlk-7d0faf82",
     "date_str": "2026-12-17",
@@ -146857,6 +146868,17 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797481041.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-c2492f9a",
+    "num": "dailymirrorlk-c2492f9a",
+    "date_str": "2026-12-17",
+    "description": "Euro Motors strengthens after-sales support with new Accident and Collision Centre",
+    "url_metadata": "https://www.dailymirror.lk/business/Euro-Motors-strengthens-after-sales-support-with-new-Accident-and-Collision-Centre/215-357464",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797481098.0
   },
   {
     "doc_type": "lk_news",
@@ -146945,6 +146967,17 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797481669.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-61173458",
+    "num": "dailymirrorlk-61173458",
+    "date_str": "2026-12-17",
+    "description": "MAS rebuts Tamil Nadu shift claims",
+    "url_metadata": "https://www.dailymirror.lk/business/MAS-rebuts-Tamil-Nadu-shift-claims/215-357473",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797481793.0
   },
   {
     "doc_type": "lk_news",
@@ -147198,5 +147231,148 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797493694.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-a54038b9",
+    "num": "dailymirrorlk-a54038b9",
+    "date_str": "2026-12-17",
+    "description": "Police warn firearm owners: Unrenewed weapons must be surrendered",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-warn-firearm-owners-Unrenewed-weapons-must-be-surrendered/108-357517",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797495517.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-9a6a69b4",
+    "num": "dailymirrorlk-9a6a69b4",
+    "date_str": "2026-12-17",
+    "description": "Ministry to investigate wind power tower collapse in Norochcholai",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Ministry-to-investigate-wind-power-tower-collapse-in-Norochcholai/108-357518",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797496181.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-5ca78ef4",
+    "num": "dailymirrorlk-5ca78ef4",
+    "date_str": "2026-12-17",
+    "description": "Rs. 135 million proposed for zoological institutions master plan",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rs-135-million-proposed-for-zoological-institutions-master-plan/108-357519",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797497173.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-573d7594",
+    "num": "dailymirrorlk-573d7594",
+    "date_str": "2026-12-17",
+    "description": "Nearly 200 Litro manpower workers to be made permanent",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Nearly-200-Litro-manpower-workers-to-be-made-permanent/108-357520",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797497340.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-f18f8c52",
+    "num": "dailymirrorlk-f18f8c52",
+    "date_str": "2026-12-17",
+    "description": "Wellawatte Railway Station renovation begins under Rs. 20m project",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Wellawatte-Railway-Station-renovation-begins-under-Rs-20m-project/108-357521",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797497861.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-4949c1e2",
+    "num": "dailymirrorlk-4949c1e2",
+    "date_str": "2026-12-17",
+    "description": "Finance Commission recommends Rs. 660 Billion for Provincial Councils in 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Finance-Commission-recommends-Rs-660-Billion-for-Provincial-Councils-in-2027/108-357522",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797498186.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-e8a9ad37",
+    "num": "dailymirrorlk-e8a9ad37",
+    "date_str": "2026-12-17",
+    "description": "Heavy rainfall expected in several provinces from tomorrow",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Heavy-rainfall-expected-in-several-provinces-from-tomorrow/108-357523",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797498358.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-2f587a5b",
+    "num": "dailymirrorlk-2f587a5b",
+    "date_str": "2026-12-17",
+    "description": "DMT urges public to avoid brokers and seek services directly",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/DMT-urges-public-to-avoid-brokers-and-seek-services-directly/108-357524",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797499290.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-b4162abc",
+    "num": "dailymirrorlk-b4162abc",
+    "date_str": "2026-12-17",
+    "description": "61 reservoirs spilling across the country as water levels decline",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/61-reservoirs-spilling-across-the-country-as-water-levels-decline/108-357525",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797499503.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-1295fab0",
+    "num": "dailymirrorlk-1295fab0",
+    "date_str": "2026-12-17",
+    "description": "Expired Maldive fish ground into powder for resale in Pettah",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Expired-Maldive-fish-ground-into-powder-for-resale-in-Pettah/108-357526",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797499906.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-71d03271",
+    "num": "dailymirrorlk-71d03271",
+    "date_str": "2026-12-17",
+    "description": "Philippine Senate votes to impeach VP Sarah Duterte",
+    "url_metadata": "https://www.dailymirror.lk/international/Philippine-Senate-votes-to-impeach-VP-Sarah-Duterte/107-357527",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797500508.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-8c49f265",
+    "num": "dailymirrorlk-8c49f265",
+    "date_str": "2026-12-17",
+    "description": "Political loyalty over expertise? Doctor challenges SPMC chief appointment",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Political-loyalty-over-expertise-Doctor-challenges-SPMC-chief-appointment/108-357528",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797501373.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-c9da1f55",
+    "num": "dailymirrorlk-c9da1f55",
+    "date_str": "2026-12-17",
+    "description": "Love affair dispute ends in teenager\u2019s abduction and assault",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Love-affair-dispute-ends-in-teenagers-abduction-and-assault/108-357529",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797501635.0
   }
 ]

@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-17 13:54:58",
-  "n_docs": 139326,
+  "time_updated": "2026-12-17 15:53:32",
+  "n_docs": 139342,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139326,
+  "n_docs_with_text": 139342,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-17",
-  "dataset_size": 2152515941,
+  "dataset_size": 2152817558,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-17-dailymirrorlk-eb879233",
-    "num": "dailymirrorlk-eb879233",
+    "doc_id": "2026-12-17-dailymirrorlk-c9da1f55",
+    "num": "dailymirrorlk-c9da1f55",
     "date_str": "2026-12-17",
-    "description": "Khalid Oshman attempts 24-Hour Galle to Colombo Challenge for OrphanCare",
-    "url_metadata": "https://www.dailymirror.lk/business/Khalid-Oshman-attempts-24-Hour-Galle-to-Colombo-Challenge-for-OrphanCare/215-357515",
+    "description": "Love affair dispute ends in teenager\u2019s abduction and assault",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Love-affair-dispute-ends-in-teenagers-abduction-and-assault/108-357529",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797493694.0
+    "time_ut": 1797501635.0
   }
 }
