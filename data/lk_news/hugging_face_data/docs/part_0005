@@ -147429,5 +147429,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797508718.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-33a54e00",
+    "num": "dailymirrorlk-33a54e00",
+    "date_str": "2026-12-17",
+    "description": "Praja Shakthi targets 5% reduction in multidimensional poverty by 2030",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Praja-Shakthi-targets-5-reduction-in-multidimensional-poverty-by-2030/108-357536",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797510169.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-bbf574e1",
+    "num": "dailymirrorlk-bbf574e1",
+    "date_str": "2026-12-17",
+    "description": "Sri Lanka to address rising mental health issues among university students",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-address-rising-mental-health-issues-among-university-students/108-357538",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797511791.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-cc84469f",
+    "num": "dailymirrorlk-cc84469f",
+    "date_str": "2026-12-17",
+    "description": "Kumana National Park to reopen on December 21",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kumana-National-Park-to-reopen-on-December-21/108-357539",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797512138.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-17-dailymirrorlk-650a2573",
+    "num": "dailymirrorlk-650a2573",
+    "date_str": "2026-12-17",
+    "description": "Special Metro bus service for festive season in Colombo",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Special-Metro-bus-service-for-festive-season-in-Colombo/108-357540",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797512703.0
   }
 ]

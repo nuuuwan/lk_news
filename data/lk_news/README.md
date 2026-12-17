@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--17_17:51:51-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--17_19:53:17-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,347** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-17**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,351** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-17**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-17-dailymirrorlk-c568cc64",
-    "num": "dailymirrorlk-c568cc64",
+    "doc_id": "2026-12-17-dailymirrorlk-650a2573",
+    "num": "dailymirrorlk-650a2573",
     "date_str": "2026-12-17",
-    "description": "TikTok fined \u20ac1.9bn and told to stop \u2019addictive features\u2019",
-    "url_metadata": "https://www.dailymirror.lk/international/TikTok-fined-1-9bn-and-told-to-stop-addictive-features/107-357535",
+    "description": "Special Metro bus service for festive season in Colombo",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Special-Metro-bus-service-for-festive-season-in-Colombo/108-357540",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797508718.0
+    "time_ut": 1797512703.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-17 | `dailymirrorlk-650a2573` | Special Metro bus service for festive season in Colombo | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-650a2573)
+- 2026-12-17 | `dailymirrorlk-cc84469f` | Kumana National Park to reopen on December 21 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-cc84469f)
+- 2026-12-17 | `dailymirrorlk-bbf574e1` | Sri Lanka to address rising mental health issues among university students | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-bbf574e1)
+- 2026-12-17 | `dailymirrorlk-33a54e00` | Praja Shakthi targets 5% reduction in multidimensional poverty by 2030 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-33a54e00)
 - 2026-12-17 | `dailymirrorlk-c568cc64` | TikTok fined €1.9bn and told to stop ’addictive features’ | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-c568cc64)
 - 2026-12-17 | `dailymirrorlk-c682b676` | Dialog Axiata dominates CSE trading as turnover surges to LKR 8.24 Bn | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-c682b676)
 - 2026-12-17 | `dailymirrorlk-790fb1aa` | National Road Safety Fortnight to begin on December 20 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-790fb1aa)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-17 | `dailymirrorlk-f18f8c52` | Wellawatte Railway Station renovation begins under Rs. 20m project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-f18f8c52)
 - 2026-12-17 | `dailymirrorlk-573d7594` | Nearly 200 Litro manpower workers to be made permanent | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-573d7594)
 - 2026-12-17 | `dailymirrorlk-5ca78ef4` | Rs. 135 million proposed for zoological institutions master plan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-5ca78ef4)
-- 2026-12-17 | `dailymirrorlk-9a6a69b4` | Ministry to investigate wind power tower collapse in Norochcholai | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-9a6a69b4)
-- 2026-12-17 | `dailymirrorlk-a54038b9` | Police warn firearm owners: Unrenewed weapons must be surrendered | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-a54038b9)
-- 2026-12-17 | `dailymirrorlk-eb879233` | Khalid Oshman attempts 24-Hour Galle to Colombo Challenge for OrphanCare | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-eb879233)
-- 2026-12-17 | `dailymirrorlk-c632f8fe` | India, EU sign historic ’mother of all deals’ in Brussels | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-17-dailymirrorlk-c632f8fe)
 
 ---
 
