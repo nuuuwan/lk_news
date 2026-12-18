@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-18 15:50:06",
-  "n_docs": 139473,
+  "time_updated": "2026-12-18 17:52:12",
+  "n_docs": 139498,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139473,
+  "n_docs_with_text": 139498,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-18",
-  "dataset_size": 2154689108,
+  "dataset_size": 2154963118,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "si",
-    "en",
-    "ta"
+    "ta",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-18-dailymirrorlk-7e0f2cdc",
-    "num": "dailymirrorlk-7e0f2cdc",
+    "doc_id": "2026-12-18-virakesarilk-e3f91103",
+    "num": "virakesarilk-e3f91103",
     "date_str": "2026-12-18",
-    "description": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-    "url_metadata": "https://www.dailymirror.lk/international/India-coalmine-explosion-kills-42-as-toxic-gases-impede-rescue-mission/107-357621",
-    "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797586075.0
+    "description": "\u0baa\u0bca\u0bb0\u0bc1\u0bb3\u0bbe\u0ba4\u0bbe\u0bb0 \u0bb5\u0bc6\u0bb1\u0bcd\u0bb1\u0bbf\u0b95\u0bb3\u0bc8 \u0b85\u0b9f\u0bc8\u0bb5\u0ba4\u0bbf\u0bb2\u0bc1\u0bae\u0bcd, \u0b85\u0ba4\u0ba9\u0bcd \u0baa\u0bb2\u0ba9\u0bcd\u0b95\u0bb3\u0bc8 \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bbf\u0b9f\u0bae\u0bcd \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bc1 \u0b9a\u0bc7\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0ba4\u0bbf\u0bb2\u0bc1\u0bae\u0bcd \u0ba4\u0bbf\u0bb1\u0bae\u0bc8\u0baf\u0bbe\u0ba9\u0ba4\u0bc1\u0bae\u0bcd \u0ba4\u0bb0\u0bae\u0bbe\u0ba9\u0ba4\u0bc1\u0bae\u0bbe\u0ba9 \u0b85\u0bb0\u0b9a \u0b9a\u0bc7\u0bb5\u0bc8 \u0b87\u0ba9\u0bcd\u0bb1\u0bbf\u0baf\u0bae\u0bc8\u0baf\u0bbe\u0ba4\u0ba4\u0bc1 - \u0b9c\u0ba9\u0bbe\u0ba4\u0bbf\u0baa\u0ba4\u0bbf",
+    "url_metadata": "https://www.virakesari.lk/article/270739",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1797596040.0
   }
 }

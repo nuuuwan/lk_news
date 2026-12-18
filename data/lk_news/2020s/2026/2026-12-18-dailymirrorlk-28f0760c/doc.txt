@@ -1,0 +1,23 @@
+LankaQR transaction data to help SMEs access bank loans
+
+Colombo, December 18 (Daily Mirror) - The Central Bank of Sri Lanka is exploring a mechanism to expand credit facilities for small and medium-sized enterprises (SMEs) by using transaction data generated through LankaQR digital payments.
+
+The proposal was discussed at a special meeting on the National QR Programme and its economic benefits held yesterday (17) at the Central Bank premises, under the leadership of Deputy Minister of Digital Economy Eranga Weeraratne, the Central Bank Governor and the Deputy Governor.
+
+The discussions focused on developing a cash-flow-based lending mechanism that would enable banks to assess the creditworthiness of SMEs using their verified QR payment transaction histories.
+
+Addressing the meeting, Deputy Minister Eranga Weeraratne said the National QR Programme should not be viewed merely as a promotional initiative but as a platform capable of creating new business opportunities for the banking and financial sectors.
+
+SMEs account for approximately 52% of Sri Lanka’s Gross Domestic Product (GDP) and 45% of total employment. Participants highlighted that combining verified QR transaction records with Credit Information Bureau (CRIB) reports could significantly improve credit assessments, enabling entrepreneurs to access financing based on their actual business activities.
+
+They also noted that cash-based transactions often leave no verifiable records, making it difficult for smaller businesses to demonstrate their financial performance when applying for loans.
+
+According to the information presented at the meeting, LankaPay’s interbank merchant QR (P2M) transactions increased 5.8-fold between January and October 2026. Transactions have also recorded a 4.3-fold increase since April 6, following the removal of Merchant Discount Rate (MDR) charges on transactions below Rs. 5,000.
+
+The meeting also discussed establishing a working group comprising the Central Bank, commercial banks and the Ministry of Digital Economy to develop a pilot lending programme, drawing on international experiences such as India’s Unified Payments Interface (UPI) and Brazil’s Pix payment system.
+
+The proposed initiative would also explore integrating the Sri Lanka Unique Digital Identity (SLUDI), national e-invoicing data and GovPay into the digital financial ecosystem.
+
+The Rs. 500 million allocation provided under the 2026 Budget for the National QR Programme was also discussed. This includes Rs. 150 million allocated for prize draws and promotional activities.
+
+Other matters considered included reducing QR scanning times to five seconds, standardising the LankaQR logo and providing support for QR payment guidelines at fuel stations.
