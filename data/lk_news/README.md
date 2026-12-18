@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--18_07:55:10-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--18_09:52:15-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,398** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-18**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,401** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-18**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-18-dailyftlk-6a04dbef",
-    "num": "dailyftlk-6a04dbef",
+    "doc_id": "2026-12-18-dailymirrorlk-02d34635",
+    "num": "dailymirrorlk-02d34635",
     "date_str": "2026-12-18",
-    "description": "In conversation with Dr. Razeen Sally: The perils of a world turning inward",
-    "url_metadata": "https://www.ft.lk/columns/In-conversation-with-Dr-Razeen-Sally-The-perils-of-a-world-turning-inward/4-801705",
+    "description": "Sri Lanka seeks faster Russian visas for workers",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-faster-Russian-visas-for-workers/108-357544",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1797559239.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797566616.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-18 | `dailymirrorlk-02d34635` | Sri Lanka seeks faster Russian visas for workers | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-02d34635)
+- 2026-12-18 | `dailyftlk-63278665` | Not all oral products are equal: Why science must guide conversation on tobacco and nicotine | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-63278665)
+- 2026-12-18 | `dailyftlk-a3f27d44` | Our slow, steady  march to unwisdom | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-a3f27d44)
 - 2026-12-18 | `dailyftlk-6a04dbef` | In conversation with Dr. Razeen Sally: The perils of a world turning inward | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-6a04dbef)
 - 2026-12-18 | `dailyftlk-bedb63d9` | Colombo’s care map should show what a working day can hold | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-bedb63d9)
 - 2026-12-18 | `dailyftlk-32647260` | For and against new IMF program in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-32647260)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-18 | `dailymirrorlk-43728f24` | Outdated colonial laws targeting sex workers must be amended: Prof. Mahanama Hewa | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-43728f24)
 - 2026-12-18 | `dailyftlk-5b212ab5` | Hayleys Fentons wins gold at 2026 National Management Excellence Awards | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-5b212ab5)
 - 2026-12-18 | `dailyftlk-03331148` | Saudi-SL Business Council holds preparatory meeting ahead of official launch | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-03331148)
-- 2026-12-18 | `dailyftlk-13c95e7a` | Sri Lanka – Germany Business Council holds 27th Annual General Meeting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-13c95e7a)
-- 2026-12-18 | `dailyftlk-558f721c` | National recognition for global excellence: Royal Ceramics Lanka PLC honoured at SLNQA ceremony | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-558f721c)
-- 2026-12-18 | `virakesarilk-25d8b4b3` | 'சிறிலிய சவிய' முன்னாள் பொருளாளர் நிரோஷா ஜீவனி குமாரி எதிர்வரும் 29ஆம் திகதி வரை விளக்கமறியலில் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-virakesarilk-25d8b4b3)
 
 ---
 

@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-18 07:54:04",
-  "n_docs": 139398,
+  "time_updated": "2026-12-18 09:51:25",
+  "n_docs": 139401,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139398,
+  "n_docs_with_text": 139401,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-18",
-  "dataset_size": 2153674995,
+  "dataset_size": 2153888963,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
+    "si",
     "en",
-    "si"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-18-dailyftlk-6a04dbef",
-    "num": "dailyftlk-6a04dbef",
+    "doc_id": "2026-12-18-dailymirrorlk-02d34635",
+    "num": "dailymirrorlk-02d34635",
     "date_str": "2026-12-18",
-    "description": "In conversation with Dr. Razeen Sally: The perils of a world turning inward",
-    "url_metadata": "https://www.ft.lk/columns/In-conversation-with-Dr-Razeen-Sally-The-perils-of-a-world-turning-inward/4-801705",
+    "description": "Sri Lanka seeks faster Russian visas for workers",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-faster-Russian-visas-for-workers/108-357544",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1797559239.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797566616.0
   }
 }
