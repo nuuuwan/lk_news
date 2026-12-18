@@ -148246,6 +148246,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-69969d11",
+    "num": "dailymirrorlk-69969d11",
+    "date_str": "2026-12-18",
+    "description": "Huawei hosts dialogue on battery storage and Sri Lanka\u2019s renewable energy future",
+    "url_metadata": "https://www.dailymirror.lk/business/Huawei-hosts-dialogue-on-battery-storage-and-Sri-Lankas-renewable-energy-future/215-357566",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797573350.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-18-dailymirrorlk-7ac8a4d8",
     "num": "dailymirrorlk-7ac8a4d8",
     "date_str": "2026-12-18",
@@ -148268,6 +148279,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-35135966",
+    "num": "dailymirrorlk-35135966",
+    "date_str": "2026-12-18",
+    "description": "ComBank customers now get longer-lasting, more secure cards, issued faster",
+    "url_metadata": "https://www.dailymirror.lk/business/ComBank-customers-now-get-longer-lasting-more-secure-cards-issued-faster/215-357569",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797573537.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-18-dailymirrorlk-675adc21",
     "num": "dailymirrorlk-675adc21",
     "date_str": "2026-12-18",
@@ -148276,6 +148298,17 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797573587.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-7f065352",
+    "num": "dailymirrorlk-7f065352",
+    "date_str": "2026-12-18",
+    "description": "SLIM NASCO 2026 HNB FINANCE wins 8 awards",
+    "url_metadata": "https://www.dailymirror.lk/business/SLIM-NASCO-2026-HNB-FINANCE-wins-8-awards/215-357571",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797573648.0
   },
   {
     "doc_type": "lk_news",
@@ -148364,6 +148397,17 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797574117.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-47109b21",
+    "num": "dailymirrorlk-47109b21",
+    "date_str": "2026-12-18",
+    "description": "IMF closely monitoring Hamilton case as ruling faces enforcement hurdles",
+    "url_metadata": "https://www.dailymirror.lk/business/IMF-closely-monitoring-Hamilton-case-as-ruling-faces-enforcement-hurdles/215-357579",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797574141.0
   },
   {
     "doc_type": "lk_news",
@@ -148463,6 +148507,17 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1797575640.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-e373e1ad",
+    "num": "dailymirrorlk-e373e1ad",
+    "date_str": "2026-12-18",
+    "description": "Poor air quality in Sri Lanka: Are our children breathing safely?",
+    "url_metadata": "https://www.dailymirror.lk/news-features/Poor-air-quality-in-Sri-Lanka-Are-our-children-breathing-safely/131-357590",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797575895.0
   },
   {
     "doc_type": "lk_news",
@@ -148694,5 +148749,71 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1797580320.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-80d3b462",
+    "num": "dailymirrorlk-80d3b462",
+    "date_str": "2026-12-18",
+    "description": "US military strike on boat in the Caribbean kills three people",
+    "url_metadata": "https://www.dailymirror.lk/international/US-military-strike-on-boat-in-the-Caribbean-kills-three-people/107-357608",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797582053.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-ffbe7ebc",
+    "num": "dailymirrorlk-ffbe7ebc",
+    "date_str": "2026-12-18",
+    "description": "Forest officer arrested over alleged Rs. 50,000 bribery",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Forest-officer-arrested-over-alleged-Rs-50-000-bribery/108-357610",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797582789.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-7acb0e73",
+    "num": "dailymirrorlk-7acb0e73",
+    "date_str": "2026-12-18",
+    "description": "Buddhika Pathirana further remanded",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Buddhika-Pathirana-further-remanded/108-357611",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797583108.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-e75014aa",
+    "num": "dailymirrorlk-e75014aa",
+    "date_str": "2026-12-18",
+    "description": "Foreign currency borrowings projected to rise to 15% during 2029\u20132031: COPF",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Foreign-currency-borrowings-projected-to-rise-to-15-during-20292031-COPF/108-357616",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797585190.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-1606fe5d",
+    "num": "dailymirrorlk-1606fe5d",
+    "date_str": "2026-12-18",
+    "description": "Government may have to go for snap poll next year: MP",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-may-have-to-go-for-snap-poll-next-year-MP/108-357620",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797585843.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-7e0f2cdc",
+    "num": "dailymirrorlk-7e0f2cdc",
+    "date_str": "2026-12-18",
+    "description": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+    "url_metadata": "https://www.dailymirror.lk/international/India-coalmine-explosion-kills-42-as-toxic-gases-impede-rescue-mission/107-357621",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797586075.0
   }
 ]
