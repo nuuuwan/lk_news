@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-18 09:51:25",
-  "n_docs": 139401,
+  "time_updated": "2026-12-18 11:55:28",
+  "n_docs": 139415,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139401,
+  "n_docs_with_text": 139415,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-18",
-  "dataset_size": 2153888963,
+  "dataset_size": 2153981490,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
+    "ta",
     "en",
-    "ta"
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-18-dailymirrorlk-02d34635",
-    "num": "dailymirrorlk-02d34635",
+    "doc_id": "2026-12-18-dailymirrorlk-e7ea4bba",
+    "num": "dailymirrorlk-e7ea4bba",
     "date_str": "2026-12-18",
-    "description": "Sri Lanka seeks faster Russian visas for workers",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-faster-Russian-visas-for-workers/108-357544",
+    "description": "Diana Gamage gets one-year rigorous imprisonment",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Diana-Gamage-gets-one-year-rigorous-imprisonment/108-357563",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797566616.0
+    "time_ut": 1797572951.0
   }
 }
