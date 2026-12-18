@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--18_19:53:08-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--18_21:52:32-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,504** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-18**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,507** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-18**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-18-dailymirrorlk-93c2809f",
-    "num": "dailymirrorlk-93c2809f",
+    "doc_id": "2026-12-18-dailymirrorlk-c3105fbd",
+    "num": "dailymirrorlk-c3105fbd",
     "date_str": "2026-12-18",
-    "description": "Airbus case: Defence questions legal basis for Namal\u2019s detention",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Airbus-case-Defence-questions-legal-basis-for-Namals-detention/108-357635",
+    "description": "Government yet to decide on vehicle import surcharge after Dec 31",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-yet-to-decide-on-vehicle-import-surcharge-after-Dec-31/108-357640",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797602713.0
+    "time_ut": 1797605114.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-18 | `dailymirrorlk-c3105fbd` | Government yet to decide on vehicle import surcharge after Dec 31 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-c3105fbd)
+- 2026-12-18 | `dailymirrorlk-0e45b6ce` | Magnitude 7.2 earthquake strikes off Japan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-0e45b6ce)
+- 2026-12-18 | `dailymirrorlk-0d1bbb1c` | Low-Pressure area develops Southeast of Sri Lanka, rough seas expected | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-0d1bbb1c)
 - 2026-12-18 | `dailymirrorlk-93c2809f` | Airbus case: Defence questions legal basis for Namal’s detention | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-93c2809f)
 - 2026-12-18 | `dailymirrorlk-5dee85da` | Dialog Axiata leads marginal CSE recovery as broader market sentiment remains weak | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-5dee85da)
 - 2026-12-18 | `dailymirrorlk-ab82b867` | Sri Lanka, Russia sign MoU to strengthen cooperation in sports | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-ab82b867)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-18 | `virakesarilk-0c7e86fd` | 'மக்கள் செல்வன்' விஜய் சேதுபதி நடிக்கும் 'ஸ்லம்டாக் 33 டெம்பிள் ரோடு' படத்தின் வெளியீட்டுத் திகதி அறிவிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-virakesarilk-0c7e86fd)
 - 2026-12-18 | `dailymirrorlk-92ee92b3` | Airbus bribery case: Open warrants issued for Shamindra Rajapaksa and Priyanka Wijenayake | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-92ee92b3)
 - 2026-12-18 | `virakesarilk-33d58b8c` | ஷமிந்திர ராஜபக்‌ஷ மற்றும் பிரியங்கா நியோமாலி விஜேநாயக்கவுக்கு திறந்த பிடியாணை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-virakesarilk-33d58b8c)
-- 2026-12-18 | `virakesarilk-a9c31261` | ஜனாதிபதி, அமைச்சர்கள் உள்ளிட்ட 159 பேருக்கும் பொதுமக்களின் இதயத் துடிப்பு புரிவதில்லை - எதிர்க்கட்சித் தலைவர் சஜித் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-virakesarilk-a9c31261)
-- 2026-12-18 | `virakesarilk-a91ee6ba` | நீதிமன்றங்களினது வழக்குகளை முகாமைத்துவம் செய்வதற்காக புதிய டிஜிட்டல் முறையை நடைமுறைப்படுத்த நடவடிக்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-virakesarilk-a91ee6ba)
-- 2026-12-18 | `dailymirrorlk-6435e1c1` | Driving to Colombo for Christmas shopping? Police announce parking facilities | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-6435e1c1)
 
 ---
 

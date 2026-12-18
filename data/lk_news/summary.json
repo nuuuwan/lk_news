@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-18 19:52:00",
-  "n_docs": 139504,
+  "time_updated": "2026-12-18 21:51:41",
+  "n_docs": 139507,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139504,
+  "n_docs_with_text": 139507,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-18",
-  "dataset_size": 2155407348,
+  "dataset_size": 2155444396,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "ta",
-    "si",
-    "en"
+    "en",
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-18-dailymirrorlk-93c2809f",
-    "num": "dailymirrorlk-93c2809f",
+    "doc_id": "2026-12-18-dailymirrorlk-c3105fbd",
+    "num": "dailymirrorlk-c3105fbd",
     "date_str": "2026-12-18",
-    "description": "Airbus case: Defence questions legal basis for Namal\u2019s detention",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Airbus-case-Defence-questions-legal-basis-for-Namals-detention/108-357635",
+    "description": "Government yet to decide on vehicle import surcharge after Dec 31",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-yet-to-decide-on-vehicle-import-surcharge-after-Dec-31/108-357640",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797602713.0
+    "time_ut": 1797605114.0
   }
 }
