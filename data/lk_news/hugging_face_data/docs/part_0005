@@ -148906,6 +148906,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-dd078abc",
+    "num": "dailymirrorlk-dd078abc",
+    "date_str": "2026-12-18",
+    "description": "No NOCs for Shakib Al Hasan to play T20 leagues",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/No-NOCs-for-Shakib-Al-Hasan-to-play-T20-leagues/108-357624",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797591171.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-18-dailymirrorlk-3a447c3c",
     "num": "dailymirrorlk-3a447c3c",
     "date_str": "2026-12-18",
@@ -149090,5 +149101,60 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1797596040.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-dcc6326e",
+    "num": "dailymirrorlk-dcc6326e",
+    "date_str": "2026-12-18",
+    "description": "Over 25 major reservoirs continue to spill",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-25-major-reservoirs-continue-to-spill/108-357630",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797596334.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-106ef50a",
+    "num": "dailymirrorlk-106ef50a",
+    "date_str": "2026-12-18",
+    "description": "Fuel leak from burning tanker could affect Sri Lankan waters, MEPA",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Fuel-leak-from-burning-tanker-could-affect-Sri-Lankan-waters-MEPA/108-357631",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797597534.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-ab82b867",
+    "num": "dailymirrorlk-ab82b867",
+    "date_str": "2026-12-18",
+    "description": "Sri Lanka, Russia sign MoU to strengthen cooperation in sports",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Russia-sign-MoU-to-strengthen-cooperation-in-sports/108-357632",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797600009.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-5dee85da",
+    "num": "dailymirrorlk-5dee85da",
+    "date_str": "2026-12-18",
+    "description": "Dialog Axiata leads marginal CSE recovery as broader market sentiment remains weak",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Dialog-Axiata-leads-marginal-CSE-recovery-as-broader-market-sentiment-remains-weak/108-357634",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797601710.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-18-dailymirrorlk-93c2809f",
+    "num": "dailymirrorlk-93c2809f",
+    "date_str": "2026-12-18",
+    "description": "Airbus case: Defence questions legal basis for Namal\u2019s detention",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Airbus-case-Defence-questions-legal-basis-for-Namals-detention/108-357635",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797602713.0
   }
 ]
