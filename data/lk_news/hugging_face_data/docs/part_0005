@@ -150421,5 +150421,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797686317.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-19-dailymirrorlk-d043df2a",
+    "num": "dailymirrorlk-d043df2a",
+    "date_str": "2026-12-19",
+    "description": "Colombo-bound lane on Galle Road in Wellawatte to be temporarily closed from tonignt",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Colombo-bound-lane-on-Galle-Road-in-Wellawatte-to-be-temporarily-closed-from-tonignt/108-357710",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797692528.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-19-dailymirrorlk-97bdd02b",
+    "num": "dailymirrorlk-97bdd02b",
+    "date_str": "2026-12-19",
+    "description": "Low-pressure system near Sri Lanka likely to develop into depression around December 21",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Low-pressure-system-near-Sri-Lanka-likely-to-develop-into-depression-around-December-21/108-357711",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797693767.0
   }
 ]

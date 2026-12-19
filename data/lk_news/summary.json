@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-19 19:47:28",
-  "n_docs": 139619,
+  "time_updated": "2026-12-19 21:52:05",
+  "n_docs": 139621,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139619,
+  "n_docs_with_text": 139621,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-19",
-  "dataset_size": 2157184859,
+  "dataset_size": 2157311740,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
     "ta",
-    "en"
+    "en",
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-19-dailymirrorlk-d59effac",
-    "num": "dailymirrorlk-d59effac",
+    "doc_id": "2026-12-19-dailymirrorlk-97bdd02b",
+    "num": "dailymirrorlk-97bdd02b",
     "date_str": "2026-12-19",
-    "description": "President calls for accelerated rural development in 2027",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-calls-for-accelerated-rural-development-in-2027/108-357709",
+    "description": "Low-pressure system near Sri Lanka likely to develop into depression around December 21",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Low-pressure-system-near-Sri-Lanka-likely-to-develop-into-depression-around-December-21/108-357711",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797686317.0
+    "time_ut": 1797693767.0
   }
 }

@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--19_19:48:01-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--19_21:53:13-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,619** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-19**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,621** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-19**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-19-dailymirrorlk-d59effac",
-    "num": "dailymirrorlk-d59effac",
+    "doc_id": "2026-12-19-dailymirrorlk-97bdd02b",
+    "num": "dailymirrorlk-97bdd02b",
     "date_str": "2026-12-19",
-    "description": "President calls for accelerated rural development in 2027",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-calls-for-accelerated-rural-development-in-2027/108-357709",
+    "description": "Low-pressure system near Sri Lanka likely to develop into depression around December 21",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Low-pressure-system-near-Sri-Lanka-likely-to-develop-into-depression-around-December-21/108-357711",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797686317.0
+    "time_ut": 1797693767.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-19 | `dailymirrorlk-97bdd02b` | Low-pressure system near Sri Lanka likely to develop into depression around December 21 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-97bdd02b)
+- 2026-12-19 | `dailymirrorlk-d043df2a` | Colombo-bound lane on Galle Road in Wellawatte to be temporarily closed from tonignt | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-d043df2a)
 - 2026-12-19 | `dailymirrorlk-d59effac` | President calls for accelerated rural development in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-d59effac)
 - 2026-12-19 | `virakesarilk-2561fd15` | NEF 2027: வடக்கின் உற்பத்திகளை உலகச் சந்தைக்கு எடுத்துச் செல்வோம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-2561fd15)
 - 2026-12-19 | `virakesarilk-aee48968` | நாட்டின் பொருளாதார வெற்றிகளின் பலன்களைக் கிராமிய அபிவிருத்தித் திட்டத்தின் மூலமே கிராமங்களுக்குக்  கொண்டுசெல்ல முடியும்  – ஜனாதிபதி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-aee48968)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-19 | `virakesarilk-2527a6d7` | ஜீவா நடிக்கும் 'தகப்பன்' படத்தின் புதிய பாடல் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-2527a6d7)
 - 2026-12-19 | `virakesarilk-22b1e8aa` | அபிஷன் ஜீவிந்த் நடிக்கும் 'பிக்காசோ' படத்தின் டீசர் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-22b1e8aa)
 - 2026-12-19 | `virakesarilk-536e9e6b` | சட்டமூலங்களை நிறைவேற்ற முனைந்தால் ஜி.எஸ்.பி பிளஸ் சலுகையை நீக்க வேண்டும் - ஐரோப்பிய ஒன்றியத்திடம் கோரத் தயாராகும் கஜேந்திரகுமார் எம்.பி. | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-536e9e6b)
-- 2026-12-19 | `virakesarilk-d0aa3329` | “முழு நாடும் ஒன்றாக” தேசிய நடவடிக்கை : நாட்டில் 677 பேர் கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-d0aa3329)
-- 2026-12-19 | `dailymirrorlk-da61d485` | Foreign Minister Vijitha Herath to visit Rwanda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-da61d485)
 
 ---
 
