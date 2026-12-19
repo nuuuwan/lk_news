@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--20_01:50:53-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--20_03:48:11-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,622** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-19**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,626** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-19**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -42,6 +42,7 @@ A collection of lk_news documents.
 ## 🆕 20 Latest documents
 
 - 2026-12-19 | `dailymirrorlk-5d00ac62` | Gill, Kohli tons fire India to ODI series win over Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-5d00ac62)
+- 2026-12-19 | `virakesarilk-1b048d17` | கில், கோஹ்லி அபார சதங்கள் குவிப்பு; இலங்கையை 9 விக்கெட்களால் வெற்றிகொண்ட இந்தியா தொடரை கைப்பற்றியது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-1b048d17)
 - 2026-12-19 | `dailymirrorlk-97bdd02b` | Low-pressure system near Sri Lanka likely to develop into depression around December 21 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-97bdd02b)
 - 2026-12-19 | `dailymirrorlk-d043df2a` | Colombo-bound lane on Galle Road in Wellawatte to be temporarily closed from tonignt | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-d043df2a)
 - 2026-12-19 | `dailymirrorlk-d59effac` | President calls for accelerated rural development in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-d59effac)
@@ -53,14 +54,13 @@ A collection of lk_news documents.
 - 2026-12-19 | `virakesarilk-2f25cf72` | ரஷ்ய செனட்டருடன் அமைச்சர் விஜித ஹேரத் சந்திப்பு – இருதரப்பு உறவுகளை வலுப்படுத்த இணக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-2f25cf72)
 - 2026-12-19 | `virakesarilk-73dccc0d` | பண்டிகைக் காலத்தை முன்னிட்டு கொழும்பில் விசேட போக்குவரத்துத் திட்டம் : 900க்கும் மேற்பட்ட பொலிஸார் கடமையில்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-73dccc0d)
 - 2026-12-19 | `virakesarilk-c8651259` | நத்தார் மற்றும் புதுவருடப் பிறப்பை முன்னிட்டு நாடளாவிய ரீதியில் விசேட பாதுகாப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-c8651259)
+- 2026-12-19 | `virakesarilk-0d253e1f` | மாகாண சபை தேர்தலுக்கான விசேட செயற்குழுவின் கால நீட்டிப்பு : தேர்தல்கள் ஆணைக்குழு கடும் அதிருப்தி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-0d253e1f)
 - 2026-12-19 | `virakesarilk-6c28a9f5` | தெற்கு கடற்பரப்பில் 2.8 பில்லியன் ரூபா பெறுமதியான ஹெரோயின் கடற்படையினரால் கைப்பற்றல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-6c28a9f5)
+- 2026-12-19 | `virakesarilk-7691b369` | சீன தேசிய மக்கள் காங்கிரஸுடன் ஒத்துழைப்பை வலுப்படுத்த வேண்டும் - சபாநாயகர் ஜெகத் விக்ரமரட்ன வலியுறுத்து | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-7691b369)
 - 2026-12-19 | `virakesarilk-486d904a` | பண்டிகைக் கால பாதுகாப்புக்கு 2,000 மேலதிக பொலிஸார் ; வெளிநாடுகளில் தலைமறைவான 98 பேருக்கு சிவப்பு அறிவித்தல்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-486d904a)
 - 2026-12-19 | `virakesarilk-5c67d188` | வெளிநாடுகளில் உள்ள 42க்கும் மேற்பட்ட பாதாள உலக சந்தேக நபர்களை நாட்டுக்கு அழைத்துவர நடவடிக்கை - ஆனந்த விஜேபால | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-5c67d188)
 - 2026-12-19 | `virakesarilk-48524f24` | உயிர்த்த ஞாயிறு தாக்குதல் : ஸஹ்ரான் குழுவுக்கு ஆயுதம் வழங்கிய குற்றச்சாட்டில் இராணுவ உயர் அதிகாரி கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-48524f24)
 - 2026-12-19 | `virakesarilk-96dea21b` | விமல் நடிக்கும் 'நவோரியா' படத்தின் முன்னோட்டம் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-96dea21b)
-- 2026-12-19 | `virakesarilk-4e80ef68` | 'ராட்சசன் 2' திரைப்படத்தில் நடிக்க விரும்பும் விஷ்ணு விஷால் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-4e80ef68)
-- 2026-12-19 | `virakesarilk-2527a6d7` | ஜீவா நடிக்கும் 'தகப்பன்' படத்தின் புதிய பாடல் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-2527a6d7)
-- 2026-12-19 | `virakesarilk-22b1e8aa` | அபிஷன் ஜீவிந்த் நடிக்கும் 'பிக்காசோ' படத்தின் டீசர் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-22b1e8aa)
 
 ---
 
