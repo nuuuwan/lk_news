@@ -149376,5 +149376,16 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797622538.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-19-dailymirrorlk-2ee63bed",
+    "num": "dailymirrorlk-2ee63bed",
+    "date_str": "2026-12-19",
+    "description": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-seizes-fishing-trawler-suspected-of-drug-smuggling-off-Dondra/108-357644",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797646030.0
   }
 ]

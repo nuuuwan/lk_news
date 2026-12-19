@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-19 06:02:05",
-  "n_docs": 139524,
+  "time_updated": "2026-12-19 07:52:06",
+  "n_docs": 139525,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139524,
+  "n_docs_with_text": 139525,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-19",
-  "dataset_size": 2155803031,
+  "dataset_size": 2155804225,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
     "ta",
+    "si",
     "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-19-dailymirrorlk-7945b23d",
-    "num": "dailymirrorlk-7945b23d",
+    "doc_id": "2026-12-19-dailymirrorlk-2ee63bed",
+    "num": "dailymirrorlk-2ee63bed",
     "date_str": "2026-12-19",
-    "description": "Sri Lanka chase history in Ahmedabad decider",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-chase-history-in-Ahmedabad-decider/108-357643",
+    "description": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-seizes-fishing-trawler-suspected-of-drug-smuggling-off-Dondra/108-357644",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797622538.0
+    "time_ut": 1797646030.0
   }
 }

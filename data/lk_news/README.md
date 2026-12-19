@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--19_06:03:12-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--19_07:53:12-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,524** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-19**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,525** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-19**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-19-dailymirrorlk-7945b23d",
-    "num": "dailymirrorlk-7945b23d",
+    "doc_id": "2026-12-19-dailymirrorlk-2ee63bed",
+    "num": "dailymirrorlk-2ee63bed",
     "date_str": "2026-12-19",
-    "description": "Sri Lanka chase history in Ahmedabad decider",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-chase-history-in-Ahmedabad-decider/108-357643",
+    "description": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-seizes-fishing-trawler-suspected-of-drug-smuggling-off-Dondra/108-357644",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797622538.0
+    "time_ut": 1797646030.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-19 | `dailymirrorlk-2ee63bed` | Navy seizes fishing trawler suspected of drug smuggling off Dondra | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-2ee63bed)
 - 2026-12-19 | `dailymirrorlk-7945b23d` | Sri Lanka chase history in Ahmedabad decider | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-7945b23d)
 - 2026-12-19 | `dailyftlk-c1f4be39` | Herath, Lavrov push for early Intergovernmental Commission meeting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailyftlk-c1f4be39)
 - 2026-12-19 | `dailyftlk-17d8610a` | Tatarstan to offer 500 jobs to Sri Lankan workers in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailyftlk-17d8610a)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-18 | `dailyftlk-97db6f9a` | Two ledgers: What nation removes, and restores | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailyftlk-97db6f9a)
 - 2026-12-18 | `dailymirrorlk-c3105fbd` | Government yet to decide on vehicle import surcharge after Dec 31 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-c3105fbd)
 - 2026-12-18 | `dailymirrorlk-0e45b6ce` | Magnitude 7.2 earthquake strikes off Japan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-0e45b6ce)
-- 2026-12-18 | `dailymirrorlk-0d1bbb1c` | Low-Pressure area develops Southeast of Sri Lanka, rough seas expected | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-18-dailymirrorlk-0d1bbb1c)
 
 ---
 
