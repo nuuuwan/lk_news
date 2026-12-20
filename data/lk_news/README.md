@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--20_13:53:44-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--20_15:49:57-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,634** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-20**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,639** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-20**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-20-dailymirrorlk-dc7703c4",
-    "num": "dailymirrorlk-dc7703c4",
+    "doc_id": "2026-12-20-dailymirrorlk-9de6bd82",
+    "num": "dailymirrorlk-9de6bd82",
     "date_str": "2026-12-20",
-    "description": "India takes the first step to unhook kids from social media, opens talks",
-    "url_metadata": "https://www.dailymirror.lk/international/India-takes-the-first-step-to-unhook-kids-from-social-media-opens-talks/107-357722",
+    "description": "CAA conducts over 2,300 festive season raids",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CAA-conducts-over-2-300-festive-season-raids/108-357727",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797751882.0
+    "time_ut": 1797761292.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-20 | `dailymirrorlk-9de6bd82` | CAA conducts over 2,300 festive season raids | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-9de6bd82)
+- 2026-12-20 | `dailymirrorlk-5633d0ae` | Army Lieutenant Colonel detained for 72 hours over Easter Sunday attacks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-5633d0ae)
+- 2026-12-20 | `dailymirrorlk-8ff1e45b` | Coal procurement probe commission gets one-month extension | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-8ff1e45b)
+- 2026-12-20 | `dailymirrorlk-2147ccca` | Jordan executes three men for deadly church attack | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-2147ccca)
+- 2026-12-20 | `dailymirrorlk-f0607e06` | 19 youths arrested with drugs in raid on Facebook-organised party in Udawalawe | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-f0607e06)
 - 2026-12-20 | `dailymirrorlk-dc7703c4` | India takes the first step to unhook kids from social media, opens talks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-dc7703c4)
 - 2026-12-20 | `dailymirrorlk-a448939e` | SLTB, NTC to operate special bus services for festive season | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-a448939e)
 - 2026-12-20 | `dailymirrorlk-79ccb91b` | Police identify parking lots to ease Colombo traffic | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-79ccb91b)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-12-19 | `dailymirrorlk-d59effac` | President calls for accelerated rural development in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-d59effac)
 - 2026-12-19 | `virakesarilk-2561fd15` | NEF 2027: வடக்கின் உற்பத்திகளை உலகச் சந்தைக்கு எடுத்துச் செல்வோம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-2561fd15)
 - 2026-12-19 | `virakesarilk-aee48968` | நாட்டின் பொருளாதார வெற்றிகளின் பலன்களைக் கிராமிய அபிவிருத்தித் திட்டத்தின் மூலமே கிராமங்களுக்குக்  கொண்டுசெல்ல முடியும்  – ஜனாதிபதி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-aee48968)
-- 2026-12-19 | `virakesarilk-ca14955e` | இலங்கைக்கான உத்தியோகபூர்வ விஜயத்தை நிறைவு செய்து நாடு திரும்பிய இந்திய கடற்படைக் கப்பல் 'INS Jamuna' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-ca14955e)
-- 2026-12-19 | `virakesarilk-635e4f59` | பெண்கள், ஊடகவியலாளர்கள் உள்ளிட்ட தனிநபர்களை இலக்குவைத்தவருக்கு எதிராக மன்னாரில் பொலிஸ் முறைப்பாடு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-635e4f59)
-- 2026-12-19 | `virakesarilk-d046ebc6` | பொறுப்புக்கூறலும் நல்லாட்சியும் சர்வதேச நம்பிக்கையின் அடித்தளம் - அமைச்சர் பிமல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-d046ebc6)
-- 2026-12-19 | `virakesarilk-2f25cf72` | ரஷ்ய செனட்டருடன் அமைச்சர் விஜித ஹேரத் சந்திப்பு – இருதரப்பு உறவுகளை வலுப்படுத்த இணக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-2f25cf72)
-- 2026-12-19 | `virakesarilk-73dccc0d` | பண்டிகைக் காலத்தை முன்னிட்டு கொழும்பில் விசேட போக்குவரத்துத் திட்டம் : 900க்கும் மேற்பட்ட பொலிஸார் கடமையில்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-73dccc0d)
 
 ---
 

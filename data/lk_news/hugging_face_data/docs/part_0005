@@ -150586,5 +150586,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797751882.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-20-dailymirrorlk-f0607e06",
+    "num": "dailymirrorlk-f0607e06",
+    "date_str": "2026-12-20",
+    "description": "19 youths arrested with drugs in raid on Facebook-organised party in Udawalawe",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/19-youths-arrested-with-drugs-in-raid-on-Facebook-organised-party-in-Udawalawe/108-357723",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797753639.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-20-dailymirrorlk-2147ccca",
+    "num": "dailymirrorlk-2147ccca",
+    "date_str": "2026-12-20",
+    "description": "Jordan executes three men for deadly church attack",
+    "url_metadata": "https://www.dailymirror.lk/international/Jordan-executes-three-men-for-deadly-church-attack/107-357724",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797755536.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-20-dailymirrorlk-8ff1e45b",
+    "num": "dailymirrorlk-8ff1e45b",
+    "date_str": "2026-12-20",
+    "description": "Coal procurement probe commission gets one-month extension",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Coal-procurement-probe-commission-gets-one-month-extension/108-357725",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797756791.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-20-dailymirrorlk-5633d0ae",
+    "num": "dailymirrorlk-5633d0ae",
+    "date_str": "2026-12-20",
+    "description": "Army Lieutenant Colonel detained for 72 hours over Easter Sunday attacks",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Army-Lieutenant-Colonel-detained-for-72-hours-over-Easter-Sunday-attacks/108-357726",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797758867.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-20-dailymirrorlk-9de6bd82",
+    "num": "dailymirrorlk-9de6bd82",
+    "date_str": "2026-12-20",
+    "description": "CAA conducts over 2,300 festive season raids",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CAA-conducts-over-2-300-festive-season-raids/108-357727",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797761292.0
   }
 ]
