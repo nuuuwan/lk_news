@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--20_09:52:52-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--20_11:55:38-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,628** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-20**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,632** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-20**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-20-dailymirrorlk-9a64008b",
-    "num": "dailymirrorlk-9a64008b",
+    "doc_id": "2026-12-20-dailymirrorlk-79ccb91b",
+    "num": "dailymirrorlk-79ccb91b",
     "date_str": "2026-12-20",
-    "description": "Police officers injured as Israel anti-government protests turn violent",
-    "url_metadata": "https://www.dailymirror.lk/international/Police-officers-injured-as-Israel-anti-government-protests-turn-violent/107-357715",
+    "description": "Police identify parking lots to ease Colombo traffic",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-identify-parking-lots-to-ease-Colombo-traffic/108-357720",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797737717.0
+    "time_ut": 1797743045.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-20 | `dailymirrorlk-79ccb91b` | Police identify parking lots to ease Colombo traffic | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-79ccb91b)
+- 2026-12-20 | `dailymirrorlk-70f65f7c` | Vijitha Herath meets Sri Lankans living in Russia | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-70f65f7c)
+- 2026-12-20 | `dailymirrorlk-e1bc6347` | Heavy rainfall expected in several areas as low-pressure system nears Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-e1bc6347)
+- 2026-12-20 | `dailymirrorlk-a5376194` | Indian fishing boat seized with over two tonnes of beedi leaves off Chilaw | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-a5376194)
 - 2026-12-20 | `dailymirrorlk-9a64008b` | Police officers injured as Israel anti-government protests turn violent | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-9a64008b)
 - 2026-12-20 | `dailymirrorlk-68d072f8` | Army Lieutenant Colonel arrested over suspected links to Easter Sunday attacks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-68d072f8)
 - 2026-12-19 | `dailymirrorlk-5d00ac62` | Gill, Kohli tons fire India to ODI series win over Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-5d00ac62)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-19 | `virakesarilk-73dccc0d` | பண்டிகைக் காலத்தை முன்னிட்டு கொழும்பில் விசேட போக்குவரத்துத் திட்டம் : 900க்கும் மேற்பட்ட பொலிஸார் கடமையில்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-73dccc0d)
 - 2026-12-19 | `virakesarilk-c8651259` | நத்தார் மற்றும் புதுவருடப் பிறப்பை முன்னிட்டு நாடளாவிய ரீதியில் விசேட பாதுகாப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-c8651259)
 - 2026-12-19 | `virakesarilk-0d253e1f` | மாகாண சபை தேர்தலுக்கான விசேட செயற்குழுவின் கால நீட்டிப்பு : தேர்தல்கள் ஆணைக்குழு கடும் அதிருப்தி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-0d253e1f)
-- 2026-12-19 | `virakesarilk-6c28a9f5` | தெற்கு கடற்பரப்பில் 2.8 பில்லியன் ரூபா பெறுமதியான ஹெரோயின் கடற்படையினரால் கைப்பற்றல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-6c28a9f5)
-- 2026-12-19 | `virakesarilk-7691b369` | சீன தேசிய மக்கள் காங்கிரஸுடன் ஒத்துழைப்பை வலுப்படுத்த வேண்டும் - சபாநாயகர் ஜெகத் விக்ரமரட்ன வலியுறுத்து | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-7691b369)
-- 2026-12-19 | `virakesarilk-486d904a` | பண்டிகைக் கால பாதுகாப்புக்கு 2,000 மேலதிக பொலிஸார் ; வெளிநாடுகளில் தலைமறைவான 98 பேருக்கு சிவப்பு அறிவித்தல்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-486d904a)
-- 2026-12-19 | `virakesarilk-5c67d188` | வெளிநாடுகளில் உள்ள 42க்கும் மேற்பட்ட பாதாள உலக சந்தேக நபர்களை நாட்டுக்கு அழைத்துவர நடவடிக்கை - ஆனந்த விஜேபால | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-5c67d188)
 
 ---
 
