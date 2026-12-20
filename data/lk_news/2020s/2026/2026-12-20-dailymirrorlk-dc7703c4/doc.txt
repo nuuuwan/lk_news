@@ -1,0 +1,37 @@
+India takes the first step to unhook kids from social media, opens talks
+
+mint - India has joined a growing list of countries seeking to regulate social media use among those under 18, but stopped short of proposing a blanket ban. Instead, the country’s child rights body has proposed that social media and gaming platforms disable some of the features that keep young users hooked, including endless scrolling and personalized content recommendations, and restrict monetization of their activity.
+
+Experts, however, believe much will depend on whether platforms comply, given the advisory nature of the guidelines and the likely implementation challenges.
+
+The draft guidelines, released for public feedback by the National Commission for Protection of Child Rights (NCPCR) on Friday, requires platforms to check users' age, using more than just self-reporting, within three months of notification. Any user whose age is not confirmed would be treated as a 13- to 15-year-old by default, and for this age group, the draft disables endless scrolling, live video streaming and in-app buying without an option to be switched off. The guidelines assume most social media platforms do not allow users under 13.
+
+Consultations on the guidelines will continue until 20 January 2027. To be sure, the draft does not cover penalties for non-compliance, and the NCPCR's official role is mostly advisory. There’s no indication so far that any existing law will be amended to make these norms binding.
+
+Under the proposed rules, social media and gaming platforms operating in India, including Meta Platforms’ Instagram and Facebook, Alphabet’s YouTube and X (formerly Twitter), would have to enable these safety settings by default rather than offer them as optional features. Accounts of users under 16 would be private and not discoverable by unrelated adults, while adding new contacts would require parental approval. Moreover, users under 16 years of age can share real-time locations only with known contacts, and also require parental consent.
+
+As per the rules, parents will be able to set school hours, and ‘quiet hours’ of 10pm to 7am, during which no notifications can be delivered by platforms. For under-16 users, these settings cannot be changed even if parents approve.
+
+Industry stakeholders largely welcomed the guidelines. Aparajita Bharti, founding partner at policy think-tank The Quantum Hub, said “the framework strikes a good balance between managing compliance requirements for the tech platforms, ensuring there is no blanket ban on social media usage to keep up with the modern times, and bringing useful core features, such as tracking real-time location of kids by parents.”
+
+The NCPCR guidelines first came under the the spotlight when Union information technology minister Ashwini Vaishnaw said on the sidelines of India’s AI Impact Summit in New Delhi on 17 February that the country had started discussions on age-based social media restrictions.
+
+Globally, countries such as Australia have imposed a ban on social media usage for those under 16, while the United Kingdom has also proposed a similar ban starting May next year, pending Parliament approval.
+
+“In comparison to what other countries have done, India has taken a reasonably balanced approach. The only points that could be taken into consideration are that the guidelines may seem too prescriptive in terms of stating how a company is to ensure compliance, and it needs to be seen how the compliance burden is managed,” said TQH’s Bharti.
+
+Bharti underlined clauses in the guidelines that put the responsibility of age verification on platforms such as Instagram, X and YouTube.
+
+The guidelines state that “platforms will make best efforts to establish whether a user is a child, and in which age band, using robust, accurate, proportionate and privacy-preserving methods, rather than relying solely on self-declaration.”
+
+In a proposal that could potentially be complicated to execute, the guidelines also proposed for platforms to “use more than one signal to assess/estimate the age of a user, in accordance with the Digital Personal Data Protection Act, 2023”.
+
+To be sure, the DPDP Act, 2023 and Rules, 2025 banned tracking and ad monetization of users under 18 for social media intermediaries. Any processing of personal data will also need platforms to obtain verifiable parental consent. The law will take effect in May.
+
+Companies will also have to publish an annual child safety report with a month-wise breakdown of the measures it took to protect underage users, verified by a nodal child safety officer.
+
+Once the guidelines are notified post-consultations, platforms will get three months to deploy “urgent protections”, which include its age verification mechanism, notification of the nodal child safety officer, publish a child safety policy, filter child sexual exploitation and abuse material including warning signs, launch parental supervision tools, and enforce those clauses as specified as mandatory in the policy. Other guidelines are to be enforced within another three months.
+
+Meta declined to immediately comment on the draft proposals. A representative for Google could not be reached until press time.
+
+A February 2025 study by Cyberpeace Foundation projected India to have about 150 million social media users under the age of 18. A breakdown of users of 13-17 years could not be determined until press time.
