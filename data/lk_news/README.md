@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--20_15:49:57-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--20_17:51:21-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,639** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-20**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,640** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-20**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-20-dailymirrorlk-9de6bd82",
-    "num": "dailymirrorlk-9de6bd82",
+    "doc_id": "2026-12-20-dailymirrorlk-68078f4a",
+    "num": "dailymirrorlk-68078f4a",
     "date_str": "2026-12-20",
-    "description": "CAA conducts over 2,300 festive season raids",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/CAA-conducts-over-2-300-festive-season-raids/108-357727",
+    "description": "Iran bans sale of GTA 6 over violence and nudity",
+    "url_metadata": "https://www.dailymirror.lk/international/Iran-bans-sale-of-GTA-6-over-violence-and-nudity/107-357729",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797761292.0
+    "time_ut": 1797763338.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-20 | `dailymirrorlk-68078f4a` | Iran bans sale of GTA 6 over violence and nudity | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-68078f4a)
 - 2026-12-20 | `dailymirrorlk-9de6bd82` | CAA conducts over 2,300 festive season raids | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-9de6bd82)
 - 2026-12-20 | `dailymirrorlk-5633d0ae` | Army Lieutenant Colonel detained for 72 hours over Easter Sunday attacks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-5633d0ae)
 - 2026-12-20 | `dailymirrorlk-8ff1e45b` | Coal procurement probe commission gets one-month extension | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-20-dailymirrorlk-8ff1e45b)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-19 | `dailymirrorlk-d043df2a` | Colombo-bound lane on Galle Road in Wellawatte to be temporarily closed from tonignt | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-d043df2a)
 - 2026-12-19 | `dailymirrorlk-d59effac` | President calls for accelerated rural development in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-dailymirrorlk-d59effac)
 - 2026-12-19 | `virakesarilk-2561fd15` | NEF 2027: வடக்கின் உற்பத்திகளை உலகச் சந்தைக்கு எடுத்துச் செல்வோம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-2561fd15)
-- 2026-12-19 | `virakesarilk-aee48968` | நாட்டின் பொருளாதார வெற்றிகளின் பலன்களைக் கிராமிய அபிவிருத்தித் திட்டத்தின் மூலமே கிராமங்களுக்குக்  கொண்டுசெல்ல முடியும்  – ஜனாதிபதி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-19-virakesarilk-aee48968)
 
 ---
 
