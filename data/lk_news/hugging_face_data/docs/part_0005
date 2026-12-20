@@ -150498,5 +150498,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797700764.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-20-dailymirrorlk-68d072f8",
+    "num": "dailymirrorlk-68d072f8",
+    "date_str": "2026-12-20",
+    "description": "Army Lieutenant Colonel arrested over suspected links to Easter Sunday attacks",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Army-Lieutenant-Colonel-arrested-over-suspected-links-to-Easter-Sunday-attacks/108-357714",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797737560.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-20-dailymirrorlk-9a64008b",
+    "num": "dailymirrorlk-9a64008b",
+    "date_str": "2026-12-20",
+    "description": "Police officers injured as Israel anti-government protests turn violent",
+    "url_metadata": "https://www.dailymirror.lk/international/Police-officers-injured-as-Israel-anti-government-protests-turn-violent/107-357715",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797737717.0
   }
 ]
