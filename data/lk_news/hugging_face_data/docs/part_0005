@@ -152283,6 +152283,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-1e89a8a3",
+    "num": "dailymirrorlk-1e89a8a3",
+    "date_str": "2026-12-21",
+    "description": "Asidisi Vidumanga awards ceremony held",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Asidisi-Vidumanga-awards-ceremony-held/110-357814",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797848061.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-21-dailymirrorlk-55b48be3",
     "num": "dailymirrorlk-55b48be3",
     "date_str": "2026-12-21",
@@ -152544,5 +152555,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797859371.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-10a4f948",
+    "num": "dailymirrorlk-10a4f948",
+    "date_str": "2026-12-21",
+    "description": "Air India flies Delhi-London route using aviation fuel made partly from used cooking oil",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Air-India-flies-Delhi-London-route-using-aviation-fuel-made-partly-from-used-cooking-oil/108-357828",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797865215.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-572deedf",
+    "num": "dailymirrorlk-572deedf",
+    "date_str": "2026-12-21",
+    "description": "Hormuz ship attacks reach new weekly record",
+    "url_metadata": "https://www.dailymirror.lk/international/Hormuz-ship-attacks-reach-new-weekly-record/107-357829",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797865241.0
   }
 ]

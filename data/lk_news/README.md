@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--21_19:52:00-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--21_21:52:57-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,812** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-21**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,815** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-21**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-21-dailymirrorlk-5f8a397a",
-    "num": "dailymirrorlk-5f8a397a",
+    "doc_id": "2026-12-21-dailymirrorlk-572deedf",
+    "num": "dailymirrorlk-572deedf",
     "date_str": "2026-12-21",
-    "description": "Vijitha Herath meets Rwandan ICT Minister",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vijitha-Herath-meets-Rwandan-ICT-Minister/108-357827",
+    "description": "Hormuz ship attacks reach new weekly record",
+    "url_metadata": "https://www.dailymirror.lk/international/Hormuz-ship-attacks-reach-new-weekly-record/107-357829",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797859371.0
+    "time_ut": 1797865241.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-21 | `dailymirrorlk-572deedf` | Hormuz ship attacks reach new weekly record | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-572deedf)
+- 2026-12-21 | `dailymirrorlk-10a4f948` | Air India flies Delhi-London route using aviation fuel made partly from used cooking oil | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-10a4f948)
 - 2026-12-21 | `dailymirrorlk-5f8a397a` | Vijitha Herath meets Rwandan ICT Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-5f8a397a)
 - 2026-12-21 | `dailymirrorlk-6ce283d6` | CSE holds above 20,800 as foreign buying returns | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-6ce283d6)
 - 2026-12-21 | `dailymirrorlk-1e64d859` | Special trains added for Christmas and holiday travel | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-1e64d859)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-21 | `virakesarilk-28e2c93c` | காணி, விவாகரத்து உள்ளிட்ட சிவில் வழக்குகளில் இணையவழி சாட்சியமளிக்கப் புதிய சட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-28e2c93c)
 - 2026-12-21 | `virakesarilk-88b95e36` | நடிகர் ஃபஹத் ஃபாசில் நடிக்கும் 'அசரீரி' படத்தின் புதிய பாடல் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-88b95e36)
 - 2026-12-21 | `virakesarilk-4c0207ba` | விமலின் 'நவோரியா' படத்தில் 'தலைக்கனம்' பிடித்த கஸ்தூரி' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-4c0207ba)
-- 2026-12-21 | `virakesarilk-2bd587ca` | ரூ. 5 இலட்சம் கொடுப்பனவு விதி: பணமாகச் செலுத்துவது உங்கள் வரிச்சுமையை எவ்வாறு அதிகரிக்கலாம்? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-2bd587ca)
-- 2026-12-21 | `virakesarilk-2603ce5a` | எதிர்காலத்தை புதைக்கும் கிழக்குக்கரை அகழ்வுத்திட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-2603ce5a)
 
 ---
 
