@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--21_09:53:21-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--21_12:01:50-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,697** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-21**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,706** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-21**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-21-dailymirrorlk-612644ec",
-    "num": "dailymirrorlk-612644ec",
+    "doc_id": "2026-12-21-dailymirrorlk-9e6b6fa7",
+    "num": "dailymirrorlk-9e6b6fa7",
     "date_str": "2026-12-21",
-    "description": "Fresh strikes on Putin\u2019s Crimean Bridge halt rail traffic, Ukraine says",
-    "url_metadata": "https://www.dailymirror.lk/international/Fresh-strikes-on-Putins-Crimean-Bridge-halt-rail-traffic-Ukraine-says/107-357735",
+    "description": "British woman who documented \u2019Aragalaya\u2019 to return home after four years in hiding",
+    "url_metadata": "https://www.dailymirror.lk/international/British-woman-who-documented-Aragalaya-to-return-home-after-four-years-in-hiding/107-357744",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797826567.0
+    "time_ut": 1797833562.0
 }
 ```
 
@@ -41,6 +41,15 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-21 | `dailymirrorlk-9e6b6fa7` | British woman who documented ’Aragalaya’ to return home after four years in hiding | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-9e6b6fa7)
+- 2026-12-21 | `dailymirrorlk-c61950d0` | CMC brings Muzzing to Colombo City for Christmas | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-c61950d0)
+- 2026-12-21 | `dailymirrorlk-efd2d82c` | Air quality reaches unhealthy levels in several parts of Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-efd2d82c)
+- 2026-12-21 | `dailymirrorlk-10dd53d7` | Work on electrification of rail lines to begin next year: Transport Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-10dd53d7)
+- 2026-12-21 | `dailymirrorlk-10f1a42f` | Thai police launch trafficking probe as 240 foreigners found on islands | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-10f1a42f)
+- 2026-12-21 | `dailymirrorlk-d27241f7` | China, India, South Korea, Japan eye Colombo electric rail project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-d27241f7)
+- 2026-12-21 | `dailymirrorlk-c2527d22` | Rohitha Abeygunawardena’s daughter appears before Bribery Commission | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-c2527d22)
+- 2026-12-21 | `dailymirrorlk-3dfffb0f` | Two sisters and five-year-old girl killed in train accident | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-3dfffb0f)
+- 2026-12-21 | `dailymirrorlk-15ca3962` | Six prison officers suspended over Angunukolapelessa inmate escape | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-15ca3962)
 - 2026-12-21 | `dailymirrorlk-612644ec` | Fresh strikes on Putin’s Crimean Bridge halt rail traffic, Ukraine says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-612644ec)
 - 2026-12-21 | `virakesarilk-a694d4a9` | தொம்பே பகுதியில் பேருந்திலிருந்து தவறி விழுந்து 42 வயது நபர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-a694d4a9)
 - 2026-12-21 | `dailymirrorlk-7f363b9c` | Vijitha Herath makes transit stop in Ethiopia en route to Rwanda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-7f363b9c)
@@ -52,15 +61,6 @@ A collection of lk_news documents.
 - 2026-12-21 | `dailymirrorlk-27c36ed3` | AIADMK questions Republic Day invitation to Sri Lankan President | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-27c36ed3)
 - 2026-12-21 | `dailyftlk-9f3a63b8` | EDB concludes mentoring program for women-led exporters | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-9f3a63b8)
 - 2026-12-21 | `dailyftlk-da6f9f76` | Strengthening export readiness of  women-led businesses in Northern Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-da6f9f76)
-- 2026-12-21 | `dailyftlk-44519f78` | Elegant Smockers partners with OrphanCare | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-44519f78)
-- 2026-12-21 | `dailyftlk-37d32194` | INEW Sri Lanka builds global business links for women | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-37d32194)
-- 2026-12-21 | `dailyftlk-45633a4c` | TSLTA and ALFEA sign historic MoU to expand Sri Lankan employment opportunities in Thailand | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-45633a4c)
-- 2026-12-21 | `dailyftlk-5cfc708f` | European Union strengthens and transforms industrial energy-management capacity in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-5cfc708f)
-- 2026-12-21 | `dailyftlk-69969d11` | Huawei hosts dialogue on battery storage and Sri Lanka’s renewable energy future | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-69969d11)
-- 2026-12-21 | `dailyftlk-dfb90e5f` | Uncontrolled super technology: Arthur C. Clarke’s warning in 1968 creating real threat in 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-dfb90e5f)
-- 2026-12-21 | `dailyftlk-16bf21bb` | Beyond economic recovery – Can Sri Lanka deliver better life for all in 2027? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-16bf21bb)
-- 2026-12-21 | `dailyftlk-2f0694c8` | Non-tariff barriers Sri Lankan agricultural exporters face in India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-2f0694c8)
-- 2026-12-21 | `dailyftlk-a94919e9` | Has Government abolished wrong tourism levy? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailyftlk-a94919e9)
 
 ---
 

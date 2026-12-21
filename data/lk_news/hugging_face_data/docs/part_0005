@@ -151279,5 +151279,104 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797826567.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-15ca3962",
+    "num": "dailymirrorlk-15ca3962",
+    "date_str": "2026-12-21",
+    "description": "Six prison officers suspended over Angunukolapelessa inmate escape",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Six-prison-officers-suspended-over-Angunukolapelessa-inmate-escape/108-357736",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797827042.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-3dfffb0f",
+    "num": "dailymirrorlk-3dfffb0f",
+    "date_str": "2026-12-21",
+    "description": "Two sisters and five-year-old girl killed in train accident",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-sisters-and-five-year-old-girl-killed-in-train-accident/108-357737",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797829035.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-c2527d22",
+    "num": "dailymirrorlk-c2527d22",
+    "date_str": "2026-12-21",
+    "description": "Rohitha Abeygunawardena\u2019s daughter appears before Bribery Commission",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rohitha-Abeygunawardenas-daughter-appears-before-Bribery-Commission/108-357738",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797829536.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-d27241f7",
+    "num": "dailymirrorlk-d27241f7",
+    "date_str": "2026-12-21",
+    "description": "China, India, South Korea, Japan eye Colombo electric rail project",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/China-India-South-Korea-Japan-eye-Colombo-electric-rail-project/108-357739",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797829942.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-10f1a42f",
+    "num": "dailymirrorlk-10f1a42f",
+    "date_str": "2026-12-21",
+    "description": "Thai police launch trafficking probe as 240 foreigners found on islands",
+    "url_metadata": "https://www.dailymirror.lk/international/Thai-police-launch-trafficking-probe-as-240-foreigners-found-on-islands/107-357740",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797830096.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-10dd53d7",
+    "num": "dailymirrorlk-10dd53d7",
+    "date_str": "2026-12-21",
+    "description": "Work on electrification of rail lines to begin next year: Transport Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Work-on-electrification-of-rail-lines-to-begin-next-year-Transport-Minister/108-357741",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797830229.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-efd2d82c",
+    "num": "dailymirrorlk-efd2d82c",
+    "date_str": "2026-12-21",
+    "description": "Air quality reaches unhealthy levels in several parts of Sri Lanka",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Air-quality-reaches-unhealthy-levels-in-several-parts-of-Sri-Lanka/108-357742",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797831917.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-c61950d0",
+    "num": "dailymirrorlk-c61950d0",
+    "date_str": "2026-12-21",
+    "description": "CMC brings Muzzing to Colombo City for Christmas",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CMC-brings-Muzzing-to-Colombo-City-for-Christmas/108-357743",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797833083.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-9e6b6fa7",
+    "num": "dailymirrorlk-9e6b6fa7",
+    "date_str": "2026-12-21",
+    "description": "British woman who documented \u2019Aragalaya\u2019 to return home after four years in hiding",
+    "url_metadata": "https://www.dailymirror.lk/international/British-woman-who-documented-Aragalaya-to-return-home-after-four-years-in-hiding/107-357744",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797833562.0
   }
 ]
