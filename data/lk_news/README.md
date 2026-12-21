@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--21_13:57:35-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--21_17:54:23-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,726** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-21**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,809** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-21**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-21-dailymirrorlk-686ddca7",
-    "num": "dailymirrorlk-686ddca7",
+    "doc_id": "2026-12-21-dailymirrorlk-e5539ae2",
+    "num": "dailymirrorlk-e5539ae2",
     "date_str": "2026-12-21",
-    "description": "China confirms first Mers virus cases since 2015, including one death",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/China-confirms-first-Mers-virus-cases-since-2015-including-one-death/108-357767",
+    "description": "New Indian High Commissioner Arindam Bagchi to arrive next month",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/New-Indian-High-Commissioner-Arindam-Bagchi-to-arrive-next-month/108-357824",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797839529.0
+    "time_ut": 1797854844.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
-- 2026-12-21 | `dailymirrorlk-686ddca7` | China confirms first Mers virus cases since 2015, including one death | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-686ddca7)
-- 2026-12-21 | `dailymirrorlk-ba7810e7` | SAFA Best Presented Annual Report Awards 2025  First Capital earns regional recognition | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-ba7810e7)
-- 2026-12-21 | `dailymirrorlk-df90f7f3` | National Cleaner Production Awards 2026  INSEE Lanka clinches Gold | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-df90f7f3)
-- 2026-12-21 | `dailymirrorlk-162062af` | Sri Lanka National Quality Awards Maliban wins 5th National Quality Award | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-162062af)
-- 2026-12-21 | `dailymirrorlk-46ba1ca3` | AIA Insurance reaffirms leadership as SL’s Most Respected Life Insurer | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-46ba1ca3)
-- 2026-12-21 | `dailymirrorlk-a5d593b8` | Laugfs Supermarkets opens 2nd outlet in Kottawa | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-a5d593b8)
-- 2026-12-21 | `dailymirrorlk-f2902562` | Samsung brings Festive Carnival to Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-f2902562)
-- 2026-12-21 | `dailymirrorlk-e518afd9` | National Fertiliser Secretariat delivers exemplary digitalisation initiative | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-e518afd9)
-- 2026-12-21 | `dailymirrorlk-f6381f9c` | Hemas Labs launches SL’s 1st Everyday Health Hub | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-f6381f9c)
-- 2026-12-21 | `dailymirrorlk-2cae2ec3` | People’s Bank refurbishes Ratnapura town branch | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-2cae2ec3)
-- 2026-12-21 | `dailymirrorlk-62915697` | Sampath Bank concludes debit card usage raffle draw campaign | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-62915697)
-- 2026-12-21 | `dailymirrorlk-4325554e` | BOC-NEDA empower emerging entrepreneurs | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-4325554e)
-- 2026-12-21 | `dailymirrorlk-608a8675` | Low-pressure system brings more rain to several provinces | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-608a8675)
-- 2026-12-21 | `dailymirrorlk-a7b852b1` | JAT Holdings-NCC-NAITA establish National Woodcraft and Design Institute | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-a7b852b1)
-- 2026-12-21 | `dailymirrorlk-cf8edca0` | Janashakthi Finance launches Shakthi Women’s Savings Account | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-cf8edca0)
-- 2026-12-21 | `dailymirrorlk-7779622f` | Taking Sri Lanka to the Next Level Choices That Can Turn Recovery into Lasting Progress | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-7779622f)
-- 2026-12-21 | `dailymirrorlk-bfa52842` | SLTB to pay employees highest-ever bonus this year | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-bfa52842)
-- 2026-12-21 | `dailymirrorlk-46fa4399` | Another Elephant takes a hit | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-46fa4399)
-- 2026-12-21 | `dailymirrorlk-32f0dd07` | The Tamils need new political representatives | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-32f0dd07)
-- 2026-12-21 | `dailymirrorlk-452f1444` | Rural development beyond infrastructure is welcome! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-452f1444)
+- 2026-12-21 | `dailymirrorlk-e5539ae2` | New Indian High Commissioner Arindam Bagchi to arrive next month | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-e5539ae2)
+- 2026-12-21 | `virakesarilk-b05b9ea3` | ஜனாதிபதி செயலக வளாகத்தில் விசேட நத்தார் கரோல் இசை நிகழ்ச்சி ஆரம்பம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-b05b9ea3)
+- 2026-12-21 | `virakesarilk-04064d6f` | கரைச்சி பிரதேச சபைக்கு ஒதுக்கப்பட்ட மேலும் ஒரு 16 மில்லியன் ரூபா நிதி திருப்பிச் சென்றது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-04064d6f)
+- 2026-12-21 | `virakesarilk-82894fe3` | மன்னாரில் கழிவுநீர் கால்வாயில் விழுந்து இளைஞர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-82894fe3)
+- 2026-12-21 | `dailymirrorlk-9164e6b0` | Fake Rs. 10,000 Christmas gift message falsely claims President’s announcement | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-9164e6b0)
+- 2026-12-21 | `virakesarilk-bcd57b92` | பாணம கடற்பரப்பில் கவிழ்ந்த டிங்கி படகிலிருந்து ஒருவர் கடற்படையினரால் மீட்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-bcd57b92)
+- 2026-12-21 | `dailymirrorlk-5c04f120` | WHO provides Rs. 40 million worth of equipment to strengthen hospital laboratories | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-5c04f120)
+- 2026-12-21 | `virakesarilk-8b8ffb23` | கல்பொத்தாவல ரஜமகா விகாரையில் இடம்பெற்ற சமய வழிபாடுகளில் ஜனாதிபதி பங்கேற்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-8b8ffb23)
+- 2026-12-21 | `virakesarilk-4deb7882` | சீனாவில் 03 பேருக்கு மெர்ஸ் கொரோனா வைரஸ் தொற்று உறுதி ;  ஒருவர்  உயிரிழப்பு - உலக சுகாதார ஸ்தாபனம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-4deb7882)
+- 2026-12-21 | `dailymirrorlk-54d7b139` | Bangladesh tightens security ahead of ex-PM Hasina’s possible return after deadly clashes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-54d7b139)
+- 2026-12-21 | `virakesarilk-e37735b9` | பொலிவுட் இயக்குநர் ராஜ்குமார் ஹிரானி வெளியிட்ட நடிகர் சசிகுமாரின் 'ரோல் மாடல்' படத்தின் டைட்டில் & ஃபர்ஸ்ட் லுக் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-e37735b9)
+- 2026-12-21 | `virakesarilk-a5f5b5c9` | ஆங்கில புத்தாண்டு நாளில் வெளியாகும் அஜய் வாண்டையாரின் 'ஆர் சி பி – ரூட் கிளியர் ப்ரோ' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-a5f5b5c9)
+- 2026-12-21 | `virakesarilk-28e2c93c` | காணி, விவாகரத்து உள்ளிட்ட சிவில் வழக்குகளில் இணையவழி சாட்சியமளிக்கப் புதிய சட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-28e2c93c)
+- 2026-12-21 | `virakesarilk-88b95e36` | நடிகர் ஃபஹத் ஃபாசில் நடிக்கும் 'அசரீரி' படத்தின் புதிய பாடல் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-88b95e36)
+- 2026-12-21 | `virakesarilk-4c0207ba` | விமலின் 'நவோரியா' படத்தில் 'தலைக்கனம்' பிடித்த கஸ்தூரி' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-4c0207ba)
+- 2026-12-21 | `virakesarilk-2bd587ca` | ரூ. 5 இலட்சம் கொடுப்பனவு விதி: பணமாகச் செலுத்துவது உங்கள் வரிச்சுமையை எவ்வாறு அதிகரிக்கலாம்? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-2bd587ca)
+- 2026-12-21 | `virakesarilk-2603ce5a` | எதிர்காலத்தை புதைக்கும் கிழக்குக்கரை அகழ்வுத்திட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-2603ce5a)
+- 2026-12-21 | `dailymirrorlk-6428e3d9` | Parents urged to watch for post-flood illnesses in children | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-6428e3d9)
+- 2026-12-21 | `dailymirrorlk-980185f4` | Sri Lanka’s national inflation surges to 9.8% in November | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-980185f4)
+- 2026-12-21 | `dailymirrorlk-d0f558db` | Sajith discusses geopolitics with former Singaporean Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-d0f558db)
 
 ---
 

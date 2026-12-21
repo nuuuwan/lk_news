@@ -1,0 +1,15 @@
+Dialog strengthens digital safety as SL’s 1st spam detection network
+
+Dialog Axiata PLC continues to strengthen digital safety for its customers with automated network-level safeguards designed to identify the potentially harmful communications and reduce exposure to scams and fraud.
+
+Since its launch in June 2026, Dialog’s automated spam detection system has processed over four billion SMS messages, flagging more than 18 million with warning indicators and blocking five million malicious messages.
+
+As digital services become increasingly embedded in everyday life, from financial transactions to public services and commerce, protecting customers from digital threats has become more important than ever. Recognising this, Dialog has introduced preventive network safeguards alongside public awareness measures to help customers recognise suspicious communications and stay safer online.
+
+Through automated network-level detection, SMS identified as potentially suspicious are appended with a ‘DIALOG WARNING: SPAM’ indicator, providing the customers with an additional warning before engaging with the content.
+
+The messages identified as malicious may also be blocked, helping reduce exposure to potential phishing and fraud attempts. These measures are preventive in nature and operate on a reasonable-efforts basis, subject to the limitations of available systems, data and evolving threat patterns.
+
+Complementing these measures, Dialog has introduced a dedicated digital safety microsite on Dialog.lk, offering information on prevalent scams, guidance on recognising suspicious communications and practical steps the customers can take to protect their personal and financial information.
+
+Dialog Axiata Group Chief Operating Officer Lim Li San said, “By proactively blocking malicious messages and clearly tagging suspicious ones, we are helping protect customers while empowering them to make safer choices online.”

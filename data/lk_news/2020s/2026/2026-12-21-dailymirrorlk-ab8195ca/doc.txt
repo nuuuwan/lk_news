@@ -1,0 +1,49 @@
+Grid bottlenecks hold up BOI’s data centre push amid solar surplus
+
+BOI misses December target to call for data centre proposals
+
+Only Trincomalee and Sampur can supply power immediately, says BOI Chairman
+
+AIIB documents show Sampur has no grid substation at present
+
+Sri Lanka’s plan to call for data centre investment proposals this month has been delayed as the sites earmarked by the Board of Investment (BOI) lack sufficient grid power, leaving only Trincomalee and Sampur capable of supplying projects immediately, BOI Chairman Duminda Hulangamuwa said.
+
+Speaking at the launch of Disrupt Asia 2027 in Colombo on Friday, Hulangamuwa, who is also Senior Economic Adviser to the President, revealed that the requests for proposals (RFPs) were due by the second week of December.
+
+“Unfortunately, we couldn’t do that because the areas that we want to place the data centres do not have adequate power. As you know, data centres consume a large amount of electricity, and our grid must support it wherever we go,” he told the gathering.
+
+According to Hulangamuwa, the National System Operator (NSO) and the distribution company can immediately deliver up to 50 MW of 99.9 percent quality power only in Trincomalee and Sampur, where the grid is unutilised.
+
+“All other places, the grid is utilised, and it requires at least one and a half to two years to get a grid connection,” he noted.
+
+However, Asian Infrastructure Investment Bank (AIIB) project documents show that Sampur does not have a grid substation at present. Cabinet approved the contract to construct one only last month, while the line connecting it to Kappalthurai is due in 2028, as per the NSO’s interim development plan.
+
+The existing line linking Trincomalee to the national grid dates back to 1971. A recent assessment submitted to the AIIB by the state transmission company describes it as “less reliable and inadequate for meeting future demands”. A new 220 kV line from New Habarana is expected only in 2029, according to the NSO’s plan. The NSO could not be reached for comment at the time of going to press.
+
+The delay comes despite investor interest, with the BOI’s request for information (RFI) drawing more than 30 responses. Preliminary sites within BOI zones were presented at a stakeholder consultation last month, attended by the NSO and the transmission and distribution companies. The infrastructure available at each site was to be documented before the locations were formally announced.
+
+The proposed national targets envisage 25 MW of data centre capacity by 2027 and 50 MW by 2028, up from about 5 MW at present, as per official estimates. Both deadlines fall before the New Habarana line is due.
+
+At full load round the clock, 50 MW would consume around 438 GWh a year, or about 2 percent of the electricity generation forecast for 2028. That is roughly what 580,000 domestic and religious accounts use annually, based on estimates by local think tank Centre for a Smart Future (CSF). However, the NSO’s plan for 2027 to 2029, which factors in major development projects, makes no specific mention of data centres.
+
+Outside Trincomalee, the BOI plans to offer at least two facilities at its Milleniya zone in about a year, subject to ongoing grid investments. It is also studying whether its 400-acre Kankesanthurai zone, which has struggled to attract industries due to logistics issues, could house a data centre and an IT park. However, Hulangamuwa acknowledged that it too lacks the required power capacity.
+
+The grid constraints come at a time when surplus solar power is being curtailed, with the Federation of Renewable Energy Developers (FRED) claiming that curtailment reached 70 percent at most solar plants last month. The NSO maintains that such restrictions are necessary at times to keep the grid stable. It expects around 700 MW of battery storage to substantially reduce, if not eliminate, curtailment by the end of 2027.
+
+While data centres could absorb some of the daytime surplus, they would also need power after sunset, when demand remains high. Battery storage could help to bridge that gap. Supplying 50 MW through a four-hour evening peak would require around 200 MWh, equivalent to five plants the size of the recently commissioned 10 MW/40 MWh facility in Galle. The NSO plans to expand battery storage capacity to 1,245 MW by 2029.
+
+Batteries installed at data centres could also shorten the wait for a grid connection. In the US state of Oregon, a 31 MW/62 MWh battery was designed to discharge during peak demand, allowing an Aligned Data Centers campus to open years ahead of grid upgrades, according to investor Macquarie.
+
+Chinese solar inverter and storage major Sungrow, which supplied the Galle plant, held around 2 GWh of firm storage orders for artificial intelligence (AI) data centres, as per its half-year results. It is also a supplier to an Abu Dhabi project pairing 5.2 GW of solar with 19 GWh of batteries to deliver up to 1 GW round the clock. At that ratio, powering 50 MW entirely from solar would require around 260 MW of panels and 950 MWh of batteries. This suggests that storage is better suited to supporting the grid than replacing it.
+
+Meanwhile, the government is turning to private capital to speed up grid expansion, which energy experts estimate would cost between US$ 4 billion and US$ 5 billion. President Anura Kumara Dissanayake has announced that tenders would be called soon for four high-voltage lines, although the routes named so far do not include those serving Trincomalee.
+
+New investor selection rules issued by the National Procurement Commission also allow renewable energy, battery storage and transmission lines to be tendered as a single package. However, barring emergencies, such projects must be identified in the approved long-term power plan and cleared by both the Public Utilities Commission of Sri Lanka (PUCSL) and the Cabinet.
+
+Power wheeling, which would allow data centres to buy electricity directly from renewable energy producers through the national grid, is another option. However, PUCSL Director General Damitha Kumarasinghe recently indicated that pricing discussions were at an early stage, with the legal provisions yet to be gazetted. Stakeholders at last month’s consultation proposed having open-access arrangements in operation by the end of 2027.
+
+In comparison, China requires new projects in its eight national computing hubs to source at least 80 percent of their energy from renewables, with some facilities drawing power directly from solar farms.
+
+Budget 2027 has promised electricity tariff concessions and other incentives to selected data centre investors. The CSF, however, has called for clear cost-sharing rules based on the principle that operators pay. Sri Lanka Telecom (SLT) is also planning to upgrade its National Data Centre in Pitipana to handle AI workloads for local and international customers, as per its latest annual report.
+
+The government is counting on the island’s position along submarine cable routes linking Europe, the Middle East and Asia to attract such investments. However, the power constraint is a global one, with the International Energy Agency (IEA) estimating that grid bottlenecks could delay around 20 percent of the data centre capacity planned by 2030.
