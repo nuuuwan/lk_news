@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_01:52:41-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_03:51:10-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,817** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-21**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,818** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-22**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-21-dailymirrorlk-b1d56425",
-    "num": "dailymirrorlk-b1d56425",
-    "date_str": "2026-12-21",
-    "description": "Over 184,000 A/L candidates qualify for university",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-184-000-AL-candidates-qualify-for-university/108-357832",
+    "doc_id": "2026-12-22-dailymirrorlk-90443609",
+    "num": "dailymirrorlk-90443609",
+    "date_str": "2026-12-22",
+    "description": "Kusal backs youth as Sri Lanka face India challenge",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kusal-backs-youth-as-Sri-Lanka-face-India-challenge/108-357835",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797870608.0
+    "time_ut": 1797887164.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-22 | `dailymirrorlk-90443609` | Kusal backs youth as Sri Lanka face India challenge | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-90443609)
 - 2026-12-21 | `dailymirrorlk-b1d56425` | Over 184,000 A/L candidates qualify for university | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-b1d56425)
 - 2026-12-21 | `dailymirrorlk-5a488a7b` | 2026 A/L examination results released | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-5a488a7b)
 - 2026-12-21 | `dailymirrorlk-572deedf` | Hormuz ship attacks reach new weekly record | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-572deedf)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-21 | `dailymirrorlk-54d7b139` | Bangladesh tightens security ahead of ex-PM Hasina’s possible return after deadly clashes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-54d7b139)
 - 2026-12-21 | `virakesarilk-e37735b9` | பொலிவுட் இயக்குநர் ராஜ்குமார் ஹிரானி வெளியிட்ட நடிகர் சசிகுமாரின் 'ரோல் மாடல்' படத்தின் டைட்டில் & ஃபர்ஸ்ட் லுக் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-e37735b9)
 - 2026-12-21 | `virakesarilk-a5f5b5c9` | ஆங்கில புத்தாண்டு நாளில் வெளியாகும் அஜய் வாண்டையாரின் 'ஆர் சி பி – ரூட் கிளியர் ப்ரோ' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-a5f5b5c9)
-- 2026-12-21 | `virakesarilk-28e2c93c` | காணி, விவாகரத்து உள்ளிட்ட சிவில் வழக்குகளில் இணையவழி சாட்சியமளிக்கப் புதிய சட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-28e2c93c)
 
 ---
 
