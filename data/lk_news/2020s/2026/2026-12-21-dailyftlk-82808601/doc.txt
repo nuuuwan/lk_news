@@ -1,0 +1,147 @@
+Data protection or people protection? Missing dimension in  Sri Lanka’s data privacy conversation
+
+As Sri Lanka prepares for a new era of personal data protection, perhaps the most important question is not simply who has access to our information, but what they intend to do with it
+
+Imagine receiving a telephone call from someone who knows your full name, National Identity Card number, residential address, where you work and where you maintain your bank account.
+
+The caller may even know the names of your family members, a recent financial transaction or a medical condition for which you have sought treatment.
+
+Would you instinctively trust that person more than a complete stranger? Probably. And therein lies one of the greatest dangers of personal data falling into the wrong hands.
+
+It is not necessarily the possession of that information that causes the greatest damage. It is the ability to convert that information into an instrument of deception, manipulation, intimidation or exploitation.
+
+As Sri Lanka prepares for the implementation of key provisions of the Personal Data Protection Act, No. 9 of 2022, as amended, perhaps we should broaden our national conversation beyond the conventional understanding of data privacy and confidentiality.
+
+Are we protecting data, or are we protecting people from what can be done with their data? There is a subtle but fundamental difference.
+
+Much of the corporate conversation surrounding data protection revolves around cybersecurity, firewalls, encryption, access controls, confidentiality agreements, privacy policies and regulatory compliance. All are necessary. None, in isolation, is sufficient.
+
+When an organisation experiences a data breach, the immediate questions are typically: How did it happen? How many records were compromised? Who gained access? What is our legal exposure? What will be the financial and reputational consequences?
+
+Yet, from the perspective of the individual whose information has been compromised, the questions are entirely different. Who now knows where I live? Can someone impersonate me? Can my bank account be compromised? Can my medical history be used against me? Can someone threaten my family, damage my reputation or blackmail me?
+
+The organisation may resolve the technical vulnerability within days. The individual may live with the consequences for years.
+
+A password can be changed. A credit card can be replaced. But one’s medical history, identity, biometric information and personal past cannot simply be reset.
+
+The lifespan of a data breach can be considerably shorter than the lifespan of its consequences.
+
+Legal scholars Daniel J. Solove and Danielle Keats Citron, in their 2018 paper Risk and Anxiety: A Theory of Data Breach Harms, challenge the conventional tendency to recognise harm only when an identifiable financial loss or actual identity theft has occurred. [1]
+
+Their subsequent paper, Privacy Harms, published in the Boston University Law Review in 2022, explains that courts struggle with privacy harms because they often involve “future uses of personal data that vary widely.” [2]
+
+The financial cost of breaches is tracked extensively by IBM’s annual Cost of a Data Breach research. Yet corporate losses tell only part of the story. Anxiety, humiliation, loss of autonomy and fear of future exploitation may be difficult to quantify, but are no less real to the individual experiencing them. [3]
+
+These findings raise an important question: are our existing definitions of damage sufficiently comprehensive to capture the true consequences of personal data misuse?
+
+Personal information has always had value. What has changed is the ease with which it can be aggregated, analysed, distributed and weaponised.
+
+An individual’s telephone number, in isolation, may appear relatively harmless. So might an email address, a photograph, an employer’s name or a date of birth. However, when these pieces of information are brought together, they can create a remarkably detailed picture of an individual.
+
+That picture can subsequently be exploited for financial fraud, identity theft, blackmail, extortion, harassment, intimidation, reputational sabotage, discrimination and social engineering. AI enabled impersonation adds yet another dimension.
+
+The danger does not always lie in whether the information itself is confidential. Sometimes it lies in the context, combination and purpose for which otherwise ordinary information is used.
+
+The sum of the information can be considerably more dangerous than its individual parts.
+
+The 2022 Medibank data breach in Australia provides a compelling illustration. In June 2024, the Australian Information Commissioner initiated civil penalty proceedings, alleging that the company failed to take reasonable steps to protect the personal information of 9.7 million Australians. [4]
+
+Consider the implications for an individual whose medical treatment, psychological condition or deeply personal health information becomes publicly accessible. Even if no money is stolen, has that individual not suffered harm?
+
+What about the embarrassment, the anxiety, the impact on family relationships, the potential consequences for employment and the loss of personal dignity? What financial compensation could adequately restore the sense of security that has been lost?
+
+Not every data related injury can be reflected in a balance sheet.
+
+Perhaps one of the least discussed aspects of data protection is that information does not necessarily have to be leaked to be misused.
+
+An employee may have legitimate access to a customer database but use that access for an entirely illegitimate purpose. A bank employee could examine the financial affairs of an acquaintance. A hospital employee could access someone’s medical records out of curiosity. An employee with access to personnel files could use sensitive information to pursue a personal grievance.
+
+An individual within a public institution could misuse information entrusted to that institution to exert influence, intimidate another person or confer an unfair advantage.
+
+There may be no external hacker, no ransomware attack and no sophisticated cybersecurity failure. The systems may be functioning exactly as designed. The failure is one of purpose, ethics, governance and accountability.
+
+The US National Institute of Standards and Technology (NIST) recognises that privacy risks can arise independently of cybersecurity incidents. [5]
+
+This distinction deserves considerably greater attention in both Sri Lanka’s private and public sectors.
+
+Modern businesses can collect information about purchasing behaviour, geographical movements, browsing habits, financial circumstances and consumer preferences. When used responsibly, such information can improve customer experience, facilitate innovation and enhance business efficiency. But where should the boundaries lie?
+
+The US Federal Trade Commission’s case against data broker Kochava illustrates the regulatory concern surrounding the collection and sale of sensitive location information, including data capable of revealing visits to healthcare facilities and places of worship. [6]
+
+This is not simply a question of cybersecurity. It concerns the manner in which information is collected, commercialised and potentially exploited.
+
+The question is not merely whether a company can collect certain information. It is whether it should collect it, why it needs it, how long it should retain it, with whom it should share it and what limitations should apply to subsequent use.
+
+The ability to monetise information does not automatically confer the moral or legal right to do so.
+
+Previously, analysing vast quantities of disconnected personal information required considerable time, expertise and resources. Today, AI can dramatically accelerate the process of combining information, identifying behavioural patterns, profiling individuals and generating personalised communications.
+
+In the wrong hands, these capabilities can facilitate increasingly convincing impersonation, fraudulent communications, fabricated evidence and targeted manipulation.
+
+Even information that individuals have voluntarily placed in the public domain can be repurposed in ways they never intended. A photograph uploaded to social media, a voice recording shared online or a professional biography published on a corporate website can become part of a fabricated identity.
+
+The challenge is no longer confined to the protection of authentic information. It increasingly extends to protecting individuals against the malicious fabrication of information about them.
+
+Sri Lanka’s Personal Data Protection Act represents a welcome and necessary development in the country’s digital transformation. Extraordinary Gazette No. 2498/16 of 22 July 2026 appoints 1 January 2027 as the commencement date for sections 2 and 3, Part I (processing of personal data) and Part III (controllers and processors). [7]
+
+Importantly, the legislation already recognises that personal data protection extends beyond confidentiality. Its provisions address lawful processing, purpose limitation, proportionality and organisational accountability. International frameworks such as the European Union’s General Data Protection Regulation and the OECD Privacy Guidelines similarly recognise the importance of limiting the collection and subsequent use of personal information. [8, 9]
+
+The challenge, therefore, is not necessarily an absence of legislative recognition. It is how effectively these principles are translated into organisational behaviour, regulatory practice and everyday public awareness.
+
+There is a risk that organisations will approach the legislation as yet another compliance obligation. Privacy policies will be drafted. Officers will be appointed where required. Training programs will be conducted. Consent forms will be revised. Consultants will be engaged. Compliance reports will be presented to boards.
+
+All of this has its place. However, an organisation can have an impressive data protection policy and still possess a fundamentally inadequate data protection culture.
+
+The objective should not simply be to demonstrate compliance to the regulator. It should be to demonstrate responsibility towards the individuals whose information has been entrusted to the organisation.
+
+From a corporate governance perspective, data protection must become a boardroom responsibility rather than simply an IT, legal or compliance function.
+
+Boards, chief executives and senior management should be asking questions that extend beyond traditional cybersecurity assessments. Is our data secure? More importantly, what harm could arise from its misuse? Who has access, and why? Do we genuinely need all the information we hold? Can we detect inappropriate use even without a leak? Are we ethically responsible as well as legally compliant?
+
+Organisations should incorporate potential data misuse into their enterprise risk registers, internal audit programs, fraud risk assessments and employee disciplinary frameworks.
+
+Access logs should not merely record who accessed information. Organisations should have appropriate mechanisms to detect unusual access patterns and question whether such access served a legitimate business purpose.
+
+Third party service providers should be assessed not only on their ability to safeguard information, but also on how they use, retain, transfer and ultimately dispose of it.
+
+The same standards of accountability should apply to government institutions, which frequently hold some of the most sensitive and comprehensive information about citizens. Powerful databases require equally powerful safeguards against abuse of authority.
+
+There is also a broader policy question for Sri Lanka. What happens after personal information has been compromised and subsequently used to commit fraud, blackmail, harassment or other malicious activities?
+
+Will affected individuals have access to timely assistance? Will financial institutions, law enforcement authorities, telecommunications providers and digital platforms be able to coordinate effectively? Can victims obtain meaningful remedies without being subjected to lengthy, complicated and potentially humiliating processes?
+
+Data protection legislation cannot operate in isolation from cybercrime prevention, financial fraud detection, criminal investigations, consumer protection and digital literacy.
+
+The Data Protection Authority, Sri Lanka CERT, Sri Lanka Police, the Central Bank, financial institutions and other relevant stakeholders must collectively form part of a wider ecosystem designed to prevent and respond to the malicious use of personal information.
+
+Regulatory success should not be measured solely by the number of investigations conducted, compliance notices issued or penalties imposed. It should also be measured by the harm prevented, the victims assisted and the public confidence restored.
+
+At its core, personal data protection is about the distribution of power. Information provides knowledge. Knowledge provides influence. Influence, when exercised irresponsibly or maliciously, can become an instrument of control.
+
+The more an organisation, institution or individual knows about another person, the greater the potential imbalance of power between them.
+
+That is why data protection must extend beyond the traditional commercial understanding of customer confidentiality. It is about safeguarding individual autonomy, dignity, freedom and the ability to participate in an increasingly digital society without fear of exploitation.
+
+This does not mean restricting legitimate business innovation or discouraging the responsible use of technology. On the contrary, trust is one of the most important enablers of a successful digital economy. Individuals who trust institutions to use their information responsibly are more likely to engage with digital services.
+
+Responsible data governance should therefore be viewed not as an impediment to economic development, but as an essential foundation for it.
+
+As Sri Lanka moves towards a more comprehensive personal data protection regime, we should resist the temptation to reduce its significance to regulatory compliance and information security.
+
+We must protect information from being stolen, certainly. But we must also protect individuals from information being used against them.
+
+We must recognise that personal data can be misused without being leaked, that harm can occur without financial loss, and that legitimate access can be accompanied by illegitimate intentions.
+
+The ultimate measure of the success of the Personal Data Protection Act should not merely be how securely we have locked away people’s information. It should be how effectively we have prevented that information from becoming a weapon against them.
+
+After all, data has no dignity to lose, no reputation to defend, no family to protect and no fear of being blackmailed. People do.
+
+[1] Solove & Citron (2018). Risk and Anxiety: A Theory of Data Breach Harms.
+
+[2] Solove & Citron (2022). Privacy Harms. Boston University Law Review, 102, 793.
+
+[4] Office of the Australian Information Commissioner (2024). Notifiable Data Breaches Report, January to June 2024.
+
+[5] NIST. Data Confidentiality: Identifying and Protecting Assets Against Data Breaches.
+
+[7] Data Protection Authority of Sri Lanka. Legislative background and commencement.
