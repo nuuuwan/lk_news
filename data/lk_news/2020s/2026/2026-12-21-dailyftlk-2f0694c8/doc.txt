@@ -1,0 +1,63 @@
+Non-tariff barriers Sri Lankan agricultural exporters face in India
+
+Twenty-five years after the India–Sri Lanka Free Trade Agreement opened India’s market, our agri-exporters still meet laboratory queues, shifting labelling rules, minimum import prices and quotas at the Indian border. The upgrade talks now under way are the moment to bring these walls down
+
+The India–Sri Lanka Free Trade Agreement (ISFTA) marks its 25th anniversary this year. On paper, it offers Sri Lankan goods duty-free entry into one of the world’s largest and fastest-growing markets. In practice, as a pepper or desiccated coconut exporter will tell you, a zero tariff is only the first gate. Behind it stand tests, certificates, labels, floor prices and quotas that can make a shipment slow, costly or impossible. This paper examines these barriers based on a 2025 survey of 40 Sri Lankan agri-exporters to India, conducted for UNIDO (Ratnayake and Silva 2025).
+
+Sri Lanka’s agri-food exports to India have grown, from $ 162 million in 2010 to $ 409 million in 2024 (Figure 1). But they still account for only 3.4% of our total exports and about 1% of India’s agricultural imports. In a 2017 study for the ADB, the authors identified 100 products in which Sri Lanka is a proven exporter to the world but sells little or nothing to India; India imports about $ 9.7 billion of those same products from the rest of the world (Ratnayake 2017).
+
+The Asian Development Bank (ADB) puts Sri Lanka’s unrealised export potential in India at $ 808 million a year, with pepper and tea alone accounting for nearly $ 190 million. It finds that the share of our exports to India entering under ISFTA preferences has fallen from nearly all in 2003 to about 60%, and that India’s trade barriers have grown more than threefold since 2015, mostly technical measures such as testing, certification and labeling (ADB 2026).
+
+Our survey confirms the ADB’s diagnosis. The most common complaint was simply not knowing the rules: 77% said information on Indian standards is hard to obtain. Two-thirds cited testing and certification costs and port delays; most found Indian standards and labelling rules stringent; and half reported double inspections (Figure 2).
+
+Testing is slow and unforgiving. Food imports into India must be cleared by the Food Safety and Standards Authority of India (FSSAI). Exporters reported that samples sent to laboratories such as CFTRI in Mysore can take more than a month, and those tested in Chennai more than two weeks. If a sample fails, only one resubmission is allowed; if that fails, the consignment is sent back. Procedures and interpretations vary from port to port and officer to officer. Some products, such as coconut poonac for animal feed, have struggled to gain acceptance, and registering a veterinary pharmaceutical can take two to four years.
+
+Rules change often. FSSAI regulations are updated frequently, guidance is not always clear, and fees have risen sharply; one exporter reported that charges for desiccated coconut had doubled. The ADB adds that India requires specific pack sizes and importer-specific preprinted labels, and the registration, and sometimes audit, of foreign plants producing coconut water and tea-based or herbal beverages (ADB 2026).
+
+Our certificates are second-guessed. Three Sri Lankan laboratories were approved by FSSAI in 2018, but that recognition has never been put into practice (ADB 2026). A mutual recognition agreement between the two countries’ standards bodies exists on paper but has had little effect, a problem Verité Research documented a decade ago (Verité Research 2015; Munas et al. 2015).
+
+The bluntest barriers are not technical at all. Since December 2017, India has applied a minimum import price of INR 500 per kilo (CIF) to pepper, which Sri Lankan spice exporters calculated at about $ 7,700 a tonne, against a Sri Lankan market price of around $ 4,600 (Customs Today 2018). Before such measures, Sri Lanka sent around three-quarters of its pepper exports and almost all its arecanut exports to India (SAPPTA, reported in Daily Mirror n.d.a). India has also raised the minimum import price for arecanut, to INR 351 per kilo in 2023 (Government of India 2026).
+
+Under ISFTA, duty-free access for pepper and desiccated coconut is also capped by tariff-rate quotas: 2,500 tonnes of pepper (HS Codes 0904) and 500 tonnes of desiccated coconut (HS 08011100) a year, shared among hundreds of Indian importers (DGFT 2023). With over 300 applicants for the pepper quota, the average allocation was around eight tonnes, too small for efficient shipping.
+
+We should be honest about why some of these measures exist. Indian growers have complained that cheap pepper from third countries entered India through Sri Lanka under ISFTA preferences, and the re-export racket has damaged the reputation of genuine Sri Lankan pepper (Daily Mirror n.d.b). Strict enforcement of rules of origin is therefore in Sri Lanka’s own interest. But a blanket price floor punishes honest exporters along with the dishonest few.
+
+The timing matters. In June, India signalled that it wants to fast-track an upgrade of the ISFTA, naming the removal of non-tariff barriers and stronger rules of origin as priorities (Daily FT 2026). In August, the two governments agreed to set up a joint working group on the upgrade, and a joint working group on agriculture first met in October 2025. FSSAI’s amended import regulations, in force since May 2026, require internationally recognised testing methods and promise faster laboratory reports. Sri Lanka should hold India to that promise.
+
+Sri Lankan researchers have long argued that the ISFTA’s problem is no longer tariffs. A recent systematic review by Panagoda and Abeyratne (2026) of the evidence on the agreement reaches the same conclusion: non-tariff measures are the binding constraint. The upgrade must therefore be about rules and procedures, not just tariff lines.
+
+First, an SPS and TBT chapter with enforcement teeth under the Economic and Technology Cooperation Agreement (ETCA). The upgraded agreement should include binding mutual recognition of conformity assessment for priority products, and should finally put into practice India’s 2018 approval of Sri Lankan laboratories.
+
+Second, designated ports with service standards. Sri Lankan agri-food shipments could be cleared at a few designated ports, such as Chennai, Tuticorin and Cochin, with trade facilitation nodal points, published time limits for testing and clearance, and the same rules applied by every officer.
+
+Third, phase out price floors and tight quotas. India’s concerns about deflected trade are legitimate, but verified origin certification and joint monitoring better address them than minimum import prices that shut out genuine Sri Lankan produce.
+
+Fourth, a standing mechanism to resolve barriers. A joint committee should track every exporter complaint, report publicly, and resolve cases within fixed deadlines, with dispute settlement as a last resort.
+
+Fifth, keep our side of the bargain. India will also raise Sri Lanka’s non-tariff barriers and para-tariffs. Credible commitments on origin integrity, accredited laboratories and the home reforms set out in the previous article will make our demands harder to refuse.
+
+Removing a tariff took a signature in 1998. Removing the walls behind it will take patient, technical negotiation and reform on both sides. With $ 808 million a year at stake, it is worth the effort.
+
+ADB (Asian Development Bank) (2026). Unlocking Sri Lanka’s Trade with India. ADB Briefs No. 386. Manila.
+
+Daily FT (2026). “India pushes upgrade of FTA with Sri Lanka”, 22 June.
+
+DGFT (Directorate General of Foreign Trade, India) (2023). Minutes of the meeting for allocation of TRQs under the India–Sri Lanka FTA, FY 2023–24.
+
+Munas, H., Nathaniel, V. and De Mel, N. (2015). Exports to India: Putting the ‘Free’ Back into the FTA. Verité Research Insight.
+
+Panagoda, A. and Abeyratne, S. (2026). “India–Sri Lanka Free Trade Agreement: Bilateral Trade Performance and Policy Lessons for Sri Lanka”. Working Paper 14, Department of Economics, University of Colombo.
+
+Ratnayake, R. (2017). Identification of Potential Export Items Facing SPS and TBT Measures in the SASEC Subregion: Sri Lanka Country Study. Consultancy paper for ADB.
+
+Ratnayake, R. and Silva, D. (2025). SPS and TBT Barriers Facing Sri Lankan Agricultural Exports to India. UNIDO, Best Standardized Practices for Agri-Food (BESPA-FOOD) project, September.
+
+Sunday Times (2026). “India-Lanka working group to be established for FTA upgrade”, 9 August.
+
+Verité Research (2015). Improving Trade with India: Mutual Recognition in Conformity Assessment. Colombo.
+
+(Dr. Ratnayake is the Chairman of the Centre for International Economics and Development (CIED), a former United Nations Director of Trade and Investment, and former Chief Economist for the Asia-Pacific region at ESCAP. Dr. Silva is the Executive Director of the Pathfinder Foundation and For Ambassador of Sri Lanka to the World Trade Organisation.)
+
+A spice exporter: One company that exports black pepper, nutmeg, clove, cinnamon and mace, must satisfy FSSAI, Indian Customs and India’s plant quarantine service. At Cochin and Mundra, Sri Lanka’s Department of Commerce certificates of origin have been questioned, forcing clearance against bank guarantees. Some cases have taken more than a year to resolve.
+
+A coconut products exporter: Another exporter finds that the documents issued by the Coconut Development Authority and those required by FSSAI cover similar ground but differ in format. FSSAI labelling rules are stricter than Sri Lanka’s, and a small discrepancy in a product name or ingredient list can delay or reject a shipment. Minimum import prices add a further burden.

@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-21 07:54:01",
-  "n_docs": 139669,
+  "time_updated": "2026-12-21 09:52:47",
+  "n_docs": 139697,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139669,
+  "n_docs_with_text": 139697,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-21",
-  "dataset_size": 2158227798,
+  "dataset_size": 2158481440,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "si",
     "ta",
-    "en",
-    "si"
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-21-dailyftlk-a94919e9",
-    "num": "dailyftlk-a94919e9",
+    "doc_id": "2026-12-21-dailymirrorlk-612644ec",
+    "num": "dailymirrorlk-612644ec",
     "date_str": "2026-12-21",
-    "description": "Has Government abolished wrong tourism levy?",
-    "url_metadata": "https://www.ft.lk/columns/Has-Government-abolished-wrong-tourism-levy/4-801807",
+    "description": "Fresh strikes on Putin\u2019s Crimean Bridge halt rail traffic, Ukraine says",
+    "url_metadata": "https://www.dailymirror.lk/international/Fresh-strikes-on-Putins-Crimean-Bridge-halt-rail-traffic-Ukraine-says/107-357735",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1797819422.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797826567.0
   }
 }
