@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-21 12:00:59",
-  "n_docs": 139706,
+  "time_updated": "2026-12-21 13:56:16",
+  "n_docs": 139726,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139706,
+  "n_docs_with_text": 139726,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-21",
-  "dataset_size": 2158815733,
+  "dataset_size": 2158922346,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "en",
+    "ta",
     "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-21-dailymirrorlk-9e6b6fa7",
-    "num": "dailymirrorlk-9e6b6fa7",
+    "doc_id": "2026-12-21-dailymirrorlk-686ddca7",
+    "num": "dailymirrorlk-686ddca7",
     "date_str": "2026-12-21",
-    "description": "British woman who documented \u2019Aragalaya\u2019 to return home after four years in hiding",
-    "url_metadata": "https://www.dailymirror.lk/international/British-woman-who-documented-Aragalaya-to-return-home-after-four-years-in-hiding/107-357744",
+    "description": "China confirms first Mers virus cases since 2015, including one death",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/China-confirms-first-Mers-virus-cases-since-2015-including-one-death/108-357767",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797833562.0
+    "time_ut": 1797839529.0
   }
 }
