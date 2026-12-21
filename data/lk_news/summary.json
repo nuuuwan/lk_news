@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-21 21:52:06",
-  "n_docs": 139815,
+  "time_updated": "2026-12-21 23:53:02",
+  "n_docs": 139817,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139815,
+  "n_docs_with_text": 139817,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-21",
-  "dataset_size": 2160036131,
+  "dataset_size": 2160060479,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-21-dailymirrorlk-572deedf",
-    "num": "dailymirrorlk-572deedf",
+    "doc_id": "2026-12-21-dailymirrorlk-b1d56425",
+    "num": "dailymirrorlk-b1d56425",
     "date_str": "2026-12-21",
-    "description": "Hormuz ship attacks reach new weekly record",
-    "url_metadata": "https://www.dailymirror.lk/international/Hormuz-ship-attacks-reach-new-weekly-record/107-357829",
+    "description": "Over 184,000 A/L candidates qualify for university",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-184-000-AL-candidates-qualify-for-university/108-357832",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797865241.0
+    "time_ut": 1797870608.0
   }
 }
