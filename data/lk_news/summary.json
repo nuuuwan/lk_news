@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-22 21:52:58",
-  "n_docs": 139921,
+  "time_updated": "2026-12-22 23:54:25",
+  "n_docs": 139923,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139921,
+  "n_docs_with_text": 139923,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-22",
-  "dataset_size": 2161503934,
+  "dataset_size": 2161509426,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
     "ta",
+    "si",
     "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-22-dailymirrorlk-957fdcec",
-    "num": "dailymirrorlk-957fdcec",
+    "doc_id": "2026-12-22-dailymirrorlk-72a574e2",
+    "num": "dailymirrorlk-72a574e2",
     "date_str": "2026-12-22",
-    "description": "NSO submits first-quarter 2027 electricity tariff revision proposal to PUCSL",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/NSO-submits-first-quarter-2027-electricity-tariff-revision-proposal-to-PUCSL/108-357923",
+    "description": "India overpower Sri Lanka to take 1-0 T20I lead",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/India-overpower-Sri-Lanka-to-take-1-0-T20I-lead/108-357925",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797954684.0
+    "time_ut": 1797958251.0
   }
 }

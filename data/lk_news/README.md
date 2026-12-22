@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_21:53:49-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_23:55:16-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,921** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-22**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,923** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-22**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-22-dailymirrorlk-957fdcec",
-    "num": "dailymirrorlk-957fdcec",
+    "doc_id": "2026-12-22-dailymirrorlk-72a574e2",
+    "num": "dailymirrorlk-72a574e2",
     "date_str": "2026-12-22",
-    "description": "NSO submits first-quarter 2027 electricity tariff revision proposal to PUCSL",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/NSO-submits-first-quarter-2027-electricity-tariff-revision-proposal-to-PUCSL/108-357923",
+    "description": "India overpower Sri Lanka to take 1-0 T20I lead",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/India-overpower-Sri-Lanka-to-take-1-0-T20I-lead/108-357925",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797954684.0
+    "time_ut": 1797958251.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-22 | `dailymirrorlk-72a574e2` | India overpower Sri Lanka to take 1-0 T20I lead | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-72a574e2)
+- 2026-12-22 | `dailymirrorlk-0a3bc600` | India appoints Arindam Bagchi as next High Commissioner to Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-0a3bc600)
 - 2026-12-22 | `dailymirrorlk-957fdcec` | NSO submits first-quarter 2027 electricity tariff revision proposal to PUCSL | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-957fdcec)
 - 2026-12-22 | `dailymirrorlk-7b2def5f` | PM chairs talks on accelerating resettlement of Ditwah survivors | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-7b2def5f)
 - 2026-12-22 | `dailymirrorlk-5f6bcd0e` | Chamath Palihapitiya slams Buffett’s $160bn inheritance plan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-5f6bcd0e)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-22 | `dailymirrorlk-448b43be` | Cabinet approves $24 million Kolonnawa battery project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-448b43be)
 - 2026-12-22 | `dailymirrorlk-4bc96503` | Public sector to get unified HR management system | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-4bc96503)
 - 2026-12-22 | `dailymirrorlk-cc3e25d9` | Lack of literature and art turning society towards moral decay: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-cc3e25d9)
-- 2026-12-22 | `dailymirrorlk-11689a92` | Bank of Ceylon to implement Rs. 1 Bn Loan Management System | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-11689a92)
-- 2026-12-22 | `dailymirrorlk-0f198178` | CAA targets eateries and shops exploiting bus passengers | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-0f198178)
 
 ---
 
