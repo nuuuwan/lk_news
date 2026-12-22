@@ -1,0 +1,77 @@
+Networkstore.lk opens up  Sri Lanka to frontier technologies
+
+Launches South Asia’s first ‘Multi-Technology Live Lab’ in Sri Lanka that runs on a 360 degree discovery commerce platform
+
+Visitors making inquiries about tech products on display at the Live Lab, on the opening day
+
+The world is entering a new digital era. Consumer expectations are shifting in alignment with digital trends and new technologies that are transforming how people interact, shop, consume and do business.
+
+Globally, technology is playing a critical role in driving economic growth and development, creating new opportunities for businesses and individuals. If you take a look at global corporate heavyweights such as Apple, Nvidia, Microsoft, Google, Tesla and Amazon, all of them are tech giants, scaling digital infrastructure, accelerating GDP growth, and enabling services across health, education and commerce.  This provides an indication about the scale, volume, importance and impact of this sector. Digital technology has already become the backbone of how economies work, and it’s not just a distant future.
+
+Tech spend today has become one of the highest areas of spend for many organizations globally, and this makes it more important than ever for businesses as well as individuals to be thoughtful about their technology and innovation strategies. This is a race one can’t afford to lose, and adaptation is an extremely decisive factor.
+
+According to visionary tech entrepreneur and innovator Saranga Panapitiya, the Group CEO of Adventa Capital Pvt. Ltd., technology has become a basic and indispensable part of everyday life now, as we live in a rapidly changing world that is more interconnected than ever. “Even a present-day traveller or tourist, will increasingly expect seamless, high-speed internet at every stage of his/her journey - from booking and transit to navigation, payments, and remote work, in addition to a relaxed vibe.”
+
+In Sri Lanka, digital transformation over the years has been mostly held back by legacy systems, tight budgets, skill gaps and institutional friction, and regulatory hurdles, rather than lack of ambition. Organizations are still in different places on the road to digital transformation.
+
+“Though technology is considered the mainstream for a country’s development, it has not continued to flow into Sri Lanka as before, mainly due to regulatory limitations and also the involvement of intermediary parties, who keep high margins in the product selling process. When it comes to regulation, the Telecommunications Regulatory Commission of Sri Lanka (TRCSL) still has certain outdated policies. For an example, ‘Wi-Fi 7’ - the high-speed wireless standard accepted globally, is only approved on a case basis by TRCSL, and not open for all.
+
+Such moves have distanced and discouraged businesses and individuals in the country from becoming tech-savvy, as the latest technologies are not easily accessible and not available at an affordable price,” Saranga pointed out.
+
+These downsides had pushed him to establish a value-added, multi-technology distributor arm as a subsidiary of the company called ‘networkstore.lk’ in 2008 that operates as a digital commerce platform. A huge portfolio of premium, cutting-edge global technologies such as IoT, robotics, automation and AI-linked tech devices are loaded on to this platform, aimed at bridging the gap between cutting-edge global innovations and local needs.
+
+Saranga, a telecommunication Engineer by profession, possesses over three decades of professional experience in Telecommunication and Information Technology in both government and private sector companies, having held key executive positions. He has made a mark in the country’s technology sphere through several noteworthy initiatives that include the setting up of networkstore.lk, being a provider of technology solutions to country’s critical economic sectors, and by launching of Sri Lanka’s first discovery commerce-enabled Multi-Technology Live Lab.
+
+Networkstore.lk, which has both an online and physical presence in Sri Lanka (in Battaramulla), is a TRCSL-registered entity.
+
+Being a leading value-added distributor of tech products for nearly two decades, it has made available over 28 world-renowned brands on its platform including Ubiquiti, Alta Labs, Nikomax, Dinstar, Fanvil, MikroTik, Planet and more than 300 technical configurations which are backed by expertise from USA, UK, Russia, Taiwan, China, Vietnam, and Latvia.
+
+The Networkstore.lk website is built on seven pillars (categories). They are: Connectivity, Communication, Collaboration, Compute, Security, Automate and Cable & Components.
+
+nConnectivity comprises of network switches, network management, Wireless networking, Routers & Gateways, Media conversion etc.
+
+nCommunication is about IP Telephony & PBX devices. These devices provide an intelligent voice platform, and are sought after by businesses, and also for apartment communication.
+
+nCollaboration is also part of Communication, where devices and systems are available for team communication via video conferencing and AI-linked cameras for boardrooms. Several Microsoft, Google technologies can be integrated in this kind of environment.
+
+nCompute is an area where large volumes of data is processed, sorted and managed as per customer requirements through servers & storage devices and network infrastructure.
+
+nUnder Security, there are applications on information security and physical security technologies. Here the products include security gateways, IP cameras, SIP Intercom and security devices. Cyber Security aspects are also covered here.
+
+nAutomate focuses on establishing an automated environment. A company that wishes to cut down on human labour, could opt for the use of robotics in its work processes.
+
+n‘Cable & Components’ is another category. Under ‘Cable’, you will find Structured Cabling (SCS) – Copper, Structured Cabling (SCS) - Fiber Optics and Enclosure Systems & Cable Management solutions. ‘Components’ cover Power Management and Protection, Accessories & Components, Testers and Tools etc.
+
+Saranga said the website was highly visited and used during the Covid period. “The pandemic brought new urgency to meeting digital transformation goals – and forced many organizations as well as individuals to speed up transformation worldwide.”
+
+Neworkstore.lk has also partnered in numerous public and private sector projects in the areas of information and communication technology (ICT) infrastructure, demonstrating a high level of expertise through various technical contributions. “This year, we provided operation-critical connectivity infrastructure for SriLankan Airlines’ air traffic control system in partnership with USA’s Indra Air Traffic. We were also involved with the Sri Lanka Navy to improve their defense network. The installing of underground network for Bogala Mine was also a major project,” Saranga said.
+
+Furthermore, a leading company involved in container terminal management in the Colombo Port also wanted Adventa to install drone infrastructure in their facility, to monitor container movements from a central point using GPS coordination, and speed up processes through reallocation of resources.
+
+The company’s newly conceptualized discovery commerce-enabled Multi-Technology Live Lab has taken the industry by surprise, providing businesses and individuals a ‘Live’ hands-on experience opportunity for the tech products or solutions selected from its site or the company’s physical store.
+
+“It is a physical space where you can test, demo, and learn about the products in person before buying. The shopper could experience the selected product or solution and see whether it actually meets his/her requirements. Besides, a buyer could also explain the tech requirements to our company and get the product or configuration customized and then tested at the Live Lab.  Our technical engineers, who are experts in telecommunication, networking and cyber security, are out there to explain, help and guide prospective buyers. It is an immersive experience. This is a first of its kind in Sri Lanka. This concept is seen only in a few East Asian countries such as Singapore and Malaysia,” Saranga said.
+
+Recalling how the initial idea of a ‘Multi-Technology Live Lab’ stemmed, Saranga said it was an outcome of a personal market study done a few years ago, where he found people ordering tech products online, are either struggling to use most of them, or not convinced with the product’s real features when used. “I then, realised there could be a similar impact on my company’s customers as well, and that there has to be a system where the selected tech product/solution could be practically experimented by a shopper before purchasing.”
+
+A mix of curiosity, creativity and the desire to fix problems, Saranga’s greatest motivation to venture into tech, had guided him to come up with this ‘Multi-Technology Live Lab’ concept, that runs on a 360 degree discovery commerce platform. “I selected one of the best tech architects in town and explained him the concept and the requirements, and he developed the facility. We had to wait for several years for its execution, since the country was facing a series of challenges including Covid, economic crisis and political unrest. However, we were finally able to unveil the facility on December 10 this year.”
+
+Networkstore.lk also looks forward to establish around 12 fully-connected multi-technology live labs in Colombo, Galle, Kandy, Dambulla, Jaffna and Ratnapura areas starting next year.
+
+There is an online trade shift from ‘ecommerce’ to ‘discovery commerce’. With AI’s evolution, ‘discovery commerce’ has gained traction among businesses and individuals worldwide. It is an online sales method that guides the shopper towards a product which he/she is searching for.  There is a greater chance that a shopper discovers the desired brand or product, if the browsing is done on an online marketplace that provides filters and categories. This is the commonest and most successful way for new buyers to reach brands, and networkstore.lk is all about this new trend.
+
+“Our online platform, (networkstore.lk) is integrated to work in line with AI tools. We have integrated ‘Answer Engine Optimization (AEO)’ and ‘Generative Engine Optimization (GEO)’ marketing and content strategies to our website. The shopper, who discovers the tech product online, can experience it physically at our live lab, and thereafter do the purchasing either online or directly from our physical showroom. Discovery Commerce is about discovering a product online, experimenting it, and thereafter fulfilling the requirement by purchasing,” Saranga explained.
+
+Sri Lankan government’s Digital Economy Blueprint targets a US$ 15 billion digital economy, US$ 5 billion in digital exports, and a 200,000-person digital workforce by 2030.
+
+According to Saranga, there is still considerable capacity for growth in the area of exports, provided we move beyond traditional outsourcing models and explore new revenue streams and business opportunities.
+
+“One important opportunity is to move towards the ‘SaaS (Software as a Service)’ business model.
+
+“There is also considerable potential in IT infrastructure and managed services, as International businesses increasingly require reliable infrastructure management, network monitoring, cybersecurity, cloud administration, technical support and remote IT operations. Sri Lankan companies can develop specialised teams and service platforms to provide these services to overseas customers.
+
+“Another area we should explore is ‘Data centre and cloud infrastructure services’. As businesses worldwide move towards cloud-based operations and digital platforms, the demand for secure, reliable and scalable infrastructure continues to grow. Sri Lanka should assess opportunities to develop data centre capabilities, cloud hosting, disaster recovery, backup services and infrastructure management for regional and international customers.
+
+“More broadly, I believe Sri Lanka should focus on integrated technology solutions. The future of technology is not about individual products working in isolation; it is about different technologies working together as one intelligent ecosystem. Networking, telecommunications, cloud computing, cybersecurity, artificial intelligence, automation, the Internet of Things (IoT) and data analytics are increasingly interconnected.
+
+“We should become a country that supplies the software, platforms, infrastructure, products and innovations the world uses,” Saranga stressed.
