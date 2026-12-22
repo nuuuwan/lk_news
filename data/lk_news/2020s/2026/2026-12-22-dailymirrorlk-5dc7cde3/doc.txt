@@ -1,0 +1,61 @@
+Why Canada is asking citizens to keep cash on hand
+
+BBC - Canada is scrambling to reassure its citizens that their bank deposits are safe amid wider concerns over artificial intelligence (AI)-enabled cyber-attacks on financial institutions.
+
+It comes after a warning issued last week by the Canada Deposit Insurance Corporation (CDIC), a government corporation that protects savings up to a set limit if a bank fails, that its insurance does not cover losses resulting from fraud, theft or a cyber-attack.
+
+The notice sparked anxiety across social media, prompting Finance Minister François-Philippe Champagne to issue a message of reassurance on Saturday evening.
+
+"The government fully stands behind your deposits and behind the institutions and regulators that protect against cyber-attacks on your hard-earned money," he wrote on social media.
+
+Canada is the latest country to ask citizens to be ready in case of an emergency, including a major cyber-attack.
+
+Here's what the government says, and why fears of cyber-attacks on banks and other critical infrastructure are growing.
+
+This month, Ottawa released a checklist to help households prepare for a prolonged digital outage, including advice to keep some cash on hand.
+
+While stressing the importance of preparing for emergencies like natural disasters and wildfires, Prime Minister Mark Carney warned that Canada must also confront a new challenge: cyber-attacks that could expose how reliant people have become on technology.
+
+"There are possibilities of urban centres and others being shut off for a period of time because of cyber-attacks," Carney said last week.
+
+The guidance includes advice for digital security, such as using strong passwords, enabling multi-factor authentication for key accounts, keeping vital records at hand, and writing down important phone numbers.
+
+The government is advising households to agree on a meeting location in case phones are disabled, and to be wary of AI-enabled scam calls and phishing attempts.
+
+Citizens are also being asked to keep "a modest amount" of cash in case they cannot access their bank accounts for a period of time.
+
+Carney has been sounding the alarm that rapid AI advancement could pose a major security risk. At the most recent G20 summit, in Florida, he urged countries to work collaboratively to address the threat.
+
+Ottawa is proposing the creation of an international council on technology stability.
+
+So far, no such body has been established, though other countries, including France and the UK, have also raised similar concerns.
+
+In the US, tech leaders and security officials have warned that AI is making it easier and faster to launch attacks, and have called for stronger encryption standards.
+
+Canada is no exception when it comes to a rise in AI-enabled cyber incidents, which Carney estimates have increased "probably tenfold" worldwide in recent months.
+
+Earlier this month, the federal government revealed it has been the target of an AI-enabled cyber breach that accessed nearly 125,000 files from Canada's export control system, known as Nexcol, which manages export permits and certificates.
+
+Interac, a Canadian payment network that handles debit and e-transfer transactions, was hit with a cyber-attack in late November. The company assured users that the impact was minimal and that the breach was contained within 24 hours.
+
+On Saturday, the province of Alberta said it believed 350,000 of its residents may have been affected by a recent attack on government systems.
+
+Hackers may have gained access to people's names, birthdates, addresses, and health care and social insurance numbers, the province said.
+
+Alberta Premier Danielle Smith said her government would contact those affected and offer them credit monitoring to help prevent their data from being used to fraudulently obtain loans.
+
+"That's the biggest risk at play here," she said. "The goal is to coordinate how we respond to new technological risks on an international scale."
+
+Charles Finlay, a cyber-security expert at Toronto Metropolitan University, says concerns over "a very dangerous" cyber-threat environment are justified, but widespread bank failures are unlikely.
+
+"The Canadian financial system is amongst the most stable in the world. It is very closely regulated. It has exceptionally capable cyber-security capacity," Finlay said.
+
+"What is not likely to happen is you wake up one morning and without any action on your part, you just look at your bank balance and all of a sudden it's zero."
+
+The CDIC statement, he added, came at a bad time, when Canadians were already anxious. "I don't think it was particularly helpful."
+
+The government corporation has apologised and clarified its statement to say that "eligible deposits" were protected in the event of a cyber-attack on a financial institution.
+
+Critics such as Conservative opposition leader Pierre Poilievre, however, say they still have questions and want further clarity on how Canadians' money is protected.
+
+Finlay noted that keeping some cash on the side in case ATMs or online banking go down temporarily is prudent, but if he had one piece of advice for Canadians, it would be: "Prepare. Don't panic."
