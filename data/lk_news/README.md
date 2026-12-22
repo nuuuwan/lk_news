@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_17:55:11-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_19:55:58-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,915** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-22**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,919** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-22**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-22-dailymirrorlk-b7c8500b",
-    "num": "dailymirrorlk-b7c8500b",
+    "doc_id": "2026-12-22-dailymirrorlk-5f6bcd0e",
+    "num": "dailymirrorlk-5f6bcd0e",
     "date_str": "2026-12-22",
-    "description": "CEA urges Sri Pada pilgrims to avoid polythene, plastic",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/CEA-urges-Sri-Pada-pilgrims-to-avoid-polythene-plastic/108-357916",
+    "description": "Chamath Palihapitiya slams Buffett\u2019s $160bn inheritance plan",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Chamath-Palihapitiya-slams-Buffetts-160bn-inheritance-plan/108-357920",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797940065.0
+    "time_ut": 1797948362.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-22 | `dailymirrorlk-5f6bcd0e` | Chamath Palihapitiya slams Buffett’s $160bn inheritance plan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-5f6bcd0e)
+- 2026-12-22 | `dailymirrorlk-43ba916a` | Father killed, three injured in hand grenade explosion in Kebithigollewa | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-43ba916a)
+- 2026-12-22 | `dailymirrorlk-2f0cc83c` | Litro attributes gas shortage to shipment delays, festive demand | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-2f0cc83c)
+- 2026-12-22 | `dailymirrorlk-2cf6d823` | Bus crash in Maskeliya: Driver had used ICE, cannabis and alcohol | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-2cf6d823)
 - 2026-12-22 | `dailymirrorlk-b7c8500b` | CEA urges Sri Pada pilgrims to avoid polythene, plastic | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-b7c8500b)
 - 2026-12-22 | `dailymirrorlk-a2ac9f72` | Nalinda defends Deputy Defence Minister amid calls for resignation | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-a2ac9f72)
 - 2026-12-22 | `dailymirrorlk-cfbe9b8a` | NIA raids 13 locations in Tamil Nadu over suspected LTTE links | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-cfbe9b8a)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-22 | `dailymirrorlk-0f198178` | CAA targets eateries and shops exploiting bus passengers | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-0f198178)
 - 2026-12-22 | `dailymirrorlk-8d21d96d` | Sri Lanka turns to China for 425 million new coins | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-8d21d96d)
 - 2026-12-22 | `dailymirrorlk-67448f4b` | Cabinet approves construction of 15-storey building for CID | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-67448f4b)
-- 2026-12-22 | `dailymirrorlk-ae96643e` | Defence Ministry blacklists three more individuals over alleged terrorism links | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-ae96643e)
-- 2026-12-22 | `dailymirrorlk-5dc7cde3` | Why Canada is asking citizens to keep cash on hand | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-5dc7cde3)
-- 2026-12-22 | `virakesarilk-e460985c` | அச்சுவேலியில் கூரிய ஆயுதத்தால் குத்தி 20 வயது இளைஞர் கொலை ; சந்தேகநபர் கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-virakesarilk-e460985c)
-- 2026-12-22 | `virakesarilk-c623a4d8` | சிறுவர்கள் தொடர்பான 17,260 முறைப்பாடுகளில் 803 சம்பவங்கள் தொடர்பில் மாத்திரமே நீதிமன்றத்தில் வழக்குத் தாக்கல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-virakesarilk-c623a4d8)
 
 ---
 

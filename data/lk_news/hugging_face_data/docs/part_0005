@@ -153677,5 +153677,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797940065.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-2cf6d823",
+    "num": "dailymirrorlk-2cf6d823",
+    "date_str": "2026-12-22",
+    "description": "Bus crash in Maskeliya: Driver had used ICE, cannabis and alcohol",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bus-crash-in-Maskeliya-Driver-had-used-ICE-cannabis-and-alcohol/108-357917",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797942313.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-2f0cc83c",
+    "num": "dailymirrorlk-2f0cc83c",
+    "date_str": "2026-12-22",
+    "description": "Litro attributes gas shortage to shipment delays, festive demand",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Litro-attributes-gas-shortage-to-shipment-delays-festive-demand/108-357918",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797945220.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-43ba916a",
+    "num": "dailymirrorlk-43ba916a",
+    "date_str": "2026-12-22",
+    "description": "Father killed, three injured in hand grenade explosion in Kebithigollewa",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Father-killed-three-injured-in-hand-grenade-explosion-in-Kebithigollewa/108-357919",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797945989.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-5f6bcd0e",
+    "num": "dailymirrorlk-5f6bcd0e",
+    "date_str": "2026-12-22",
+    "description": "Chamath Palihapitiya slams Buffett\u2019s $160bn inheritance plan",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Chamath-Palihapitiya-slams-Buffetts-160bn-inheritance-plan/108-357920",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797948362.0
   }
 ]
