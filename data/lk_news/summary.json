@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-22 19:54:50",
-  "n_docs": 139919,
+  "time_updated": "2026-12-22 21:52:58",
+  "n_docs": 139921,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139919,
+  "n_docs_with_text": 139921,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-22",
-  "dataset_size": 2161475531,
+  "dataset_size": 2161503934,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-22-dailymirrorlk-5f6bcd0e",
-    "num": "dailymirrorlk-5f6bcd0e",
+    "doc_id": "2026-12-22-dailymirrorlk-957fdcec",
+    "num": "dailymirrorlk-957fdcec",
     "date_str": "2026-12-22",
-    "description": "Chamath Palihapitiya slams Buffett\u2019s $160bn inheritance plan",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Chamath-Palihapitiya-slams-Buffetts-160bn-inheritance-plan/108-357920",
+    "description": "NSO submits first-quarter 2027 electricity tariff revision proposal to PUCSL",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/NSO-submits-first-quarter-2027-electricity-tariff-revision-proposal-to-PUCSL/108-357923",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797948362.0
+    "time_ut": 1797954684.0
   }
 }
