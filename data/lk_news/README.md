@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_06:03:48-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_07:53:39-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,818** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-22**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,824** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-22**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-22-dailymirrorlk-90443609",
-    "num": "dailymirrorlk-90443609",
+    "doc_id": "2026-12-22-dailyftlk-4ba6a347",
+    "num": "dailyftlk-4ba6a347",
     "date_str": "2026-12-22",
-    "description": "Kusal backs youth as Sri Lanka face India challenge",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Kusal-backs-youth-as-Sri-Lanka-face-India-challenge/108-357835",
+    "description": "Why Sri Lanka must appeal first\u2014and never pay holdout upfront price tag",
+    "url_metadata": "https://www.ft.lk/opinion/Why-Sri-Lanka-must-appeal-firstand-never-pay-holdout-upfront-price-tag/14-801869",
     "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797887164.0
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797902768.0
 }
 ```
 
@@ -41,6 +41,12 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-22 | `dailyftlk-4ba6a347` | Why Sri Lanka must appeal first—and never pay holdout upfront price tag | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-4ba6a347)
+- 2026-12-22 | `dailyftlk-6d082b70` | Hamilton Reserve Bank verdict: Govt. must explain how Sri Lanka was left unprepared | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-6d082b70)
+- 2026-12-22 | `dailyftlk-a2c51528` | Can Sri Lanka afford to waste fuel? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-a2c51528)
+- 2026-12-22 | `dailyftlk-0c17c4a7` | Stable but stalling:  Why 2027 needs a growth plan | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-0c17c4a7)
+- 2026-12-22 | `dailyftlk-4c34d6f5` | Responsible economic management: Reconciling fiscal discipline with human capital development | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-4c34d6f5)
+- 2026-12-22 | `dailyftlk-0fac77de` | Tale of two leaders: Christmas reflection | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-0fac77de)
 - 2026-12-22 | `dailymirrorlk-90443609` | Kusal backs youth as Sri Lanka face India challenge | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-90443609)
 - 2026-12-21 | `dailymirrorlk-b1d56425` | Over 184,000 A/L candidates qualify for university | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-b1d56425)
 - 2026-12-21 | `dailymirrorlk-5a488a7b` | 2026 A/L examination results released | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-5a488a7b)
@@ -55,12 +61,6 @@ A collection of lk_news documents.
 - 2026-12-21 | `virakesarilk-82894fe3` | மன்னாரில் கழிவுநீர் கால்வாயில் விழுந்து இளைஞர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-82894fe3)
 - 2026-12-21 | `dailymirrorlk-9164e6b0` | Fake Rs. 10,000 Christmas gift message falsely claims President’s announcement | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-9164e6b0)
 - 2026-12-21 | `virakesarilk-bcd57b92` | பாணம கடற்பரப்பில் கவிழ்ந்த டிங்கி படகிலிருந்து ஒருவர் கடற்படையினரால் மீட்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-bcd57b92)
-- 2026-12-21 | `dailymirrorlk-5c04f120` | WHO provides Rs. 40 million worth of equipment to strengthen hospital laboratories | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-5c04f120)
-- 2026-12-21 | `virakesarilk-8b8ffb23` | கல்பொத்தாவல ரஜமகா விகாரையில் இடம்பெற்ற சமய வழிபாடுகளில் ஜனாதிபதி பங்கேற்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-8b8ffb23)
-- 2026-12-21 | `virakesarilk-4deb7882` | சீனாவில் 03 பேருக்கு மெர்ஸ் கொரோனா வைரஸ் தொற்று உறுதி ;  ஒருவர்  உயிரிழப்பு - உலக சுகாதார ஸ்தாபனம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-4deb7882)
-- 2026-12-21 | `dailymirrorlk-54d7b139` | Bangladesh tightens security ahead of ex-PM Hasina’s possible return after deadly clashes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-54d7b139)
-- 2026-12-21 | `virakesarilk-e37735b9` | பொலிவுட் இயக்குநர் ராஜ்குமார் ஹிரானி வெளியிட்ட நடிகர் சசிகுமாரின் 'ரோல் மாடல்' படத்தின் டைட்டில் & ஃபர்ஸ்ட் லுக் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-e37735b9)
-- 2026-12-21 | `virakesarilk-a5f5b5c9` | ஆங்கில புத்தாண்டு நாளில் வெளியாகும் அஜய் வாண்டையாரின் 'ஆர் சி பி – ரூட் கிளியர் ப்ரோ' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-a5f5b5c9)
 
 ---
 
