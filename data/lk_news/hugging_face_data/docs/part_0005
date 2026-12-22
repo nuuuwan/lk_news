@@ -153600,5 +153600,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797934153.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-6b0bf792",
+    "num": "dailymirrorlk-6b0bf792",
+    "date_str": "2026-12-22",
+    "description": "Two corruption complaints filed with Bribery Commission against Deputy Minister, Health officials",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-corruption-complaints-filed-with-Bribery-Commission-against-Deputy-Minister-Health-officials/108-357910",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797935125.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-464105ad",
+    "num": "dailymirrorlk-464105ad",
+    "date_str": "2026-12-22",
+    "description": "10-storey accommodation complex for Police Inspectors in Slave Island",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/10-storey-accommodation-complex-for-Police-Inspectors-in-Slave-Island/108-357911",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797935714.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-b83b022e",
+    "num": "dailymirrorlk-b83b022e",
+    "date_str": "2026-12-22",
+    "description": "Army Lieutenant Colonel detained for 90 days over Easter Sunday attacks",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Army-Lieutenant-Colonel-detained-for-90-days-over-Easter-Sunday-attacks/108-357912",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797936324.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-72a8ba57",
+    "num": "dailymirrorlk-72a8ba57",
+    "date_str": "2026-12-22",
+    "description": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+    "url_metadata": "https://www.dailymirror.lk/international/Trump-and-Eisenkot-to-discuss-Iran-Gaza-and-Syria-in-first-face-to-face-talks/107-357913",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797937698.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-cfbe9b8a",
+    "num": "dailymirrorlk-cfbe9b8a",
+    "date_str": "2026-12-22",
+    "description": "NIA raids 13 locations in Tamil Nadu over suspected LTTE links",
+    "url_metadata": "https://www.dailymirror.lk/international/NIA-raids-13-locations-in-Tamil-Nadu-over-suspected-LTTE-links/107-357914",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797938280.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-a2ac9f72",
+    "num": "dailymirrorlk-a2ac9f72",
+    "date_str": "2026-12-22",
+    "description": "Nalinda defends Deputy Defence Minister amid calls for resignation",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Nalinda-defends-Deputy-Defence-Minister-amid-calls-for-resignation/108-357915",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797939959.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-b7c8500b",
+    "num": "dailymirrorlk-b7c8500b",
+    "date_str": "2026-12-22",
+    "description": "CEA urges Sri Pada pilgrims to avoid polythene, plastic",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CEA-urges-Sri-Pada-pilgrims-to-avoid-polythene-plastic/108-357916",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797940065.0
   }
 ]
