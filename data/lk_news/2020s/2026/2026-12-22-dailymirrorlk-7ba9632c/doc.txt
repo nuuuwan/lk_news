@@ -1,0 +1,21 @@
+Sri Lanka’s coastline faces rising sea level threat
+
+Colombo, December 22 (Daily Mirror) - Sri Lanka’s coastline is becoming increasingly vulnerable to rising sea levels, with a new study finding that sea levels along the country’s western and eastern coasts are rising faster than the global average.
+
+The study conducted by Kaveesha Premathilake, a Bachelor of Science Honours in Oceanography student at the Ocean University of Sri Lanka, found that sea levels along the west coast are rising at an average rate of 3.8 millimetres per year, while the eastern coast is experiencing a rise of 3.6 millimetres annually. These rates are approximately 12 per cent and 11 per cent higher than the global average, respectively.
+
+The research analysed satellite altimetry data covering the period from 1993 to 2024 at six coastal locations around Sri Lanka, using data from the Copernicus Marine Environment Monitoring Service.
+
+Furthermore, the researcher also assessed coastal vulnerability along the western coast by examining 58 coastal segments within a 300-metre buffer zone, taking into account sea level trends, coastal slopes, population density and land use.
+
+The findings showed that 6.7 per cent of the assessed coastal segments fall into the high-vulnerability category, while 65 per cent face moderate vulnerability and 28.3 per cent have low vulnerability.
+
+The study further found that 41.4 per cent of the coastal segments face high vulnerability due to population density, while 29 per cent contain critical infrastructure that increases their vulnerability.
+
+Coastal slopes were another significant factor, with 6.9 per cent of the segments classified as having high to very high vulnerability due to relatively flat terrain, while 63.8 per cent showed moderate vulnerability.
+
+According to the researcher, areas with high vulnerability are mainly concentrated in urbanised locations where several risk factors overlap.
+
+The study used Python-based analysis and Geographic Information System (GIS) technologies to develop a Coastal Vulnerability Index (CVI), which can also be applied in countries with limited data and resources.
+
+The researcher said the framework could help identify and prioritise coastal areas requiring protection and provide practical guidance for national-level coastal adaptation and planning.

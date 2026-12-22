@@ -152786,5 +152786,104 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797911216.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-2c40761a",
+    "num": "dailymirrorlk-2c40761a",
+    "date_str": "2026-12-22",
+    "description": "30km bridge, oil tanks and Digital ID in India\u2019s Sri Lanka roadmap",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/30km-bridge-oil-tanks-and-Digital-ID-in-Indias-Sri-Lanka-roadmap/108-357837",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797912381.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-2409ee17",
+    "num": "dailymirrorlk-2409ee17",
+    "date_str": "2026-12-22",
+    "description": "Bio Systems Technology records highest university admission rate at 2026 A/Ls",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bio-Systems-Technology-records-highest-university-admission-rate-at-2026-ALs/108-357838",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797913202.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-6d982d09",
+    "num": "dailymirrorlk-6d982d09",
+    "date_str": "2026-12-22",
+    "description": "Women face political leadership barriers even at home: Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Women-face-political-leadership-barriers-even-at-home-Minister/108-357840",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797914366.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-85375c9f",
+    "num": "dailymirrorlk-85375c9f",
+    "date_str": "2026-12-22",
+    "description": "Can \u2018Yathra\u2019 put an end to uncertainty over train delays?",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Can-Yathra-put-an-end-to-uncertainty-over-train-delays/108-357843",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797914911.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-3272596b",
+    "num": "dailymirrorlk-3272596b",
+    "date_str": "2026-12-22",
+    "description": "Police open fire on van after driver allegedly defies orders",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-open-fire-on-van-after-driver-allegedly-defies-orders/108-357845",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797915256.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-5a8f4f23",
+    "num": "dailymirrorlk-5a8f4f23",
+    "date_str": "2026-12-22",
+    "description": "India moves to dispel ETCA fears",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/India-moves-to-dispel-ETCA-fears/108-357853",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797916052.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-949d303f",
+    "num": "dailymirrorlk-949d303f",
+    "date_str": "2026-12-22",
+    "description": "Remove Aruna Jayasekera or temporarily assign him another portfolio: Fr Cyril Gamini",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Remove-Aruna-Jayasekera-or-temporarily-assign-him-another-portfolio-Fr-Cyril-Gamini/108-357867",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797917046.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-a430b28c",
+    "num": "dailymirrorlk-a430b28c",
+    "date_str": "2026-12-22",
+    "description": "Hospital worker held over alleged abuse of schoolgirl",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Hospital-worker-held-over-alleged-abuse-of-schoolgirl/108-357875",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797918046.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-7ba9632c",
+    "num": "dailymirrorlk-7ba9632c",
+    "date_str": "2026-12-22",
+    "description": "Sri Lanka\u2019s coastline faces rising sea level threat",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-coastline-faces-rising-sea-level-threat/108-357876",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797919346.0
   }
 ]
