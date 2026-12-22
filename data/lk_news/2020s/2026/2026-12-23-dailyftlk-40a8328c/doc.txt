@@ -1,0 +1,55 @@
+Can BESS and pumped storage hydropower solve Sri Lanka’s renewable energy curtailment?
+
+Discharge water of Randenigala Reservoir powerhouse feeds Rantambe Reservoir immediately below
+
+Sri Lanka has made remarkable progress in expanding solar and wind power. Yet, during weekends and public holidays, a significant amount of renewable electricity is still being curtailed because the national grid cannot absorb the excess generation. As the country increases its reliance on renewable energy, finding efficient and economical ways to store surplus electricity has become a national priority.
+
+National System Operator (NSO) Chairman Dr. Pradeep Perera, recently informed the Committee on Public Finance (CoPF) that the forced curtailment of renewable energy generation is expected to end with the integration of Battery Energy Storage Systems (BESS) into the national electricity network. His remarks came amid growing concerns among renewable energy developers over the repeated curtailment of solar and wind power generation during weekends and public holidays, despite favourable renewable energy generation conditions.
+
+Battery Energy Storage Systems are designed to store excess electricity generated during periods of high renewable energy production, particularly during the daytime when solar generation is at its peak. The stored electricity can then be discharged during the evening peak demand period. This can help reduce renewable energy curtailment, improve the utilisation of renewable energy resources, and enhance the stability and flexibility of the national electricity grid.
+
+Sri Lanka has recently begun deploying its first grid-scale Battery Energy Storage Systems. The first shipment comprised six battery units, each rated at 10 MW with an energy storage capacity of 40 MWh. Together, these six units provide a combined power capacity of 60 MW and a total storage capacity of 240 MWh.
+
+This deployment forms part of a larger program to install 16 battery energy storage systems, with a combined power capacity of 160 MW and an overall energy storage capacity of 640 MWh.
+
+President Anura Kumara Dissanayake inaugurated the connection of a 10 MW Battery Energy Storage System to the national grid at Anuradhapura on 18 September 2026. The commissioning marks an important step towards reducing the curtailment of renewable energy generation and improving the ability of the national grid to absorb variable renewable energy.
+
+Sri Lanka’s Cabinet has recently approved a proposal for the Ceylon Electricity Board (CEB) to develop the Maha Oya Pumped Storage Hydropower Project, at an estimated cost of Rs. 243.09 billion. The project is intended to provide large-scale energy storage capacity and facilitate the integration of increasing amounts of renewable energy into the national electricity system.
+
+The introduction of both Battery Energy Storage Systems (BESS) and Pumped Storage Hydropower (PSH) could significantly reduce the need to curtail renewable energy generation in Sri Lanka. These two technologies can complement each other by providing energy storage over different time scales and supporting the reliable operation of the electricity grid.
+
+While Battery Energy Storage Systems provide an important short- to medium-duration energy storage solution, a larger and potentially more economical long-term storage option may already exist within Sri Lanka’s extensive reservoir network: Pumped Storage Hydropower (PSH), widely described as a “water battery.”
+
+Unlike lithium-ion batteries, which store energy through electrochemical processes, pumped storage stores energy in the form of gravitational potential energy. It operates by moving water between two reservoirs located at different elevations.
+
+During periods when electricity generation exceeds demand, particularly when large quantities of solar or wind power are available, surplus electricity is used to pump water from a lower reservoir to an upper reservoir. The stored water effectively represents stored electrical energy.
+
+When electricity demand increases, particularly during the evening peak period, water is released from the upper reservoir through turbines to generate electricity. The system can therefore absorb surplus renewable generation when it is available and return electricity to the grid when it is most needed.
+
+In this way, pumped storage can function as a large-scale “water battery,” providing energy storage, peak-demand support, grid flexibility, and improved integration of variable renewable energy sources.
+
+The combination of BESS for fast-response and shorter-duration storage and Pumped Storage Hydropower for large-scale, longer-duration storage could play an important role in enabling Sri Lanka to accommodate a higher share of renewable energy while maintaining the reliability and stability of the national electricity grid.
+
+A pumped-storage system consists of an upper and a lower reservoir.
+
+When surplus electricity is available, for example, during sunny afternoons when solar generation exceeds demand, electric pumps transfer water from the lower reservoir to the upper reservoir.
+
+The water stored in the upper reservoir represents stored gravitational potential energy.
+
+When electricity demand rises, the water is released back through turbines to the lower reservoir, generating electricity in much the same way as a conventional hydropower station.
+
+In effect, the upper reservoir functions as a giant rechargeable battery.
+
+Battery Energy Storage Systems (BESS) are best suited for short-duration storage (typically 2-4 hours) and rapid grid balancing. Pumped-storage hydropower, by contrast, is the preferred solution for storing large quantities of renewable energy over many hours or even days. With periodic refurbishment, PSH facilities can operate reliably for many decades, resulting in a much lower lifetime cost than chemical batteries.
+
+Many countries have already demonstrated the value of pumped-storage hydropower. China leads the world with more than 60 GW of installed pumped-storage capacity and dozens of additional projects under construction. Japan operates one of the world’s largest and most mature pumped-storage networks with around 28 GW of installed capacity. India is rapidly expanding its programme to support its growing solar and wind industries, while the United States operates several of the world’s largest facilities, including the 3-GW Bath County Pumped Storage Station in Virginia. Australia’s 2.2 GW Snowy 2.0 project is also nearing completion.
+
+Sri Lanka is exceptionally well positioned to develop pumped-storage hydropower because it already has an extensive network of reservoirs in the central highlands. Many of these existing reservoir systems could potentially be adapted for pumped-storage projects at relatively low cost.
+
+The concept could first be tested through the proposed Maha Oya Pumped Storage Hydropower (PHS) Project. If the pilot proves technically, economically and environmentally successful, similar schemes could be developed at other reservoir systems and integrated with floating solar photovoltaic installations on larger reservoirs. As this approach makes use of existing reservoirs and hydropower infrastructure, its environmental effect is likely to be much lower than that of constructing entirely new storage projects. However, comprehensive technical, environmental and economic feasibility studies will be essential before implementation.
+
+Battery Energy Storage Systems (BESS) and pumped-storage hydropower are complementary technologies, each serving a distinct role in supporting a modern electricity system. BESS is well suited for rapid response, short-duration grid balancing and ancillary services, while pumped-storage hydropower is better suited to storing and delivering large quantities of energy over extended periods.
+
+Sri Lanka has already invested billions of rupees in reservoirs and hydropower infrastructure. By strategically adapting suitable existing assets for pumped-storage applications—effectively creating large-scale “water batteries”—the country could leverage its existing infrastructure to develop a reliable, cost-effective, long-duration energy storage resource. Such an approach could strengthen grid flexibility, facilitate greater integration of variable renewable energy, and enhance the overall resilience and security of Sri Lanka’s electricity system.
+
+(The author is a Specialist in Irrigation Water Management and Watershed Management. He was the Director of the Natural Resources Management Centre, Department of Agriculture from 1994 -2002)

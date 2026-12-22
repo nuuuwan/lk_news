@@ -1,0 +1,43 @@
+Launching digital service is easy part
+
+Sri Lanka is moving its public services online at speed. The harder task is getting officers and citizens to actually use them
+
+Sri Lanka expects to issue its first digital national identities before the end of this year. GovPay is already used by more than 200 State institutions. The Lanka Government Network connects Government offices, and local authorities are gradually taking licensing, complaints and other functions online.
+
+This is real progress, and it has taken years of effort to reach this point. But I believe the most difficult part of the journey is still ahead of us, and it has little to do with technology. A new system can go live in a day. It takes far longer to change how thousands of public officers do their daily work, and to convince millions of citizens to trust a new channel.
+
+Many of us who have worked around Government IT projects have seen something like this. On paper, the project is a success. The system has been installed in every office, staff have attended training, user accounts are ready, go-live happened on schedule and the vendor has been paid.
+
+Then you go to the counter. The old register is still there, kept “just in case”. The officer enters the day’s transactions in one go after the public has left. Approvals are sent on WhatsApp and typed into the system later. The helpdesk hardly gets a call. That is not because the system works well; it is because very few people are using it.
+
+Both pictures are true. The project has delivered what the contract promised, but the work at the counter has not changed. In my view, this gap between delivering a system and people actually using it is a change management problem, and we should take it as seriously as we take procurement or system design.
+
+When adoption is slow, the usual response in the public service is another instruction from above. An instruction can change the rules in a day. It cannot change the habits officers have built over years, or their sense of how things are done in their office. Officers may follow an instruction they do not believe in, but usually only until the next transfer or the next deadline.
+
+Pressure alone does little. The writer Alan Deutschman argued that facts, fear and force seldom change behaviour for long. What tends to work is a colleague people trust, enough practice for the new method to feel normal, and a reason that makes sense to the officers themselves.
+
+The psychologist Kurt Lewin gave us another principle I find useful: reduce what holds people back before you push harder. Suppose an officer keeps a paper register because the system often goes down, or because three people share one terminal at the counter. A new deadline will not help. Fixing the system or adding a terminal will.
+
+Viewed through a governance and risk lens, it is tempting to treat workarounds as indiscipline: shared logins, junk data in mandatory fields, an Excel sheet on someone’s desktop that has become the real record.
+
+They are risks, and they have to be dealt with. But I have come to see them as useful information as well. Most of the time, a workaround means an officer is doing extra work because the system is getting in the way. It points straight to where the design does not match the job. If we simply punish it, the problem does not go away; it just moves somewhere we can no longer see it. So fix the cause first, and only then take the workaround away.
+
+The same goes for silence. If no one raises a problem at the progress review, it is easy to assume things are fine. Very often it means officers have learned that speaking up is either risky or a waste of time.
+
+We can train and support our officers. We cannot do the same for citizens, and yet every digital service depends on them. A person without a smartphone, without a reliable connection, without confidence in filling in online forms, or without the service in Sinhala or Tamil will still come to the counter, however good the system is.
+
+If only the connected and confident can use a service, it is not yet a public service. Help at the counter is part of the service, not a favour. And if a change improves the national average while leaving the most dependent citizens further behind, it has reduced public value, whatever the dashboard says.
+
+First, measure behaviour rather than delivery. Every project should state clearly what officers and citizens will do differently. It should then track how many eligible transactions are actually completed in the system at the time of service. Registrations and training attendance do not show adoption. Digital Economy Ministry and line ministries could make this part of standard reporting.
+
+Second, brief managers before staff. Middle managers are expected to lead the change and handle the complaints that come with it, but they are hardly ever prepared for that role. They should hear about a change first, in a separate meeting, with answers to the questions their staff will ask.
+
+Third, fund the months after launch. The management author William Bridges called the uncertain period between the old way and the new the “neutral zone”. In the weeks after go-live, productivity drops and old habits return, and this is often exactly when support is withdrawn. Heads of department should plan for floor support and practice time during this period, not only for launch day.
+
+Fourth, keep the counter open until exclusion is measured. Adoption should be reported by office and by citizen group, not as one national figure. The non-digital route should be closed only when there is evidence that no one is being left behind.
+
+Sri Lanka’s digital agenda is ambitious, and it is necessary. But a system that works perfectly in the server room can still fail at the counter.
+
+So every ministry, department and local authority should be asking not only “Have we launched it?” but also “Has the work really changed, and will it stay that way after the vendor and the project team have left?” Launch day is only the
+
+(The author is a governance, risk and compliance professional and an MBA in E-Governance candidate at General Sir John Kotelawala Defence University. The views expressed are his own. He can be reached at [email protected].)

@@ -1,0 +1,91 @@
+Sri Lanka’s digital economy in constrained half-decade (2027–32)
+
+The digital sector has grown, but no faster than the economy around it. With foreign debt repayments returning in 2028 and energy costs high, the 2030 targets need a rethink. The fixes that matter most cost surprisingly little
+
+In the first four months of 2026, Sri Lanka earned more from selling IT and business-process services abroad than it did from tea. According to the Export Development Board, ICT/BPM exports brought in about $ 582 million between January and April, against roughly $ 452 million for tea. For a country whose image abroad was built on a cup of Ceylon tea, that is a symbolic moment.
+
+Behind that headline sits a puzzle. My research, presented at the Sri Lanka Economic Association’s (SLEA) 2026 annual conference, estimates that the digital economy (telecoms, software and IT services, electronics and online platforms taken together) was worth about $ 3.5 billion in 2020 and somewhere between $ 4.4 billion and $ 5.4 billion in 2025. That is real growth. Yet over the same years, the economy as a whole grew just as fast. As Figure 1 shows, the digital sector’s share of national output was 4.4% in 2020, 5% in 2022, and somewhere between 4% and 5% in 2025.
+
+In other words, the digital economy has been running hard just to stay in place. The Government now wants it to almost triple its share of the economy by 2030. This article asks whether that is realistic during what will be one of the tightest periods in Sri Lanka’s recent economic history, the half-decade from 2027 to 2032, and what should be done if it is not.
+
+In January 2026 the Government published a Digital Economy Blueprint with four headline goals for 2030: a digital economy worth $ 15 billion, or more than 12% of GDP; digital exports of $ 5 billion; a digital workforce of 200,000; and average digital transaction costs below 1%. The $ 15 billion goal was first set under the previous Government and has been kept by the current one. That is a good sign, because investors value consistency.
+
+The problem is speed. To go from about $ 5 billion in 2025 to $ 15 billion in 2030, the digital economy would have to grow by 22% to 28% every year in dollar terms. My estimates suggest that between 2022 and 2025 it grew by 6% to 14% a year. The Government’s interim goal of $ 3 billion in IT and BPM exports by 2027 is steeper still. It implies growth of about 35% a year, against 8.8% in 2025, when these exports reached $ 1.65 billion. There are encouraging signs. Industry figures put IT-BPM export growth at close to 18% in the first half of 2026. But even that pace is roughly half of what the targets require.
+
+Figure 2 shows what this means in practice. If the sector keeps growing at about 10% a year, it will be worth roughly $ 8 billion in 2030. That would be a good result, but only about half of the goal.
+
+None of this would matter much if the wider economy were in a position to help. It is not. Three pressures will shape the next five years.
+
+The first is debt. Sri Lanka’s $ 2.9 billion program with the IMF ends in March 2027. From 2028, the breathing space on restructured foreign debt runs out, and repayments to bilateral lenders such as Japan, China and India restart alongside payments on restructured bonds. The IMF estimates that external debt service will run at around 3.7% of GDP a year from 2028. Economists disagree on how hard this will bite. Some argue that the increase in 2028 itself is manageable. All agree that it leaves less room in the budget. Government debt was close to 97% of GDP at the end of 2025. Money for digital ID, rural connectivity or data centres will compete with debt payments, public-sector wages and welfare.
+
+The second is energy. The Middle East war and the disruption of shipping through the Strait of Hormuz have pushed up fuel prices sharply. President Anura Kumara Dissanayake said Sri Lanka spent $ 4.4 billion on fuel in the first nine months of 2026, as much as in the whole of 2025. Inflation rose to 8.3% in October. The IMF cut its 2026 growth forecast to 3%, and the Asian Development Bank expects about 4% in 2027. Expensive and unreliable electricity is a direct cost for every digital business, and a deciding factor for data centres.
+
+The third is people. A record 314,673 Sri Lankans left for foreign employment in 2024, and the outflow has continued. The digital sector feels this most at the middle and senior levels, among the experienced engineers, team leads and architects who are hardest to replace. The State cannot easily compete for them. Private-sector ICT salaries are estimated to be three to ten times higher than Government pay for similar roles.
+
+A fourth, less predictable pressure is climate. Cyclone Ditwah in late 2025 damaged telecoms infrastructure, a reminder that backup power and alternative network routes are necessities, not extras.
+
+Here lies the paradox. The same pressures make the digital economy more important, not less. IT services earn dollars while needing very few imports: no fuel, no raw materials. Every extra dollar of IT exports helps pay the debt. The case for the digital economy is stronger than ever. It is the timeline that is in question.
+
+Before looking at what is holding the sector back, it is worth recognising what has worked.
+
+Connectivity is much better than five years ago. Sri Lanka has about 22 million mobile broadband subscriptions, and commercial 5G arrived after the spectrum auction in December 2025. Around 60% of people use the internet. My conclusion in the SLEA paper is that connectivity is no longer the main thing holding the digital economy back.
+
+Payment systems have moved quickly. The interbank transfer system, CEFTS, handled 203 million transactions worth Rs 17 trillion in 2024. LankaQR codes are accepted at hundreds of thousands of shops and are linked to India’s UPI system, so Indian tourists can pay with their phones. GovPay lets citizens pay Government fees online. Since May 2026, freelancers have finally been able to receive PayPal payments through three local banks, ending a long-standing complaint.
+
+Exports are growing. IT and BPM now earn about 45% of all services export revenue, and the sector has overtaken tea.
+
+If the technology is largely in place, why has the digital economy not pulled ahead? My SLEA research points to three gaps, and none of them is about technology.
+
+The first gap is between building systems and using them. Sri Lanka has built modern payment rails, but many small traders still prefer cash. A QR code on the counter does not help if the shopkeeper does not trust it, finds the fees too high or cannot see the benefit. As I argued at the SLEA conference, the payment rails have moved faster than adoption.
+
+The second gap is between announcing laws and putting them into force. As of October 2026, the national digital ID (SL-UDI) was still at the pre-launch stage, and the technology partner to build it had not yet been selected. The Personal Data Protection Act, passed in 2022, brings its core obligations into force only on 1 January 2027. The sections that give citizens rights over their data, and the penalties for breaking the law, have not yet started. A Cyber Security Bill and a Digital Economy Act remain at the draft or proposal stage. This matters to business. A foreign client sending data to a Sri Lankan IT firm, or a bank considering a cloud service, wants to know what the rules are and that they will be enforced.
+
+The third gap is between owning a phone and having productive skills. About 72% of people aged 5 to 69 are digitally literate, but only 39% are computer literate. Only about one household in five owns a computer, almost unchanged since 2020. In the estate sector the figure is about one in twenty. Scrolling social media on a smartphone is not the same as building a spreadsheet, writing code or running an online business. The digital divide is becoming a productivity divide.
+
+There is a strong reason to focus here. Fixing institutions costs relatively little foreign currency: passing and enforcing laws, issuing digital IDs, training teachers. When dollars are scarce, these are the highest-return investments available.
+
+Few topics generate more excitement. The Government has invited proposals from international operators and is finalising a policy framework, with draft targets of 25 megawatts (MW) of capacity by 2027 and 50 MW by 2028. Today Sri Lanka’s capacity is about 5 MW. Malaysia’s is about 1.5 gigawatts, some 300 times larger.
+
+The obstacle is electricity. A single large facility of the kind run by global cloud companies can use around 100 MW, around the clock. Sri Lanka’s entire national peak demand is around 2,700 MW. Investors have named grid stability and electricity tariffs as their main concerns, and the initiative remains at the planning stage. Building costs are also high: about $ 7 million per MW even in Vietnam, one of the cheaper locations in the region.
+
+In my 2021 research for UNCTAD, I rated data centres as an opportunity Sri Lanka could take up almost immediately. Five years later, progress has been only partial. It was held back not by technology but by slow progress on data protection and regulation, the same institutional gaps described above.
+
+A sensible approach is to separate two goals. Building enough secure local cloud capacity for Government agencies and banks, which must keep certain data in the country, is realistic by 2028, and is the Government’s stated first priority. Becoming a regional hub for artificial intelligence is a different matter. It should wait until the electricity sector has been reformed and the grid can carry the load.
+
+One risk gets little attention: Sri Lanka does not officially measure its digital economy. Every estimate of its size, including my own in this article, comes from piecing together export receipts, telecom revenues and other partial data. The last national survey of the IT workforce was in 2018, when it counted about 125,000 people, so no one knows how close the country is to the 200,000 target. Two commercial estimates of e-commerce sales in 2025 differ by more than 50%.
+
+This is not a technical footnote. A target that cannot be measured cannot be managed. There is also a risk that, in 2030, success will be declared on the basis of convenient numbers rather than real value created in Sri Lanka.
+
+How might 2027–32 play out? Table 1 sets out three scenarios, each starting from a 2025 digital economy of about $ 4.9 billion.
+
+The most likely outcome is the middle one. A digital economy of $ 11–13 billion by 2032 would be a real achievement, more than double its 2025 size. But it would mean reaching the 2030 target several years late. Encouragingly, the difference between the middle and optimistic paths depends far more on decisions made in Colombo than on events abroad.
+
+Five priorities stand out, drawing on my SLEA research and the economic pressures described above. All of them are affordable in a constrained period.
+
+Measure: Publish an official annual estimate of the digital economy, and carry out a new survey of IT workers, freelancers included.
+
+Deliver: Launch the digital ID, the Government data exchange and the remaining data protection provisions in a clear sequence, with published dates.
+
+Use: Make QR and online payments the everyday choice for small traders through lower fees and simple incentives.
+
+Include: Put computers and practical, industry-linked training into rural and estate schools and communities, not just mobile phones.
+
+Build trust: Require backup power, alternative network routes and basic cybersecurity standards for critical digital services, and pass the Cyber Security Bill.
+
+Sri Lanka’s digital economy is not failing. It is growing, it earns dollars without needing imports, and it now out-earns tea. But it has not yet pulled ahead of the wider economy, and the 2030 targets assume a speed of growth the sector has never achieved.
+
+The coming half-decade will be tight. Debt repayments, energy costs and emigration will limit what the Government can spend and what businesses can do. That makes it all the more important to focus on what costs little but matters most: laws that are enforced, digital IDs that work, payment systems people actually use, and skills that go beyond the smartphone.
+
+As I concluded at the SLEA conference, the next leap will depend more on execution than on technology. The sensible course is to keep the ambition, reset the date and measure progress openly. A $ 15 billion digital economy reached a few years late, and verified, is worth far more than a 2030 target that is quietly missed.
+
+(The author is a policy researcher cum academic. Ai tools including Claude.ai, Perplexity AI and Grok.com have been used in the compilation of the article. The author has validated the facts and takes full responsibility. The ideas expressed are personal. The author can be reached at [email protected].)
+
+Wattegama, C. (2026). From Recovery to Reinvention: Sri Lanka’s Digital Economy in 2026. Sri Lanka Economic Association Annual Conference; and Wattegama (2021), UNCTAD.
+
+Ministry of Digital Economy / ICTA (January 2026). Sri Lanka’s Digital Economy Blueprint.
+
+Export Development Board export statistics, 2025–2026; Central Bank of Sri Lanka.
+
+IMF press materials on the Extended Fund Facility reviews (May–June 2026); World Bank South Asia Economic Update (April 2026); Asian Development Outlook (July 2026).
+
+Press reports in the Daily FT, Daily Mirror, The Morning and Sunday Times (2025–2026) on debt repayments, the 2027 Budget, data centres, emigration and data
