@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_07:53:39-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--22_09:52:39-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,824** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-22**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,834** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-22**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-22-dailyftlk-4ba6a347",
-    "num": "dailyftlk-4ba6a347",
+    "doc_id": "2026-12-22-dailymirrorlk-0aed30a7",
+    "num": "dailymirrorlk-0aed30a7",
     "date_str": "2026-12-22",
-    "description": "Why Sri Lanka must appeal first\u2014and never pay holdout upfront price tag",
-    "url_metadata": "https://www.ft.lk/opinion/Why-Sri-Lanka-must-appeal-firstand-never-pay-holdout-upfront-price-tag/14-801869",
+    "description": "OpenAI shuts down experimental model after agents create an AI \u2018daughter,\u2019 organize a wedding",
+    "url_metadata": "https://www.dailymirror.lk/international/OpenAI-shuts-down-experimental-model-after-agents-create-an-AI-daughter-organize-a-wedding/107-357836",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1797902768.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797911216.0
 }
 ```
 
@@ -41,6 +41,16 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-22 | `dailymirrorlk-0aed30a7` | OpenAI shuts down experimental model after agents create an AI ‘daughter,’ organize a wedding | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailymirrorlk-0aed30a7)
+- 2026-12-22 | `dailyftlk-318506d9` | President confers Oriental Pandit degrees after eight-year gap | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-318506d9)
+- 2026-12-22 | `dailyftlk-3764646f` | Media groups urge IGP to probe armed attack on journalist Hana Ibrahim | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-3764646f)
+- 2026-12-22 | `dailyftlk-fc27d79b` | BOI hosts Japanese investors-Govt. agencies dialogue, agrees to  strengthen follow-up mechanism | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-fc27d79b)
+- 2026-12-22 | `dailyftlk-39b30cd7` | Singapore Food Agency approves six Lankan companies to export poultry, related products | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-39b30cd7)
+- 2026-12-22 | `dailyftlk-a5b3e05c` | C M Holdings buys 11.68% of Beruwala Resorts from parent for Rs. 176 m | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-a5b3e05c)
+- 2026-12-22 | `dailyftlk-db460cc2` | SLTB to pay record bonus despite Rs. 471 m 1H loss | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-db460cc2)
+- 2026-12-22 | `dailyftlk-9967f07d` | Beyond supermarkets: LAUGFS journey towards brand excellence | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-9967f07d)
+- 2026-12-22 | `dailyftlk-c9ea9bda` | Aitken Spence Printing wins inaugural Best Printing Factory title among 14 national awards in 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-c9ea9bda)
+- 2026-12-22 | `dailyftlk-fa97e436` | Enrich wins Silver at NCE Export Awards 2026, taking rich taste of Ceylon globally | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-fa97e436)
 - 2026-12-22 | `dailyftlk-4ba6a347` | Why Sri Lanka must appeal first—and never pay holdout upfront price tag | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-4ba6a347)
 - 2026-12-22 | `dailyftlk-6d082b70` | Hamilton Reserve Bank verdict: Govt. must explain how Sri Lanka was left unprepared | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-6d082b70)
 - 2026-12-22 | `dailyftlk-a2c51528` | Can Sri Lanka afford to waste fuel? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-a2c51528)
@@ -51,16 +61,6 @@ A collection of lk_news documents.
 - 2026-12-21 | `dailymirrorlk-b1d56425` | Over 184,000 A/L candidates qualify for university | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-b1d56425)
 - 2026-12-21 | `dailymirrorlk-5a488a7b` | 2026 A/L examination results released | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-5a488a7b)
 - 2026-12-21 | `dailymirrorlk-572deedf` | Hormuz ship attacks reach new weekly record | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-572deedf)
-- 2026-12-21 | `dailymirrorlk-10a4f948` | Air India flies Delhi-London route using aviation fuel made partly from used cooking oil | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-10a4f948)
-- 2026-12-21 | `dailymirrorlk-5f8a397a` | Vijitha Herath meets Rwandan ICT Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-5f8a397a)
-- 2026-12-21 | `dailymirrorlk-6ce283d6` | CSE holds above 20,800 as foreign buying returns | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-6ce283d6)
-- 2026-12-21 | `dailymirrorlk-1e64d859` | Special trains added for Christmas and holiday travel | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-1e64d859)
-- 2026-12-21 | `dailymirrorlk-e5539ae2` | New Indian High Commissioner Arindam Bagchi to arrive next month | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-e5539ae2)
-- 2026-12-21 | `virakesarilk-b05b9ea3` | ஜனாதிபதி செயலக வளாகத்தில் விசேட நத்தார் கரோல் இசை நிகழ்ச்சி ஆரம்பம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-b05b9ea3)
-- 2026-12-21 | `virakesarilk-04064d6f` | கரைச்சி பிரதேச சபைக்கு ஒதுக்கப்பட்ட மேலும் ஒரு 16 மில்லியன் ரூபா நிதி திருப்பிச் சென்றது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-04064d6f)
-- 2026-12-21 | `virakesarilk-82894fe3` | மன்னாரில் கழிவுநீர் கால்வாயில் விழுந்து இளைஞர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-82894fe3)
-- 2026-12-21 | `dailymirrorlk-9164e6b0` | Fake Rs. 10,000 Christmas gift message falsely claims President’s announcement | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-dailymirrorlk-9164e6b0)
-- 2026-12-21 | `virakesarilk-bcd57b92` | பாணம கடற்பரப்பில் கவிழ்ந்த டிங்கி படகிலிருந்து ஒருவர் கடற்படையினரால் மீட்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-21-virakesarilk-bcd57b92)
 
 ---
 

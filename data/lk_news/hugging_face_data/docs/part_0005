@@ -152676,5 +152676,115 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1797902768.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailyftlk-fa97e436",
+    "num": "dailyftlk-fa97e436",
+    "date_str": "2026-12-22",
+    "description": "Enrich wins Silver at NCE Export Awards 2026, taking rich taste of Ceylon globally",
+    "url_metadata": "https://www.ft.lk/business/Enrich-wins-Silver-at-NCE-Export-Awards-2026-taking-rich-taste-of-Ceylon-globally/34-801884",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797908128.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailyftlk-c9ea9bda",
+    "num": "dailyftlk-c9ea9bda",
+    "date_str": "2026-12-22",
+    "description": "Aitken Spence Printing wins inaugural Best Printing Factory title among 14 national awards in 2026",
+    "url_metadata": "https://www.ft.lk/business/Aitken-Spence-Printing-wins-inaugural-Best-Printing-Factory-title-among-14-national-awards-in-2026/34-801885",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797908297.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailyftlk-9967f07d",
+    "num": "dailyftlk-9967f07d",
+    "date_str": "2026-12-22",
+    "description": "Beyond supermarkets: LAUGFS journey towards brand excellence",
+    "url_metadata": "https://www.ft.lk/business/Beyond-supermarkets-LAUGFS-journey-towards-brand-excellence/34-801886",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797908418.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailyftlk-db460cc2",
+    "num": "dailyftlk-db460cc2",
+    "date_str": "2026-12-22",
+    "description": "SLTB to pay record bonus despite Rs. 471 m 1H loss",
+    "url_metadata": "https://www.ft.lk/business/SLTB-to-pay-record-bonus-despite-Rs-471-m-1H-loss/34-801887",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797908531.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailyftlk-a5b3e05c",
+    "num": "dailyftlk-a5b3e05c",
+    "date_str": "2026-12-22",
+    "description": "C M Holdings buys 11.68% of Beruwala Resorts from parent for Rs. 176 m",
+    "url_metadata": "https://www.ft.lk/business/C-M-Holdings-buys-11-68-of-Beruwala-Resorts-from-parent-for-Rs-176-m/34-801888",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797908558.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailyftlk-39b30cd7",
+    "num": "dailyftlk-39b30cd7",
+    "date_str": "2026-12-22",
+    "description": "Singapore Food Agency approves six Lankan companies to export poultry, related products",
+    "url_metadata": "https://www.ft.lk/business/Singapore-Food-Agency-approves-six-Lankan-companies-to-export-poultry-related-products/34-801889",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797908791.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailyftlk-fc27d79b",
+    "num": "dailyftlk-fc27d79b",
+    "date_str": "2026-12-22",
+    "description": "BOI hosts Japanese investors-Govt. agencies dialogue, agrees to  strengthen follow-up mechanism",
+    "url_metadata": "https://www.ft.lk/business/BOI-hosts-Japanese-investors-Govt-agencies-dialogue-agrees-to-strengthen-follow-up-mechanism/34-801890",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797908937.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailyftlk-3764646f",
+    "num": "dailyftlk-3764646f",
+    "date_str": "2026-12-22",
+    "description": "Media groups urge IGP to probe armed attack on journalist Hana Ibrahim",
+    "url_metadata": "https://www.ft.lk/news/Media-groups-urge-IGP-to-probe-armed-attack-on-journalist-Hana-Ibrahim/56-801891",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797909111.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailyftlk-318506d9",
+    "num": "dailyftlk-318506d9",
+    "date_str": "2026-12-22",
+    "description": "President confers Oriental Pandit degrees after eight-year gap",
+    "url_metadata": "https://www.ft.lk/news/President-confers-Oriental-Pandit-degrees-after-eight-year-gap/56-801892",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1797909221.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-0aed30a7",
+    "num": "dailymirrorlk-0aed30a7",
+    "date_str": "2026-12-22",
+    "description": "OpenAI shuts down experimental model after agents create an AI \u2018daughter,\u2019 organize a wedding",
+    "url_metadata": "https://www.dailymirror.lk/international/OpenAI-shuts-down-experimental-model-after-agents-create-an-AI-daughter-organize-a-wedding/107-357836",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797911216.0
   }
 ]

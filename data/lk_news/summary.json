@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-22 07:53:06",
-  "n_docs": 139824,
+  "time_updated": "2026-12-22 09:51:56",
+  "n_docs": 139834,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139824,
+  "n_docs_with_text": 139834,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-22",
-  "dataset_size": 2160144540,
+  "dataset_size": 2160298360,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "ta",
     "si",
-    "en",
-    "ta"
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-22-dailyftlk-4ba6a347",
-    "num": "dailyftlk-4ba6a347",
+    "doc_id": "2026-12-22-dailymirrorlk-0aed30a7",
+    "num": "dailymirrorlk-0aed30a7",
     "date_str": "2026-12-22",
-    "description": "Why Sri Lanka must appeal first\u2014and never pay holdout upfront price tag",
-    "url_metadata": "https://www.ft.lk/opinion/Why-Sri-Lanka-must-appeal-firstand-never-pay-holdout-upfront-price-tag/14-801869",
+    "description": "OpenAI shuts down experimental model after agents create an AI \u2018daughter,\u2019 organize a wedding",
+    "url_metadata": "https://www.dailymirror.lk/international/OpenAI-shuts-down-experimental-model-after-agents-create-an-AI-daughter-organize-a-wedding/107-357836",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1797902768.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797911216.0
   }
 }
