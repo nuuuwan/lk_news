@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-23 15:51:19",
-  "n_docs": 139972,
+  "time_updated": "2026-12-23 17:56:18",
+  "n_docs": 139978,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139972,
+  "n_docs_with_text": 139978,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-23",
-  "dataset_size": 2162066407,
+  "dataset_size": 2162152587,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
     "ta",
-    "en"
+    "en",
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-23-dailymirrorlk-09debce5",
-    "num": "dailymirrorlk-09debce5",
+    "doc_id": "2026-12-23-dailymirrorlk-51686bd3",
+    "num": "dailymirrorlk-51686bd3",
     "date_str": "2026-12-23",
-    "description": "Schoolgirl, 11, finds \u2018700,000-year-old mammoth fossil\u2019 on UK beach",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Schoolgirl-11-finds-700-000-year-old-mammoth-fossil-on-UK-beach/108-357965",
+    "description": "Canadian High Commissioner praises anti-corruption drive in talks with Tilvin Silva",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Canadian-High-Commissioner-praises-anti-corruption-drive-in-talks-with-Tilvin-Silva/108-357972",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798018876.0
+    "time_ut": 1798024895.0
   }
 }
