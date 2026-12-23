@@ -152162,6 +152162,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-21-dailymirrorlk-42ea847a",
+    "num": "dailymirrorlk-42ea847a",
+    "date_str": "2026-12-21",
+    "description": "When poverty becomes content: Protecting children from Social Media Exploitation in Sri Lanka",
+    "url_metadata": "https://www.dailymirror.lk/news-features/When-poverty-becomes-content-Protecting-children-from-Social-Media-Exploitation-in-Sri-Lanka/131-357809",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797845563.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-21-virakesarilk-67cfcc9f",
     "num": "virakesarilk-67cfcc9f",
     "date_str": "2026-12-21",
@@ -152819,6 +152830,17 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797913202.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-22-dailymirrorlk-9428c10a",
+    "num": "dailymirrorlk-9428c10a",
+    "date_str": "2026-12-22",
+    "description": "Japan turns from restraint to self-reliance",
+    "url_metadata": "https://www.dailymirror.lk/news-features/Japan-turns-from-restraint-to-self-reliance/131-357839",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797914361.0
   },
   {
     "doc_type": "lk_news",
@@ -154205,5 +154227,82 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798012334.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-ff70b072",
+    "num": "dailymirrorlk-ff70b072",
+    "date_str": "2026-12-23",
+    "description": "Sri Lanka\u2013Rwanda visa waiver MoU: What has Sri Lanka actually gained?",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-LankaRwanda-visa-waiver-MoU-What-has-Sri-Lanka-actually-gained/108-357959",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798013963.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-bc1e622d",
+    "num": "dailymirrorlk-bc1e622d",
+    "date_str": "2026-12-23",
+    "description": "Consumer wins Rs. 85,000 after repeated repair failures",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Consumer-wins-Rs-85-000-after-repeated-repair-failures/108-357960",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798014454.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-a0aed2da",
+    "num": "dailymirrorlk-a0aed2da",
+    "date_str": "2026-12-23",
+    "description": "Made in Pakistan...",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Made-in-Pakistan/110-357961",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798015421.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-2edb8a09",
+    "num": "dailymirrorlk-2edb8a09",
+    "date_str": "2026-12-23",
+    "description": "SLTB to stop playing music on buses",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SLTB-to-stop-playing-music-on-buses/108-357962",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798015531.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-b0669a68",
+    "num": "dailymirrorlk-b0669a68",
+    "date_str": "2026-12-23",
+    "description": "Unduvap poya at Kelaniya temple",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Unduvap-poya-at-Kelaniya-temple/110-357963",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798015981.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-cbb5dc5c",
+    "num": "dailymirrorlk-cbb5dc5c",
+    "date_str": "2026-12-23",
+    "description": "Minister tells 20,000 Samurdhi staff to break free from political influence",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Minister-tells-20-000-Samurdhi-staff-to-break-free-from-political-influence/108-357964",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798016262.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-09debce5",
+    "num": "dailymirrorlk-09debce5",
+    "date_str": "2026-12-23",
+    "description": "Schoolgirl, 11, finds \u2018700,000-year-old mammoth fossil\u2019 on UK beach",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Schoolgirl-11-finds-700-000-year-old-mammoth-fossil-on-UK-beach/108-357965",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798018876.0
   }
 ]

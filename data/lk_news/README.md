@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_13:54:27-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_15:52:10-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,963** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,972** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-23-dailymirrorlk-52bfb1ff",
-    "num": "dailymirrorlk-52bfb1ff",
+    "doc_id": "2026-12-23-dailymirrorlk-09debce5",
+    "num": "dailymirrorlk-09debce5",
     "date_str": "2026-12-23",
-    "description": "Govt. to provide Rs. 72 billion in Samurdhi microfinance loans in 2027",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Govt-to-provide-Rs-72-billion-in-Samurdhi-microfinance-loans-in-2027/108-357958",
+    "description": "Schoolgirl, 11, finds \u2018700,000-year-old mammoth fossil\u2019 on UK beach",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Schoolgirl-11-finds-700-000-year-old-mammoth-fossil-on-UK-beach/108-357965",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798012334.0
+    "time_ut": 1798018876.0
 }
 ```
 
@@ -41,6 +41,13 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-23 | `dailymirrorlk-09debce5` | Schoolgirl, 11, finds ‘700,000-year-old mammoth fossil’ on UK beach | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-09debce5)
+- 2026-12-23 | `dailymirrorlk-cbb5dc5c` | Minister tells 20,000 Samurdhi staff to break free from political influence | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-cbb5dc5c)
+- 2026-12-23 | `dailymirrorlk-b0669a68` | Unduvap poya at Kelaniya temple | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-b0669a68)
+- 2026-12-23 | `dailymirrorlk-2edb8a09` | SLTB to stop playing music on buses | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-2edb8a09)
+- 2026-12-23 | `dailymirrorlk-a0aed2da` | Made in Pakistan... | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-a0aed2da)
+- 2026-12-23 | `dailymirrorlk-bc1e622d` | Consumer wins Rs. 85,000 after repeated repair failures | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-bc1e622d)
+- 2026-12-23 | `dailymirrorlk-ff70b072` | Sri Lanka–Rwanda visa waiver MoU: What has Sri Lanka actually gained? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-ff70b072)
 - 2026-12-23 | `dailymirrorlk-52bfb1ff` | Govt. to provide Rs. 72 billion in Samurdhi microfinance loans in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-52bfb1ff)
 - 2026-12-23 | `dailymirrorlk-8f4e2d6d` | Pakistani airstrike in Afghanistan kills 12, Taliban government says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-8f4e2d6d)
 - 2026-12-23 | `dailymirrorlk-ab9354d6` | Hollywood icon, actor and director Clint Eastwood dies aged 96 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-ab9354d6)
@@ -54,13 +61,6 @@ A collection of lk_news documents.
 - 2026-12-23 | `dailymirrorlk-198dfd5d` | Rooftop solar power plants to be temporarily disconnected until Dec. 27 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-198dfd5d)
 - 2026-12-23 | `dailymirrorlk-e164d823` | Kalagedihena–Veyangoda road to face temporary closures from Dec. 24 to 26 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-e164d823)
 - 2026-12-23 | `dailymirrorlk-7f4769ed` | IMF’s Multi-Year Austerity  and National Budget Relief | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-7f4769ed)
-- 2026-12-23 | `dailymirrorlk-fe0b1edf` | SriLankan Airlines Cabin Crew launch trade union action | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-fe0b1edf)
-- 2026-12-23 | `dailymirrorlk-aeb06823` | Govt gives go-ahead for feasibility study | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-aeb06823)
-- 2026-12-23 | `dailymirrorlk-d775c2e1` | The govt. must have the courage to say ’NO’ | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-d775c2e1)
-- 2026-12-23 | `dailymirrorlk-596be902` | DARK STREETS, INCREASED RISKS: RESTORE THE STREET LIGHT NOW! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-596be902)
-- 2026-12-23 | `dailymirrorlk-aeaf6510` | China’s manned deep-sea submersible completes 7,000-meter sea trials | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-aeaf6510)
-- 2026-12-23 | `dailymirrorlk-f9b69f19` | Somawathiya-Sungawila road reopened to all vehicles | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-f9b69f19)
-- 2026-12-23 | `dailymirrorlk-cc7e952d` | Trincomalee train service upgraded | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-cc7e952d)
 
 ---
 
