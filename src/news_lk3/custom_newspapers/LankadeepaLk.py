@@ -1,4 +1,10 @@
+import re
+
 from news_lk3.core import AbstractNewsPaper
+
+ARTICLE_URL_PATTERN = re.compile(
+    r"^https://www\.lankadeepa\.lk/[a-z_]+/.+/\d+-\d+$"
+)
 
 
 class LankadeepaLk(AbstractNewsPaper):
@@ -18,24 +24,30 @@ class LankadeepaLk(AbstractNewsPaper):
     @classmethod
     def parse_article_urls(cls, soup):
         article_urls = []
-        for h5 in soup.find_all("h5", {"class": "p-b-0"}):
-            article_url = h5.find("a").get("href")
-            article_urls.append(article_url)
+        seen = set()
+        for a in soup.find_all("a", href=ARTICLE_URL_PATTERN):
+            article_url = a.get("href")
+            if article_url and article_url not in seen:
+                seen.add(article_url)
+                article_urls.append(article_url)
         return article_urls
 
     @classmethod
     def parse_title(cls, soup):
-        h3 = soup.find("h3", {"class": "f1-l-3 cl2 p-b-0 respon2"})
-        assert h3, "[parse_title] no h3"
-        return h3.text
+        title_el = soup.find("h1", {"class": "article-title"}) or soup.find(
+            "h3", {"class": "f1-l-3 cl2 p-b-0 respon2"}
+        )
+        assert title_el, "[parse_title] no title element"
+        return title_el.text.strip()
 
     @classmethod
     def parse_body_lines(cls, soup):
-        div_body = soup.find("div", {"class": "header inner-content p-b-20"})
-        assert div_body, "[parse_body_lines] no header_inner"
-        return list(
-            map(
-                lambda line: line.strip(),
-                div_body.text.strip().split("\n"),
-            )
+        div_body = soup.find("div", {"class": "article-body"}) or soup.find(
+            "div", {"class": "header inner-content p-b-20"}
         )
+        assert div_body, "[parse_body_lines] no article body"
+        return [
+            line.strip()
+            for line in div_body.text.strip().split("\n")
+            if line.strip()
+        ]
