@@ -153952,5 +153952,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797969829.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-f1450c28",
+    "num": "dailymirrorlk-f1450c28",
+    "date_str": "2026-12-23",
+    "description": "Two minutes of silence for thousands lost to Tsunami",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-minutes-of-silence-for-thousands-lost-to-Tsunami/108-357928",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797989105.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-26d73a80",
+    "num": "dailymirrorlk-26d73a80",
+    "date_str": "2026-12-23",
+    "description": "Sri Pada pilgrimage season begins today",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Pada-pilgrimage-season-begins-today/108-357929",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797990145.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-6acfdb38",
+    "num": "dailymirrorlk-6acfdb38",
+    "date_str": "2026-12-23",
+    "description": "Unduvap Poya marks arrival of Sri Maha Bodhi sapling",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Unduvap-Poya-marks-arrival-of-Sri-Maha-Bodhi-sapling/108-357930",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797990485.0
   }
 ]

@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-23 06:03:46",
-  "n_docs": 139940,
+  "time_updated": "2026-12-23 07:56:28",
+  "n_docs": 139943,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 139940,
+  "n_docs_with_text": 139943,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-23",
-  "dataset_size": 2161848388,
+  "dataset_size": 2161852786,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
+    "en",
     "ta",
-    "en"
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-23-dailymirrorlk-c1726826",
-    "num": "dailymirrorlk-c1726826",
+    "doc_id": "2026-12-23-dailymirrorlk-6acfdb38",
+    "num": "dailymirrorlk-6acfdb38",
     "date_str": "2026-12-23",
-    "description": "Spanish Supreme Court upholds ex-football chief Rubiales \u2018kiss\u2019 conviction",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Spanish-Supreme-Court-upholds-ex-football-chief-Rubiales-kiss-conviction/108-357927",
+    "description": "Unduvap Poya marks arrival of Sri Maha Bodhi sapling",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Unduvap-Poya-marks-arrival-of-Sri-Maha-Bodhi-sapling/108-357930",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797969829.0
+    "time_ut": 1797990485.0
   }
 }
