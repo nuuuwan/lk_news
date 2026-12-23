@@ -154370,5 +154370,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798024895.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-8182771c",
+    "num": "dailymirrorlk-8182771c",
+    "date_str": "2026-12-23",
+    "description": "Sri Lanka hosts Asian, Oceanian Optimist Championship as UAE sailor makes history",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-hosts-Asian-Oceanian-Optimist-Championship-as-UAE-sailor-makes-history/108-357973",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798030753.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-6cd6a622",
+    "num": "dailymirrorlk-6cd6a622",
+    "date_str": "2026-12-23",
+    "description": "LAUGFS Gas assures uninterrupted supply until January 31",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/LAUGFS-Gas-assures-uninterrupted-supply-until-January-31/108-357974",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798032445.0
   }
 ]
