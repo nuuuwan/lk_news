@@ -1,0 +1,39 @@
+From ‘blame the driver’ culture to accountable Safe System
+
+Sri Lanka loses roughly over 2,300 lives annually to road traffic crashes—a fatality rate hovering around 10.5 deaths per 100,000 people—alongside immense economic losses from trauma care, lost productivity, and property damage. For decades, our default policy response has been trapped in a “blame the driver” culture. When a tragic collision occurs, Police logs typically reduce the event to a binary tick-box of “reckless driving,” followed by a flurry of temporary roadside crackdowns, public outrage, and awareness posters
+
+Cabinet’s approval on 21–22 December to gazette the Motor Traffic (Amendment) Bill alongside the companion National Transport Safety Commission Bill marks a potentially decisive turning point for Sri Lanka’s chronically fragile road safety governance. By moving to repeal Sections 213A and 213B of the Motor Traffic (Amendment) Act, No. 5 of 1998—the provisions that created the National Council for Road Safety (NCRS) and the Road Safety Fund—the Government has acknowledged a truth that engineers and public health specialists have argued for years: our current institutional architecture is structurally incapable of curbing the carnage on our roads.
+
+Sri Lanka loses roughly over 2,300 lives annually to road traffic crashes—a fatality rate hovering around 10.5 deaths per 100,000 people—alongside immense economic losses from trauma care, lost productivity, and property damage. For decades, our default policy response has been trapped in a “blame the driver” culture. When a tragic collision occurs, Police logs typically reduce the event to a binary tick-box of “reckless driving,” followed by a flurry of temporary roadside crackdowns, public outrage, and awareness posters.
+
+Renaming the NCRS into a “Commission” will achieve very little if it merely reshuffles the same 17 ministry representatives into a new boardroom. To justify replacing the old law, the upcoming National Transport Safety Commission Bill must give Parliament an independent statutory regulator anchored in the global Safe System approach—one that accepts that human beings will inevitably make mistakes, and therefore designs roads, speeds, vehicles, and enforcement systems so that a single error does not end in a fatality.
+
+Under Section 213A of the Motor Traffic Act, the NCRS operated largely as an advisory and promotional unit under the Ministry of Transport. It maintained basic statistics, ran awareness campaigns, and administered hit-and-run victim relief through the Road Safety Fund (Section 213B). Crucially, it had no statutory authority to compel action from the Road Development Authority (RDA), the Sri Lanka Police, or the Department of Motor Traffic (DMT). Responsibility was diffused across silos; when everyone is vaguely responsible for road safety, no one is legally accountable.
+
+Sri Lanka does not need to reinvent the wheel. Countries that either share our chaotic mix of motorcycles, three-wheelers, and dense urban traffic—or have mastered the independent lead-agency model—offer clear blueprints for what our new Commission must do:
+
+Malaysia’s forensic investigation model: Facing high two-wheeler density and tropical highway hazards similar to Sri Lanka’s, Malaysia established the Malaysian Institute of Road Safety Research (MIROS) in 2007. Unlike our Police-only reporting, MIROS deploys multidisciplinary forensic teams to major crashes to examine road geometry, sightlines, barrier failures, and vehicle defects. Furthermore, major highways require independent safety star-ratings (iRAP standards) before opening.
+
+Singapore’s integrated data and automated enforcement: With fatality rates as low as 2.0–2.4 deaths per 100,000 population, Singapore splits authority cleanly between the Land Transport Authority (engineering, vehicle standards, licencing) and the Traffic Police, tied together by automated speed and red-light cameras and a transparent demerit-point system. Human discretion at the roadside is minimised, eliminating both inconsistency and corruption.
+
+Victoria, Australia’s self-funding insurer model: Victoria’s Transport Accident Commission (TAC) is a statutory, no-fault injury insurer funded directly by vehicle registration levies. Because the TAC pays the medical and lifetime care costs of crash victims, its financial incentives are perfectly aligned with prevention: every dollar spent on safer guardrails or black spot engineering saves the Commission money in trauma payouts.
+
+Sweden’s ‘Vision Zero’ accountability: Enacted in 1997, Sweden’s Vision Zero (roughly 2.0–2.2 deaths per 100,000) legally shares responsibility between road users and system designers. If a highway corridor repeatedly experiences fatal head-on crashes, the road authority—not just the driver—is accountable for redesigning it, such as installing “2+1” cable barriers that cut fatal head-on collisions by roughly 80%.
+
+If we want Sri Lanka’s transport corridors to support economic growth without exacting a devastating annual toll in human lives, the proposed National Transport Safety Commission must be built not to issue advice, but to deliver measurable safety outcomes
+
+As the National Transport Safety Commission Bill moves from the Government Gazette to parliamentary debate, legislators and civil society should insist on four concrete statutory powers:
+
+1. Independent crash forensics and trauma data: Establish a dedicated technical investigation wing inside the Commission—separate from Police criminal inquiries—linked directly to a national hospital trauma registry so that engineering fixes are guided by clinical evidence rather than courtroom blame.
+
+2. Mandatory, binding road safety audits: Empower the Commission to mandate independent safety audits (aiming for a minimum iRAP 3-star standard) on all major RDA road upgrades and expressway projects before they are opened to the public, with legal authority to require rectification of known black spots.
+
+3. Automated enforcement and inter-agency directives: Grant the Commission binding authority to integrate DMT licencing registries with Police enforcement data to operationalise an automated demerit-point system and camera-based speed enforcement, shifting away from ad-hoc manual stops.
+
+4. A performance-based Transport Safety Fund: Transform the successor to the old Section 213B Road Safety Fund from an administrative and hit-and-run charity pot into a ring-fenced co-investment vehicle. Funds drawn from insurance levies should directly co-finance high-return engineering interventions—protected pedestrian refuges, rumble strips, bus-bay redesigns, and forgiving roadside barriers.
+
+Parliament now faces a clear legislative choice. It can pass a watered-down Commission Bill that preserves inter-ministerial turf wars and continues blaming drivers for systemic failures. Or it can enact an authoritative, financially independent Safe System regulator with the legal teeth to audit our highways, modernise enforcement, and hold state agencies accountable for every kilometre of road they build.
+
+If we want Sri Lanka’s transport corridors to support economic growth without exacting a devastating annual toll in human lives, the new Commission must be built not to issue advice, but to deliver measurable safety outcomes.
+
+(The author is a Chartered Engineer, Engineering Consultant, former CEO of several companies in the private sector, and a concerned citizen)

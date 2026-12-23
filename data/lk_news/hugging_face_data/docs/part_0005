@@ -154755,5 +154755,60 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1798047600.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-167fdefe",
+    "num": "dailyftlk-167fdefe",
+    "date_str": "2026-12-24",
+    "description": "Clean hands are not enough! 2027 \u2013 AKD Presidency at its midpoint",
+    "url_metadata": "https://www.ft.lk/columns/Clean-hands-are-not-enough-2027-AKD-Presidency-at-its-midpoint/4-801941",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798061813.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-1dee4e90",
+    "num": "dailyftlk-1dee4e90",
+    "date_str": "2026-12-24",
+    "description": "From \u2018blame the driver\u2019 culture to accountable Safe System",
+    "url_metadata": "https://www.ft.lk/columns/From-blame-the-driver-culture-to-accountable-Safe-System/4-801942",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798062241.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-a99d3489",
+    "num": "dailyftlk-a99d3489",
+    "date_str": "2026-12-24",
+    "description": "Homecoming for new era: Arindam Bagchi and promise of expanding India\u2013Sri Lanka ties",
+    "url_metadata": "https://www.ft.lk/columns/Homecoming-for-new-era-Arindam-Bagchi-and-promise-of-expanding-IndiaSri-Lanka-ties/4-801943",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798062565.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-31e80a4e",
+    "num": "dailyftlk-31e80a4e",
+    "date_str": "2026-12-24",
+    "description": "Our Elephant in the room \u2013 Why we depart after learning",
+    "url_metadata": "https://www.ft.lk/columns/Our-Elephant-in-the-room-Why-we-depart-after-learning/4-801944",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798063011.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-f70dbb77",
+    "num": "dailyftlk-f70dbb77",
+    "date_str": "2026-12-24",
+    "description": "Hamilton Reserve Bank affair and multi-party economic crisis",
+    "url_metadata": "https://www.ft.lk/columns/Hamilton-Reserve-Bank-affair-and-multi-party-economic-crisis/4-801945",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798063523.0
   }
 ]

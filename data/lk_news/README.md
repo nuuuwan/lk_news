@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_01:55:28-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_03:52:14-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,013** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,018** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-23-virakesarilk-7e27b25d",
-    "num": "virakesarilk-7e27b25d",
-    "date_str": "2026-12-23",
-    "description": "2027 \u0bae\u0bc1\u0ba4\u0bb2\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1 \u0bae\u0bbf\u0ba9\u0bcd\u0b9a\u0bbe\u0bb0\u0b95\u0bcd \u0b95\u0b9f\u0bcd\u0b9f\u0ba3\u0ba4\u0bcd \u0ba4\u0bbf\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd \u0bae\u0bc1\u0ba9\u0bcd\u0bae\u0bca\u0bb4\u0bbf\u0bb5\u0bc1 \u0b9a\u0bae\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0bbf\u0baa\u0bcd\u0baa\u0bc1",
-    "url_metadata": "https://www.virakesari.lk/article/271186",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798047600.0
+    "doc_id": "2026-12-24-dailyftlk-f70dbb77",
+    "num": "dailyftlk-f70dbb77",
+    "date_str": "2026-12-24",
+    "description": "Hamilton Reserve Bank affair and multi-party economic crisis",
+    "url_metadata": "https://www.ft.lk/columns/Hamilton-Reserve-Bank-affair-and-multi-party-economic-crisis/4-801945",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798063523.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-24 | `dailyftlk-f70dbb77` | Hamilton Reserve Bank affair and multi-party economic crisis | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-f70dbb77)
+- 2026-12-24 | `dailyftlk-31e80a4e` | Our Elephant in the room – Why we depart after learning | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-31e80a4e)
+- 2026-12-24 | `dailyftlk-a99d3489` | Homecoming for new era: Arindam Bagchi and promise of expanding India–Sri Lanka ties | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-a99d3489)
+- 2026-12-24 | `dailyftlk-1dee4e90` | From ‘blame the driver’ culture to accountable Safe System | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-1dee4e90)
+- 2026-12-24 | `dailyftlk-167fdefe` | Clean hands are not enough! 2027 – AKD Presidency at its midpoint | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-167fdefe)
 - 2026-12-23 | `virakesarilk-7e27b25d` | 2027 முதலாம் காலாண்டு மின்சாரக் கட்டணத் திருத்தம் முன்மொழிவு சமர்ப்பிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-7e27b25d)
 - 2026-12-23 | `virakesarilk-59d705a3` | எரிவாயு தட்டுப்பாட்டை நிவர்த்திக்க நாளாந்த விநியோகத்தை அதிகரிக்க லிட்ரோ நடவடிக்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-59d705a3)
 - 2026-12-23 | `dailymirrorlk-7a69a773` | Mahinda Rajapaksa hosts farewell dinner for outgoing Indian High Commissioner | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-7a69a773)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-12-23 | `dailymirrorlk-51686bd3` | Canadian High Commissioner praises anti-corruption drive in talks with Tilvin Silva | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-51686bd3)
 - 2026-12-23 | `virakesarilk-f7c23f75` | இங்கிலாந்து - வேல்ஸ் சட்டத்தரணிகள் சபைத் தலைவியுடன் இலங்கை சட்டத்தரணிகள் சங்கத் தலைவர் சந்திப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-f7c23f75)
 - 2026-12-23 | `virakesarilk-1356cf8a` | ஜனவரி 1 முதல் இ.போ.ச பேருந்துகளில் இசை மற்றும் தேவையற்ற சத்தங்களுக்குத் தடை - பிமல் ரத்நாயக்க! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-1356cf8a)
-- 2026-12-23 | `virakesarilk-960235d4` | உயர்தரப் பரீட்சைச் சான்றிதழ்களை இணையவழி ஊடாக மட்டுமே பெற முடியும் - பரீட்சைகள் திணைக்களம் அறிவிப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-960235d4)
-- 2026-12-23 | `dailymirrorlk-214bb860` | Lankem moves to double paint production with Koggala factory acquisition | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-214bb860)
-- 2026-12-23 | `virakesarilk-b5585c3e` | திட்டமிட்ட,இணைய குற்றங்களை தடுக்க பாகிஸ்தானுடன் கூட்டிணைந்த செயற்பாடு அமைச்சர் ஆனந்த விஜேபால, மொஹ்சின் நக்வி சந்திப்பில் இணக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-b5585c3e)
-- 2026-12-23 | `dailymirrorlk-3204ce49` | Why an Indian team bus cleaner was removed from duty after filming Gautam Gambhir sleeping | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-3204ce49)
-- 2026-12-23 | `virakesarilk-a4a558df` | நடிகர் விஜய் சேதுபதியின் 'ஸ்லம்டாக் 33 டெம்பிள் ரோடு' படத்தின் அப்டேட் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-a4a558df)
 
 ---
 
