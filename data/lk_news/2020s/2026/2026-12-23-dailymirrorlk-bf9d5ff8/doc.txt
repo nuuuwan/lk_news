@@ -1,0 +1,11 @@
+Health Minister rejects claims of 15.6 mn records leaked from ministry website
+
+Cabinet Spokesman and Health Minister Dr. Nalinda Jayathissa rejected claims that more than 15.6 million records had been stolen from the Ministry of Health's website, saying the allegation was false.
+
+Responding to a question at the weekly Cabinet media briefing, the Minister said the Ministry of Health did not have such a volume of data in its systems.
+
+The claims surfaced following a December 21 post by cybersecurity monitoring platform Daily Dark Web, which reported that a threat actor using the alias 'kynux', allegedly linked to a group calling itself 'AnkaTeam', had claimed to have obtained 15,613,239 records from the Ministry's official website, health.gov.lk.
+
+The alleged breach was reportedly advertised on the hacker forum turkhackteam.org.
+
+However, Dr. Jayathissa dismissed the claim, saying the Ministry did not possess more than 15 million records anywhere in its systems.

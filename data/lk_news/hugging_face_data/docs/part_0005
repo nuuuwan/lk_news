@@ -153996,5 +153996,115 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1797996458.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-f9b69f19",
+    "num": "dailymirrorlk-f9b69f19",
+    "date_str": "2026-12-23",
+    "description": "Somawathiya-Sungawila road reopened to all vehicles",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Somawathiya-Sungawila-road-reopened-to-all-vehicles/108-357933",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1797999884.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-aeaf6510",
+    "num": "dailymirrorlk-aeaf6510",
+    "date_str": "2026-12-23",
+    "description": "China\u2019s manned deep-sea submersible completes 7,000-meter sea trials",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Chinas-manned-deep-sea-submersible-completes-7-000-meter-sea-trials/108-357934",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798000018.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-aeb06823",
+    "num": "dailymirrorlk-aeb06823",
+    "date_str": "2026-12-23",
+    "description": "Govt gives go-ahead for feasibility study",
+    "url_metadata": "https://www.dailymirror.lk/top-story/Govt-gives-go-ahead-for-feasibility-study/155-357937",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798000287.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-fe0b1edf",
+    "num": "dailymirrorlk-fe0b1edf",
+    "date_str": "2026-12-23",
+    "description": "SriLankan Airlines Cabin Crew launch trade union action",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-Cabin-Crew-launch-trade-union-action/108-357938",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798000341.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-e164d823",
+    "num": "dailymirrorlk-e164d823",
+    "date_str": "2026-12-23",
+    "description": "Kalagedihena\u2013Veyangoda road to face temporary closures from Dec. 24 to 26",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/KalagedihenaVeyangoda-road-to-face-temporary-closures-from-Dec-24-to-26/108-357940",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798000776.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-198dfd5d",
+    "num": "dailymirrorlk-198dfd5d",
+    "date_str": "2026-12-23",
+    "description": "Rooftop solar power plants to be temporarily disconnected until Dec. 27",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rooftop-solar-power-plants-to-be-temporarily-disconnected-until-Dec-27/108-357941",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798001974.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-bb3d5267",
+    "num": "dailymirrorlk-bb3d5267",
+    "date_str": "2026-12-23",
+    "description": "Grade 9 student at 14, district\u2019s No. 1 at 16",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Grade-9-student-at-14-districts-No-1-at-16/108-357943",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798002971.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-8dc95305",
+    "num": "dailymirrorlk-8dc95305",
+    "date_str": "2026-12-23",
+    "description": "CAA takes legal action against 2,000 shops in festive season raids",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CAA-takes-legal-action-against-2-000-shops-in-festive-season-raids/108-357944",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798003419.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-5ba8ce0d",
+    "num": "dailymirrorlk-5ba8ce0d",
+    "date_str": "2026-12-23",
+    "description": "Sri Lanka seeks international consultant for Rs. billions-worth railway electrification project",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-seeks-international-consultant-for-Rs-billions-worth-railway-electrification-project/108-357946",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798005228.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-bf9d5ff8",
+    "num": "dailymirrorlk-bf9d5ff8",
+    "date_str": "2026-12-23",
+    "description": "Health Minister rejects claims of 15.6 mn records leaked from ministry website",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Health-Minister-rejects-claims-of-15-6-mn-records-leaked-from-ministry-website/108-357947",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798005674.0
   }
 ]

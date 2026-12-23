@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_09:52:48-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_11:59:24-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,944** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,954** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-23-dailymirrorlk-cc7e952d",
-    "num": "dailymirrorlk-cc7e952d",
+    "doc_id": "2026-12-23-dailymirrorlk-bf9d5ff8",
+    "num": "dailymirrorlk-bf9d5ff8",
     "date_str": "2026-12-23",
-    "description": "Trincomalee train service upgraded",
-    "url_metadata": "https://www.dailymirror.lk/caption-story/Trincomalee-train-service-upgraded/110-357931",
+    "description": "Health Minister rejects claims of 15.6 mn records leaked from ministry website",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Health-Minister-rejects-claims-of-15-6-mn-records-leaked-from-ministry-website/108-357947",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797996458.0
+    "time_ut": 1798005674.0
 }
 ```
 
@@ -41,6 +41,16 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-23 | `dailymirrorlk-bf9d5ff8` | Health Minister rejects claims of 15.6 mn records leaked from ministry website | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-bf9d5ff8)
+- 2026-12-23 | `dailymirrorlk-5ba8ce0d` | Sri Lanka seeks international consultant for Rs. billions-worth railway electrification project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-5ba8ce0d)
+- 2026-12-23 | `dailymirrorlk-8dc95305` | CAA takes legal action against 2,000 shops in festive season raids | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-8dc95305)
+- 2026-12-23 | `dailymirrorlk-bb3d5267` | Grade 9 student at 14, district’s No. 1 at 16 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-bb3d5267)
+- 2026-12-23 | `dailymirrorlk-198dfd5d` | Rooftop solar power plants to be temporarily disconnected until Dec. 27 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-198dfd5d)
+- 2026-12-23 | `dailymirrorlk-e164d823` | Kalagedihena–Veyangoda road to face temporary closures from Dec. 24 to 26 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-e164d823)
+- 2026-12-23 | `dailymirrorlk-fe0b1edf` | SriLankan Airlines Cabin Crew launch trade union action | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-fe0b1edf)
+- 2026-12-23 | `dailymirrorlk-aeb06823` | Govt gives go-ahead for feasibility study | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-aeb06823)
+- 2026-12-23 | `dailymirrorlk-aeaf6510` | China’s manned deep-sea submersible completes 7,000-meter sea trials | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-aeaf6510)
+- 2026-12-23 | `dailymirrorlk-f9b69f19` | Somawathiya-Sungawila road reopened to all vehicles | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-f9b69f19)
 - 2026-12-23 | `dailymirrorlk-cc7e952d` | Trincomalee train service upgraded | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-cc7e952d)
 - 2026-12-23 | `dailymirrorlk-6acfdb38` | Unduvap Poya marks arrival of Sri Maha Bodhi sapling | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-6acfdb38)
 - 2026-12-23 | `dailymirrorlk-26d73a80` | Sri Pada pilgrimage season begins today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-26d73a80)
@@ -51,16 +61,6 @@ A collection of lk_news documents.
 - 2026-12-23 | `dailyftlk-ec5d4ab1` | Launching digital service is easy part | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailyftlk-ec5d4ab1)
 - 2026-12-23 | `dailyftlk-acd9eddb` | Editors’ Guild urges Govt. to safeguard independence of RTI Commission | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailyftlk-acd9eddb)
 - 2026-12-22 | `dailyftlk-1d9e0528` | Sri Lanka’s digital economy in constrained half-decade (2027–32) | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-1d9e0528)
-- 2026-12-22 | `dailyftlk-d9c2b93b` | Sri Lanka Expo 2027 builds strong national partnerships with 26 public and private sector organisations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-d9c2b93b)
-- 2026-12-22 | `dailyftlk-4f395db5` | Cabinet approves three-year drive to revive Ceylon  Cinnamon’s global edge | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-4f395db5)
-- 2026-12-22 | `dailyftlk-bf3a909b` | China’s Jiangsu Province to strengthen business ties with Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-bf3a909b)
-- 2026-12-22 | `dailyftlk-0357d688` | India–Sri Lanka ties: Who wins chess game? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-0357d688)
-- 2026-12-22 | `dailyftlk-6979d1ff` | Global Unites launches five-year youth agenda to strengthen national unity | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-6979d1ff)
-- 2026-12-22 | `dailyftlk-51ec6aac` | European Union-funded CIRCULAR project reaches over 400 schools via circular economy and alternatives to plastics education initiative | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-51ec6aac)
-- 2026-12-22 | `dailyftlk-5fc942ea` | Roshan Mahanama and Umaria Sinhawansa renew commitment as Ambassadors  of SOS Children’s Villages Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-5fc942ea)
-- 2026-12-22 | `dailyftlk-6d58ce47` | Ceylinco Life donates 90th classroom in over two decades of support for rural education | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-6d58ce47)
-- 2026-12-22 | `dailyftlk-44a8d85b` | JKF sustains long-term partnership with CEA on Rumassala Nature Field Centre | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-44a8d85b)
-- 2026-12-22 | `dailyftlk-67eb5e12` | The Thinnai marks 10 years of hospitality with community outreach initiative | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-67eb5e12)
 
 ---
 
