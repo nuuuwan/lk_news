@@ -154021,6 +154021,28 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-596be902",
+    "num": "dailymirrorlk-596be902",
+    "date_str": "2026-12-23",
+    "description": "DARK STREETS, INCREASED RISKS: RESTORE THE STREET LIGHT NOW!",
+    "url_metadata": "https://www.dailymirror.lk/opinion/DARK-STREETS-INCREASED-RISKS-RESTORE-THE-STREET-LIGHT-NOW/172-357935",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798000040.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-d775c2e1",
+    "num": "dailymirrorlk-d775c2e1",
+    "date_str": "2026-12-23",
+    "description": "The govt. must have the courage to say \u2019NO\u2019",
+    "url_metadata": "https://www.dailymirror.lk/opinion/The-govt-must-have-the-courage-to-say-NO/172-357936",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798000159.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-23-dailymirrorlk-aeb06823",
     "num": "dailymirrorlk-aeb06823",
     "date_str": "2026-12-23",
@@ -154040,6 +154062,17 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798000341.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-7f4769ed",
+    "num": "dailymirrorlk-7f4769ed",
+    "date_str": "2026-12-23",
+    "description": "IMF\u2019s Multi-Year Austerity  and National Budget Relief",
+    "url_metadata": "https://www.dailymirror.lk/opinion/IMFs-Multi-Year-Austerity-and-National-Budget-Relief/172-357939",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798000503.0
   },
   {
     "doc_type": "lk_news",
@@ -154106,5 +154139,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798005674.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-b8068be1",
+    "num": "dailymirrorlk-b8068be1",
+    "date_str": "2026-12-23",
+    "description": "Low-pressure system over Bay of Bengal to weaken gradually",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Low-pressure-system-over-Bay-of-Bengal-to-weaken-gradually/108-357948",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798005993.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-66a1ae75",
+    "num": "dailymirrorlk-66a1ae75",
+    "date_str": "2026-12-23",
+    "description": "Western Province strengthens dominance in national economy",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Western-Province-strengthens-dominance-in-national-economy/108-357951",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798007243.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-5cd0edb4",
+    "num": "dailymirrorlk-5cd0edb4",
+    "date_str": "2026-12-23",
+    "description": "Smartwings arrives in Sri Lanka on charter flight",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Smartwings-arrives-in-Sri-Lanka-on-charter-flight/108-357953",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798007671.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-ab9354d6",
+    "num": "dailymirrorlk-ab9354d6",
+    "date_str": "2026-12-23",
+    "description": "Hollywood icon, actor and director Clint Eastwood dies aged 96",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Hollywood-icon-actor-and-director-Clint-Eastwood-dies-aged-96/108-357954",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798007906.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-8f4e2d6d",
+    "num": "dailymirrorlk-8f4e2d6d",
+    "date_str": "2026-12-23",
+    "description": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Pakistani-airstrike-in-Afghanistan-kills-12-Taliban-government-says/108-357957",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798009170.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-52bfb1ff",
+    "num": "dailymirrorlk-52bfb1ff",
+    "date_str": "2026-12-23",
+    "description": "Govt. to provide Rs. 72 billion in Samurdhi microfinance loans in 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Govt-to-provide-Rs-72-billion-in-Samurdhi-microfinance-loans-in-2027/108-357958",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798012334.0
   }
 ]
