@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_07:57:35-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_09:52:48-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,943** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,944** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-23-dailymirrorlk-6acfdb38",
-    "num": "dailymirrorlk-6acfdb38",
+    "doc_id": "2026-12-23-dailymirrorlk-cc7e952d",
+    "num": "dailymirrorlk-cc7e952d",
     "date_str": "2026-12-23",
-    "description": "Unduvap Poya marks arrival of Sri Maha Bodhi sapling",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Unduvap-Poya-marks-arrival-of-Sri-Maha-Bodhi-sapling/108-357930",
+    "description": "Trincomalee train service upgraded",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Trincomalee-train-service-upgraded/110-357931",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1797990485.0
+    "time_ut": 1797996458.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-23 | `dailymirrorlk-cc7e952d` | Trincomalee train service upgraded | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-cc7e952d)
 - 2026-12-23 | `dailymirrorlk-6acfdb38` | Unduvap Poya marks arrival of Sri Maha Bodhi sapling | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-6acfdb38)
 - 2026-12-23 | `dailymirrorlk-26d73a80` | Sri Pada pilgrimage season begins today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-26d73a80)
 - 2026-12-23 | `dailymirrorlk-f1450c28` | Two minutes of silence for thousands lost to Tsunami | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-f1450c28)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-22 | `dailyftlk-6d58ce47` | Ceylinco Life donates 90th classroom in over two decades of support for rural education | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-6d58ce47)
 - 2026-12-22 | `dailyftlk-44a8d85b` | JKF sustains long-term partnership with CEA on Rumassala Nature Field Centre | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-44a8d85b)
 - 2026-12-22 | `dailyftlk-67eb5e12` | The Thinnai marks 10 years of hospitality with community outreach initiative | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-67eb5e12)
-- 2026-12-22 | `dailyftlk-ca1dbeda` | Melsta Hospitals expands CSR commitment to up-country with first major health camp for plantation families | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-22-dailyftlk-ca1dbeda)
 
 ---
 
