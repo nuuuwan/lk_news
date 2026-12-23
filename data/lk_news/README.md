@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_19:52:39-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_21:55:36-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,980** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**139,984** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-23-dailymirrorlk-6cd6a622",
-    "num": "dailymirrorlk-6cd6a622",
+    "doc_id": "2026-12-23-dailymirrorlk-7a69a773",
+    "num": "dailymirrorlk-7a69a773",
     "date_str": "2026-12-23",
-    "description": "LAUGFS Gas assures uninterrupted supply until January 31",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/LAUGFS-Gas-assures-uninterrupted-supply-until-January-31/108-357974",
+    "description": "Mahinda Rajapaksa hosts farewell dinner for outgoing Indian High Commissioner",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mahinda-Rajapaksa-hosts-farewell-dinner-for-outgoing-Indian-High-Commissioner/108-357978",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798032445.0
+    "time_ut": 1798041490.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-23 | `dailymirrorlk-7a69a773` | Mahinda Rajapaksa hosts farewell dinner for outgoing Indian High Commissioner | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-7a69a773)
+- 2026-12-23 | `dailymirrorlk-08586b13` | Rishini Weeraratne wins most influential print and digital media editor 2026 award for The Sun (Daily Mirror) | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-08586b13)
+- 2026-12-23 | `dailymirrorlk-a428d6cf` | Litro plans to release 800,000 gas cylinders by December 30 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-a428d6cf)
+- 2026-12-23 | `dailymirrorlk-f1fa8a19` | Special traffic plan in Colombo for Christmas, New Year celebrations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-f1fa8a19)
 - 2026-12-23 | `dailymirrorlk-6cd6a622` | LAUGFS Gas assures uninterrupted supply until January 31 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-6cd6a622)
 - 2026-12-23 | `dailymirrorlk-8182771c` | Sri Lanka hosts Asian, Oceanian Optimist Championship as UAE sailor makes history | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-8182771c)
 - 2026-12-23 | `dailymirrorlk-51686bd3` | Canadian High Commissioner praises anti-corruption drive in talks with Tilvin Silva | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-51686bd3)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-23 | `dailymirrorlk-ff70b072` | Sri Lanka–Rwanda visa waiver MoU: What has Sri Lanka actually gained? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-ff70b072)
 - 2026-12-23 | `dailymirrorlk-52bfb1ff` | Govt. to provide Rs. 72 billion in Samurdhi microfinance loans in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-52bfb1ff)
 - 2026-12-23 | `dailymirrorlk-8f4e2d6d` | Pakistani airstrike in Afghanistan kills 12, Taliban government says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-8f4e2d6d)
-- 2026-12-23 | `dailymirrorlk-ab9354d6` | Hollywood icon, actor and director Clint Eastwood dies aged 96 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-ab9354d6)
-- 2026-12-23 | `dailymirrorlk-5cd0edb4` | Smartwings arrives in Sri Lanka on charter flight | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-5cd0edb4)
-- 2026-12-23 | `dailymirrorlk-66a1ae75` | Western Province strengthens dominance in national economy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-66a1ae75)
-- 2026-12-23 | `dailymirrorlk-b8068be1` | Low-pressure system over Bay of Bengal to weaken gradually | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-b8068be1)
 
 ---
 

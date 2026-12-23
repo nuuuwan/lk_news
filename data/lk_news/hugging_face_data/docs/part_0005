@@ -154392,5 +154392,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798032445.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-f1fa8a19",
+    "num": "dailymirrorlk-f1fa8a19",
+    "date_str": "2026-12-23",
+    "description": "Special traffic plan in Colombo for Christmas, New Year celebrations",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Special-traffic-plan-in-Colombo-for-Christmas-New-Year-celebrations/108-357975",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798036009.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-a428d6cf",
+    "num": "dailymirrorlk-a428d6cf",
+    "date_str": "2026-12-23",
+    "description": "Litro plans to release 800,000 gas cylinders by December 30",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Litro-plans-to-release-800-000-gas-cylinders-by-December-30/108-357976",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798036096.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-08586b13",
+    "num": "dailymirrorlk-08586b13",
+    "date_str": "2026-12-23",
+    "description": "Rishini Weeraratne wins most influential print and digital media editor 2026 award for The Sun (Daily Mirror)",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rishini-Weeraratne-wins-most-influential-print-and-digital-media-editor-2026-award-for-The-Sun-Daily-Mirror/108-357977",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798041193.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-7a69a773",
+    "num": "dailymirrorlk-7a69a773",
+    "date_str": "2026-12-23",
+    "description": "Mahinda Rajapaksa hosts farewell dinner for outgoing Indian High Commissioner",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mahinda-Rajapaksa-hosts-farewell-dinner-for-outgoing-Indian-High-Commissioner/108-357978",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798041490.0
   }
 ]
