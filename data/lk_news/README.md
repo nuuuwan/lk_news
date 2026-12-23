@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_21:55:36-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--23_23:53:35-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**139,984** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,013** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-23**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-23-dailymirrorlk-7a69a773",
-    "num": "dailymirrorlk-7a69a773",
+    "doc_id": "2026-12-23-virakesarilk-7e27b25d",
+    "num": "virakesarilk-7e27b25d",
     "date_str": "2026-12-23",
-    "description": "Mahinda Rajapaksa hosts farewell dinner for outgoing Indian High Commissioner",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mahinda-Rajapaksa-hosts-farewell-dinner-for-outgoing-Indian-High-Commissioner/108-357978",
-    "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798041490.0
+    "description": "2027 \u0bae\u0bc1\u0ba4\u0bb2\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1 \u0bae\u0bbf\u0ba9\u0bcd\u0b9a\u0bbe\u0bb0\u0b95\u0bcd \u0b95\u0b9f\u0bcd\u0b9f\u0ba3\u0ba4\u0bcd \u0ba4\u0bbf\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd \u0bae\u0bc1\u0ba9\u0bcd\u0bae\u0bca\u0bb4\u0bbf\u0bb5\u0bc1 \u0b9a\u0bae\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0bbf\u0baa\u0bcd\u0baa\u0bc1",
+    "url_metadata": "https://www.virakesari.lk/article/271186",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798047600.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-23 | `virakesarilk-7e27b25d` | 2027 முதலாம் காலாண்டு மின்சாரக் கட்டணத் திருத்தம் முன்மொழிவு சமர்ப்பிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-7e27b25d)
+- 2026-12-23 | `virakesarilk-59d705a3` | எரிவாயு தட்டுப்பாட்டை நிவர்த்திக்க நாளாந்த விநியோகத்தை அதிகரிக்க லிட்ரோ நடவடிக்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-59d705a3)
 - 2026-12-23 | `dailymirrorlk-7a69a773` | Mahinda Rajapaksa hosts farewell dinner for outgoing Indian High Commissioner | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-7a69a773)
 - 2026-12-23 | `dailymirrorlk-08586b13` | Rishini Weeraratne wins most influential print and digital media editor 2026 award for The Sun (Daily Mirror) | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-08586b13)
 - 2026-12-23 | `dailymirrorlk-a428d6cf` | Litro plans to release 800,000 gas cylinders by December 30 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-a428d6cf)
 - 2026-12-23 | `dailymirrorlk-f1fa8a19` | Special traffic plan in Colombo for Christmas, New Year celebrations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-f1fa8a19)
 - 2026-12-23 | `dailymirrorlk-6cd6a622` | LAUGFS Gas assures uninterrupted supply until January 31 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-6cd6a622)
 - 2026-12-23 | `dailymirrorlk-8182771c` | Sri Lanka hosts Asian, Oceanian Optimist Championship as UAE sailor makes history | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-8182771c)
+- 2026-12-23 | `virakesarilk-893d4e55` | சட்டவிரோத சுற்றுலா வணிகங்கள் மற்றும் வீசா மீறல்களைக் கண்காணிக்க முத்தரப்பு கூட்டு நடவடிக்கை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-893d4e55)
+- 2026-12-23 | `virakesarilk-fff54463` | திருகோணமலை எண்ணெய்த் தாங்கிகள் புனரமைப்பில் குறிப்பிடத்தக்க முன்னேற்றம் இல்லை – இந்திய வெளியுறவுக்குழு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-fff54463)
+- 2026-12-23 | `virakesarilk-8e900eb9` | வனஜீவராசிகள் பாதுகாப்பு மற்றும் காலநிலை ஒத்துழைப்புக்காக இலங்கை – சிங்கப்பூர் சுற்றாடல் பங்காண்மையை முன்மொழிந்தார் சஜித் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-8e900eb9)
+- 2026-12-23 | `virakesarilk-3d63b432` | அடுத்த ஆண்டு புதிய அரசியலமைப்பு பணிகள் ஆரம்பம் - ஹர்ஷன நாணயக்கார! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-3d63b432)
 - 2026-12-23 | `dailymirrorlk-51686bd3` | Canadian High Commissioner praises anti-corruption drive in talks with Tilvin Silva | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-51686bd3)
+- 2026-12-23 | `virakesarilk-f7c23f75` | இங்கிலாந்து - வேல்ஸ் சட்டத்தரணிகள் சபைத் தலைவியுடன் இலங்கை சட்டத்தரணிகள் சங்கத் தலைவர் சந்திப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-f7c23f75)
+- 2026-12-23 | `virakesarilk-1356cf8a` | ஜனவரி 1 முதல் இ.போ.ச பேருந்துகளில் இசை மற்றும் தேவையற்ற சத்தங்களுக்குத் தடை - பிமல் ரத்நாயக்க! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-1356cf8a)
+- 2026-12-23 | `virakesarilk-960235d4` | உயர்தரப் பரீட்சைச் சான்றிதழ்களை இணையவழி ஊடாக மட்டுமே பெற முடியும் - பரீட்சைகள் திணைக்களம் அறிவிப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-960235d4)
 - 2026-12-23 | `dailymirrorlk-214bb860` | Lankem moves to double paint production with Koggala factory acquisition | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-214bb860)
+- 2026-12-23 | `virakesarilk-b5585c3e` | திட்டமிட்ட,இணைய குற்றங்களை தடுக்க பாகிஸ்தானுடன் கூட்டிணைந்த செயற்பாடு அமைச்சர் ஆனந்த விஜேபால, மொஹ்சின் நக்வி சந்திப்பில் இணக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-b5585c3e)
 - 2026-12-23 | `dailymirrorlk-3204ce49` | Why an Indian team bus cleaner was removed from duty after filming Gautam Gambhir sleeping | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-3204ce49)
-- 2026-12-23 | `dailymirrorlk-e21e9bd2` | Sri Lankan leopard cubs becoming ’a lot more active’ | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-e21e9bd2)
-- 2026-12-23 | `dailymirrorlk-ad33c68c` | Sri Lanka seeks balanced trade gains as India FTA renegotiations resume | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-ad33c68c)
-- 2026-12-23 | `dailymirrorlk-09debce5` | Schoolgirl, 11, finds ‘700,000-year-old mammoth fossil’ on UK beach | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-09debce5)
-- 2026-12-23 | `dailymirrorlk-cbb5dc5c` | Minister tells 20,000 Samurdhi staff to break free from political influence | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-cbb5dc5c)
-- 2026-12-23 | `dailymirrorlk-b0669a68` | Unduvap poya at Kelaniya temple | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-b0669a68)
-- 2026-12-23 | `dailymirrorlk-2edb8a09` | SLTB to stop playing music on buses | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-2edb8a09)
-- 2026-12-23 | `dailymirrorlk-a0aed2da` | Made in Pakistan... | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-a0aed2da)
-- 2026-12-23 | `dailymirrorlk-bc1e622d` | Consumer wins Rs. 85,000 after repeated repair failures | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-bc1e622d)
-- 2026-12-23 | `dailymirrorlk-ff70b072` | Sri Lanka–Rwanda visa waiver MoU: What has Sri Lanka actually gained? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-ff70b072)
-- 2026-12-23 | `dailymirrorlk-52bfb1ff` | Govt. to provide Rs. 72 billion in Samurdhi microfinance loans in 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-52bfb1ff)
-- 2026-12-23 | `dailymirrorlk-8f4e2d6d` | Pakistani airstrike in Afghanistan kills 12, Taliban government says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-8f4e2d6d)
+- 2026-12-23 | `virakesarilk-a4a558df` | நடிகர் விஜய் சேதுபதியின் 'ஸ்லம்டாக் 33 டெம்பிள் ரோடு' படத்தின் அப்டேட் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-a4a558df)
 
 ---
 
