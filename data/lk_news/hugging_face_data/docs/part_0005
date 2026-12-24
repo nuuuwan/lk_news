@@ -155481,5 +155481,49 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1798114380.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-7a67fd87",
+    "num": "dailymirrorlk-7a67fd87",
+    "date_str": "2026-12-24",
+    "description": "Rs. 45 million property linked to \u2018Badowita Asanka\u2019 frozen",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Rs-45-million-property-linked-to-Badowita-Asanka-frozen/108-358020",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798115360.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-bfaff082",
+    "num": "dailymirrorlk-bfaff082",
+    "date_str": "2026-12-24",
+    "description": "Ranil strongly backed proposed India-Sri Lanka land bridge, says Tharoor",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Ranil-strongly-backed-proposed-India-Sri-Lanka-land-bridge-says-Tharoor/108-358021",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798116504.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-209a173b",
+    "num": "dailymirrorlk-209a173b",
+    "date_str": "2026-12-24",
+    "description": "Government denies discussions on proposed India\u2013Sri Lanka land bridge",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-denies-discussions-on-proposed-IndiaSri-Lanka-land-bridge/108-358022",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798116544.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-5e135b43",
+    "num": "dailymirrorlk-5e135b43",
+    "date_str": "2026-12-24",
+    "description": "CSE trading activity improves as market tests key psychological levels",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-trading-activity-improves-as-market-tests-key-psychological-levels/108-358023",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798116950.0
   }
 ]

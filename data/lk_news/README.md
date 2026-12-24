@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_17:53:53-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_19:55:05-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,079** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,083** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-virakesarilk-935fd61a",
-    "num": "virakesarilk-935fd61a",
+    "doc_id": "2026-12-24-dailymirrorlk-5e135b43",
+    "num": "dailymirrorlk-5e135b43",
     "date_str": "2026-12-24",
-    "description": "\u0baa\u0bb2\u0bcd\u0b95\u0bb2\u0bc8\u0b95\u0bcd\u0b95\u0bb4\u0b95 \u0bae\u0bbe\u0ba3\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b87\u0bb2\u0bb5\u0b9a \u0bae\u0bc2\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bcd\u0b95\u0ba3\u0bcd\u0ba3\u0bbe\u0b9f\u0bbf \u0bb5\u0bb4\u0b99\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0ba4\u0bbf\u0b9f\u0bcd\u0b9f\u0bae\u0bcd \u0bb5\u0bbf\u0bb0\u0bbf\u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bae\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/271287",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798114380.0
+    "description": "CSE trading activity improves as market tests key psychological levels",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-trading-activity-improves-as-market-tests-key-psychological-levels/108-358023",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798116950.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-24 | `dailymirrorlk-5e135b43` | CSE trading activity improves as market tests key psychological levels | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-5e135b43)
+- 2026-12-24 | `dailymirrorlk-209a173b` | Government denies discussions on proposed India–Sri Lanka land bridge | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-209a173b)
+- 2026-12-24 | `dailymirrorlk-bfaff082` | Ranil strongly backed proposed India-Sri Lanka land bridge, says Tharoor | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-bfaff082)
+- 2026-12-24 | `dailymirrorlk-7a67fd87` | Rs. 45 million property linked to ‘Badowita Asanka’ frozen | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-7a67fd87)
 - 2026-12-24 | `virakesarilk-935fd61a` | பல்கலைக்கழக மாணவர்களுக்கு இலவச மூக்குக்கண்ணாடி வழங்கும் திட்டம் விரிவாக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-935fd61a)
 - 2026-12-24 | `virakesarilk-cd8c04ad` | இந்திய குடியரசு தின விழாவில் பங்கேற்க ஜனாதிபதி அநுரவுக்கு அழைப்பு ; திருமாவளவன் எதிர்ப்பு மனு கையளிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-cd8c04ad)
 - 2026-12-24 | `virakesarilk-9e47158d` | பண்டிகைக் காலப் பேருந்து பயணிகளைச் சுரண்டும் வர்த்தகர்களுக்கு எதிராக நுகர்வோர் அதிகார சபை விசேட சுற்றிவளைப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-9e47158d)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-24 | `virakesarilk-7db8813f` | நுவரெலியா உட்பட மத்திய மலைநாட்டின் ஏனைய பகுதிகளுக்குப் பயணிப்போர் விழிப்புடன் இருக்குமாறு அறிவுறுத்தல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-7db8813f)
 - 2026-12-24 | `virakesarilk-f3225e69` | இஞ்சி வெல்லம்' படத்திற்காக ஏ.ஆர். ரஹ்மானின் குரலில் வெளியான 'குக்கூ' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-f3225e69)
 - 2026-12-24 | `virakesarilk-a0645eaf` | நடிகர் ஜானி நடிக்கும் 'ரேணிகுண்டா 2' திரைப்படத்தின் முன்னோட்டம் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-a0645eaf)
-- 2026-12-24 | `virakesarilk-62021e56` | செம்மணி எலும்புக்கூடுகள் மற்றும் மரபணுப் பரிசோதனை முடிவுகளைக் கண்டறிய உதவுமாறு பிரித்தானியாவிடம் தமிழ் அரசுக் கட்சி கோரிக்கை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-62021e56)
-- 2026-12-24 | `virakesarilk-4b23459d` | அளுத்கமையில் ரயில் மோதி ஒருவர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-4b23459d)
-- 2026-12-24 | `virakesarilk-623a0e48` | பாகிஸ்தானில் தற்கொலை குண்டுத்தாக்குதல் ; 13 பேர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-623a0e48)
-- 2026-12-24 | `dailymirrorlk-7c47585b` | DMT sets January 31 deadline to collect number plates | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-7c47585b)
 
 ---
 
