@@ -154461,6 +154461,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-28775016",
+    "num": "dailymirrorlk-28775016",
+    "date_str": "2026-12-23",
+    "description": "Christmas shopping in Colombo",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Christmas-shopping-in-Colombo/110-357966",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798019712.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-23-virakesarilk-ab7f7409",
     "num": "virakesarilk-ab7f7409",
     "date_str": "2026-12-23",
@@ -155173,5 +155184,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798099763.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-9e86a262",
+    "num": "dailymirrorlk-9e86a262",
+    "date_str": "2026-12-24",
+    "description": "Indonesia marks 400th birth anniversary of Sheikh Yusuf with Colombo documentary screening",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Indonesia-marks-400th-birth-anniversary-of-Sheikh-Yusuf-with-Colombo-documentary-screening/108-358016",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798103506.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-7c47585b",
+    "num": "dailymirrorlk-7c47585b",
+    "date_str": "2026-12-24",
+    "description": "DMT sets January 31 deadline to collect number plates",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/DMT-sets-January-31-deadline-to-collect-number-plates/108-358017",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798104320.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-42888558",
+    "num": "dailymirrorlk-42888558",
+    "date_str": "2026-12-24",
+    "description": "Opposition MPs submit written complaint to IPU, CPA  against Speaker",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Opposition-MPs-submit-written-complaint-to-IPU-CPA-against-Speaker/108-358018",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798106415.0
   }
 ]

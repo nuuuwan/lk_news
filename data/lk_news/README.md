@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_13:53:40-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_15:52:42-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,051** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,055** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-dailymirrorlk-69fe7d91",
-    "num": "dailymirrorlk-69fe7d91",
+    "doc_id": "2026-12-24-dailymirrorlk-42888558",
+    "num": "dailymirrorlk-42888558",
     "date_str": "2026-12-24",
-    "description": "Sri Lanka, Rwanda discuss strengthening bilateral relations",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Rwanda-discuss-strengthening-bilateral-relations/108-358015",
+    "description": "Opposition MPs submit written complaint to IPU, CPA  against Speaker",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Opposition-MPs-submit-written-complaint-to-IPU-CPA-against-Speaker/108-358018",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798099763.0
+    "time_ut": 1798106415.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-24 | `dailymirrorlk-42888558` | Opposition MPs submit written complaint to IPU, CPA  against Speaker | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-42888558)
+- 2026-12-24 | `dailymirrorlk-7c47585b` | DMT sets January 31 deadline to collect number plates | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-7c47585b)
+- 2026-12-24 | `dailymirrorlk-9e86a262` | Indonesia marks 400th birth anniversary of Sheikh Yusuf with Colombo documentary screening | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-9e86a262)
 - 2026-12-24 | `dailymirrorlk-69fe7d91` | Sri Lanka, Rwanda discuss strengthening bilateral relations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-69fe7d91)
 - 2026-12-24 | `dailymirrorlk-ed52f924` | 10 kg of cocaine bound for Sri lanka seized in Tamil Nadu, one detained | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-ed52f924)
 - 2026-12-24 | `dailymirrorlk-79548e43` | US and China agree to extend trade truce by six months | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-79548e43)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-24 | `dailymirrorlk-fac54dfb` | Bribery Commission complaint over alleged GMOA office at Health Ministry | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-fac54dfb)
 - 2026-12-24 | `dailymirrorlk-702b8e1e` | RTI Commission orders CC to reveal members’ votes on rejected AG nominee | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-702b8e1e)
 - 2026-12-24 | `dailymirrorlk-33527227` | Vegetable prices to remain high until early next year: Traders | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-33527227)
-- 2026-12-24 | `dailymirrorlk-a218f212` | BOI touts cost advantage but admits investment bottlenecks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-a218f212)
-- 2026-12-24 | `dailymirrorlk-871c7385` | Disability rights law amendments open for public views: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-871c7385)
-- 2026-12-24 | `dailymirrorlk-e5b5bcb2` | Public servants instructed to begin 2027 with special programme | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-e5b5bcb2)
 
 ---
 
