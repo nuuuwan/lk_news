@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_21:52:49-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_23:52:32-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,085** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,086** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-dailymirrorlk-f15fe035",
-    "num": "dailymirrorlk-f15fe035",
+    "doc_id": "2026-12-24-dailymirrorlk-70f20dde",
+    "num": "dailymirrorlk-70f20dde",
     "date_str": "2026-12-24",
-    "description": "Foreign Minister Vijitha Herath concludes official visit to Rwanda",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Foreign-Minister-Vijitha-Herath-concludes-official-visit-to-Rwanda/108-358025",
+    "description": "Bombing at funeral in northwest Pakistan kills at least 19",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bombing-at-funeral-in-northwest-Pakistan-kills-at-least-19/108-358026",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798127544.0
+    "time_ut": 1798130758.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-24 | `dailymirrorlk-70f20dde` | Bombing at funeral in northwest Pakistan kills at least 19 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-70f20dde)
 - 2026-12-24 | `dailymirrorlk-f15fe035` | Foreign Minister Vijitha Herath concludes official visit to Rwanda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-f15fe035)
 - 2026-12-24 | `dailymirrorlk-79cfa747` | No discussion on ETCA with India: Nalinda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-79cfa747)
 - 2026-12-24 | `dailymirrorlk-5e135b43` | CSE trading activity improves as market tests key psychological levels | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-5e135b43)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-24 | `virakesarilk-a13a6b0f` | இயக்குநர் சேரன் வெளியிட்ட 'பிரம்ம ராட்சசன்' படத்தின் ஃபர்ஸ்ட் லுக் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-a13a6b0f)
 - 2026-12-24 | `virakesarilk-11c6982c` | நடிகர் தர்ஷன் நடிக்கும் 'தேடல்' படத்தின் படப்பிடிப்புத் தொடக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-11c6982c)
 - 2026-12-24 | `dailymirrorlk-42888558` | Opposition MPs submit written complaint to IPU, CPA  against Speaker | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-42888558)
-- 2026-12-24 | `virakesarilk-7db8813f` | நுவரெலியா உட்பட மத்திய மலைநாட்டின் ஏனைய பகுதிகளுக்குப் பயணிப்போர் விழிப்புடன் இருக்குமாறு அறிவுறுத்தல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-7db8813f)
 
 ---
 

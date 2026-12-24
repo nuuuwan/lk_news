@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-24 21:51:45",
-  "n_docs": 140085,
+  "time_updated": "2026-12-24 23:51:50",
+  "n_docs": 140086,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140085,
+  "n_docs_with_text": 140086,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-24",
-  "dataset_size": 2164034729,
+  "dataset_size": 2164057391,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-dailymirrorlk-f15fe035",
-    "num": "dailymirrorlk-f15fe035",
+    "doc_id": "2026-12-24-dailymirrorlk-70f20dde",
+    "num": "dailymirrorlk-70f20dde",
     "date_str": "2026-12-24",
-    "description": "Foreign Minister Vijitha Herath concludes official visit to Rwanda",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Foreign-Minister-Vijitha-Herath-concludes-official-visit-to-Rwanda/108-358025",
+    "description": "Bombing at funeral in northwest Pakistan kills at least 19",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bombing-at-funeral-in-northwest-Pakistan-kills-at-least-19/108-358026",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798127544.0
+    "time_ut": 1798130758.0
   }
 }
