@@ -154898,5 +154898,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1798069537.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-5a5d4b58",
+    "num": "dailymirrorlk-5a5d4b58",
+    "date_str": "2026-12-24",
+    "description": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-day-Christmas-ceasefire-between-Ukraine-and-Russia-begins/108-357980",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798075567.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-384094ea",
+    "num": "dailymirrorlk-384094ea",
+    "date_str": "2026-12-24",
+    "description": "Man stabbed to death inside Borella warehouse",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Man-stabbed-to-death-inside-Borella-warehouse/108-357981",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798075769.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-60bbc8a3",
+    "num": "dailymirrorlk-60bbc8a3",
+    "date_str": "2026-12-24",
+    "description": "Sri Lanka discovers new scorpion species after 128 years",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-discovers-new-scorpion-species-after-128-years/108-357982",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798076112.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-0141236f",
+    "num": "dailymirrorlk-0141236f",
+    "date_str": "2026-12-24",
+    "description": "UN names caretaker secretary-general after failing to agree on permanent leader for first time",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/UN-names-caretaker-secretary-general-after-failing-to-agree-on-permanent-leader-for-first-time/108-357983",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798076678.0
   }
 ]
