@@ -154975,5 +154975,115 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798085425.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-a218f212",
+    "num": "dailymirrorlk-a218f212",
+    "date_str": "2026-12-24",
+    "description": "BOI touts cost advantage but admits investment bottlenecks",
+    "url_metadata": "https://www.dailymirror.lk/top-story/BOI-touts-cost-advantage-but-admits-investment-bottlenecks/155-357988",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798086898.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-33527227",
+    "num": "dailymirrorlk-33527227",
+    "date_str": "2026-12-24",
+    "description": "Vegetable prices to remain high until early next year: Traders",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Vegetable-prices-to-remain-high-until-early-next-year-Traders/108-357989",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798087147.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-702b8e1e",
+    "num": "dailymirrorlk-702b8e1e",
+    "date_str": "2026-12-24",
+    "description": "RTI Commission orders CC to reveal members\u2019 votes on rejected AG nominee",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/RTI-Commission-orders-CC-to-reveal-members-votes-on-rejected-AG-nominee/108-357990",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798087553.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-fac54dfb",
+    "num": "dailymirrorlk-fac54dfb",
+    "date_str": "2026-12-24",
+    "description": "Bribery Commission complaint over alleged GMOA office at Health Ministry",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bribery-Commission-complaint-over-alleged-GMOA-office-at-Health-Ministry/108-357991",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798088755.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-6f8ef8e5",
+    "num": "dailymirrorlk-6f8ef8e5",
+    "date_str": "2026-12-24",
+    "description": "India eye 2-0 lead as Sri Lanka seek comeback in Cuttack",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/India-eye-2-0-lead-as-Sri-Lanka-seek-comeback-in-Cuttack/108-357992",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798089219.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-e142b540",
+    "num": "dailymirrorlk-e142b540",
+    "date_str": "2026-12-24",
+    "description": "SLBFE urged to improve services and end politically motivated appointments",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SLBFE-urged-to-improve-services-and-end-politically-motivated-appointments/108-357993",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798089576.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-24b598c9",
+    "num": "dailymirrorlk-24b598c9",
+    "date_str": "2026-12-24",
+    "description": "Three-wheeler driver dies after being shot by motorcycle gunmen",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Three-wheeler-driver-dies-after-being-shot-by-motorcycle-gunmen/108-357997",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798090917.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-5cb0a0ec",
+    "num": "dailymirrorlk-5cb0a0ec",
+    "date_str": "2026-12-24",
+    "description": "President reshuffles responsibilities of 13 ministries",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-reshuffles-responsibilities-of-13-ministries/108-358000",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798091286.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-8cb79651",
+    "num": "dailymirrorlk-8cb79651",
+    "date_str": "2026-12-24",
+    "description": "Suspect arrested in Seeduwa with heroin, ice and 700 narcotic pills",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Suspect-arrested-in-Seeduwa-with-heroin-ice-and-700-narcotic-pills/108-358002",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798092047.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-2c56f12c",
+    "num": "dailymirrorlk-2c56f12c",
+    "date_str": "2026-12-24",
+    "description": "Let\u2019s have positive hope rather than doubt: Sajith",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Lets-have-positive-hope-rather-than-doubt-Sajith/108-358005",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798092188.0
   }
 ]
