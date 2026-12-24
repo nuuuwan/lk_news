@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_07:54:46-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_09:56:11-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,030** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,033** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-dailymirrorlk-0141236f",
-    "num": "dailymirrorlk-0141236f",
+    "doc_id": "2026-12-24-dailymirrorlk-871c7385",
+    "num": "dailymirrorlk-871c7385",
     "date_str": "2026-12-24",
-    "description": "UN names caretaker secretary-general after failing to agree on permanent leader for first time",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/UN-names-caretaker-secretary-general-after-failing-to-agree-on-permanent-leader-for-first-time/108-357983",
+    "description": "Disability rights law amendments open for public views: Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Disability-rights-law-amendments-open-for-public-views-Minister/108-357986",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798076678.0
+    "time_ut": 1798085425.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-24 | `dailymirrorlk-871c7385` | Disability rights law amendments open for public views: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-871c7385)
+- 2026-12-24 | `dailymirrorlk-e5b5bcb2` | Public servants instructed to begin 2027 with special programme | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-e5b5bcb2)
+- 2026-12-24 | `dailymirrorlk-22bc13cc` | Supermoon lights up Jaffna sky | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-22bc13cc)
 - 2026-12-24 | `dailymirrorlk-0141236f` | UN names caretaker secretary-general after failing to agree on permanent leader for first time | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-0141236f)
 - 2026-12-24 | `dailymirrorlk-60bbc8a3` | Sri Lanka discovers new scorpion species after 128 years | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-60bbc8a3)
 - 2026-12-24 | `dailymirrorlk-384094ea` | Man stabbed to death inside Borella warehouse | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-384094ea)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-24 | `dailyftlk-a99d3489` | Homecoming for new era: Arindam Bagchi and promise of expanding India–Sri Lanka ties | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-a99d3489)
 - 2026-12-24 | `dailyftlk-1dee4e90` | From ‘blame the driver’ culture to accountable Safe System | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-1dee4e90)
 - 2026-12-24 | `dailyftlk-167fdefe` | Clean hands are not enough! 2027 – AKD Presidency at its midpoint | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-167fdefe)
-- 2026-12-23 | `virakesarilk-7e27b25d` | 2027 முதலாம் காலாண்டு மின்சாரக் கட்டணத் திருத்தம் முன்மொழிவு சமர்ப்பிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-7e27b25d)
-- 2026-12-23 | `virakesarilk-59d705a3` | எரிவாயு தட்டுப்பாட்டை நிவர்த்திக்க நாளாந்த விநியோகத்தை அதிகரிக்க லிட்ரோ நடவடிக்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-59d705a3)
-- 2026-12-23 | `dailymirrorlk-7a69a773` | Mahinda Rajapaksa hosts farewell dinner for outgoing Indian High Commissioner | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-7a69a773)
 
 ---
 

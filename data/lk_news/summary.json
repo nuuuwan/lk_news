@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-24 07:54:02",
-  "n_docs": 140030,
+  "time_updated": "2026-12-24 09:55:20",
+  "n_docs": 140033,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140030,
+  "n_docs_with_text": 140033,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-24",
-  "dataset_size": 2163232057,
+  "dataset_size": 2163274688,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "en",
-    "si",
-    "ta"
+    "ta",
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-dailymirrorlk-0141236f",
-    "num": "dailymirrorlk-0141236f",
+    "doc_id": "2026-12-24-dailymirrorlk-871c7385",
+    "num": "dailymirrorlk-871c7385",
     "date_str": "2026-12-24",
-    "description": "UN names caretaker secretary-general after failing to agree on permanent leader for first time",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/UN-names-caretaker-secretary-general-after-failing-to-agree-on-permanent-leader-for-first-time/108-357983",
+    "description": "Disability rights law amendments open for public views: Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Disability-rights-law-amendments-open-for-public-views-Minister/108-357986",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798076678.0
+    "time_ut": 1798085425.0
   }
 }

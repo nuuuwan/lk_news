@@ -154942,5 +154942,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798076678.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-22bc13cc",
+    "num": "dailymirrorlk-22bc13cc",
+    "date_str": "2026-12-24",
+    "description": "Supermoon lights up Jaffna sky",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Supermoon-lights-up-Jaffna-sky/110-357984",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798082009.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-e5b5bcb2",
+    "num": "dailymirrorlk-e5b5bcb2",
+    "date_str": "2026-12-24",
+    "description": "Public servants instructed to begin 2027 with special programme",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Public-servants-instructed-to-begin-2027-with-special-programme/108-357985",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798083502.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailymirrorlk-871c7385",
+    "num": "dailymirrorlk-871c7385",
+    "date_str": "2026-12-24",
+    "description": "Disability rights law amendments open for public views: Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Disability-rights-law-amendments-open-for-public-views-Minister/108-357986",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798085425.0
   }
 ]
