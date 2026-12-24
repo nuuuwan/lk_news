@@ -154810,5 +154810,93 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1798063523.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-afed57cd",
+    "num": "dailyftlk-afed57cd",
+    "date_str": "2026-12-24",
+    "description": "Colombo hosts 2nd Made in Pakistan Expo and Forum",
+    "url_metadata": "https://www.ft.lk/business/Colombo-hosts-2nd-Made-in-Pakistan-Expo-and-Forum/34-801961",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798067499.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-2a68c90a",
+    "num": "dailyftlk-2a68c90a",
+    "date_str": "2026-12-24",
+    "description": "NEF 2027: Taking Northern products global",
+    "url_metadata": "https://www.ft.lk/business/NEF-2027-Taking-Northern-products-global/34-801962",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798067855.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-b0c618c9",
+    "num": "dailyftlk-b0c618c9",
+    "date_str": "2026-12-24",
+    "description": "LAUGFS Gas confirms sufficient LPG supplies",
+    "url_metadata": "https://www.ft.lk/business/LAUGFS-Gas-confirms-sufficient-LPG-supplies/34-801963",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798067894.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-c841a29b",
+    "num": "dailyftlk-c841a29b",
+    "date_str": "2026-12-24",
+    "description": "Sri Lanka and Nepal deepen ties with strategic business partnership",
+    "url_metadata": "https://www.ft.lk/business/Sri-Lanka-and-Nepal-deepen-ties-with-strategic-business-partnership/34-801964",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798068460.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-b9a20469",
+    "num": "dailyftlk-b9a20469",
+    "date_str": "2026-12-24",
+    "description": "RR Construction gets  Rs. 669 m contract for  restoration of selected  road sections",
+    "url_metadata": "https://www.ft.lk/business/RR-Construction-gets-Rs-669-m-contract-for-restoration-of-selected-road-sections/34-801965",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798069157.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-dc16c9c7",
+    "num": "dailyftlk-dc16c9c7",
+    "date_str": "2026-12-24",
+    "description": "Thilan upbeat on new India-SL trade deal",
+    "url_metadata": "https://www.ft.lk/business/Thilan-upbeat-on-new-India-SL-trade-deal/34-801966",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798069256.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-c0936eff",
+    "num": "dailyftlk-c0936eff",
+    "date_str": "2026-12-24",
+    "description": "NMSJ says steps must be taken to further safeguard independence of RTI Commission",
+    "url_metadata": "https://www.ft.lk/news/NMSJ-says-steps-must-be-taken-to-further-safeguard-independence-of-RTI-Commission/56-801967",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798069509.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-24-dailyftlk-dacf91cf",
+    "num": "dailyftlk-dacf91cf",
+    "date_str": "2026-12-24",
+    "description": "CEJ seeks to scrap 350 MW Sahasdhanavi LNG power deal",
+    "url_metadata": "https://www.ft.lk/news/CEJ-seeks-to-scrap-350-MW-Sahasdhanavi-LNG-power-deal/56-801968",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798069537.0
   }
 ]

@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_03:52:14-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_06:04:05-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,018** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,026** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-dailyftlk-f70dbb77",
-    "num": "dailyftlk-f70dbb77",
+    "doc_id": "2026-12-24-dailyftlk-dacf91cf",
+    "num": "dailyftlk-dacf91cf",
     "date_str": "2026-12-24",
-    "description": "Hamilton Reserve Bank affair and multi-party economic crisis",
-    "url_metadata": "https://www.ft.lk/columns/Hamilton-Reserve-Bank-affair-and-multi-party-economic-crisis/4-801945",
+    "description": "CEJ seeks to scrap 350 MW Sahasdhanavi LNG power deal",
+    "url_metadata": "https://www.ft.lk/news/CEJ-seeks-to-scrap-350-MW-Sahasdhanavi-LNG-power-deal/56-801968",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1798063523.0
+    "time_ut": 1798069537.0
 }
 ```
 
@@ -41,6 +41,14 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-24 | `dailyftlk-dacf91cf` | CEJ seeks to scrap 350 MW Sahasdhanavi LNG power deal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-dacf91cf)
+- 2026-12-24 | `dailyftlk-c0936eff` | NMSJ says steps must be taken to further safeguard independence of RTI Commission | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-c0936eff)
+- 2026-12-24 | `dailyftlk-dc16c9c7` | Thilan upbeat on new India-SL trade deal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-dc16c9c7)
+- 2026-12-24 | `dailyftlk-b9a20469` | RR Construction gets  Rs. 669 m contract for  restoration of selected  road sections | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-b9a20469)
+- 2026-12-24 | `dailyftlk-c841a29b` | Sri Lanka and Nepal deepen ties with strategic business partnership | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-c841a29b)
+- 2026-12-24 | `dailyftlk-b0c618c9` | LAUGFS Gas confirms sufficient LPG supplies | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-b0c618c9)
+- 2026-12-24 | `dailyftlk-2a68c90a` | NEF 2027: Taking Northern products global | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-2a68c90a)
+- 2026-12-24 | `dailyftlk-afed57cd` | Colombo hosts 2nd Made in Pakistan Expo and Forum | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-afed57cd)
 - 2026-12-24 | `dailyftlk-f70dbb77` | Hamilton Reserve Bank affair and multi-party economic crisis | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-f70dbb77)
 - 2026-12-24 | `dailyftlk-31e80a4e` | Our Elephant in the room – Why we depart after learning | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-31e80a4e)
 - 2026-12-24 | `dailyftlk-a99d3489` | Homecoming for new era: Arindam Bagchi and promise of expanding India–Sri Lanka ties | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-a99d3489)
@@ -53,14 +61,6 @@ A collection of lk_news documents.
 - 2026-12-23 | `dailymirrorlk-a428d6cf` | Litro plans to release 800,000 gas cylinders by December 30 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-a428d6cf)
 - 2026-12-23 | `dailymirrorlk-f1fa8a19` | Special traffic plan in Colombo for Christmas, New Year celebrations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-f1fa8a19)
 - 2026-12-23 | `dailymirrorlk-6cd6a622` | LAUGFS Gas assures uninterrupted supply until January 31 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-6cd6a622)
-- 2026-12-23 | `dailymirrorlk-8182771c` | Sri Lanka hosts Asian, Oceanian Optimist Championship as UAE sailor makes history | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-8182771c)
-- 2026-12-23 | `virakesarilk-893d4e55` | சட்டவிரோத சுற்றுலா வணிகங்கள் மற்றும் வீசா மீறல்களைக் கண்காணிக்க முத்தரப்பு கூட்டு நடவடிக்கை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-893d4e55)
-- 2026-12-23 | `virakesarilk-fff54463` | திருகோணமலை எண்ணெய்த் தாங்கிகள் புனரமைப்பில் குறிப்பிடத்தக்க முன்னேற்றம் இல்லை – இந்திய வெளியுறவுக்குழு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-fff54463)
-- 2026-12-23 | `virakesarilk-8e900eb9` | வனஜீவராசிகள் பாதுகாப்பு மற்றும் காலநிலை ஒத்துழைப்புக்காக இலங்கை – சிங்கப்பூர் சுற்றாடல் பங்காண்மையை முன்மொழிந்தார் சஜித் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-8e900eb9)
-- 2026-12-23 | `virakesarilk-3d63b432` | அடுத்த ஆண்டு புதிய அரசியலமைப்பு பணிகள் ஆரம்பம் - ஹர்ஷன நாணயக்கார! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-3d63b432)
-- 2026-12-23 | `dailymirrorlk-51686bd3` | Canadian High Commissioner praises anti-corruption drive in talks with Tilvin Silva | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-dailymirrorlk-51686bd3)
-- 2026-12-23 | `virakesarilk-f7c23f75` | இங்கிலாந்து - வேல்ஸ் சட்டத்தரணிகள் சபைத் தலைவியுடன் இலங்கை சட்டத்தரணிகள் சங்கத் தலைவர் சந்திப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-f7c23f75)
-- 2026-12-23 | `virakesarilk-1356cf8a` | ஜனவரி 1 முதல் இ.போ.ச பேருந்துகளில் இசை மற்றும் தேவையற்ற சத்தங்களுக்குத் தடை - பிமல் ரத்நாயக்க! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-23-virakesarilk-1356cf8a)
 
 ---
 
