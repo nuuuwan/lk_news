@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_11:56:36-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_13:53:40-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,043** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,051** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-dailymirrorlk-2c56f12c",
-    "num": "dailymirrorlk-2c56f12c",
+    "doc_id": "2026-12-24-dailymirrorlk-69fe7d91",
+    "num": "dailymirrorlk-69fe7d91",
     "date_str": "2026-12-24",
-    "description": "Let\u2019s have positive hope rather than doubt: Sajith",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Lets-have-positive-hope-rather-than-doubt-Sajith/108-358005",
+    "description": "Sri Lanka, Rwanda discuss strengthening bilateral relations",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Rwanda-discuss-strengthening-bilateral-relations/108-358015",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798092188.0
+    "time_ut": 1798099763.0
 }
 ```
 
@@ -41,10 +41,18 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-24 | `dailymirrorlk-69fe7d91` | Sri Lanka, Rwanda discuss strengthening bilateral relations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-69fe7d91)
+- 2026-12-24 | `dailymirrorlk-ed52f924` | 10 kg of cocaine bound for Sri lanka seized in Tamil Nadu, one detained | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-ed52f924)
+- 2026-12-24 | `dailymirrorlk-79548e43` | US and China agree to extend trade truce by six months | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-79548e43)
+- 2026-12-24 | `dailymirrorlk-ae40b237` | India–Sri Lanka bridge could boost Sri Lanka’s economy: Opposition MP | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-ae40b237)
+- 2026-12-24 | `dailymirrorlk-a3a7ac99` | Evening thunderstorms expected in several areas today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-a3a7ac99)
 - 2026-12-24 | `dailymirrorlk-2c56f12c` | Let’s have positive hope rather than doubt: Sajith | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-2c56f12c)
 - 2026-12-24 | `dailymirrorlk-8cb79651` | Suspect arrested in Seeduwa with heroin, ice and 700 narcotic pills | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-8cb79651)
 - 2026-12-24 | `dailymirrorlk-5cb0a0ec` | President reshuffles responsibilities of 13 ministries | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-5cb0a0ec)
+- 2026-12-24 | `dailymirrorlk-398e18b0` | Why education without discipline fails society | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-398e18b0)
 - 2026-12-24 | `dailymirrorlk-24b598c9` | Three-wheeler driver dies after being shot by motorcycle gunmen | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-24b598c9)
+- 2026-12-24 | `dailymirrorlk-58ebee04` | Debt, Delivery, and 2029:  The Tests Ahead for the NPP | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-58ebee04)
+- 2026-12-24 | `dailymirrorlk-d7da6ac4` | Rs. 4.26 Billion on Drones: Is This the Right Priority? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-d7da6ac4)
 - 2026-12-24 | `dailymirrorlk-e142b540` | SLBFE urged to improve services and end politically motivated appointments | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-e142b540)
 - 2026-12-24 | `dailymirrorlk-6f8ef8e5` | India eye 2-0 lead as Sri Lanka seek comeback in Cuttack | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-6f8ef8e5)
 - 2026-12-24 | `dailymirrorlk-fac54dfb` | Bribery Commission complaint over alleged GMOA office at Health Ministry | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-fac54dfb)
@@ -53,14 +61,6 @@ A collection of lk_news documents.
 - 2026-12-24 | `dailymirrorlk-a218f212` | BOI touts cost advantage but admits investment bottlenecks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-a218f212)
 - 2026-12-24 | `dailymirrorlk-871c7385` | Disability rights law amendments open for public views: Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-871c7385)
 - 2026-12-24 | `dailymirrorlk-e5b5bcb2` | Public servants instructed to begin 2027 with special programme | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-e5b5bcb2)
-- 2026-12-24 | `dailymirrorlk-22bc13cc` | Supermoon lights up Jaffna sky | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-22bc13cc)
-- 2026-12-24 | `dailymirrorlk-0141236f` | UN names caretaker secretary-general after failing to agree on permanent leader for first time | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-0141236f)
-- 2026-12-24 | `dailymirrorlk-60bbc8a3` | Sri Lanka discovers new scorpion species after 128 years | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-60bbc8a3)
-- 2026-12-24 | `dailymirrorlk-384094ea` | Man stabbed to death inside Borella warehouse | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-384094ea)
-- 2026-12-24 | `dailymirrorlk-5a5d4b58` | Two-day Christmas ceasefire between Ukraine and Russia begins | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-5a5d4b58)
-- 2026-12-24 | `dailyftlk-dacf91cf` | CEJ seeks to scrap 350 MW Sahasdhanavi LNG power deal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-dacf91cf)
-- 2026-12-24 | `dailyftlk-c0936eff` | NMSJ says steps must be taken to further safeguard independence of RTI Commission | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-c0936eff)
-- 2026-12-24 | `dailyftlk-dc16c9c7` | Thilan upbeat on new India-SL trade deal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailyftlk-dc16c9c7)
 
 ---
 
