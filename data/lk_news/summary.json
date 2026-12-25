@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-25 09:51:49",
-  "n_docs": 140103,
+  "time_updated": "2026-12-25 11:56:41",
+  "n_docs": 140107,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140103,
+  "n_docs_with_text": 140107,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-25",
-  "dataset_size": 2164320717,
+  "dataset_size": 2164338030,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "si",
+    "en",
     "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-25-dailymirrorlk-bf779738",
-    "num": "dailymirrorlk-bf779738",
+    "doc_id": "2026-12-25-dailymirrorlk-ae9dbe7a",
+    "num": "dailymirrorlk-ae9dbe7a",
     "date_str": "2026-12-25",
-    "description": "22-year-old arrested over Sahaspura warehouse murder",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/22-year-old-arrested-over-Sahaspura-warehouse-murder/108-358036",
+    "description": "Pope prays for \u2019peace of Christmas\u2019 as Ukraine and Russia truce holds",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Pope-prays-for-peace-of-Christmas-as-Ukraine-and-Russia-truce-holds/108-358040",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798171345.0
+    "time_ut": 1798176961.0
   }
 }

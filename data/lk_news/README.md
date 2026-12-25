@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_09:52:32-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_11:57:25-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,103** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,107** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-25-dailymirrorlk-bf779738",
-    "num": "dailymirrorlk-bf779738",
+    "doc_id": "2026-12-25-dailymirrorlk-ae9dbe7a",
+    "num": "dailymirrorlk-ae9dbe7a",
     "date_str": "2026-12-25",
-    "description": "22-year-old arrested over Sahaspura warehouse murder",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/22-year-old-arrested-over-Sahaspura-warehouse-murder/108-358036",
+    "description": "Pope prays for \u2019peace of Christmas\u2019 as Ukraine and Russia truce holds",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Pope-prays-for-peace-of-Christmas-as-Ukraine-and-Russia-truce-holds/108-358040",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798171345.0
+    "time_ut": 1798176961.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-25 | `dailymirrorlk-ae9dbe7a` | Pope prays for ’peace of Christmas’ as Ukraine and Russia truce holds | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-ae9dbe7a)
+- 2026-12-25 | `dailymirrorlk-2a0417ee` | PHIs conduct over 3,000 raids ahead of festive season | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-2a0417ee)
+- 2026-12-25 | `dailymirrorlk-13c2c803` | Pakistan PM Shehbaz Sharif calls for enhanced bilateral security ties with Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-13c2c803)
+- 2026-12-25 | `dailymirrorlk-a7770f5e` | Heavy rains expected in several areas due to active Northeast monsoon | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-a7770f5e)
 - 2026-12-25 | `dailymirrorlk-bf779738` | 22-year-old arrested over Sahaspura warehouse murder | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-bf779738)
 - 2026-12-25 | `dailymirrorlk-1c1b7ecf` | Prime Minister urges Sri Lankans to strengthen unity and mutual trust in Christmas message | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-1c1b7ecf)
 - 2026-12-25 | `dailymirrorlk-fee53646` | President urges Sri Lankans to unite in rebuilding the nation in Christmas Message | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-fee53646)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-25 | `dailyftlk-2f2af642` | Beyond the Christmas lights | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2f2af642)
 - 2026-12-25 | `dailyftlk-c32600a6` | Do we really need  425 m worth coins | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-c32600a6)
 - 2026-12-25 | `dailyftlk-1499647b` | New credit, property and depot laws find ministries as eight business entities drop off lists | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-1499647b)
-- 2026-12-25 | `dailyftlk-6823774a` | UNICEF urges stronger partnerships to safeguard child wellbeing in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-6823774a)
-- 2026-12-24 | `dailymirrorlk-70f20dde` | Bombing at funeral in northwest Pakistan kills at least 19 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-70f20dde)
-- 2026-12-24 | `dailymirrorlk-f15fe035` | Foreign Minister Vijitha Herath concludes official visit to Rwanda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-f15fe035)
-- 2026-12-24 | `dailymirrorlk-79cfa747` | No discussion on ETCA with India: Nalinda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-79cfa747)
 
 ---
 

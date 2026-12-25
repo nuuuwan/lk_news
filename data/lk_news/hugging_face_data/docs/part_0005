@@ -155745,5 +155745,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798171345.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-a7770f5e",
+    "num": "dailymirrorlk-a7770f5e",
+    "date_str": "2026-12-25",
+    "description": "Heavy rains expected in several areas due to active Northeast monsoon",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Heavy-rains-expected-in-several-areas-due-to-active-Northeast-monsoon/108-358037",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798172991.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-13c2c803",
+    "num": "dailymirrorlk-13c2c803",
+    "date_str": "2026-12-25",
+    "description": "Pakistan PM Shehbaz Sharif calls for enhanced bilateral security ties with Sri Lanka",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Pakistan-PM-Shehbaz-Sharif-calls-for-enhanced-bilateral-security-ties-with-Sri-Lanka/108-358038",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798176100.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-2a0417ee",
+    "num": "dailymirrorlk-2a0417ee",
+    "date_str": "2026-12-25",
+    "description": "PHIs conduct over 3,000 raids ahead of festive season",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/PHIs-conduct-over-3-000-raids-ahead-of-festive-season/108-358039",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798176409.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-ae9dbe7a",
+    "num": "dailymirrorlk-ae9dbe7a",
+    "date_str": "2026-12-25",
+    "description": "Pope prays for \u2019peace of Christmas\u2019 as Ukraine and Russia truce holds",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Pope-prays-for-peace-of-Christmas-as-Ukraine-and-Russia-truce-holds/108-358040",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798176961.0
   }
 ]
