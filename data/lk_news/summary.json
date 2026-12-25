@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-25 06:02:16",
-  "n_docs": 140086,
+  "time_updated": "2026-12-25 07:54:24",
+  "n_docs": 140101,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140086,
+  "n_docs_with_text": 140101,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
-  "date_str_max": "2026-12-24",
-  "dataset_size": 2164063961,
+  "date_str_max": "2026-12-25",
+  "dataset_size": 2164135964,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "si",
-    "ta"
+    "ta",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-dailymirrorlk-70f20dde",
-    "num": "dailymirrorlk-70f20dde",
-    "date_str": "2026-12-24",
-    "description": "Bombing at funeral in northwest Pakistan kills at least 19",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bombing-at-funeral-in-northwest-Pakistan-kills-at-least-19/108-358026",
+    "doc_id": "2026-12-25-dailymirrorlk-fee53646",
+    "num": "dailymirrorlk-fee53646",
+    "date_str": "2026-12-25",
+    "description": "President urges Sri Lankans to unite in rebuilding the nation in Christmas Message",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-urges-Sri-Lankans-to-unite-in-rebuilding-the-nation-in-Christmas-Message/108-358033",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798130758.0
+    "time_ut": 1798164346.0
   }
 }

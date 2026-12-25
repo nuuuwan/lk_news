@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_06:03:06-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_07:55:14-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,086** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-24**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,101** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-24-dailymirrorlk-70f20dde",
-    "num": "dailymirrorlk-70f20dde",
-    "date_str": "2026-12-24",
-    "description": "Bombing at funeral in northwest Pakistan kills at least 19",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bombing-at-funeral-in-northwest-Pakistan-kills-at-least-19/108-358026",
+    "doc_id": "2026-12-25-dailymirrorlk-fee53646",
+    "num": "dailymirrorlk-fee53646",
+    "date_str": "2026-12-25",
+    "description": "President urges Sri Lankans to unite in rebuilding the nation in Christmas Message",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-urges-Sri-Lankans-to-unite-in-rebuilding-the-nation-in-Christmas-Message/108-358033",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798130758.0
+    "time_ut": 1798164346.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-25 | `dailymirrorlk-fee53646` | President urges Sri Lankans to unite in rebuilding the nation in Christmas Message | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-fee53646)
+- 2026-12-25 | `dailyftlk-edeb5468` | NCCSL creates  one-stop pathway for MSMEs to go global | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-edeb5468)
+- 2026-12-25 | `dailyftlk-28c79261` | IDB tightens scrap metal distribution amid social media claims | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-28c79261)
+- 2026-12-25 | `dailyftlk-14478c46` | People’s Bank holds 48th Annual Christmas Carols | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-14478c46)
+- 2026-12-25 | `dailyftlk-90e75460` | EDB trains exporters and SMEs on EU packaging waste regulations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-90e75460)
+- 2026-12-25 | `dailyftlk-634f959f` | Azam Ameer elected Chairman of Chamber of Commerce and Industry of Central Province | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-634f959f)
+- 2026-12-25 | `dailyftlk-2cbcfed6` | 700 strangers and harmony at Christmas | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2cbcfed6)
+- 2026-12-25 | `dailyftlk-2c1b42ca` | Life and legacy of ‘The Gem King’ Naleem Hajiar | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2c1b42ca)
+- 2026-12-25 | `dailyftlk-df8b37c9` | Appreciation: Kathirkamanathan alias Markandu appreciation (28 March 1951 – 17 December 2026) | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-df8b37c9)
+- 2026-12-25 | `dailyftlk-705fe63a` | A bridge between nations, a shared responsibility towards nature | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-705fe63a)
+- 2026-12-25 | `dailyftlk-9ac2fd98` | Feminist Collective for Economic Justice wants SL to be free from IMF’s grip | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-9ac2fd98)
+- 2026-12-25 | `dailyftlk-2f2af642` | Beyond the Christmas lights | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2f2af642)
+- 2026-12-25 | `dailyftlk-c32600a6` | Do we really need  425 m worth coins | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-c32600a6)
+- 2026-12-25 | `dailyftlk-1499647b` | New credit, property and depot laws find ministries as eight business entities drop off lists | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-1499647b)
+- 2026-12-25 | `dailyftlk-6823774a` | UNICEF urges stronger partnerships to safeguard child wellbeing in Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-6823774a)
 - 2026-12-24 | `dailymirrorlk-70f20dde` | Bombing at funeral in northwest Pakistan kills at least 19 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-70f20dde)
 - 2026-12-24 | `dailymirrorlk-f15fe035` | Foreign Minister Vijitha Herath concludes official visit to Rwanda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-f15fe035)
 - 2026-12-24 | `dailymirrorlk-79cfa747` | No discussion on ETCA with India: Nalinda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-79cfa747)
 - 2026-12-24 | `dailymirrorlk-5e135b43` | CSE trading activity improves as market tests key psychological levels | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-5e135b43)
 - 2026-12-24 | `dailymirrorlk-209a173b` | Government denies discussions on proposed India–Sri Lanka land bridge | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-209a173b)
-- 2026-12-24 | `dailymirrorlk-bfaff082` | Ranil strongly backed proposed India-Sri Lanka land bridge, says Tharoor | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-bfaff082)
-- 2026-12-24 | `dailymirrorlk-7a67fd87` | Rs. 45 million property linked to ‘Badowita Asanka’ frozen | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-7a67fd87)
-- 2026-12-24 | `virakesarilk-935fd61a` | பல்கலைக்கழக மாணவர்களுக்கு இலவச மூக்குக்கண்ணாடி வழங்கும் திட்டம் விரிவாக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-935fd61a)
-- 2026-12-24 | `virakesarilk-cd8c04ad` | இந்திய குடியரசு தின விழாவில் பங்கேற்க ஜனாதிபதி அநுரவுக்கு அழைப்பு ; திருமாவளவன் எதிர்ப்பு மனு கையளிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-cd8c04ad)
-- 2026-12-24 | `virakesarilk-9e47158d` | பண்டிகைக் காலப் பேருந்து பயணிகளைச் சுரண்டும் வர்த்தகர்களுக்கு எதிராக நுகர்வோர் அதிகார சபை விசேட சுற்றிவளைப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-9e47158d)
-- 2026-12-24 | `virakesarilk-e3468ef2` | ஒருகொடவத்தை பெரஹராவை முன்னிட்டு கொழும்பில் விசேட போக்குவரத்துத் திட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-e3468ef2)
-- 2026-12-24 | `dailymirrorlk-f6118aff` | Bad weather delays Litro gas shipments: Chairman | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-f6118aff)
-- 2026-12-24 | `virakesarilk-6dd42e6c` | தமிழக முதலமைச்சர் விஜய் தலைமையில் 4வது அமைச்சரவைக் கூட்டம் ; மொழி, கலாசார அடையாளத்தை நிலைநாட்ட தமிழ்நாட்டுக்குத் தனிக்கொடி முன்மொழிவு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-6dd42e6c)
-- 2026-12-24 | `virakesarilk-4988f6d6` | நாரஹேன்பிட்டியில் 1 இலட்சத்திற்கும் அதிகமான வாகன இலக்கத் தகடுகள் குவிப்பு : 2027 ஜனவரி 31 இறுதி அவகாசம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-4988f6d6)
-- 2026-12-24 | `virakesarilk-e4ae00ff` | இங்கிலாந்து கடற்கரையில் சிறுமியின் கைக்கு கிடைத்த “ஸ்டெப்பி மெமொத்” யானையின் கடைவாய்ப்பல்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-e4ae00ff)
-- 2026-12-24 | `virakesarilk-da820bde` | பூகொடையில் முச்சக்கரவண்டி விபத்து; ஒருவர் உயிரிழப்பு; சாரதி கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-da820bde)
-- 2026-12-24 | `virakesarilk-d3d43f0c` | நத்தார், புத்தாண்டு கொண்டாட்டம் : கொழும்பு மற்றும் காலி முகத்திடலில் விசேட போக்குவரத்துத் திட்டம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-d3d43f0c)
-- 2026-12-24 | `virakesarilk-a13a6b0f` | இயக்குநர் சேரன் வெளியிட்ட 'பிரம்ம ராட்சசன்' படத்தின் ஃபர்ஸ்ட் லுக் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-a13a6b0f)
-- 2026-12-24 | `virakesarilk-11c6982c` | நடிகர் தர்ஷன் நடிக்கும் 'தேடல்' படத்தின் படப்பிடிப்புத் தொடக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-virakesarilk-11c6982c)
-- 2026-12-24 | `dailymirrorlk-42888558` | Opposition MPs submit written complaint to IPU, CPA  against Speaker | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-42888558)
 
 ---
 
