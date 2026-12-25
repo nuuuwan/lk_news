@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_11:57:25-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_13:52:55-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,107** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,111** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-25-dailymirrorlk-ae9dbe7a",
-    "num": "dailymirrorlk-ae9dbe7a",
+    "doc_id": "2026-12-25-dailymirrorlk-afea0552",
+    "num": "dailymirrorlk-afea0552",
     "date_str": "2026-12-25",
-    "description": "Pope prays for \u2019peace of Christmas\u2019 as Ukraine and Russia truce holds",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Pope-prays-for-peace-of-Christmas-as-Ukraine-and-Russia-truce-holds/108-358040",
+    "description": "Cancer patients wait months as costly treatment machines remain idle",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cancer-patients-wait-months-as-costly-treatment-machines-remain-idle/108-358044",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798176961.0
+    "time_ut": 1798184839.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-25 | `dailymirrorlk-afea0552` | Cancer patients wait months as costly treatment machines remain idle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-afea0552)
+- 2026-12-25 | `dailymirrorlk-4aff576c` | Police remove disputed fence in Arisimale following court order | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-4aff576c)
+- 2026-12-25 | `dailymirrorlk-c7974887` | 85 prisoners granted presidential pardon for Christmas | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-c7974887)
+- 2026-12-25 | `dailymirrorlk-739301d9` | SLPP urges Bangladesh to protect Hasina from political persecution | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-739301d9)
 - 2026-12-25 | `dailymirrorlk-ae9dbe7a` | Pope prays for ’peace of Christmas’ as Ukraine and Russia truce holds | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-ae9dbe7a)
 - 2026-12-25 | `dailymirrorlk-2a0417ee` | PHIs conduct over 3,000 raids ahead of festive season | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-2a0417ee)
 - 2026-12-25 | `dailymirrorlk-13c2c803` | Pakistan PM Shehbaz Sharif calls for enhanced bilateral security ties with Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-13c2c803)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-25 | `dailyftlk-2c1b42ca` | Life and legacy of ‘The Gem King’ Naleem Hajiar | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2c1b42ca)
 - 2026-12-25 | `dailyftlk-df8b37c9` | Appreciation: Kathirkamanathan alias Markandu appreciation (28 March 1951 – 17 December 2026) | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-df8b37c9)
 - 2026-12-25 | `dailyftlk-705fe63a` | A bridge between nations, a shared responsibility towards nature | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-705fe63a)
-- 2026-12-25 | `dailyftlk-9ac2fd98` | Feminist Collective for Economic Justice wants SL to be free from IMF’s grip | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-9ac2fd98)
-- 2026-12-25 | `dailyftlk-2f2af642` | Beyond the Christmas lights | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2f2af642)
-- 2026-12-25 | `dailyftlk-c32600a6` | Do we really need  425 m worth coins | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-c32600a6)
-- 2026-12-25 | `dailyftlk-1499647b` | New credit, property and depot laws find ministries as eight business entities drop off lists | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-1499647b)
 
 ---
 

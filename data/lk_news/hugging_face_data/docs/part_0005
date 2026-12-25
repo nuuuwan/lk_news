@@ -155789,5 +155789,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798176961.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-739301d9",
+    "num": "dailymirrorlk-739301d9",
+    "date_str": "2026-12-25",
+    "description": "SLPP urges Bangladesh to protect Hasina from political persecution",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SLPP-urges-Bangladesh-to-protect-Hasina-from-political-persecution/108-358041",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798179679.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-c7974887",
+    "num": "dailymirrorlk-c7974887",
+    "date_str": "2026-12-25",
+    "description": "85 prisoners granted presidential pardon for Christmas",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/85-prisoners-granted-presidential-pardon-for-Christmas/108-358042",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798180659.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-4aff576c",
+    "num": "dailymirrorlk-4aff576c",
+    "date_str": "2026-12-25",
+    "description": "Police remove disputed fence in Arisimale following court order",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-remove-disputed-fence-in-Arisimale-following-court-order/108-358043",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798180980.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-afea0552",
+    "num": "dailymirrorlk-afea0552",
+    "date_str": "2026-12-25",
+    "description": "Cancer patients wait months as costly treatment machines remain idle",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cancer-patients-wait-months-as-costly-treatment-machines-remain-idle/108-358044",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798184839.0
   }
 ]
