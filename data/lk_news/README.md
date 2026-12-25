@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_13:52:55-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_15:51:53-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,111** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,112** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-25-dailymirrorlk-afea0552",
-    "num": "dailymirrorlk-afea0552",
+    "doc_id": "2026-12-25-dailymirrorlk-d8b49189",
+    "num": "dailymirrorlk-d8b49189",
     "date_str": "2026-12-25",
-    "description": "Cancer patients wait months as costly treatment machines remain idle",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cancer-patients-wait-months-as-costly-treatment-machines-remain-idle/108-358044",
+    "description": "Landslide warnings issued for vulnerable areas in three districts",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Landslide-warnings-issued-for-vulnerable-areas-in-three-districts/108-358045",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798184839.0
+    "time_ut": 1798189239.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-25 | `dailymirrorlk-d8b49189` | Landslide warnings issued for vulnerable areas in three districts | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-d8b49189)
 - 2026-12-25 | `dailymirrorlk-afea0552` | Cancer patients wait months as costly treatment machines remain idle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-afea0552)
 - 2026-12-25 | `dailymirrorlk-4aff576c` | Police remove disputed fence in Arisimale following court order | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-4aff576c)
 - 2026-12-25 | `dailymirrorlk-c7974887` | 85 prisoners granted presidential pardon for Christmas | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-c7974887)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-25 | `dailyftlk-2cbcfed6` | 700 strangers and harmony at Christmas | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2cbcfed6)
 - 2026-12-25 | `dailyftlk-2c1b42ca` | Life and legacy of ‘The Gem King’ Naleem Hajiar | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2c1b42ca)
 - 2026-12-25 | `dailyftlk-df8b37c9` | Appreciation: Kathirkamanathan alias Markandu appreciation (28 March 1951 – 17 December 2026) | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-df8b37c9)
-- 2026-12-25 | `dailyftlk-705fe63a` | A bridge between nations, a shared responsibility towards nature | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-705fe63a)
 
 ---
 

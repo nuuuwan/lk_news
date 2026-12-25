@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-25 13:52:13",
-  "n_docs": 140111,
+  "time_updated": "2026-12-25 15:51:02",
+  "n_docs": 140112,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140111,
+  "n_docs_with_text": 140112,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-25",
-  "dataset_size": 2164373890,
+  "dataset_size": 2164401053,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-25-dailymirrorlk-afea0552",
-    "num": "dailymirrorlk-afea0552",
+    "doc_id": "2026-12-25-dailymirrorlk-d8b49189",
+    "num": "dailymirrorlk-d8b49189",
     "date_str": "2026-12-25",
-    "description": "Cancer patients wait months as costly treatment machines remain idle",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Cancer-patients-wait-months-as-costly-treatment-machines-remain-idle/108-358044",
+    "description": "Landslide warnings issued for vulnerable areas in three districts",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Landslide-warnings-issued-for-vulnerable-areas-in-three-districts/108-358045",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798184839.0
+    "time_ut": 1798189239.0
   }
 }
