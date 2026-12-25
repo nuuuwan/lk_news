@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_15:51:53-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_17:54:21-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,112** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,116** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-25-dailymirrorlk-d8b49189",
-    "num": "dailymirrorlk-d8b49189",
+    "doc_id": "2026-12-25-dailymirrorlk-06c0c23f",
+    "num": "dailymirrorlk-06c0c23f",
     "date_str": "2026-12-25",
-    "description": "Landslide warnings issued for vulnerable areas in three districts",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Landslide-warnings-issued-for-vulnerable-areas-in-three-districts/108-358045",
+    "description": "Iran\u2019s FM says reopening Strait of Hormuz depends on US halting \u2018aggression\u2019 and ending war",
+    "url_metadata": "https://www.dailymirror.lk/international/Irans-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-aggression-and-ending-war/107-358050",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798189239.0
+    "time_ut": 1798198902.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-25 | `dailymirrorlk-06c0c23f` | Iran’s FM says reopening Strait of Hormuz depends on US halting ‘aggression’ and ending war | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-06c0c23f)
+- 2026-12-25 | `dailymirrorlk-d04d1f78` | Two women remanded over alleged Israel job scam | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-d04d1f78)
+- 2026-12-25 | `dailymirrorlk-d9fd7fef` | The AI Brief: AI Cracks Maths, the AI Divide and 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-d9fd7fef)
+- 2026-12-25 | `dailymirrorlk-ac8d3efb` | Toyota recalls 146,000 hybrids over engine failure risk | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-ac8d3efb)
 - 2026-12-25 | `dailymirrorlk-d8b49189` | Landslide warnings issued for vulnerable areas in three districts | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-d8b49189)
 - 2026-12-25 | `dailymirrorlk-afea0552` | Cancer patients wait months as costly treatment machines remain idle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-afea0552)
 - 2026-12-25 | `dailymirrorlk-4aff576c` | Police remove disputed fence in Arisimale following court order | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-4aff576c)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-25 | `dailyftlk-28c79261` | IDB tightens scrap metal distribution amid social media claims | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-28c79261)
 - 2026-12-25 | `dailyftlk-14478c46` | People’s Bank holds 48th Annual Christmas Carols | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-14478c46)
 - 2026-12-25 | `dailyftlk-90e75460` | EDB trains exporters and SMEs on EU packaging waste regulations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-90e75460)
-- 2026-12-25 | `dailyftlk-634f959f` | Azam Ameer elected Chairman of Chamber of Commerce and Industry of Central Province | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-634f959f)
-- 2026-12-25 | `dailyftlk-2cbcfed6` | 700 strangers and harmony at Christmas | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2cbcfed6)
-- 2026-12-25 | `dailyftlk-2c1b42ca` | Life and legacy of ‘The Gem King’ Naleem Hajiar | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-2c1b42ca)
-- 2026-12-25 | `dailyftlk-df8b37c9` | Appreciation: Kathirkamanathan alias Markandu appreciation (28 March 1951 – 17 December 2026) | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-df8b37c9)
 
 ---
 

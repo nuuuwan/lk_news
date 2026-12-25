@@ -155844,5 +155844,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798189239.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-ac8d3efb",
+    "num": "dailymirrorlk-ac8d3efb",
+    "date_str": "2026-12-25",
+    "description": "Toyota recalls 146,000 hybrids over engine failure risk",
+    "url_metadata": "https://www.dailymirror.lk/international/Toyota-recalls-146-000-hybrids-over-engine-failure-risk/107-358046",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798194869.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-d9fd7fef",
+    "num": "dailymirrorlk-d9fd7fef",
+    "date_str": "2026-12-25",
+    "description": "The AI Brief: AI Cracks Maths, the AI Divide and 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/The-AI-Brief-AI-Cracks-Maths-the-AI-Divide-and-2027/108-358047",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798195822.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-d04d1f78",
+    "num": "dailymirrorlk-d04d1f78",
+    "date_str": "2026-12-25",
+    "description": "Two women remanded over alleged Israel job scam",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-women-remanded-over-alleged-Israel-job-scam/108-358049",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798198639.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-06c0c23f",
+    "num": "dailymirrorlk-06c0c23f",
+    "date_str": "2026-12-25",
+    "description": "Iran\u2019s FM says reopening Strait of Hormuz depends on US halting \u2018aggression\u2019 and ending war",
+    "url_metadata": "https://www.dailymirror.lk/international/Irans-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-aggression-and-ending-war/107-358050",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798198902.0
   }
 ]

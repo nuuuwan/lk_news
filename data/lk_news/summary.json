@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-25 15:51:02",
-  "n_docs": 140112,
+  "time_updated": "2026-12-25 17:53:44",
+  "n_docs": 140116,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140112,
+  "n_docs_with_text": 140116,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-25",
-  "dataset_size": 2164401053,
+  "dataset_size": 2164407075,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "si",
-    "ta",
-    "en"
+    "en",
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-25-dailymirrorlk-d8b49189",
-    "num": "dailymirrorlk-d8b49189",
+    "doc_id": "2026-12-25-dailymirrorlk-06c0c23f",
+    "num": "dailymirrorlk-06c0c23f",
     "date_str": "2026-12-25",
-    "description": "Landslide warnings issued for vulnerable areas in three districts",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Landslide-warnings-issued-for-vulnerable-areas-in-three-districts/108-358045",
+    "description": "Iran\u2019s FM says reopening Strait of Hormuz depends on US halting \u2018aggression\u2019 and ending war",
+    "url_metadata": "https://www.dailymirror.lk/international/Irans-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-aggression-and-ending-war/107-358050",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798189239.0
+    "time_ut": 1798198902.0
   }
 }
