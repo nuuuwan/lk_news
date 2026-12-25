@@ -155723,5 +155723,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798164346.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-1c1b7ecf",
+    "num": "dailymirrorlk-1c1b7ecf",
+    "date_str": "2026-12-25",
+    "description": "Prime Minister urges Sri Lankans to strengthen unity and mutual trust in Christmas message",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Prime-Minister-urges-Sri-Lankans-to-strengthen-unity-and-mutual-trust-in-Christmas-message/108-358034",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798166355.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-25-dailymirrorlk-bf779738",
+    "num": "dailymirrorlk-bf779738",
+    "date_str": "2026-12-25",
+    "description": "22-year-old arrested over Sahaspura warehouse murder",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/22-year-old-arrested-over-Sahaspura-warehouse-murder/108-358036",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798171345.0
   }
 ]

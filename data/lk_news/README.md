@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_07:55:14-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_09:52:32-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,101** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,103** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-25**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-25-dailymirrorlk-fee53646",
-    "num": "dailymirrorlk-fee53646",
+    "doc_id": "2026-12-25-dailymirrorlk-bf779738",
+    "num": "dailymirrorlk-bf779738",
     "date_str": "2026-12-25",
-    "description": "President urges Sri Lankans to unite in rebuilding the nation in Christmas Message",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-urges-Sri-Lankans-to-unite-in-rebuilding-the-nation-in-Christmas-Message/108-358033",
+    "description": "22-year-old arrested over Sahaspura warehouse murder",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/22-year-old-arrested-over-Sahaspura-warehouse-murder/108-358036",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798164346.0
+    "time_ut": 1798171345.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-25 | `dailymirrorlk-bf779738` | 22-year-old arrested over Sahaspura warehouse murder | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-bf779738)
+- 2026-12-25 | `dailymirrorlk-1c1b7ecf` | Prime Minister urges Sri Lankans to strengthen unity and mutual trust in Christmas message | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-1c1b7ecf)
 - 2026-12-25 | `dailymirrorlk-fee53646` | President urges Sri Lankans to unite in rebuilding the nation in Christmas Message | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-fee53646)
 - 2026-12-25 | `dailyftlk-edeb5468` | NCCSL creates  one-stop pathway for MSMEs to go global | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-edeb5468)
 - 2026-12-25 | `dailyftlk-28c79261` | IDB tightens scrap metal distribution amid social media claims | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailyftlk-28c79261)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-24 | `dailymirrorlk-70f20dde` | Bombing at funeral in northwest Pakistan kills at least 19 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-70f20dde)
 - 2026-12-24 | `dailymirrorlk-f15fe035` | Foreign Minister Vijitha Herath concludes official visit to Rwanda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-f15fe035)
 - 2026-12-24 | `dailymirrorlk-79cfa747` | No discussion on ETCA with India: Nalinda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-79cfa747)
-- 2026-12-24 | `dailymirrorlk-5e135b43` | CSE trading activity improves as market tests key psychological levels | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-5e135b43)
-- 2026-12-24 | `dailymirrorlk-209a173b` | Government denies discussions on proposed India–Sri Lanka land bridge | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-24-dailymirrorlk-209a173b)
 
 ---
 
