@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-26 15:49:49",
-  "n_docs": 140166,
+  "time_updated": "2026-12-26 17:51:36",
+  "n_docs": 140167,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140166,
+  "n_docs_with_text": 140167,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-26",
-  "dataset_size": 2165148783,
+  "dataset_size": 2165481836,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "si",
     "en",
-    "ta",
-    "si"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-26-virakesarilk-15fa142b",
-    "num": "virakesarilk-15fa142b",
+    "doc_id": "2026-12-26-dailymirrorlk-39545a8d",
+    "num": "dailymirrorlk-39545a8d",
     "date_str": "2026-12-26",
-    "description": "\u0baf\u0bbe\u0bb4\u0bbf\u0bb2\u0bcd \u0bae\u0bc1\u0ba9\u0bcd\u0baa\u0bb3\u0bcd\u0bb3\u0bbf \u0b86\u0b9a\u0bbf\u0bb0\u0bbf\u0baf\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bb5\u0ba9\u0baf\u0bc0\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0bc1\u0baa\u0bcd \u0baa\u0bcb\u0bb0\u0bbe\u0b9f\u0bcd\u0b9f\u0bae\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/271432",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798278720.0
+    "description": "Mano Ganesan confident India-Sri Lanka bridge will become reality one day",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mano-Ganesan-confident-India-Sri-Lanka-bridge-will-become-reality-one-day/108-358058",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798285024.0
   }
 }

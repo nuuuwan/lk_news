@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_15:50:23-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_17:52:12-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,166** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-26**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,167** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-26**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-26-virakesarilk-15fa142b",
-    "num": "virakesarilk-15fa142b",
+    "doc_id": "2026-12-26-dailymirrorlk-39545a8d",
+    "num": "dailymirrorlk-39545a8d",
     "date_str": "2026-12-26",
-    "description": "\u0baf\u0bbe\u0bb4\u0bbf\u0bb2\u0bcd \u0bae\u0bc1\u0ba9\u0bcd\u0baa\u0bb3\u0bcd\u0bb3\u0bbf \u0b86\u0b9a\u0bbf\u0bb0\u0bbf\u0baf\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bb5\u0ba9\u0baf\u0bc0\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0bc1\u0baa\u0bcd \u0baa\u0bcb\u0bb0\u0bbe\u0b9f\u0bcd\u0b9f\u0bae\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/271432",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798278720.0
+    "description": "Mano Ganesan confident India-Sri Lanka bridge will become reality one day",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mano-Ganesan-confident-India-Sri-Lanka-bridge-will-become-reality-one-day/108-358058",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798285024.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-26 | `dailymirrorlk-39545a8d` | Mano Ganesan confident India-Sri Lanka bridge will become reality one day | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-39545a8d)
 - 2026-12-26 | `virakesarilk-15fa142b` | யாழில் முன்பள்ளி ஆசிரியர்கள் கவனயீர்ப்புப் போராட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-15fa142b)
 - 2026-12-26 | `virakesarilk-8e11f598` | கெஹல்பத்தர பத்மேவின் 114 கோடி ரூபா பணம் ஆறு வங்கிகளில் கண்டுபிடிப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-8e11f598)
 - 2026-12-26 | `virakesarilk-3cfdf248` | நாட்டின் பல பகுதிகளில் மண்சரிவு அபாயம்; 2ஆம் நிலை எச்சரிக்கை விடுப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-3cfdf248)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-26 | `virakesarilk-7585d341` | ஐஸ், ஹெரோயின் போதைப்பொருட்கள் மீட்பு – முல்லேரியாவில் ஒருவர் கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-7585d341)
 - 2026-12-26 | `virakesarilk-112f8bf4` | மாலைதீவில் நத்தார் கொண்டாட்டங்களுக்கு கட்டுப்பாடு – சுற்றுலா விடுதிகளில் வழமைபோல் கொண்டாட்டங்கள்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-112f8bf4)
 - 2026-12-26 | `virakesarilk-3643cba7` | ஜா-எலயில் சட்டவிரோதமாக இறக்குமதி செய்யப்பட்ட 8 அதிவேக மோட்டார் சைக்கிள்களுடன் இருவர் கைது! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-3643cba7)
-- 2026-12-26 | `dailymirrorlk-afb0dafe` | The Queen of the Sea: the morning the tsunami caught Train No. 50 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-afb0dafe)
 
 ---
 
