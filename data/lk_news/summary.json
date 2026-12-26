@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-26 06:02:28",
-  "n_docs": 140118,
+  "time_updated": "2026-12-26 07:52:13",
+  "n_docs": 140143,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140118,
+  "n_docs_with_text": 140143,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-26",
-  "dataset_size": 2164443700,
+  "dataset_size": 2164605201,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
+    "en",
     "si",
-    "en"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-26-dailymirrorlk-ca8fbe0f",
-    "num": "dailymirrorlk-ca8fbe0f",
+    "doc_id": "2026-12-26-virakesarilk-3a015e4a",
+    "num": "virakesarilk-3a015e4a",
     "date_str": "2026-12-26",
-    "description": "Agarkar backs three India changes for final T20I",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Agarkar-backs-three-India-changes-for-final-T20I/108-358053",
-    "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798241750.0
+    "description": "\u0b87\u0ba9\u0bcd\u0bb1\u0bc8\u0baf \u0bb5\u0bbe\u0ba9\u0bbf\u0bb2\u0bc8",
+    "url_metadata": "https://www.virakesari.lk/article/271382",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798247160.0
   }
 }
