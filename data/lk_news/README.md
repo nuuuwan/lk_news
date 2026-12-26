@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_11:54:58-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_13:53:06-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,144** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-26**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,147** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-26**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-26-dailymirrorlk-afb0dafe",
-    "num": "dailymirrorlk-afb0dafe",
+    "doc_id": "2026-12-26-dailymirrorlk-f185f93a",
+    "num": "dailymirrorlk-f185f93a",
     "date_str": "2026-12-26",
-    "description": "The Queen of the Sea: the morning the tsunami caught Train No. 50",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/The-Queen-of-the-Sea-the-morning-the-tsunami-caught-Train-No-50/108-358054",
+    "description": "Maldives Ministry reviews circular issued without approval",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Maldives-Ministry-reviews-circular-issued-without-approval/108-358057",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798262290.0
+    "time_ut": 1798272476.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-26 | `dailymirrorlk-f185f93a` | Maldives Ministry reviews circular issued without approval | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-f185f93a)
+- 2026-12-26 | `dailymirrorlk-c68a4780` | Kowsalya Narenthiran fails to attend Ethics Committee meeting for 2nd time | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-c68a4780)
+- 2026-12-26 | `dailymirrorlk-f360997d` | German social media influencer Younes Zarou visits Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-f360997d)
 - 2026-12-26 | `dailymirrorlk-afb0dafe` | The Queen of the Sea: the morning the tsunami caught Train No. 50 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-afb0dafe)
 - 2026-12-26 | `virakesarilk-3a015e4a` | இன்றைய வானிலை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-3a015e4a)
 - 2026-12-26 | `virakesarilk-1d984479` | மட்டக்களப்பில் ஜோசப் பரராஜசிங்கத்தின் படுகொலைக்கு நீதி கோரி பேரணி; 21ஆம் ஆண்டு நினைவேந்தலும் அனுஷ்டிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-1d984479)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-25 | `virakesarilk-8888890d` | ஷேக் ஹசீனா பங்களாதேஷ் திரும்பும்போது பாதுகாப்பையும் உரிமைகளையும் உறுதிப்படுத்த வேண்டும் – பொதுஜன பெரமுன வலியுறுத்தல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-virakesarilk-8888890d)
 - 2026-12-25 | `virakesarilk-a3e1aae4` | நடிகை மமீதா பைஜு நடிக்கும் 'நிகிதா' படத்தின் ஃபர்ஸ்ட் லுக் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-virakesarilk-a3e1aae4)
 - 2026-12-25 | `virakesarilk-7272e845` | முத்திரை பதித்த மூத்த இயக்குநர்கள் இணைந்து வெளியிட்ட நடிகர் டஃபே நவீன் நடிக்கும் 'இந்தியன் வெட்டிங்' படத்தின் ஃபர்ஸ்ட் லுக் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-virakesarilk-7272e845)
-- 2026-12-25 | `virakesarilk-4726b6d1` | வன்முறையுடனான ஃபீல் குட் படம் தான் 'அசரீரி' = பகத் பாசில் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-virakesarilk-4726b6d1)
-- 2026-12-25 | `virakesarilk-d03882d8` | மிளகாய் தட்டுப்பாட்டை நீக்க புதிய மிளகாய் கையிருப்புகளை இறக்குமதி செய்ய அறிவுறுத்தல் – ஆர்.எம். ஜயவர்தன | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-virakesarilk-d03882d8)
-- 2026-12-25 | `dailymirrorlk-d9fd7fef` | The AI Brief: AI Cracks Maths, the AI Divide and 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-d9fd7fef)
 
 ---
 
