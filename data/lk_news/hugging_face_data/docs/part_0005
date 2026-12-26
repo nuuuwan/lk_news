@@ -156504,5 +156504,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798294419.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-26-dailymirrorlk-fb5351e6",
+    "num": "dailymirrorlk-fb5351e6",
+    "date_str": "2026-12-26",
+    "description": "Train derails near Botale Tunnel on main line",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Train-derails-near-Botale-Tunnel-on-main-line/108-358065",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798301651.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-26-dailymirrorlk-3d82654a",
+    "num": "dailymirrorlk-3d82654a",
+    "date_str": "2026-12-26",
+    "description": "US green card rules set for major changes in 2027; Here\u2019s what foreign nationals need to know",
+    "url_metadata": "https://www.dailymirror.lk/international/US-green-card-rules-set-for-major-changes-in-2027-Heres-what-foreign-nationals-need-to-know/107-358066",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798302242.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-26-dailymirrorlk-b7819030",
+    "num": "dailymirrorlk-b7819030",
+    "date_str": "2026-12-26",
+    "description": "At least 20 women killed in Nigeria food distribution stampede on Boxing Day",
+    "url_metadata": "https://www.dailymirror.lk/international/At-least-20-women-killed-in-Nigeria-food-distribution-stampede-on-Boxing-Day/107-358067",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798303282.0
   }
 ]

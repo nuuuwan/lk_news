@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_21:51:42-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_23:51:35-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,172** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-26**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,175** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-26**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-26-dailymirrorlk-d962aa46",
-    "num": "dailymirrorlk-d962aa46",
+    "doc_id": "2026-12-26-dailymirrorlk-b7819030",
+    "num": "dailymirrorlk-b7819030",
     "date_str": "2026-12-26",
-    "description": "\u2018King\u2019 controversy: Shah Rukh Khan film drops Durga Puja fight sequence",
-    "url_metadata": "https://www.dailymirror.lk/international/King-controversy-Shah-Rukh-Khan-film-drops-Durga-Puja-fight-sequence/107-358064",
+    "description": "At least 20 women killed in Nigeria food distribution stampede on Boxing Day",
+    "url_metadata": "https://www.dailymirror.lk/international/At-least-20-women-killed-in-Nigeria-food-distribution-stampede-on-Boxing-Day/107-358067",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798294419.0
+    "time_ut": 1798303282.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-26 | `dailymirrorlk-b7819030` | At least 20 women killed in Nigeria food distribution stampede on Boxing Day | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-b7819030)
+- 2026-12-26 | `dailymirrorlk-3d82654a` | US green card rules set for major changes in 2027; Here’s what foreign nationals need to know | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-3d82654a)
+- 2026-12-26 | `dailymirrorlk-fb5351e6` | Train derails near Botale Tunnel on main line | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-fb5351e6)
 - 2026-12-26 | `dailymirrorlk-d962aa46` | ‘King’ controversy: Shah Rukh Khan film drops Durga Puja fight sequence | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-d962aa46)
 - 2026-12-26 | `dailymirrorlk-850f8aef` | Joint patrols to be intensified to curb illegal fishing by Indian fishermen | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-850f8aef)
 - 2026-12-26 | `dailymirrorlk-3257a824` | At least 14 elderly people killed in retirement home fire in Brazil | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-3257a824)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-26 | `virakesarilk-bcf21f93` | கியூபா கடற்கரைக்கு அருகே அமெரிக்கப் போர்க்கப்பல்: தாக்குதல் அச்சத்தில் இராணுவத் தயார்நிலையைத் தீவிரப்படுத்தும் கியூபா | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-bcf21f93)
 - 2026-12-26 | `virakesarilk-8965fa4d` | சுனாமி அனர்த்தம் ஏற்பட்டு 22 ஆண்டுகள் நிறைவு : நாடளாவிய ரீதியில் அஞ்சலி ! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-8965fa4d)
 - 2026-12-26 | `dailymirrorlk-c68a4780` | Kowsalya Narenthiran fails to attend Ethics Committee meeting for 2nd time | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-c68a4780)
-- 2026-12-26 | `dailymirrorlk-f360997d` | German social media influencer Younes Zarou visits Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-f360997d)
-- 2026-12-26 | `virakesarilk-6c31bc7c` | 25 நாட்களில் 20,795 உணவு விற்பனை நிலையங்கள் சோதனை – 5,012 நிலையங்களுக்கு எதிராக சட்ட நடவடிக்கை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-6c31bc7c)
-- 2026-12-26 | `virakesarilk-707b890c` | 2027–2029 காலப்பகுதியில் ஆளில்லா விமானத் தொழில்நுட்பத்தில் பாரிய முதலீடு செய்ய அரசாங்கம் திட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-707b890c)
 
 ---
 
