@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-26 03:52:46",
-  "n_docs": 140117,
+  "time_updated": "2026-12-26 06:02:28",
+  "n_docs": 140118,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140117,
+  "n_docs_with_text": 140118,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
-  "date_str_max": "2026-12-25",
-  "dataset_size": 2164441755,
+  "date_str_max": "2026-12-26",
+  "dataset_size": 2164443700,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "ta",
     "si",
-    "en",
-    "ta"
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-25-dailymirrorlk-019a2913",
-    "num": "dailymirrorlk-019a2913",
-    "date_str": "2026-12-25",
-    "description": "Sri Lanka, Rwanda sign two MoUs as Vijitha Herath concludes African visit",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Rwanda-sign-two-MoUs-as-Vijitha-Herath-concludes-African-visit/108-358052",
+    "doc_id": "2026-12-26-dailymirrorlk-ca8fbe0f",
+    "num": "dailymirrorlk-ca8fbe0f",
+    "date_str": "2026-12-26",
+    "description": "Agarkar backs three India changes for final T20I",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Agarkar-backs-three-India-changes-for-final-T20I/108-358053",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798206955.0
+    "time_ut": 1798241750.0
   }
 }
