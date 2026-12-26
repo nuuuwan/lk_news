@@ -156493,5 +156493,16 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798293793.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-26-dailymirrorlk-d962aa46",
+    "num": "dailymirrorlk-d962aa46",
+    "date_str": "2026-12-26",
+    "description": "\u2018King\u2019 controversy: Shah Rukh Khan film drops Durga Puja fight sequence",
+    "url_metadata": "https://www.dailymirror.lk/international/King-controversy-Shah-Rukh-Khan-film-drops-Durga-Puja-fight-sequence/107-358064",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798294419.0
   }
 ]

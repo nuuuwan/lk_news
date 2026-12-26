@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-26 19:51:04",
-  "n_docs": 140171,
+  "time_updated": "2026-12-26 21:50:35",
+  "n_docs": 140172,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140171,
+  "n_docs_with_text": 140172,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-26",
-  "dataset_size": 2165491077,
+  "dataset_size": 2165517768,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
+    "si",
     "en",
-    "si"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-26-dailymirrorlk-850f8aef",
-    "num": "dailymirrorlk-850f8aef",
+    "doc_id": "2026-12-26-dailymirrorlk-d962aa46",
+    "num": "dailymirrorlk-d962aa46",
     "date_str": "2026-12-26",
-    "description": "Joint patrols to be intensified to curb illegal fishing by Indian fishermen",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Joint-patrols-to-be-intensified-to-curb-illegal-fishing-by-Indian-fishermen/108-358063",
+    "description": "\u2018King\u2019 controversy: Shah Rukh Khan film drops Durga Puja fight sequence",
+    "url_metadata": "https://www.dailymirror.lk/international/King-controversy-Shah-Rukh-Khan-film-drops-Durga-Puja-fight-sequence/107-358064",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798293793.0
+    "time_ut": 1798294419.0
   }
 }
