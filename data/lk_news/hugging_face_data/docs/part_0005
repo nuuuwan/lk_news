@@ -156185,5 +156185,16 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1798247160.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-26-dailymirrorlk-afb0dafe",
+    "num": "dailymirrorlk-afb0dafe",
+    "date_str": "2026-12-26",
+    "description": "The Queen of the Sea: the morning the tsunami caught Train No. 50",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/The-Queen-of-the-Sea-the-morning-the-tsunami-caught-Train-No-50/108-358054",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798262290.0
   }
 ]

@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_09:53:04-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_11:54:58-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,143** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-26**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,144** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-26**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-26-virakesarilk-3a015e4a",
-    "num": "virakesarilk-3a015e4a",
+    "doc_id": "2026-12-26-dailymirrorlk-afb0dafe",
+    "num": "dailymirrorlk-afb0dafe",
     "date_str": "2026-12-26",
-    "description": "\u0b87\u0ba9\u0bcd\u0bb1\u0bc8\u0baf \u0bb5\u0bbe\u0ba9\u0bbf\u0bb2\u0bc8",
-    "url_metadata": "https://www.virakesari.lk/article/271382",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798247160.0
+    "description": "The Queen of the Sea: the morning the tsunami caught Train No. 50",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/The-Queen-of-the-Sea-the-morning-the-tsunami-caught-Train-No-50/108-358054",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798262290.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-26 | `dailymirrorlk-afb0dafe` | The Queen of the Sea: the morning the tsunami caught Train No. 50 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-afb0dafe)
 - 2026-12-26 | `virakesarilk-3a015e4a` | இன்றைய வானிலை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-3a015e4a)
 - 2026-12-26 | `virakesarilk-1d984479` | மட்டக்களப்பில் ஜோசப் பரராஜசிங்கத்தின் படுகொலைக்கு நீதி கோரி பேரணி; 21ஆம் ஆண்டு நினைவேந்தலும் அனுஷ்டிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-1d984479)
 - 2026-12-26 | `virakesarilk-9feab38d` | மாமனிதர் ஜோசப் பரராஜசிங்கத்தின் 21-ஆம் ஆண்டு நினைவஞ்சலி நிகழ்வு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-9feab38d)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-25 | `virakesarilk-4726b6d1` | வன்முறையுடனான ஃபீல் குட் படம் தான் 'அசரீரி' = பகத் பாசில் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-virakesarilk-4726b6d1)
 - 2026-12-25 | `virakesarilk-d03882d8` | மிளகாய் தட்டுப்பாட்டை நீக்க புதிய மிளகாய் கையிருப்புகளை இறக்குமதி செய்ய அறிவுறுத்தல் – ஆர்.எம். ஜயவர்தன | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-virakesarilk-d03882d8)
 - 2026-12-25 | `dailymirrorlk-d9fd7fef` | The AI Brief: AI Cracks Maths, the AI Divide and 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-d9fd7fef)
-- 2026-12-25 | `dailymirrorlk-ac8d3efb` | Toyota recalls 146,000 hybrids over engine failure risk | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-25-dailymirrorlk-ac8d3efb)
 
 ---
 

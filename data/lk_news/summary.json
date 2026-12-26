@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-26 09:51:56",
-  "n_docs": 140143,
+  "time_updated": "2026-12-26 11:54:14",
+  "n_docs": 140144,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140143,
+  "n_docs_with_text": 140144,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-26",
-  "dataset_size": 2164998180,
+  "dataset_size": 2165003309,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "si",
-    "en"
+    "en",
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-26-virakesarilk-3a015e4a",
-    "num": "virakesarilk-3a015e4a",
+    "doc_id": "2026-12-26-dailymirrorlk-afb0dafe",
+    "num": "dailymirrorlk-afb0dafe",
     "date_str": "2026-12-26",
-    "description": "\u0b87\u0ba9\u0bcd\u0bb1\u0bc8\u0baf \u0bb5\u0bbe\u0ba9\u0bbf\u0bb2\u0bc8",
-    "url_metadata": "https://www.virakesari.lk/article/271382",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798247160.0
+    "description": "The Queen of the Sea: the morning the tsunami caught Train No. 50",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/The-Queen-of-the-Sea-the-morning-the-tsunami-caught-Train-No-50/108-358054",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798262290.0
   }
 }
