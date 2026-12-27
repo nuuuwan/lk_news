@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--27_11:57:03-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--27_13:52:42-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,181** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-27**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,186** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-27**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-27-dailymirrorlk-12f0afd3",
-    "num": "dailymirrorlk-12f0afd3",
+    "doc_id": "2026-12-27-dailymirrorlk-f58edf83",
+    "num": "dailymirrorlk-f58edf83",
     "date_str": "2026-12-27",
-    "description": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "url_metadata": "https://www.dailymirror.lk/international/Crowd-crush-kills-21-people-waiting-for-food-and-Christmas-gifts-in-Nigeria/107-358074",
+    "description": "Government removes customs duty on vehicle batteries from January 1",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-removes-customs-duty-on-vehicle-batteries-from-January-1/108-358080",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798350971.0
+    "time_ut": 1798358965.0
 }
 ```
 
@@ -41,8 +41,13 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-27 | `dailymirrorlk-f58edf83` | Government removes customs duty on vehicle batteries from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-f58edf83)
+- 2026-12-27 | `dailymirrorlk-f4385353` | Chameera, Binura ruled out of third T20I against India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-f4385353)
+- 2026-12-27 | `dailymirrorlk-8bb06e1f` | Bhutanese woman dies during Sri Pada pilgrimage | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-8bb06e1f)
+- 2026-12-27 | `dailymirrorlk-cc937f12` | Hezbollah’s top military commander killed in Israeli air strike | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-cc937f12)
 - 2026-12-27 | `dailymirrorlk-12f0afd3` | Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-12f0afd3)
 - 2026-12-27 | `dailymirrorlk-536cc0fc` | Sungawila–Somawathiya road closed as 49 reservoirs spill | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-536cc0fc)
+- 2026-12-27 | `dailymirrorlk-7534ae0c` | Coast Guard raises alarm over festive season drowning risks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-7534ae0c)
 - 2026-12-27 | `dailymirrorlk-95cf294b` | Scores injured as Pro-Netanyahu protesters clash with Israeli police | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-95cf294b)
 - 2026-12-27 | `dailymirrorlk-60e68567` | Police Constable injured in shooting at Kalawana Police Station | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-60e68567)
 - 2026-12-27 | `dailymirrorlk-35d37d37` | Unrest grows in Bangladesh border town ahead of Sheikh Hasina’s planned return | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-35d37d37)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-12-26 | `dailymirrorlk-fce494a3` | Navy rescues elephant struggling in sea off Kirinda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-fce494a3)
 - 2026-12-26 | `dailymirrorlk-9fde75a3` | Sri Lanka to battle for final Olympic cricket spot at LA 2028 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-9fde75a3)
 - 2026-12-26 | `dailymirrorlk-39545a8d` | Mano Ganesan confident India-Sri Lanka bridge will become reality one day | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-39545a8d)
-- 2026-12-26 | `virakesarilk-15fa142b` | யாழில் முன்பள்ளி ஆசிரியர்கள் கவனயீர்ப்புப் போராட்டம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-15fa142b)
-- 2026-12-26 | `virakesarilk-8e11f598` | கெஹல்பத்தர பத்மேவின் 114 கோடி ரூபா பணம் ஆறு வங்கிகளில் கண்டுபிடிப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-8e11f598)
-- 2026-12-26 | `virakesarilk-3cfdf248` | நாட்டின் பல பகுதிகளில் மண்சரிவு அபாயம்; 2ஆம் நிலை எச்சரிக்கை விடுப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-3cfdf248)
-- 2026-12-26 | `virakesarilk-b01dbd65` | கௌசல்யா நரேந்திரனுக்கு எதிரான நடவடிக்கை : ஜனவரி 5ஆம் திகதி கூடுகிறது பாராளுமன்றக் குழு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-b01dbd65)
-- 2026-12-26 | `virakesarilk-3079487a` | மீசாலை வீரசிங்கம் மத்திய கல்லூரியின் ஆபத்தான கட்டடங்கள் தொடர்பில் விரைவான நடவடிக்கை – வடக்கு மாகாண ஆளுநர் உறுதி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-virakesarilk-3079487a)
 
 ---
 

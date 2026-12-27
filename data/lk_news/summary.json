@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-27 11:56:14",
-  "n_docs": 140181,
+  "time_updated": "2026-12-27 13:51:57",
+  "n_docs": 140186,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140181,
+  "n_docs_with_text": 140186,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-27",
-  "dataset_size": 2165562672,
+  "dataset_size": 2165609432,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-27-dailymirrorlk-12f0afd3",
-    "num": "dailymirrorlk-12f0afd3",
+    "doc_id": "2026-12-27-dailymirrorlk-f58edf83",
+    "num": "dailymirrorlk-f58edf83",
     "date_str": "2026-12-27",
-    "description": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "url_metadata": "https://www.dailymirror.lk/international/Crowd-crush-kills-21-people-waiting-for-food-and-Christmas-gifts-in-Nigeria/107-358074",
+    "description": "Government removes customs duty on vehicle batteries from January 1",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-removes-customs-duty-on-vehicle-batteries-from-January-1/108-358080",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798350971.0
+    "time_ut": 1798358965.0
   }
 }

@@ -156584,6 +156584,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-7534ae0c",
+    "num": "dailymirrorlk-7534ae0c",
+    "date_str": "2026-12-27",
+    "description": "Coast Guard raises alarm over festive season drowning risks",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Coast-Guard-raises-alarm-over-festive-season-drowning-risks/108-358072",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798349068.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-27-dailymirrorlk-536cc0fc",
     "num": "dailymirrorlk-536cc0fc",
     "date_str": "2026-12-27",
@@ -156603,5 +156614,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798350971.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-cc937f12",
+    "num": "dailymirrorlk-cc937f12",
+    "date_str": "2026-12-27",
+    "description": "Hezbollah\u2019s top military commander killed in Israeli air strike",
+    "url_metadata": "https://www.dailymirror.lk/international/Hezbollahs-top-military-commander-killed-in-Israeli-air-strike/107-358075",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798355427.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-8bb06e1f",
+    "num": "dailymirrorlk-8bb06e1f",
+    "date_str": "2026-12-27",
+    "description": "Bhutanese woman dies during Sri Pada pilgrimage",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bhutanese-woman-dies-during-Sri-Pada-pilgrimage/108-358078",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798356346.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-f4385353",
+    "num": "dailymirrorlk-f4385353",
+    "date_str": "2026-12-27",
+    "description": "Chameera, Binura ruled out of third T20I against India",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Chameera-Binura-ruled-out-of-third-T20I-against-India/108-358079",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798357900.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-f58edf83",
+    "num": "dailymirrorlk-f58edf83",
+    "date_str": "2026-12-27",
+    "description": "Government removes customs duty on vehicle batteries from January 1",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-removes-customs-duty-on-vehicle-batteries-from-January-1/108-358080",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798358965.0
   }
 ]
