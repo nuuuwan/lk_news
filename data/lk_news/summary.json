@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-27 15:50:03",
-  "n_docs": 140191,
+  "time_updated": "2026-12-27 17:53:19",
+  "n_docs": 140193,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140191,
+  "n_docs_with_text": 140193,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-27",
-  "dataset_size": 2165649072,
+  "dataset_size": 2165672238,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "ta",
+    "en",
     "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-27-dailymirrorlk-0dc270ea",
-    "num": "dailymirrorlk-0dc270ea",
+    "doc_id": "2026-12-27-dailymirrorlk-4f1dd87d",
+    "num": "dailymirrorlk-4f1dd87d",
     "date_str": "2026-12-27",
-    "description": "UN Force Chief reviews Sri Lankan bases in Haiti",
-    "url_metadata": "https://www.dailymirror.lk/caption-story/UN-Force-Chief-reviews-Sri-Lankan-bases-in-Haiti/110-358085",
+    "description": "Fire at Asidisi Medura severely damages Additional Secretary\u2019s office",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Fire-at-Asidisi-Medura-severely-damages-Additional-Secretarys-office/108-358087",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798365929.0
+    "time_ut": 1798366782.0
   }
 }
