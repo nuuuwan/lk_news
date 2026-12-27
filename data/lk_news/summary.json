@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-27 09:51:50",
-  "n_docs": 140176,
+  "time_updated": "2026-12-27 11:56:14",
+  "n_docs": 140181,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140176,
+  "n_docs_with_text": 140181,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-27",
-  "dataset_size": 2165549896,
+  "dataset_size": 2165562672,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "ta",
     "en",
-    "si",
-    "ta"
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-27-dailymirrorlk-5c22c405",
-    "num": "dailymirrorlk-5c22c405",
+    "doc_id": "2026-12-27-dailymirrorlk-12f0afd3",
+    "num": "dailymirrorlk-12f0afd3",
     "date_str": "2026-12-27",
-    "description": "Suspect arrested over Galle restaurant shooting",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Suspect-arrested-over-Galle-restaurant-shooting/108-358068",
+    "description": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "url_metadata": "https://www.dailymirror.lk/international/Crowd-crush-kills-21-people-waiting-for-food-and-Christmas-gifts-in-Nigeria/107-358074",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798344407.0
+    "time_ut": 1798350971.0
   }
 }

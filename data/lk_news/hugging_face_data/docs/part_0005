@@ -156548,5 +156548,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798344407.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-35d37d37",
+    "num": "dailymirrorlk-35d37d37",
+    "date_str": "2026-12-27",
+    "description": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina\u2019s planned return",
+    "url_metadata": "https://www.dailymirror.lk/international/Unrest-grows-in-Bangladesh-border-town-ahead-of-Sheikh-Hasinas-planned-return/107-358069",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798345454.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-60e68567",
+    "num": "dailymirrorlk-60e68567",
+    "date_str": "2026-12-27",
+    "description": "Police Constable injured in shooting at Kalawana Police Station",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-Constable-injured-in-shooting-at-Kalawana-Police-Station/108-358070",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798346252.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-95cf294b",
+    "num": "dailymirrorlk-95cf294b",
+    "date_str": "2026-12-27",
+    "description": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "url_metadata": "https://www.dailymirror.lk/international/Scores-injured-as-Pro-Netanyahu-protesters-clash-with-Israeli-police/107-358071",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798348118.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-536cc0fc",
+    "num": "dailymirrorlk-536cc0fc",
+    "date_str": "2026-12-27",
+    "description": "Sungawila\u2013Somawathiya road closed as 49 reservoirs spill",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SungawilaSomawathiya-road-closed-as-49-reservoirs-spill/108-358073",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798349747.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-12f0afd3",
+    "num": "dailymirrorlk-12f0afd3",
+    "date_str": "2026-12-27",
+    "description": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "url_metadata": "https://www.dailymirror.lk/international/Crowd-crush-kills-21-people-waiting-for-food-and-Christmas-gifts-in-Nigeria/107-358074",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798350971.0
   }
 ]
