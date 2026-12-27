@@ -156782,6 +156782,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-27-virakesarilk-8103fb52",
+    "num": "virakesarilk-8103fb52",
+    "date_str": "2026-12-27",
+    "description": "\u0b87\u0bb2\u0b99\u0bcd\u0b95\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b87\u0ba8\u0bcd\u0ba4 \u0b86\u0ba3\u0bcd\u0b9f\u0bbf\u0bb2\u0bcd 12,000\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0bae\u0bc7\u0bb1\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0b95\u0ba3\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bcd \u0b8a\u0b9f\u0bc1\u0bb0\u0bc1\u0bb5\u0bb2\u0bcd ; 900\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0b85\u0ba4\u0bbf\u0b95\u0bae\u0bbe\u0ba9 \u0b9a\u0bc8\u0baa\u0bb0\u0bcd \u0bae\u0bcb\u0b9a\u0b9f\u0bbf \u0bae\u0bc1\u0bb1\u0bc8\u0baa\u0bcd\u0baa\u0bbe\u0b9f\u0bc1\u0b95\u0bb3\u0bcd!",
+    "url_metadata": "https://www.virakesari.lk/article/271472",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798352280.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-27-dailymirrorlk-cc937f12",
     "num": "dailymirrorlk-cc937f12",
     "date_str": "2026-12-27",
@@ -156845,6 +156856,17 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798360360.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-virakesarilk-2955e644",
+    "num": "virakesarilk-2955e644",
+    "date_str": "2026-12-27",
+    "description": "3,900 \u0bae\u0bc6\u0bb1\u0bcd\u0bb1\u0bbf\u0b95\u0bcd \u0ba4\u0bca\u0ba9\u0bcd \u0b8e\u0bb0\u0bbf\u0bb5\u0bbe\u0baf\u0bc1\u0bb5\u0bc1\u0b9f\u0ba9\u0bcd \u0ba8\u0bbe\u0bb3\u0bc8 \u0ba8\u0bbe\u0b9f\u0bcd\u0b9f\u0bc8 \u0bb5\u0ba8\u0bcd\u0ba4\u0b9f\u0bc8\u0b95\u0bbf\u0bb1\u0ba4\u0bc1 \u0b95\u0baa\u0bcd\u0baa\u0bb2\u0bcd \u2013 \u0bb2\u0bbf\u0b9f\u0bcd\u0bb0\u0bcb \u0b85\u0bb1\u0bbf\u0bb5\u0bbf\u0baa\u0bcd\u0baa\u0bc1!",
+    "url_metadata": "https://www.virakesari.lk/article/271484",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798361340.0
   },
   {
     "doc_type": "lk_news",
@@ -157024,6 +157046,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-27-virakesarilk-2eb00a05",
+    "num": "virakesarilk-2eb00a05",
+    "date_str": "2026-12-27",
+    "description": "\u0b87\u0bb1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0ba4\u0bbf \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd \u0bae\u0bbf\u0ba9\u0bcd\u0b9a\u0bbe\u0bb0 \u0bae\u0bbf\u0ba9\u0bcd\u0b95\u0bb2\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0ba4\u0bc0\u0bb0\u0bcd\u0bb5\u0bc8 \u0bb5\u0bb0\u0bbf \u0ba8\u0bc0\u0b95\u0bcd\u0b95\u0bae\u0bcd ; \u0b9c\u0ba9\u0bb5\u0bb0\u0bbf \u0bae\u0bc1\u0ba4\u0bb2\u0bbe\u0bae\u0bcd \u0ba4\u0bbf\u0b95\u0ba4\u0bbf \u0bae\u0bc1\u0ba4\u0bb2\u0bcd \u0b85\u0bae\u0bc1\u0bb2\u0bcd!",
+    "url_metadata": "https://www.virakesari.lk/article/271502",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798369260.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-27-virakesarilk-a1b2f65a",
     "num": "virakesarilk-a1b2f65a",
     "date_str": "2026-12-27",
@@ -157051,6 +157084,17 @@ _type": "lk_news",
     "date_str": "2026-12-27",
     "description": "\u0ba8\u0bcb\u0bb0\u0bcd\u0bb5\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0bb2\u0bcd \u0bae\u0ba4\u0bc1\u0baa\u0bbe\u0ba9\u0b9a\u0bbe\u0bb2\u0bc8 \u0b85\u0bae\u0bc8\u0b95\u0bcd\u0b95 \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba4\u0bbf\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0bc1 ; \u0b95\u0bb5\u0ba9\u0bae\u0bcd \u0b9a\u0bc6\u0bb2\u0bc1\u0ba4\u0bcd\u0ba4\u0bbf\u0baf \u0b90\u0b95\u0bcd\u0b95\u0bbf\u0baf \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0b95\u0bcd\u0ba4\u0bbf \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b90\u0b95\u0bcd\u0b95\u0bbf\u0baf \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bc2\u0b9f\u0bcd\u0b9f\u0ba3\u0bbf!",
     "url_metadata": "https://www.virakesari.lk/article/271503",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798370760.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-virakesarilk-9a9d6e69",
+    "num": "virakesarilk-9a9d6e69",
+    "date_str": "2026-12-27",
+    "description": "\u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b8e\u0bb0\u0bbf\u0bb5\u0bbe\u0baf\u0bc1\u0bb5\u0bc8\u0b95\u0bcd\u0b95\u0bc2\u0b9f \u0b92\u0bb4\u0bc1\u0b99\u0bcd\u0b95\u0bbe\u0b95 \u0bb5\u0bb4\u0b99\u0bcd\u0b95 \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bbe\u0ba4 \u0b85\u0bb0\u0b9a\u0bbe\u0b99\u0bcd\u0b95\u0bae\u0bcd \u2013 \u0b9a\u0b9c\u0bbf\u0ba4\u0bcd \u0baa\u0bbf\u0bb0\u0bc7\u0bae\u0ba4\u0bbe\u0b9a \u0b95\u0bc1\u0bb1\u0bcd\u0bb1\u0b9a\u0bcd\u0b9a\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1",
+    "url_metadata": "https://www.virakesari.lk/article/271507",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1798370760.0
@@ -157153,5 +157197,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798378642.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-16ee6b17",
+    "num": "dailymirrorlk-16ee6b17",
+    "date_str": "2026-12-27",
+    "description": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+    "url_metadata": "https://www.dailymirror.lk/international/El-Ni\u00f1o-linked-heatwave-in-Bolivia-kills-13-president-says/107-358092",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798384572.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-virakesarilk-7e02ee18",
+    "num": "virakesarilk-7e02ee18",
+    "date_str": "2026-12-27",
+    "description": "\u0b9a\u0bc1\u0bb1\u0bcd\u0bb1\u0bc1\u0bb2\u0bbe \u0bb5\u0bbf\u0b9a\u0bbe\u0bb5\u0bbf\u0bb2\u0bcd \u0bb5\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb5\u0bbf\u0b9a\u0bbe \u0ba8\u0bbf\u0baa\u0ba8\u0bcd\u0ba4\u0ba9\u0bc8\u0b95\u0bb3\u0bc8 \u0bae\u0bc0\u0bb1\u0bbf \u0baa\u0ba3\u0bbf\u0baa\u0bc1\u0bb0\u0bbf\u0ba8\u0bcd\u0ba4 \u0bae\u0bc2\u0ba9\u0bcd\u0bb1\u0bc1 \u0b87\u0ba8\u0bcd\u0ba4\u0bbf\u0baf\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b89\u0ba9\u0bb5\u0b9f\u0bcd\u0b9f\u0bc1\u0ba9\u0bb5\u0bbf\u0bb2\u0bcd \u0b95\u0bc8\u0ba4\u0bc1",
+    "url_metadata": "https://www.virakesari.lk/article/271517",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798384980.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-660a478b",
+    "num": "dailymirrorlk-660a478b",
+    "date_str": "2026-12-27",
+    "description": "President appoints ten senior attorneys as President\u2019s Counsels",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-appoints-ten-senior-attorneys-as-Presidents-Counsels/108-358093",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798385119.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-virakesarilk-1bcf09a2",
+    "num": "virakesarilk-1bcf09a2",
+    "date_str": "2026-12-27",
+    "description": "\u0baa\u0bbe\u0bb0\u0bae\u0bcd\u0baa\u0bb0\u0bbf\u0baf \u0bae\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bb5\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b85\u0bb0\u0b9a \u0b85\u0b99\u0bcd\u0b95\u0bc0\u0b95\u0bbe\u0bb0\u0bae\u0bcd \u0bb5\u0bb4\u0b99\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd; \u0b86\u0ba4\u0bbf\u0bb5\u0bbe\u0b9a\u0bbf\u00a0 \u0b8a\u0bb0\u0bc1\u0bb5\u0bb0\u0bbf\u0b95\u0bc7 \u0bb5\u0ba9\u0bcd\u0ba9\u0bbf\u0bb2 \u0b8e\u0ba4\u0bcd\u0ba4\u0bcb\u00a0 \u0b95\u0bcb\u0bb0\u0bbf\u0b95\u0bcd\u0b95\u0bc8",
+    "url_metadata": "https://www.virakesari.lk/article/271518",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798388160.0
   }
 ]
