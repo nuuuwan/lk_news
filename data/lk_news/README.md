@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--27_13:52:42-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--27_15:50:51-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,186** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-27**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,191** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-27**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-27-dailymirrorlk-f58edf83",
-    "num": "dailymirrorlk-f58edf83",
+    "doc_id": "2026-12-27-dailymirrorlk-0dc270ea",
+    "num": "dailymirrorlk-0dc270ea",
     "date_str": "2026-12-27",
-    "description": "Government removes customs duty on vehicle batteries from January 1",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-removes-customs-duty-on-vehicle-batteries-from-January-1/108-358080",
+    "description": "UN Force Chief reviews Sri Lankan bases in Haiti",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/UN-Force-Chief-reviews-Sri-Lankan-bases-in-Haiti/110-358085",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798358965.0
+    "time_ut": 1798365929.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-27 | `dailymirrorlk-0dc270ea` | UN Force Chief reviews Sri Lankan bases in Haiti | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-0dc270ea)
+- 2026-12-27 | `dailymirrorlk-9b418538` | Former Sri Lankan Test cricketer and coach Oshadee Weerasinghe passes away at 63 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-9b418538)
+- 2026-12-27 | `dailymirrorlk-d7b7f6ae` | Maldives makes ban on Israeli passport holders permanent | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-d7b7f6ae)
+- 2026-12-27 | `dailymirrorlk-5bcc3b3f` | Principal arrested over alleged sexual bribery demand for Grade 1 admission | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-5bcc3b3f)
+- 2026-12-27 | `dailymirrorlk-9dabeb27` | Four killed in Nepal helicopter crash | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-9dabeb27)
 - 2026-12-27 | `dailymirrorlk-f58edf83` | Government removes customs duty on vehicle batteries from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-f58edf83)
 - 2026-12-27 | `dailymirrorlk-f4385353` | Chameera, Binura ruled out of third T20I against India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-f4385353)
 - 2026-12-27 | `dailymirrorlk-8bb06e1f` | Bhutanese woman dies during Sri Pada pilgrimage | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-8bb06e1f)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-12-26 | `dailymirrorlk-3d82654a` | US green card rules set for major changes in 2027; Here’s what foreign nationals need to know | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-3d82654a)
 - 2026-12-26 | `dailymirrorlk-fb5351e6` | Train derails near Botale Tunnel on main line | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-fb5351e6)
 - 2026-12-26 | `dailymirrorlk-d962aa46` | ‘King’ controversy: Shah Rukh Khan film drops Durga Puja fight sequence | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-d962aa46)
-- 2026-12-26 | `dailymirrorlk-850f8aef` | Joint patrols to be intensified to curb illegal fishing by Indian fishermen | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-850f8aef)
-- 2026-12-26 | `dailymirrorlk-3257a824` | At least 14 elderly people killed in retirement home fire in Brazil | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-3257a824)
-- 2026-12-26 | `dailymirrorlk-fce494a3` | Navy rescues elephant struggling in sea off Kirinda | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-fce494a3)
-- 2026-12-26 | `dailymirrorlk-9fde75a3` | Sri Lanka to battle for final Olympic cricket spot at LA 2028 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-9fde75a3)
-- 2026-12-26 | `dailymirrorlk-39545a8d` | Mano Ganesan confident India-Sri Lanka bridge will become reality one day | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-26-dailymirrorlk-39545a8d)
 
 ---
 

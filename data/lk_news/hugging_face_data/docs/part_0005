@@ -156658,5 +156658,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798358965.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-9dabeb27",
+    "num": "dailymirrorlk-9dabeb27",
+    "date_str": "2026-12-27",
+    "description": "Four killed in Nepal helicopter crash",
+    "url_metadata": "https://www.dailymirror.lk/international/Four-killed-in-Nepal-helicopter-crash/107-358081",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798360360.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-5bcc3b3f",
+    "num": "dailymirrorlk-5bcc3b3f",
+    "date_str": "2026-12-27",
+    "description": "Principal arrested over alleged sexual bribery demand for Grade 1 admission",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Principal-arrested-over-alleged-sexual-bribery-demand-for-Grade-1-admission/108-358082",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798361545.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-d7b7f6ae",
+    "num": "dailymirrorlk-d7b7f6ae",
+    "date_str": "2026-12-27",
+    "description": "Maldives makes ban on Israeli passport holders permanent",
+    "url_metadata": "https://www.dailymirror.lk/international/Maldives-makes-ban-on-Israeli-passport-holders-permanent/107-358083",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798362839.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-9b418538",
+    "num": "dailymirrorlk-9b418538",
+    "date_str": "2026-12-27",
+    "description": "Former Sri Lankan Test cricketer and coach Oshadee Weerasinghe passes away at 63",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-Sri-Lankan-Test-cricketer-and-coach-Oshadee-Weerasinghe-passes-away-at-63/108-358084",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798363468.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-0dc270ea",
+    "num": "dailymirrorlk-0dc270ea",
+    "date_str": "2026-12-27",
+    "description": "UN Force Chief reviews Sri Lankan bases in Haiti",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/UN-Force-Chief-reviews-Sri-Lankan-bases-in-Haiti/110-358085",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798365929.0
   }
 ]
