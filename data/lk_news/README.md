@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--28_01:51:56-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--28_03:52:04-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,242** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-27**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,248** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-28**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-27-dailymirrorlk-970de78a",
-    "num": "dailymirrorlk-970de78a",
-    "date_str": "2026-12-27",
-    "description": "Shanaka\u2019s blitz fails to prevent India\u2019s 3-0 series sweep",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Shanakas-blitz-fails-to-prevent-Indias-3-0-series-sweep/108-358096",
+    "doc_id": "2026-12-28-dailyftlk-b59e10e1",
+    "num": "dailyftlk-b59e10e1",
+    "date_str": "2026-12-28",
+    "description": "Sri Lanka must be more obsessed with agriculture",
+    "url_metadata": "https://www.ft.lk/columns/Sri-Lanka-must-be-more-obsessed-with-agriculture/4-802040",
     "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798391706.0
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798409517.0
 }
 ```
 
@@ -41,6 +41,12 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-28 | `dailyftlk-b59e10e1` | Sri Lanka must be more obsessed with agriculture | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailyftlk-b59e10e1)
+- 2026-12-28 | `dailyftlk-966b803a` | Proposed Agni Fund: State should share risk outside Colombo | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailyftlk-966b803a)
+- 2026-12-28 | `dailyftlk-e9717dbd` | Beyond attracting capital, can foreign investment deliver quality jobs for Sri Lanka? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailyftlk-e9717dbd)
+- 2026-12-28 | `dailyftlk-0d45faa1` | Life of bureaucrat beyond sixty: Last of Kanthi Wijetunge’s tri-autobiography | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailyftlk-0d45faa1)
+- 2026-12-28 | `dailyftlk-a8473106` | One year after Ditwah, Malaiyaha Tamils still waiting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailyftlk-a8473106)
+- 2026-12-28 | `dailyftlk-47fa1913` | What happened to billions poured in to help Tsunami victims? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailyftlk-47fa1913)
 - 2026-12-27 | `dailymirrorlk-970de78a` | Shanaka’s blitz fails to prevent India’s 3-0 series sweep | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-970de78a)
 - 2026-12-27 | `dailymirrorlk-8a09224f` | Woman killed in Dehiwala shooting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-8a09224f)
 - 2026-12-27 | `dailymirrorlk-24d81ece` | US Presidential candidate who tried to enter Sri Lanka arrested in India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-24d81ece)
@@ -55,12 +61,6 @@ A collection of lk_news documents.
 - 2026-12-27 | `virakesarilk-40c4fe3c` | பொலன்னறுவை மொரகஸ்வௌ வன ஒதுக்கீட்டுப் பகுதியில் சட்டவிரோதக் குப்பை கொட்டல் : வனவிலங்குகள் மற்றும் சுற்றுலாவுக்கு அபாயம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-40c4fe3c)
 - 2026-12-27 | `virakesarilk-93e59d41` | கல்முனை டெங்குப் பரவலைக் கட்டுப்படுத்தாவிடின் அம்பாறை, மொனராகலை, மட்டக்களப்புக்கும் அபாயம் - சுகாதார பணிப்பாளர் நாயகம் எச்சரிக்கை! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-93e59d41)
 - 2026-12-27 | `virakesarilk-cc1c91e3` | தமிழ் நாட்டில் 24 வயதுடைய பெண்ணொருவர் தலை துண்டிக்கப்பட்டு கொலை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-cc1c91e3)
-- 2026-12-27 | `dailymirrorlk-e52acf29` | SLPP plans 100 religious ceremonies to invoke blessings for Namal and Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-e52acf29)
-- 2026-12-27 | `virakesarilk-9288ce17` | மட்டக்குளியில் மனித நுகர்விற்குப் பொருத்தமற்ற அரிசி, தானியங்கள் கைப்பற்றல் ; 03 தொன் தேங்காய் எண்ணெயும் சிக்கியது! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-9288ce17)
-- 2026-12-27 | `virakesarilk-9a9d6e69` | மக்களுக்கு எரிவாயுவைக்கூட ஒழுங்காக வழங்க முடியாத அரசாங்கம் – சஜித் பிரேமதாச குற்றச்சாட்டு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-9a9d6e69)
-- 2026-12-27 | `virakesarilk-86ea11d8` | நோர்வூட்டில் மதுபானசாலை அமைக்க மக்கள் எதிர்ப்பு ; கவனம் செலுத்திய ஐக்கிய மக்கள் சக்தி மற்றும் ஐக்கிய மக்கள் கூட்டணி! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-86ea11d8)
-- 2026-12-27 | `virakesarilk-a0279888` | இலங்கையின் முன்னாள் டெஸ்ட் கிரிக்கெட் வீரரும் பிரபல பயிற்றுவிப்பாளருமான ஓஷதீ வீரசிங்க காலமானார்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-a0279888)
-- 2026-12-27 | `virakesarilk-a1b2f65a` | வெகுஜன ஊடக அமைச்சு அமைந்துள்ள ‘அசிதிசி மெதுர’ கட்டிடத்தில் தீ விபத்து | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-a1b2f65a)
 
 ---
 

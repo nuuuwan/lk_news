@@ -157274,5 +157274,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798391706.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailyftlk-47fa1913",
+    "num": "dailyftlk-47fa1913",
+    "date_str": "2026-12-28",
+    "description": "What happened to billions poured in to help Tsunami victims?",
+    "url_metadata": "https://www.ft.lk/columns/What-happened-to-billions-poured-in-to-help-Tsunami-victims/4-802035",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798407215.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailyftlk-a8473106",
+    "num": "dailyftlk-a8473106",
+    "date_str": "2026-12-28",
+    "description": "One year after Ditwah, Malaiyaha Tamils still waiting",
+    "url_metadata": "https://www.ft.lk/columns/One-year-after-Ditwah-Malaiyaha-Tamils-still-waiting/4-802036",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798407493.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailyftlk-0d45faa1",
+    "num": "dailyftlk-0d45faa1",
+    "date_str": "2026-12-28",
+    "description": "Life of bureaucrat beyond sixty: Last of Kanthi Wijetunge\u2019s tri-autobiography",
+    "url_metadata": "https://www.ft.lk/columns/Life-of-bureaucrat-beyond-sixty-Last-of-Kanthi-Wijetunge-s-tri-autobiography/4-802037",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798408219.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailyftlk-e9717dbd",
+    "num": "dailyftlk-e9717dbd",
+    "date_str": "2026-12-28",
+    "description": "Beyond attracting capital, can foreign investment deliver quality jobs for Sri Lanka?",
+    "url_metadata": "https://www.ft.lk/columns/Beyond-attracting-capital-can-foreign-investment-deliver-quality-jobs-for-Sri-Lanka/4-802038",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798408593.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailyftlk-966b803a",
+    "num": "dailyftlk-966b803a",
+    "date_str": "2026-12-28",
+    "description": "Proposed Agni Fund: State should share risk outside Colombo",
+    "url_metadata": "https://www.ft.lk/columns/Proposed-Agni-Fund-State-should-share-risk-outside-Colombo/4-802039",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798408908.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailyftlk-b59e10e1",
+    "num": "dailyftlk-b59e10e1",
+    "date_str": "2026-12-28",
+    "description": "Sri Lanka must be more obsessed with agriculture",
+    "url_metadata": "https://www.ft.lk/columns/Sri-Lanka-must-be-more-obsessed-with-agriculture/4-802040",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798409517.0
   }
 ]
