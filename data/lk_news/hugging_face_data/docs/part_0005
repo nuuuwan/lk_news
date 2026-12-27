@@ -157241,5 +157241,38 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1798388160.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-24d81ece",
+    "num": "dailymirrorlk-24d81ece",
+    "date_str": "2026-12-27",
+    "description": "US Presidential candidate who tried to enter Sri Lanka arrested in India",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/US-Presidential-candidate-who-tried-to-enter-Sri-Lanka-arrested-in-India/108-358094",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798389235.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-8a09224f",
+    "num": "dailymirrorlk-8a09224f",
+    "date_str": "2026-12-27",
+    "description": "Woman killed in Dehiwala shooting",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Woman-killed-in-Dehiwala-shooting/108-358095",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798389850.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-27-dailymirrorlk-970de78a",
+    "num": "dailymirrorlk-970de78a",
+    "date_str": "2026-12-27",
+    "description": "Shanaka\u2019s blitz fails to prevent India\u2019s 3-0 series sweep",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Shanakas-blitz-fails-to-prevent-Indias-3-0-series-sweep/108-358096",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798391706.0
   }
 ]
