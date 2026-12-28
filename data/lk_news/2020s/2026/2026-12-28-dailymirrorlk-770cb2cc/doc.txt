@@ -1,0 +1,53 @@
+Would AI Eventually Take Control of Its Creators?
+
+In agriculture, AI-powered weather forecasting can help farmers make better decisions. File photo.
+
+Systems that improve communication can generate convincing deepfakes, spread misinformation and manipulate public opinion
+
+Perhaps the most alarming concern is that increasingly advanced AI systems could eventually become difficult to control
+
+Humanity stands at the threshold of a technological revolution unlike anything experienced in its history. Artificial Intelligence (AI), once confined largely to science fiction, has rapidly become part of everyday life. It is transforming healthcare, education, scientific research, business and communication, promising unprecedented productivity and convenience.
+
+Yet, beneath these remarkable achievements lies a disturbing question: Are human beings creating a technology that could eventually threaten their own existence, freedom and control over the future?
+
+The debate surrounding AI is no longer simply about technological progress. It concerns human survival, economic security, political power and the future of civilisation itself.
+
+There is little doubt that AI offers enormous benefits. In healthcare, it can help detect disease early, accelerate drug discovery, and improve personalised treatments. In education, intelligent systems can provide individualised learning opportunities. In agriculture, AI-powered weather forecasting can help farmers make better decisions, while scientific applications can accelerate research into climate change and renewable energy.
+
+AI can also analyse enormous quantities of information, perform complex calculations, and undertake tasks that previously required highly skilled professionals. Recent claims by AI companies that their models have solved exceptionally difficult mathematical problems associated with million-dollar prizes demonstrate how rapidly machines are advancing into areas traditionally regarded as exclusively human intellectual territory.
+
+However, the same technology that can discover medicines can potentially be misused for dangerous purposes. Systems that improve communication can generate convincing deepfakes, spread misinformation and manipulate public opinion. Meanwhile, automation can displace workers and concentrate economic power in a handful of powerful corporations. The fundamental problem is not AI itself, but the purposes for which it is developed, who controls it and whether adequate safeguards exist.
+
+Perhaps the most alarming concern is that increasingly advanced AI systems could eventually become difficult to control. Researchers have raised questions about AI alignment: ensuring that highly capable systems operate according to human intentions, values and safety requirements. An especially concerning concept is recursive self-improvement. This refers to the possibility that AI could help develop more capable versions of itself, which could subsequently contribute to creating even more advanced systems.
+
+If this process becomes sufficiently rapid and difficult to supervise, humanity could face an unprecedented challenge. Machines might undertake complex activities beyond the practical understanding or control of their human operators.
+
+This does not mean that AI has already become uncontrollable or that machine domination is inevitable. Nevertheless, the possibility deserves serious scientific investigation. Prominent AI figures, including Geoffrey Hinton, have expressed concerns about the long-term risks associated with increasingly powerful systems. Such warnings should not be dismissed merely because the worst scenarios remain uncertain.
+
+Artificial intelligence has become a major arena of geopolitical competition, particularly between the United States and China. Both countries recognise that leadership in AI could provide enormous economic, military and strategic advantages. Consequently, governments and technology corporations are investing heavily in developing increasingly sophisticated systems.
+
+This competition raises serious international security concerns. If nations prioritise technological supremacy over safety, responsible development could become secondary to the desire to outperform rivals. AI-assisted cyberattacks, autonomous weapons, mass surveillance and automated information warfare could fundamentally change international conflict.
+
+The world has already experienced the consequences of nuclear competition. Humanity must ensure that the pursuit of AI supremacy does not create another dangerous technological arms race.
+
+Another major concern is the future of employment. AI and automation are increasingly capable of performing tasks involving writing, translation, accounting, programming, customer service and research. Although technological progress may create new industries and occupations, it could also eliminate or transform millions of existing jobs.
+
+The consequences could be particularly severe for workers unable to acquire new skills, while economic benefits may become concentrated among a few powerful corporations and individuals. Widespread job displacement and growing inequality could eventually create serious social instability. Governments must therefore ensure that technological progress benefits society as a whole.
+
+Equally concerning is our growing dependence on AI. Excessive reliance on machines for thinking, learning and decision-making could weaken independent reasoning and human creativity. AI-generated misinformation, deepfakes and digital manipulation may undermine public trust, while AI-powered surveillance could threaten personal privacy, individual freedom and democracy.
+
+The greatest danger may therefore not be that machines become more intelligent than humans, but that human beings gradually surrender their capacity to think independently and control their own lives.
+
+For smaller nations such as Sri Lanka, the international AI competition may appear overwhelming. We cannot realistically match the financial resources and technological infrastructure of major powers. Nevertheless, we are not powerless. Our priorities should include developing sound national AI policies, protecting personal information, improving digital literacy and preparing educational institutions for a changing employment landscape.
+
+We must also strengthen cybersecurity and protect essential services, including electricity, banking, telecommunications and healthcare, against technological disruptions.
+
+Anthropic’s announced limitations concerning the use of future Claude models for certain pre-training-related activities have generated controversy among developers and researchers. While the company argues that such restrictions could slow the development of increasingly powerful AI, critics worry that they could concentrate technological power in fewer hands.
+
+This raises an important question: how can society prevent dangerous applications of AI without allowing a small number of organisations to monopolise its most powerful capabilities?
+
+A 2018 expert canvassing conducted by the Pew Research Centre and Elon University’s Imagining the Internet Centre found that 63% of participating experts expected most people to be better off by 2030 because of advancing digital technologies and AI, while 37% disagreed. Although these findings reflected cautious optimism, experts also warned about threats to privacy, human autonomy, equality and individual freedom. The essential lesson is that technological progress does not automatically guarantee human progress.
+
+Artificial intelligence is neither an unquestionable blessing nor an inevitable instrument of destruction. Its consequences will depend substantially on human decisions. The real danger arises when technological development advances faster than our ability to understand, regulate and control its consequences. Humanity has achieved extraordinary scientific progress, yet war, poverty and inequality persist. We must therefore approach AI with wisdom and responsibility, ensuring international cooperation, effective safeguards and respect for human freedom and dignity.
+
+The greatest irony is that, while creating increasingly intelligent machines, humanity risks neglecting its own wisdom and humanity. AI must remain a servant of humankind, never its master. The coming decade may determine whether AI becomes a force for progress or a threat to civilisation. Progress without responsibility could endanger humanity’s future.

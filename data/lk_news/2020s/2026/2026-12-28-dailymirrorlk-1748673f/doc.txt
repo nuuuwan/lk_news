@@ -1,0 +1,15 @@
+OrionStellar partners with  S. Korea’s EZE Corp. to establish TIA-rated AI Data Centre
+
+OrionStellar has announced a strategic partnership with South Korea’s EZE Corporation to establish Sri Lanka’s first ANSI/TIA-942-C Rated-3 carrier-neutral AI Data Centre, marking a significant milestone in the country’s digital and technological evolution.
+
+The initiative will integrate advanced NVIDIA GPU infrastructure, bringing high-performance AI computing capabilities to Sri Lanka and laying the foundation for a new generation of artificial intelligence development, research and commercial innovation.
+
+As artificial intelligence increasingly reshapes global economies, access to advanced computing infrastructure is becoming a defining factor in the competitiveness of nations. For Sri Lanka, the establishment of dedicated AI computing infrastructure represents an opportunity to move beyond the adoption of artificial intelligence towards actively developing, deploying and exporting AI-driven technologies.
+
+Commenting on the partnership, Jeevan Gnanam, Managing Director and CEO of OrionStellar said, “Access to computing power is fast becoming as strategically important to economies as access to energy and connectivity. Nations that build the infrastructure for artificial intelligence today will be better positioned to shape the industries of tomorrow. Our ambition is not simply to give Sri Lanka access to artificial intelligence, but to give Sri Lankans the infrastructure to build with it. Through our partnership with EZE Corporation, we aim to empower local enterprises, entrepreneurs, developers and researchers to create globally competitive AI solutions from Sri Lanka.”
+
+The initiative brings together OrionStellar’s expertise in mission-critical data centre infrastructure and operations with EZE Corporation’s technology capabilities. Its carrier-neutral architecture will enable access to multiple telecommunications and connectivity providers, offering enterprises greater flexibility, resilience and scalability.
+
+By making advanced GPU computing resources available domestically, the initiative is expected to reduce dependence on overseas computing infrastructure, strengthen local data sovereignty capabilities and lower infrastructure barriers to AI innovation for Sri Lankan enterprises, startups and research institutions.The partnership also represents a significant example of technological collaboration between Sri Lanka and South Korea, creating opportunities for knowledge exchange and strengthening Sri Lanka’s integration into the global AI economy.
+
+As countries around the world accelerate investments in artificial intelligence infrastructure, OrionStellar’s initiative represents a strategic step towards positioning Sri Lanka as an emerging destination for AI development, digital services and technology investment. Through this initiative, OrionStellar is helping build the infrastructure for Sri Lanka’s next chapter of economic growth; one driven not only by technology adoption, but by technological innovation, intellectual capital and globally competitive digital enterprises.

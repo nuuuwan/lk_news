@@ -1,0 +1,73 @@
+Diesel, Sundays and case for battery storage on Sri Lanka’s factory floors
+
+At a live demonstration staged outside the venue of Sungrow’s Global Energy Pioneer Summit 2026, in Hefei, a 400-kW diesel generator was carrying the entire load of a 340-kW electric vehicle charging station. The engineers then brought six of Sungrow’s PowerKeeper battery units online and without any visible change in the charging voltage, the generator’s share of the load fell to 70 percent as the batteries picked up the remaining 30 percent. Once a new dispatch setting was entered on the company’s iSolarCloud platform, the split was reversed, leaving the batteries carrying 70 percent and the generator just 30 percent.
+
+For Sri Lankan factories, hotels and commercial buildings, where larger solar systems are being asked to switch off on Sundays and diesel remains the fallback when the grid fails, the demonstration pointed to a different way of thinking about storage.
+
+Rather than replacing the assets the businesses already own, the Chinese inverter and storage major is pitching batteries that work alongside them.
+
+Sri Lanka’s installed solar capacity reached 3,053 MW by October, exceeding the night-time peak demand of about 3,000 MW, as per the Sustainable Energy Authority. With little storage available to shift that output into the evening, the National System Operator has asked the commercial and industrial sites with solar installations above 200 kW to disconnect on Sundays, when the demand falls while the solar output keeps flowing.
+
+For a business owner, that means paying for solar capacity that sits idle one day a week, while still relying on the diesel generators to ride through outages such as the islandwide blackout on October 17.
+
+Storage addresses both problems at once by absorbing solar power that would otherwise be curtailed and supplying backup power when the grid goes down.
+
+In conventional set-ups, solar-plus-storage systems and diesel generators cannot run together, so an automatic transfer switch flips the load from one source to the other, Sungrow C&I Energy Storage Product Line Director Jim Hu explained at a media briefing on the sidelines of the summit.
+
+This forces the solar and storage system to be large enough to carry the entire load on its own, pushing up the initial investment, while every switchover takes at least 100 milliseconds, long enough to interrupt sensitive equipment.
+
+Sungrow’s virtual synchronous generator grid-forming technology instead allows the batteries and generator to synchronise and share the load.
+
+The share each source carries can then be adjusted to conditions on site.
+
+“If the PV is good, the PV power can take more energy. If the PV is not good, the diesel generator can take more energy,” Hu explained, adding that the system also provides frequency support, black start capability and balancing for uneven loads across the three phases.
+
+During the demonstration, the engineers explained that the system can adjust the generator’s output based on load demand, battery status and diesel prices.
+
+The test system paired 750 kW of battery power and 1,200 kWh of storage with the generator, enough on paper to carry the 340-kW charging station alone for around three and a half hours.
+
+“This coordinated multi-source operation lowers fuel consumption and improves economic performance,” Sungrow Software Engineer Wang Weihao told the delegates during the demonstration.
+
+That capability draws on a decade of work at Sungrow’s Research Institute, which marked its 10th anniversary last month. The company has completed 138 hours of large-scale grid-forming tests across 14 scenarios, witnessed and verified by TÜV Rheinland, it announced.
+
+Sungrow’s research and development spending rose 32 percent to US $ 585 million in 2025 or roughly US $ 142 million more than a year earlier, with research and technical staff making up about 41 percent of its workforce.
+
+For smaller sites, the newly launched PowerKeeper Lite targets indoor installations in commercial buildings and pairs with Sungrow’s new SH30, SH40 and SH50 hybrid inverters. The 50-kW model can be paired with up to twice its rated capacity in solar panels and can charge the battery at 80 kW, 1.6 times its rated power, which means a site with little daytime demand can bank its solar output rather than lose it.
+
+“If there’s no load in daytime, all the solar power can be used to charge the battery,” Hu pointed out on stage, rather than exporting it to the grid or letting it go to waste.
+
+Sungrow told Mirror Business that PowerKeeper Lite allows businesses to store surplus solar and manage energy use according to their operational needs, helping them optimise the electricity costs.
+
+The system has also been designed with tight indoor spaces, such as the plant rooms of hotels and offices, in mind. Batteries roll into place like a suitcase before locking, can be stacked vertically or arranged horizontally and slide in front of the existing stacks, which Hu said allows even one person to complete installation and maintenance.
+
+Commissioning through the iSolarCloud app takes three steps within three minutes, while an optional display allows the local data checks at sites without internet access.
+
+Its sister PowerKeeper system covers 50 kW to 125 kW of power and 50 kWh to 1,000 kWh of capacity, a twentyfold range that allows a business to start small and expand. Its AI-driven operating mode optimises energy scheduling to deliver 10 to 30 percent higher returns along with longer backup, according to the company.
+
+The businesses that already have rooftop solar need not start again. Hu explained that companies using Sungrow’s SG125 solar inverter can swap it for the SH125 hybrid inverter, which is of a similar size and add batteries directly without reworking cables on either the DC or AC side. Alternatively, a PowerStack system can be added on the AC side to balance solar generation and site demand for self-consumption or time-of-use savings.
+
+The SH125 Pro hybrid inverter, meanwhile, addresses a weakness in microgrids that parallel several inverters through mechanical relays, which cannot synchronise precisely and can leave a single relay carrying the full load, causing it to wear out quickly or even stick.
+
+Each SH125 Pro carries a patented switching module that Sungrow claims lasts 10 times longer than conventional solutions, allowing more than 10 units to run in parallel and switch seamlessly to backup power.
+
+Larger factories can step up to PowerStack 3.0, launched at the summit, with each cabinet delivering 125 kW or 250 kW and 551 kWh of storage and up to 20 units running in parallel for about 11 MWh. Its microgrid module switches to off-grid operation in zero milliseconds without a separate static transfer switch cabinet, which Sungrow says helps keep factory operations running without interruption. An EV charging module can also be added on site later without replacing the battery.
+
+Introducing PowerStack 3.0, Sungrow C&I Energy Storage Product Line General Manager Dr. Cao Wei noted that the company expects commercial and industrial storage demand to grow to as much as 100 GWh over the next few years.
+
+For maintenance, Hu explained that service teams can view each system’s status and fault diagnosis remotely through iSolarCloud before travelling to a site.
+
+“We just need to prepare the standard spare parts in advance for site replacement,” he noted, an approach designed to avoid repeat trips to remote locations.
+
+Sungrow backs that model with a global service network of more than 520 service locations, over 1,200 technical service engineers and more than 400 authorised service partners or an average of more than two engineers for every location, according to the company. The network spans service centres, repair centres, call centres, training centres and more than 170 local spare parts warehouses, with a first-time fill rate of over 95 percent for critical components.
+
+The company also plans to open 10 more local warehouses and 10 more service centres next year.
+
+In Sri Lanka, much of that support runs through local partners. E.B. Creasy Solar opened a Sungrow Service Centre alongside its own customer care centre at Union Place, Colombo 2 in March 2025, while Panasian Power PLC, Sungrow’s first official distribution partner in the country, has said it caters to servicing and after-sales requirements for the brand’s solar and storage products.
+
+In its October announcement on the Galle battery plant, Sungrow said its local capabilities extend beyond equipment delivery to project coordination, commissioning, technical assistance and after-sales support.
+
+Budget 2027 removes the Ports and Airports Development Levy on solar storage batteries from January 1, 2027, lowering the upfront cost of systems for businesses as well as households. While the grid-scale storage pipeline will take time to move through tenders and construction, businesses can install batteries behind their own meters as soon as the economics make sense.
+
+Hu summed up the company’s ambitions for the product family in a few words.
+
+“Keep flexible, keep simple, keep profitable, keep safe and reliable,” he urged the partners at the summit.

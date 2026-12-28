@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-28 12:02:18",
-  "n_docs": 140281,
+  "time_updated": "2026-12-28 13:55:03",
+  "n_docs": 140317,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140281,
+  "n_docs_with_text": 140317,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-28",
-  "dataset_size": 2167256411,
+  "dataset_size": 2167452101,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
+    "en",
     "ta",
-    "en"
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-28-dailymirrorlk-d1a300ed",
-    "num": "dailymirrorlk-d1a300ed",
+    "doc_id": "2026-12-28-dailymirrorlk-57f6f25c",
+    "num": "dailymirrorlk-57f6f25c",
     "date_str": "2026-12-28",
-    "description": "Sri Lanka facing active Northeast monsoon conditions",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-facing-active-Northeast-monsoon-conditions/108-358114",
+    "description": "Japan govt. appeals ruling over Sri Lankan\u2019s death",
+    "url_metadata": "https://www.dailymirror.lk/international/Japan-govt-appeals-ruling-over-Sri-Lankans-death/107-358145",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798438384.0
+    "time_ut": 1798445537.0
   }
 }
