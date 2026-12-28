@@ -158814,5 +158814,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798461251.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-6b58db9a",
+    "num": "dailymirrorlk-6b58db9a",
+    "date_str": "2026-12-28",
+    "description": "US urges its citizens in Cuba to shelter in place, remain out of sight",
+    "url_metadata": "https://www.dailymirror.lk/international/US-urges-its-citizens-in-Cuba-to-shelter-in-place-remain-out-of-sight/107-358164",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798467952.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-d75879b4",
+    "num": "dailymirrorlk-d75879b4",
+    "date_str": "2026-12-28",
+    "description": "Disability inclusion units planned across all State institutions",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Disability-inclusion-units-planned-across-all-State-institutions/108-358165",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798468853.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-e9f222ef",
+    "num": "dailymirrorlk-e9f222ef",
+    "date_str": "2026-12-28",
+    "description": "Cuba warns U.S. it \u2019\u2019will respond forcefully\u2019\u2019 to further attacks, calling strikes \u2019\u2019unjustified and unacceptable\u2019\u2019",
+    "url_metadata": "https://www.dailymirror.lk/international/Cuba-warns-U-S-it-will-respond-forcefully-to-further-attacks-calling-strikes-unjustified-and-unacceptable/107-358166",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798469736.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-63ffae1f",
+    "num": "dailymirrorlk-63ffae1f",
+    "date_str": "2026-12-28",
+    "description": "Nearly 15 international flights cancelled as cabin crew launch strike",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Nearly-15-international-flights-cancelled-as-cabin-crew-launch-strike/108-358167",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798470659.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-711ec234",
+    "num": "dailymirrorlk-711ec234",
+    "date_str": "2026-12-28",
+    "description": "No flight cancellations, SriLankan Airlines hits back at FAU",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/No-flight-cancellations-SriLankan-Airlines-hits-back-at-FAU/108-358168",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798472971.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-1a8bbc1b",
+    "num": "dailymirrorlk-1a8bbc1b",
+    "date_str": "2026-12-28",
+    "description": "Sri Lanka makes diplomatic history with Uruguay",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-makes-diplomatic-history-with-Uruguay/108-358169",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798473709.0
   }
 ]
