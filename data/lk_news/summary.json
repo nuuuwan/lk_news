@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-28 07:54:35",
-  "n_docs": 140270,
+  "time_updated": "2026-12-28 09:54:08",
+  "n_docs": 140272,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140270,
+  "n_docs_with_text": 140272,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-28",
-  "dataset_size": 2167198907,
+  "dataset_size": 2167207767,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "ta",
     "si",
-    "en",
-    "ta"
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-28-virakesarilk-b661e014",
-    "num": "virakesarilk-b661e014",
+    "doc_id": "2026-12-28-dailymirrorlk-f22bb306",
+    "num": "dailymirrorlk-f22bb306",
     "date_str": "2026-12-28",
-    "description": "\u0bb5\u0bb5\u0bc1\u0ba9\u0bbf\u0baf\u0bbe\u0bb5\u0bbf\u0bb2\u0bcd \u0baa\u0bca\u0b99\u0bcd\u0b95\u0bc1\u0ba4\u0bae\u0bbf\u0bb4\u0bcd \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0bb4\u0bc1\u0b9a\u0bcd\u0b9a\u0bbf \u0b87\u0baf\u0b95\u0bcd\u0b95\u0bae\u0bcd \u0b89\u0bb0\u0bc1\u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bae\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/271528",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798416660.0
+    "description": "Mendis admits Powerplay failures cost Sri Lanka series",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mendis-admits-Powerplay-failures-cost-Sri-Lanka-series/108-358098",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798431108.0
   }
 }

@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--28_07:55:18-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--28_09:54:55-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,270** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-28**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,272** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-28**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-28-virakesarilk-b661e014",
-    "num": "virakesarilk-b661e014",
+    "doc_id": "2026-12-28-dailymirrorlk-f22bb306",
+    "num": "dailymirrorlk-f22bb306",
     "date_str": "2026-12-28",
-    "description": "\u0bb5\u0bb5\u0bc1\u0ba9\u0bbf\u0baf\u0bbe\u0bb5\u0bbf\u0bb2\u0bcd \u0baa\u0bca\u0b99\u0bcd\u0b95\u0bc1\u0ba4\u0bae\u0bbf\u0bb4\u0bcd \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0bb4\u0bc1\u0b9a\u0bcd\u0b9a\u0bbf \u0b87\u0baf\u0b95\u0bcd\u0b95\u0bae\u0bcd \u0b89\u0bb0\u0bc1\u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bae\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/271528",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798416660.0
+    "description": "Mendis admits Powerplay failures cost Sri Lanka series",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mendis-admits-Powerplay-failures-cost-Sri-Lanka-series/108-358098",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798431108.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-28 | `dailymirrorlk-f22bb306` | Mendis admits Powerplay failures cost Sri Lanka series | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-f22bb306)
+- 2026-12-28 | `dailymirrorlk-dc2b50ab` | Serbia’s student-led movement declares victory in presidential election | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-dc2b50ab)
 - 2026-12-28 | `virakesarilk-b661e014` | வவுனியாவில் பொங்குதமிழ் மக்கள் எழுச்சி இயக்கம் உருவாக்கம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-virakesarilk-b661e014)
 - 2026-12-28 | `virakesarilk-1ed64cdb` | அரிசிமலை விகாரை விவகாரம்: ஐக்கிய மக்கள் சக்தியின் இம்ரான் மஹ்ரூப் எம்.பி க்கு பொலிஸ் அழைப்பாணை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-virakesarilk-1ed64cdb)
 - 2026-12-28 | `virakesarilk-9d66e18a` | ஜனவரி முதல் 800 வகையான பொருட்களின் விலைகளைக் குறைக்க அரசாங்கம் திட்டம் – பந்மசிறி பண்டார | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-virakesarilk-9d66e18a)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-28 | `dailyftlk-a8473106` | One year after Ditwah, Malaiyaha Tamils still waiting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailyftlk-a8473106)
 - 2026-12-28 | `dailyftlk-47fa1913` | What happened to billions poured in to help Tsunami victims? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailyftlk-47fa1913)
 - 2026-12-27 | `virakesarilk-107a7b51` | இந்தியாவிடம் 3-0 என தொடரை இழந்தது இலங்கை; இறுதிப் போட்டியிலும் 17 ஓட்டங்களால் தோல்வி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-107a7b51)
-- 2026-12-27 | `virakesarilk-b8fccadf` | தெஹிவளையில் பெண் மீது துப்பாக்கிச் சூடு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-virakesarilk-b8fccadf)
-- 2026-12-27 | `dailymirrorlk-970de78a` | Shanaka’s blitz fails to prevent India’s 3-0 series sweep | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-27-dailymirrorlk-970de78a)
 
 ---
 
