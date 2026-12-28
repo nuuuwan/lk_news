@@ -158792,5 +158792,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798460168.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-d3c521ae",
+    "num": "dailymirrorlk-d3c521ae",
+    "date_str": "2026-12-28",
+    "description": "SriLankan Airlines operations unaffected by cabin crew action: Deputy Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-operations-unaffected-by-cabin-crew-action-Deputy-Minister/108-358162",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798461123.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-0974eab3",
+    "num": "dailymirrorlk-0974eab3",
+    "date_str": "2026-12-28",
+    "description": "Seylan Bank drives CSE turnover as year-end trading remains selective",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Seylan-Bank-drives-CSE-turnover-as-year-end-trading-remains-selective/108-358163",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798461251.0
   }
 ]

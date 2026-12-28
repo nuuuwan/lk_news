@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-28 17:55:48",
-  "n_docs": 140380,
+  "time_updated": "2026-12-28 19:52:37",
+  "n_docs": 140382,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140380,
+  "n_docs_with_text": 140382,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-28",
-  "dataset_size": 2168659722,
+  "dataset_size": 2168969201,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "en",
-    "si"
+    "si",
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-28-dailymirrorlk-2d807891",
-    "num": "dailymirrorlk-2d807891",
+    "doc_id": "2026-12-28-dailymirrorlk-0974eab3",
+    "num": "dailymirrorlk-0974eab3",
     "date_str": "2026-12-28",
-    "description": "A/L 2026 results re-scrutiny applications open from today",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/AL-2026-results-re-scrutiny-applications-open-from-today/108-358161",
+    "description": "Seylan Bank drives CSE turnover as year-end trading remains selective",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Seylan-Bank-drives-CSE-turnover-as-year-end-trading-remains-selective/108-358163",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798460168.0
+    "time_ut": 1798461251.0
   }
 }
