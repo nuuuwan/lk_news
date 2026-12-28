@@ -1,8 +1,11 @@
+import re
+
 from utils import TimeFormat
 
 from news_lk3.core import AbstractNewsPaper
 
 TIME_RAW_FORMAT = "%Y-%m-%dT%H:%M:%S.%fZ"
+ARTICLE_URL_PATTERN = re.compile(r"^https://www\.bbc\.com/sinhala/articles/")
 
 
 class BBCComSinhala(AbstractNewsPaper):
@@ -19,9 +22,12 @@ class BBCComSinhala(AbstractNewsPaper):
     @classmethod
     def parse_article_urls(cls, soup):
         article_urls = []
-        for a in soup.find_all("a", {"class": "bbc-1i4ie53"}):
+        seen = set()
+        for a in soup.find_all("a", href=ARTICLE_URL_PATTERN):
             article_url = a.get("href")
-            article_urls.append(article_url)
+            if article_url and article_url not in seen:
+                seen.add(article_url)
+                article_urls.append(article_url)
         return article_urls
 
     @classmethod
