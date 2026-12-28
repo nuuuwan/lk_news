@@ -157604,5 +157604,104 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798431108.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-893b284b",
+    "num": "dailymirrorlk-893b284b",
+    "date_str": "2026-12-28",
+    "description": "Sheikh Hasina \u2019lands in Kolkata\u2019 ahead of planned Bangladesh return, security tightened at border",
+    "url_metadata": "https://www.dailymirror.lk/international/Sheikh-Hasina-lands-in-Kolkata-ahead-of-planned-Bangladesh-return-security-tightened-at-border/107-358100",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798431642.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-747d9dea",
+    "num": "dailymirrorlk-747d9dea",
+    "date_str": "2026-12-28",
+    "description": "\u2018No mercy for drug traffickers\u2019: PM warns",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/No-mercy-for-drug-traffickers-PM-warns/108-358101",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798432584.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-4f017a61",
+    "num": "dailymirrorlk-4f017a61",
+    "date_str": "2026-12-28",
+    "description": "Father in trouble for allowing son, 14, to drive on expressway",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Father-in-trouble-for-allowing-son-14-to-drive-on-expressway/108-358103",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798433453.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-4fad30ff",
+    "num": "dailymirrorlk-4fad30ff",
+    "date_str": "2026-12-28",
+    "description": "Sri Lanka readies to welcome record-breaking tourist today",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-readies-to-welcome-record-breaking-tourist-today/108-358104",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798433880.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-1d96480e",
+    "num": "dailymirrorlk-1d96480e",
+    "date_str": "2026-12-28",
+    "description": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "url_metadata": "https://www.dailymirror.lk/international/Singapore-becomes-first-country-to-charge-Megaspeed-in-Nvidia-chip-scandal/107-358106",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798434662.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-099ac7cd",
+    "num": "dailymirrorlk-099ac7cd",
+    "date_str": "2026-12-28",
+    "description": "Expressways generate Rs. 415 million during festive season",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Expressways-generate-Rs-415-million-during-festive-season/108-358109",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798435572.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-cf81a2b6",
+    "num": "dailymirrorlk-cf81a2b6",
+    "date_str": "2026-12-28",
+    "description": "Litro gas distribution to resume normally today with two shipments expected",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Litro-gas-distribution-to-resume-normally-today-with-two-shipments-expected/108-358112",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798436741.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-7e528d51",
+    "num": "dailymirrorlk-7e528d51",
+    "date_str": "2026-12-28",
+    "description": "Bakery product prices may increase amid rising production costs",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bakery-product-prices-may-increase-amid-rising-production-costs/108-358113",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798437499.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-28-dailymirrorlk-d1a300ed",
+    "num": "dailymirrorlk-d1a300ed",
+    "date_str": "2026-12-28",
+    "description": "Sri Lanka facing active Northeast monsoon conditions",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-facing-active-Northeast-monsoon-conditions/108-358114",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798438384.0
   }
 ]
