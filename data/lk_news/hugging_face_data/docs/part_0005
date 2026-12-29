@@ -159210,5 +159210,104 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798518159.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-3d8c1c7b",
+    "num": "dailymirrorlk-3d8c1c7b",
+    "date_str": "2026-12-29",
+    "description": "\u2018Sri Lanka cannot afford another war\u2019: Sagara warns of LTTE revival",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-cannot-afford-another-war-Sagara-warns-of-LTTE-revival/108-358190",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798519263.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-54d77ed9",
+    "num": "dailymirrorlk-54d77ed9",
+    "date_str": "2026-12-29",
+    "description": "Namal brought to Colombo Magistrate\u2019s Court over Krrish case",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Namal-brought-to-Colombo-Magistrates-Court-over-Krrish-case/108-358192",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798520342.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-40f7f63d",
+    "num": "dailymirrorlk-40f7f63d",
+    "date_str": "2026-12-29",
+    "description": "CEA warns industries against dumping untreated waste into rivers",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CEA-warns-industries-against-dumping-untreated-waste-into-rivers/108-358194",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798520520.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-049345b1",
+    "num": "dailymirrorlk-049345b1",
+    "date_str": "2026-12-29",
+    "description": "Sri Lankan woman found dead in Milan; Compatriot arrested on murder suspicion",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-woman-found-dead-in-Milan-Compatriot-arrested-on-murder-suspicion/108-358197",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798520939.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-e14caab1",
+    "num": "dailymirrorlk-e14caab1",
+    "date_str": "2026-12-29",
+    "description": "Suspect arrested over Rs. 11.1 Mn Telegram-linked online scam",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Suspect-arrested-over-Rs-11-1-Mn-Telegram-linked-online-scam/108-358199",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798521559.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-58e956d3",
+    "num": "dailymirrorlk-58e956d3",
+    "date_str": "2026-12-29",
+    "description": "Workplace Diversity and Inclusion: From Policy to Practice",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Workplace-Diversity-and-Inclusion-From-Policy-to-Practice/108-358215",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798523034.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-ba4420f3",
+    "num": "dailymirrorlk-ba4420f3",
+    "date_str": "2026-12-29",
+    "description": "Government plans to establish apparel factories at district, divisional levels",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Government-plans-to-establish-apparel-factories-at-district-divisional-levels/108-358217",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798523311.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-13d785cd",
+    "num": "dailymirrorlk-13d785cd",
+    "date_str": "2026-12-29",
+    "description": "Japan to hold memorial for viral macaque Punch on Feb. 6",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Japan-to-hold-memorial-for-viral-macaque-Punch-on-Feb-6/108-358218",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798523774.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-ef16faf8",
+    "num": "dailymirrorlk-ef16faf8",
+    "date_str": "2026-12-29",
+    "description": "Mashrafe Mortaza, former Bangladesh captain, arrested along with father in Dhaka",
+    "url_metadata": "https://www.dailymirror.lk/international/Mashrafe-Mortaza-former-Bangladesh-captain-arrested-along-with-father-in-Dhaka/107-358220",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798524769.0
   }
 ]

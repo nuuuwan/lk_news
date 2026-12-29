@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-29 10:04:31",
-  "n_docs": 140418,
+  "time_updated": "2026-12-29 11:56:10",
+  "n_docs": 140427,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140418,
+  "n_docs_with_text": 140427,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-29",
-  "dataset_size": 2169915533,
+  "dataset_size": 2169967596,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-29-dailymirrorlk-83c3b520",
-    "num": "dailymirrorlk-83c3b520",
+    "doc_id": "2026-12-29-dailymirrorlk-ef16faf8",
+    "num": "dailymirrorlk-ef16faf8",
     "date_str": "2026-12-29",
-    "description": "CID urged to probe alleged hacking of Health Ministry data",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/CID-urged-to-probe-alleged-hacking-of-Health-Ministry-data/108-358188",
+    "description": "Mashrafe Mortaza, former Bangladesh captain, arrested along with father in Dhaka",
+    "url_metadata": "https://www.dailymirror.lk/international/Mashrafe-Mortaza-former-Bangladesh-captain-arrested-along-with-father-in-Dhaka/107-358220",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798518159.0
+    "time_ut": 1798524769.0
   }
 }
