@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-29 13:55:09",
-  "n_docs": 140457,
+  "time_updated": "2026-12-29 15:53:54",
+  "n_docs": 140465,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140457,
+  "n_docs_with_text": 140465,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-29",
-  "dataset_size": 2170108601,
+  "dataset_size": 2170351719,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -33,18 +33,18 @@
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
     "ta",
-    "si",
-    "en"
+    "en",
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-29-dailymirrorlk-7951c7ca",
-    "num": "dailymirrorlk-7951c7ca",
+    "doc_id": "2026-12-29-dailymirrorlk-4ec14fe1",
+    "num": "dailymirrorlk-4ec14fe1",
     "date_str": "2026-12-29",
-    "description": "Former Siriliya Saviya treasurer granted bail",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-Siriliya-Saviya-treasurer-granted-bail/108-358240",
+    "description": "Air Force Commander makes farewell call on Deputy Defence Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Air-Force-Commander-makes-farewell-call-on-Deputy-Defence-Minister/108-358251",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798531586.0
+    "time_ut": 1798538991.0
   }
 }

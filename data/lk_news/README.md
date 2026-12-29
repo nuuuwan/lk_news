@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--29_13:56:16-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--29_15:54:46-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,457** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,465** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-29-dailymirrorlk-7951c7ca",
-    "num": "dailymirrorlk-7951c7ca",
+    "doc_id": "2026-12-29-dailymirrorlk-4ec14fe1",
+    "num": "dailymirrorlk-4ec14fe1",
     "date_str": "2026-12-29",
-    "description": "Former Siriliya Saviya treasurer granted bail",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-Siriliya-Saviya-treasurer-granted-bail/108-358240",
+    "description": "Air Force Commander makes farewell call on Deputy Defence Minister",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Air-Force-Commander-makes-farewell-call-on-Deputy-Defence-Minister/108-358251",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798531586.0
+    "time_ut": 1798538991.0
 }
 ```
 
@@ -41,6 +41,14 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-29 | `dailymirrorlk-4ec14fe1` | Air Force Commander makes farewell call on Deputy Defence Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-4ec14fe1)
+- 2026-12-29 | `dailymirrorlk-58f66933` | Vavuniya North Pradeshiya Sabha Chairperson suspended over 14 allegations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-58f66933)
+- 2026-12-29 | `dailymirrorlk-352771e6` | Bangladesh seeks swift action on Hasina’s extradition | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-352771e6)
+- 2026-12-29 | `dailymirrorlk-93b8a66d` | Heavy rains exceeding 100 mm expected across several provinces: Met Dept | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-93b8a66d)
+- 2026-12-29 | `dailymirrorlk-808d1edb` | Blessings invoked on Navy’s 76th anniversary | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-808d1edb)
+- 2026-12-29 | `dailymirrorlk-1c4f03c9` | Ukrainian pilot among four killed in plane crash near Nigerian airport | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-1c4f03c9)
+- 2026-12-29 | `dailymirrorlk-3e2d242f` | Teachers’ union urges Government to distribute school uniforms without delay | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-3e2d242f)
+- 2026-12-29 | `dailymirrorlk-e8763389` | SriLankan Airlines probes strike-hit flight delays | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-e8763389)
 - 2026-12-29 | `dailymirrorlk-7951c7ca` | Former Siriliya Saviya treasurer granted bail | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-7951c7ca)
 - 2026-12-29 | `dailymirrorlk-451ac0c2` | Chinese trail runner stripped of 100km title over missing cable | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-451ac0c2)
 - 2026-12-29 | `dailymirrorlk-8dfd302b` | Sri Lanka moves towards granting voting rights to 1.5 million expatriates | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-8dfd302b)
@@ -53,14 +61,6 @@ A collection of lk_news documents.
 - 2026-12-29 | `dailymirrorlk-1eb3b9f5` | Government will not give in to unreasonable demands, Ministers tell SriLankan Airlines staff | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-1eb3b9f5)
 - 2026-12-29 | `dailymirrorlk-7354e506` | Consumers’ Association seeks over 32% electricity tariff cut | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-7354e506)
 - 2026-12-29 | `dailymirrorlk-ef16faf8` | Mashrafe Mortaza, former Bangladesh captain, arrested along with father in Dhaka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-ef16faf8)
-- 2026-12-29 | `dailymirrorlk-13d785cd` | Japan to hold memorial for viral macaque Punch on Feb. 6 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-13d785cd)
-- 2026-12-29 | `dailymirrorlk-ba4420f3` | Government plans to establish apparel factories at district, divisional levels | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-ba4420f3)
-- 2026-12-29 | `dailymirrorlk-92141487` | Exports surge 22.5% in November, taking earnings past US $ 17bn | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-92141487)
-- 2026-12-29 | `dailymirrorlk-58e956d3` | Workplace Diversity and Inclusion: From Policy to Practice | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-58e956d3)
-- 2026-12-29 | `dailymirrorlk-e8987229` | London family lands Sri Lanka a new tourism record | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-e8987229)
-- 2026-12-29 | `dailymirrorlk-19e1e886` | Gold loan contraction takes steam out of finance company lending | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-19e1e886)
-- 2026-12-29 | `dailymirrorlk-f114383b` | Fitch upgrades Sri Lanka Insurance Life to ‘AA-(lka)’ National IFS Rating with Stable Outlook | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-f114383b)
-- 2026-12-29 | `dailymirrorlk-89ae20dc` | Shafik Kassim takes over as Aberdeen Holdings Chairman | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-89ae20dc)
 
 ---
 
