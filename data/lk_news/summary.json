@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-29 08:00:27",
-  "n_docs": 140414,
+  "time_updated": "2026-12-29 10:04:31",
+  "n_docs": 140418,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140414,
+  "n_docs_with_text": 140418,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-29",
-  "dataset_size": 2169905663,
+  "dataset_size": 2169915533,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "si",
     "en",
-    "ta",
-    "si"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-29-dailyftlk-f94bcb3a",
-    "num": "dailyftlk-f94bcb3a",
+    "doc_id": "2026-12-29-dailymirrorlk-83c3b520",
+    "num": "dailymirrorlk-83c3b520",
     "date_str": "2026-12-29",
-    "description": "Your staff training records are personal data. Are you ready for 1 January?",
-    "url_metadata": "https://www.ft.lk/columns/Your-staff-training-records-are-personal-data-Are-you-ready-for-1-January/4-802113",
+    "description": "CID urged to probe alleged hacking of Health Ministry data",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CID-urged-to-probe-alleged-hacking-of-Health-Ministry-data/108-358188",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1798496675.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798518159.0
   }
 }

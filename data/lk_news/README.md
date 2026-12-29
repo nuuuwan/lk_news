@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--29_08:01:17-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--29_10:05:36-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,414** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,418** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-29-dailyftlk-f94bcb3a",
-    "num": "dailyftlk-f94bcb3a",
+    "doc_id": "2026-12-29-dailymirrorlk-83c3b520",
+    "num": "dailymirrorlk-83c3b520",
     "date_str": "2026-12-29",
-    "description": "Your staff training records are personal data. Are you ready for 1 January?",
-    "url_metadata": "https://www.ft.lk/columns/Your-staff-training-records-are-personal-data-Are-you-ready-for-1-January/4-802113",
+    "description": "CID urged to probe alleged hacking of Health Ministry data",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CID-urged-to-probe-alleged-hacking-of-Health-Ministry-data/108-358188",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1798496675.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798518159.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-29 | `dailymirrorlk-83c3b520` | CID urged to probe alleged hacking of Health Ministry data | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-83c3b520)
+- 2026-12-29 | `dailymirrorlk-a37687f2` | American Air suspends Cuba flights through the New Year after US strikes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-a37687f2)
+- 2026-12-29 | `dailymirrorlk-e09b595f` | UN Security Council to hold emergency meeting on Cuba | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-e09b595f)
+- 2026-12-29 | `dailymirrorlk-7b3a96a7` | SriLankan Airlines flight attendants suspend token strike | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-7b3a96a7)
 - 2026-12-29 | `dailyftlk-f94bcb3a` | Your staff training records are personal data. Are you ready for 1 January? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailyftlk-f94bcb3a)
 - 2026-12-29 | `dailyftlk-c1e8f84c` | Dr. Anil Jasinghe brings Sri Lanka’s public health legacy to WHO regional leadership bid | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailyftlk-c1e8f84c)
 - 2026-12-29 | `dailyftlk-df2840f1` | US launches targeted strikes against Cuba | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailyftlk-df2840f1)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-28 | `dailymirrorlk-711ec234` | No flight cancellations, SriLankan Airlines hits back at FAU | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-711ec234)
 - 2026-12-28 | `dailymirrorlk-63ffae1f` | Nearly 15 international flights cancelled as cabin crew launch strike | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-63ffae1f)
 - 2026-12-28 | `virakesarilk-f9f52b22` | ஒப்பந்த அடிப்படை பல்கலை ஊழியர்களுக்கு நிரந்தர நியமனம்: பல்கலைக்கழக மானியங்கள் ஆணைக்குழுவுக்கு உரிய பரிந்துரை வழங்கப்பட்டுள்ளது - பிரதமர் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-virakesarilk-f9f52b22)
-- 2026-12-28 | `dailymirrorlk-e9f222ef` | Cuba warns U.S. it ’’will respond forcefully’’ to further attacks, calling strikes ’’unjustified and unacceptable’’ | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-e9f222ef)
-- 2026-12-28 | `virakesarilk-7c93fec0` | 2.5 இலட்சம் வீட்டுப் பாவனை எரிவாயு சிலிண்டர்கள் இரு தினங்களில் சந்தைக்கு விநியோகம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-virakesarilk-7c93fec0)
-- 2026-12-28 | `dailymirrorlk-d75879b4` | Disability inclusion units planned across all State institutions | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-d75879b4)
-- 2026-12-28 | `dailymirrorlk-6b58db9a` | US urges its citizens in Cuba to shelter in place, remain out of sight | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-6b58db9a)
 
 ---
 
