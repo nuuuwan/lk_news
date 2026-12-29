@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--29_03:53:04-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--29_06:10:05-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,413** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,414** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-29-dailyftlk-c1e8f84c",
-    "num": "dailyftlk-c1e8f84c",
+    "doc_id": "2026-12-29-dailyftlk-f94bcb3a",
+    "num": "dailyftlk-f94bcb3a",
     "date_str": "2026-12-29",
-    "description": "Dr. Anil Jasinghe brings Sri Lanka\u2019s public health legacy to WHO regional leadership bid",
-    "url_metadata": "https://www.ft.lk/news/Dr-Anil-Jasinghe-brings-Sri-Lanka-s-public-health-legacy-to-WHO-regional-leadership-bid/56-802110",
+    "description": "Your staff training records are personal data. Are you ready for 1 January?",
+    "url_metadata": "https://www.ft.lk/columns/Your-staff-training-records-are-personal-data-Are-you-ready-for-1-January/4-802113",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1798495893.0
+    "time_ut": 1798496675.0
 }
 ```
 
@@ -41,6 +41,7 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-29 | `dailyftlk-f94bcb3a` | Your staff training records are personal data. Are you ready for 1 January? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailyftlk-f94bcb3a)
 - 2026-12-29 | `dailyftlk-c1e8f84c` | Dr. Anil Jasinghe brings Sri Lanka’s public health legacy to WHO regional leadership bid | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailyftlk-c1e8f84c)
 - 2026-12-29 | `dailyftlk-df2840f1` | US launches targeted strikes against Cuba | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailyftlk-df2840f1)
 - 2026-12-29 | `dailyftlk-bd7583fe` | Japan contests damages award over Sri Lankan’s death in custody | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailyftlk-bd7583fe)
@@ -60,7 +61,6 @@ A collection of lk_news documents.
 - 2026-12-28 | `virakesarilk-7c93fec0` | 2.5 இலட்சம் வீட்டுப் பாவனை எரிவாயு சிலிண்டர்கள் இரு தினங்களில் சந்தைக்கு விநியோகம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-virakesarilk-7c93fec0)
 - 2026-12-28 | `dailymirrorlk-d75879b4` | Disability inclusion units planned across all State institutions | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-d75879b4)
 - 2026-12-28 | `dailymirrorlk-6b58db9a` | US urges its citizens in Cuba to shelter in place, remain out of sight | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-6b58db9a)
-- 2026-12-28 | `dailymirrorlk-0974eab3` | Seylan Bank drives CSE turnover as year-end trading remains selective | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-28-dailymirrorlk-0974eab3)
 
 ---
 

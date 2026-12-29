@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-29 03:52:31",
-  "n_docs": 140413,
+  "time_updated": "2026-12-29 06:09:14",
+  "n_docs": 140414,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140413,
+  "n_docs_with_text": 140414,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-29",
-  "dataset_size": 2169285678,
+  "dataset_size": 2169893328,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-29-dailyftlk-c1e8f84c",
-    "num": "dailyftlk-c1e8f84c",
+    "doc_id": "2026-12-29-dailyftlk-f94bcb3a",
+    "num": "dailyftlk-f94bcb3a",
     "date_str": "2026-12-29",
-    "description": "Dr. Anil Jasinghe brings Sri Lanka\u2019s public health legacy to WHO regional leadership bid",
-    "url_metadata": "https://www.ft.lk/news/Dr-Anil-Jasinghe-brings-Sri-Lanka-s-public-health-legacy-to-WHO-regional-leadership-bid/56-802110",
+    "description": "Your staff training records are personal data. Are you ready for 1 January?",
+    "url_metadata": "https://www.ft.lk/columns/Your-staff-training-records-are-personal-data-Are-you-ready-for-1-January/4-802113",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1798495893.0
+    "time_ut": 1798496675.0
   }
 }

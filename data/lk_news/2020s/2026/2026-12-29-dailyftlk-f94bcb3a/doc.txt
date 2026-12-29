@@ -1,0 +1,47 @@
+Your staff training records are personal data. Are you ready for 1 January?
+
+Tomorrow morning, ask your HR team for the training file of someone who resigned two years ago.
+
+Don’t tell them why. Just watch where they look. Someone will open the training system. Someone else will remember an Excel sheet. There may be a folder of scanned certificates on a laptop and, if you are unlucky, that laptop belonged to a person who has also left.
+
+When the file turns up, read it. It has a name and an employee number, maybe an NIC number and a mobile number too. It says which course the person took, what they scored, and whether they had to sit the test again.
+
+From 1 January 2027, how your company looks after that file is a legal matter. That is the day the main working parts of the Personal Data Protection Act, No. 9 of 2022, come into operation, under a gazette issued in July.
+
+When people talk about this law, they usually mean customers. Bank accounts, hospital reports, loyalty cards. Fair enough. But the Act covers information about any person who can be identified from it. Your cashier is a person. So is the trainee who failed the food safety test twice.
+
+I am not a lawyer, and you should sit down with one before you act on any of this. Still, the parts that touch training records are not hard to follow.
+
+You need a proper reason for holding the data, and you should hold only what that reason needs. It has to be accurate. You can’t keep it forever just because nobody got around to cleaning up. You have to protect it, which includes controlling who can open it. And you must tell your staff, in language they can understand, what you do with it.
+
+If an outside company handles the data for you, there has to be a contract that binds them. That includes whoever supplies or runs your learning management system (LMS). They can use the data only on your written instructions.
+
+Then there is the bad day. If records are leaked or lost, you may have to report it to the Data Protection Authority. How quickly depends on rules made under the Act. The draft rules say 72 hours, so ask your lawyer where the final version stands. Three days sounds like enough time, until you spend the first two finding out who had the file.
+
+Some parts are not starting yet. The part on fines has been held back. So has the part that lets people ask for a copy of their data or have it erased. At the time of writing, neither has a start date. So if somebody tries to sell you something by shouting about penalties on 1 January, ask them to show you the gazette. The Authority can still review companies and issue directives, though. This is not a holiday.
+
+If you ask me where the risk sits, I would check the Excel sheet before the LMS.
+
+An LMS at least has logins. The sheet gets emailed to a branch manager, who forwards it to an area manager, who saves it on the desktop. By the end of the year there are ten copies, and nobody can say which one is correct.
+
+What frustrates me is how normal this is. “Just send me the Excel, no?” We have all said it.
+
+The LMS deserves a look too. Open the list of administrators. You may find accounts that were created for one project and never closed, or people who left the company and can still log in.
+
+There is an opposite mistake, and I worry about it just as much. Somebody panics and deletes everything on 31 December. Please don’t. Training records are your proof that a person was trained before they did the job. An auditor may ask for them, or a client. If there is an accident, you will want them badly. The law does not tell you to throw them away. It expects you to have a reason for keeping them, and a limit. Decide how long, write it down, and stick to it.
+
+You don’t need a big project to begin. Take one branch and one afternoon.
+
+List every place where training records sit, including laptops and WhatsApp groups. Write down who can open each one, and remove anyone who has no reason to be there. Then pull out the contract with your LMS supplier. Does it say anything about personal data? Does it say what happens to your records when the contract ends? Ask which country the server is in as well, because the Act sets conditions for sending data abroad.
+
+After that, put one name against all of it. One person. Not “HR and IT”.
+
+I think this is where many companies will slip. HR believes IT is looking after it. IT believes the supplier is. And the supplier is waiting for somebody to ask.
+
+My company runs training platforms for other companies, so I am not neutral here. The service is called a managed LMS: a training platform your company owns and a specialist team runs for you. In the language of the Act, the client is normally the “controller” and a company like ours is the “processor”. We have our own duties under this law, and the contract rule applies to us as much as anyone.
+
+But hiring us, or anybody else, does not take the responsibility off your desk. You decide why the data is collected, so you still answer for it. If a supplier tells you, “Don’t worry, we handle all the compliance,” worry a little.
+
+So go back to that one file, the person who resigned two years ago. Time how long it takes to find, and count how many people could have opened it. Those two numbers will tell you more about your readiness than any policy document.
+
+(The author is the Founder and CEO of Balanita Ltd., a Sri Lankan company that builds and runs training platforms for corporate and professional training teams. This article is general information and not legal advice)
