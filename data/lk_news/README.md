@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--29_19:51:27-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--29_21:52:22-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,481** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,483** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-29**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-29-dailymirrorlk-999aa987",
-    "num": "dailymirrorlk-999aa987",
+    "doc_id": "2026-12-29-dailymirrorlk-9b1e253e",
+    "num": "dailymirrorlk-9b1e253e",
     "date_str": "2026-12-29",
-    "description": "8.5 million foreign cigarettes seized in Customs raid",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/8-5-million-foreign-cigarettes-seized-in-Customs-raid/108-358267",
+    "description": "US strikes on Cuba violated international law, UN secretary general tells emergency meeting",
+    "url_metadata": "https://www.dailymirror.lk/international/US-strikes-on-Cuba-violated-international-law-UN-secretary-general-tells-emergency-meeting/107-358269",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798551973.0
+    "time_ut": 1798560299.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-29 | `dailymirrorlk-9b1e253e` | US strikes on Cuba violated international law, UN secretary general tells emergency meeting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-9b1e253e)
+- 2026-12-29 | `dailymirrorlk-58337ce0` | Three youths, including two brothers, drown in Wey Ganga | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-58337ce0)
 - 2026-12-29 | `dailymirrorlk-999aa987` | 8.5 million foreign cigarettes seized in Customs raid | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-999aa987)
 - 2026-12-29 | `dailymirrorlk-171ace07` | No drug traffickers in police uniform, President warns | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-171ace07)
 - 2026-12-29 | `dailymirrorlk-e193d8ec` | Language education should reach every school, not just urban institutions: PM | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-e193d8ec)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-29 | `dailymirrorlk-557f2a05` | Ishara Sewwandi, lawyer further remanded over Ganemulla Sanjeewa murder | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-557f2a05)
 - 2026-12-29 | `dailymirrorlk-4ec14fe1` | Air Force Commander makes farewell call on Deputy Defence Minister | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-4ec14fe1)
 - 2026-12-29 | `dailymirrorlk-58f66933` | Vavuniya North Pradeshiya Sabha Chairperson suspended over 14 allegations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-58f66933)
-- 2026-12-29 | `dailymirrorlk-352771e6` | Bangladesh seeks swift action on Hasina’s extradition | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-352771e6)
-- 2026-12-29 | `dailymirrorlk-93b8a66d` | Heavy rains exceeding 100 mm expected across several provinces: Met Dept | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-93b8a66d)
 
 ---
 

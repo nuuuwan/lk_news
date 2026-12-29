@@ -159903,5 +159903,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798551973.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-58337ce0",
+    "num": "dailymirrorlk-58337ce0",
+    "date_str": "2026-12-29",
+    "description": "Three youths, including two brothers, drown in Wey Ganga",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Three-youths-including-two-brothers-drown-in-Wey-Ganga/108-358268",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798554550.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-9b1e253e",
+    "num": "dailymirrorlk-9b1e253e",
+    "date_str": "2026-12-29",
+    "description": "US strikes on Cuba violated international law, UN secretary general tells emergency meeting",
+    "url_metadata": "https://www.dailymirror.lk/international/US-strikes-on-Cuba-violated-international-law-UN-secretary-general-tells-emergency-meeting/107-358269",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798560299.0
   }
 ]
