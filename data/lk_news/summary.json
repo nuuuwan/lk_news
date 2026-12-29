@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-29 15:53:54",
-  "n_docs": 140465,
+  "time_updated": "2026-12-29 17:54:09",
+  "n_docs": 140475,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140465,
+  "n_docs_with_text": 140475,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-29",
-  "dataset_size": 2170351719,
+  "dataset_size": 2170420569,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
     "en",
+    "ta",
     "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-29-dailymirrorlk-4ec14fe1",
-    "num": "dailymirrorlk-4ec14fe1",
+    "doc_id": "2026-12-29-dailymirrorlk-92ce046e",
+    "num": "dailymirrorlk-92ce046e",
     "date_str": "2026-12-29",
-    "description": "Air Force Commander makes farewell call on Deputy Defence Minister",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Air-Force-Commander-makes-farewell-call-on-Deputy-Defence-Minister/108-358251",
+    "description": "Over 6,500 Sri Lankans secure jobs in Israel in 2026",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-6-500-Sri-Lankans-secure-jobs-in-Israel-in-2026/108-358261",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798538991.0
+    "time_ut": 1798546491.0
   }
 }

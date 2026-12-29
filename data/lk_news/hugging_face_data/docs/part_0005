@@ -159727,5 +159727,115 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798538991.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-557f2a05",
+    "num": "dailymirrorlk-557f2a05",
+    "date_str": "2026-12-29",
+    "description": "Ishara Sewwandi, lawyer further remanded over Ganemulla Sanjeewa murder",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Ishara-Sewwandi-lawyer-further-remanded-over-Ganemulla-Sanjeewa-murder/108-358252",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798540037.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-d6b9ca83",
+    "num": "dailymirrorlk-d6b9ca83",
+    "date_str": "2026-12-29",
+    "description": "Central Bank declares NICE Marketing Corp. a prohibited pyramid scheme",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Central-Bank-declares-NICE-Marketing-Corp-a-prohibited-pyramid-scheme/108-358253",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798540825.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-f655be0d",
+    "num": "dailymirrorlk-f655be0d",
+    "date_str": "2026-12-29",
+    "description": "SJB to get a new look in 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SJB-to-get-a-new-look-in-2027/108-358254",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798542215.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-bd285991",
+    "num": "dailymirrorlk-bd285991",
+    "date_str": "2026-12-29",
+    "description": "Nalinda Jayatissa attends first commemoration of former Bangladesh PM Khaleda Zia",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Nalinda-Jayatissa-attends-first-commemoration-of-former-Bangladesh-PM-Khaleda-Zia/108-358255",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798543026.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-6a8ae4f4",
+    "num": "dailymirrorlk-6a8ae4f4",
+    "date_str": "2026-12-29",
+    "description": "Netanyahu refuses to leave state residence as successor waits to move in",
+    "url_metadata": "https://www.dailymirror.lk/international/Netanyahu-refuses-to-leave-state-residence-as-successor-waits-to-move-in/107-358256",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798543741.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-d2004200",
+    "num": "dailymirrorlk-d2004200",
+    "date_str": "2026-12-29",
+    "description": "Metro bus service launched in Galle with two new routes",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Metro-bus-service-launched-in-Galle-with-two-new-routes/108-358257",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798544679.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-a0e38ffc",
+    "num": "dailymirrorlk-a0e38ffc",
+    "date_str": "2026-12-29",
+    "description": "Blind elephant \u2018Rani\u2019 dies weeks after relocation to Lunugamvehera",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Blind-elephant-Rani-dies-weeks-after-relocation-to-Lunugamvehera/108-358258",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798544869.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-2c1d8346",
+    "num": "dailymirrorlk-2c1d8346",
+    "date_str": "2026-12-29",
+    "description": "Another 138,303 families qualify for Aswesuma benefits",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Another-138-303-families-qualify-for-Aswesuma-benefits/108-358259",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798545002.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-ed9f4c63",
+    "num": "dailymirrorlk-ed9f4c63",
+    "date_str": "2026-12-29",
+    "description": "CSE turnover rises as Dialog and Seylan Bank lead year-end trading",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-turnover-rises-as-Dialog-and-Seylan-Bank-lead-year-end-trading/108-358260",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798545706.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-92ce046e",
+    "num": "dailymirrorlk-92ce046e",
+    "date_str": "2026-12-29",
+    "description": "Over 6,500 Sri Lankans secure jobs in Israel in 2026",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-6-500-Sri-Lankans-secure-jobs-in-Israel-in-2026/108-358261",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798546491.0
   }
 ]
