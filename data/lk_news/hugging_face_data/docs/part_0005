@@ -159837,5 +159837,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798546491.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-ea666297",
+    "num": "dailymirrorlk-ea666297",
+    "date_str": "2026-12-29",
+    "description": "Digital portal launched for Sri Lankan cinnamon GAP certification",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Digital-portal-launched-for-Sri-Lankan-cinnamon-GAP-certification/108-358262",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798547306.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-2826ee30",
+    "num": "dailymirrorlk-2826ee30",
+    "date_str": "2026-12-29",
+    "description": "CPC to expand fuel storage capacity to ensure 45-day supply",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CPC-to-expand-fuel-storage-capacity-to-ensure-45-day-supply/108-358263",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798548034.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-b27d7ee9",
+    "num": "dailymirrorlk-b27d7ee9",
+    "date_str": "2026-12-29",
+    "description": "SriLankan Airlines rejects social media allegations as false and malicious",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-rejects-social-media-allegations-as-false-and-malicious/108-358264",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798548624.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-e193d8ec",
+    "num": "dailymirrorlk-e193d8ec",
+    "date_str": "2026-12-29",
+    "description": "Language education should reach every school, not just urban institutions: PM",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Language-education-should-reach-every-school-not-just-urban-institutions-PM/108-358265",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798549659.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-171ace07",
+    "num": "dailymirrorlk-171ace07",
+    "date_str": "2026-12-29",
+    "description": "No drug traffickers in police uniform, President warns",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/No-drug-traffickers-in-police-uniform-President-warns/108-358266",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798550611.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-29-dailymirrorlk-999aa987",
+    "num": "dailymirrorlk-999aa987",
+    "date_str": "2026-12-29",
+    "description": "8.5 million foreign cigarettes seized in Customs raid",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/8-5-million-foreign-cigarettes-seized-in-Customs-raid/108-358267",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798551973.0
   }
 ]
