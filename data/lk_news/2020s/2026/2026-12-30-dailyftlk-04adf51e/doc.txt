@@ -1,0 +1,123 @@
+Beating the dinosaur syndrome
+
+What got Sri Lanka’s businesses here will not get them there
+
+The dinosaurs ruled the earth for more than 150 million years. They were the biggest, the strongest and the most successful creatures of their age. Then the world changed, and they did not.
+
+They say the world has changed more in the last ten years than in the whole century before it. Whether or not that is precisely true, anyone running a business in Colombo, Kandy or Jaffna today can feel the ground moving. Customers buy differently. Competitors appear from nowhere, often from outside the country. And Artificial Intelligence (AI) is rewriting how work itself gets done, not over decades, but in a matter of months.
+
+When change is this fast and this drastic, any organisation that has been around for more than ten years faces a dangerous temptation: to believe that what brought it here will take it there.
+
+It will not. The American executive coach Marshall Goldsmith captured this in the title of his well-known book, What Got You Here Won’t Get You There. The habits, beliefs and formulas that built your success can become the very things that stop you going further.
+
+I call this the Dinosaur Syndrome. In this article I want to look at what is happening to jobs and work around the world, what it means for how Sri Lankan companies make a profit, and why this is not just a corporate awakening but a national alert.
+
+The World Bank has been sounding an alarm that deserves far more attention in Sri Lanka. Over the next 10 to 15 years, around 1.2 billion young people in developing countries will reach working age. On current projections, only about 400 million jobs will be created for them. That leaves roughly 800 million young people without a clear path to work. World Bank President Ajay Banga has made closing this gap the focus of the Bank’s work.
+
+This gap is driven mainly by population growth, not by technology. But AI makes it far harder to close, because it is changing which jobs exist and who can do them.
+
+The World Economic Forum’s Future of Jobs Report 2027, released earlier this month, gives a sense of the scale. Employers surveyed expect 217 million jobs to be created and 128 million to be displaced by 2032. AI is expected to create and destroy more jobs than any other single trend, and employers expect to deploy it in 79% of roles. Even some digital jobs are expected to shrink: web developers by 22% and software testers by 16%. The headline net gain hides a harsher truth: the people losing jobs are often not the ones qualified to take the new ones. The Forum warns that one in seven workers risks being left behind.
+
+In the United States, we can already see it in the layoff numbers. According to the outplacement firm Challenger, Gray & Christmas, US employers cited AI in 121,401 announced job cuts in the first ten months of 2026, more than double the 54,836 they attributed to AI in the whole of 2025. In May 2026 alone, AI was the reason given for around 40% of all
+
+These figures need care. They reflect the reasons companies give, and some firms may find “AI” a more comfortable explanation than “weak sales”. But Andy Challenger of the same firm made the point that matters most for business leaders: regardless of whether individual jobs are being replaced by AI, the money for those roles is.
+
+In other words, AI is already changing how companies think about their cost base. And that is where the Dinosaur Syndrome begins to bite.
+
+Most conversations about AI focus on the technology. I think that misses the point. For a business leader, AI is first and foremost a throughput revolution.
+
+Throughput is how quickly and smoothly work flows through an organisation: from enquiry to quotation, from order to delivery, from loan application to approval, from complaint to resolution. In my experience, when output falls, most companies respond by adding input: more staff, more targets, more pressure, more meetings. But the real problem is usually throughput. Adding input without fixing throughput simply chokes the company. Some companies are beyond strategy; they need surgery.
+
+AI goes straight to the throughput problem. It can read, sort and summarise documents in seconds. It can screen hundreds of applications, draft routine replies, reconcile accounts and flag anomalies that a tired human eye would miss. Work that once took a team a week can take an afternoon. That changes the cost of doing business, and it changes it fast.
+
+But there is a warning here too, and the Swedish payments company Klarna is the best-known example.
+
+In December 2023, Klarna froze hiring as it turned to AI. By early 2024 it was claiming that its AI assistant was handling two-thirds of customer service conversations and doing the work of around 700 full-time agents. The company expected the change to add about $ 40 million to its profits.
+
+Then came the correction. In 2025, Klarna’s chief executive admitted that cost had been too dominant a factor in its decisions, and that the result was lower-quality service. The company began recruiting human customer service staff again. As one of its spokespeople put it: “AI gives us speed. Talent gives us empathy.”
+
+The lesson is not that AI failed. Klarna still describes itself as AI-first. The lesson is that AI used only to cut heads, without rethinking how the work should flow and what the customer needs, simply moves the problem somewhere else. The winners will be the companies that use AI to redesign throughput, not just to shrink payroll.
+
+Every business student learns that profit is revenue minus cost. Yet when I sit with boards and management teams to talk about growing profit, the conversation almost always turns to one side only: how do we sell more?
+
+Revenue matters, of course. But revenue depends heavily on forces outside a company’s control: the economy, interest rates, exchange rates, consumer confidence, competitors and Government policy. Sri Lankan businesses learnt this the hard way in 2022, when demand collapsed almost overnight.
+
+Cost is different. Cost is the side of the profit equation a company controls most directly and most quickly. And it is the side that receives the least serious attention.
+
+Consider the arithmetic. Take a company earning a net profit margin of 10%. To add Rs. 1 million to its bottom line through sales, it must generate around Rs. 10 million in additional revenue. To add the same Rs. 1 million through cost management, it simply has to spend Rs. 1 million less. One requires winning new customers in a difficult market. The other requires discipline inside its own four walls.
+
+I am not arguing for blind cost cutting. As Klarna showed, cutting purely for cost can damage quality and drive customers away. Nor is revenue entirely outside our control: pricing, sales discipline and winning back lapsed customers are all in a company’s hands. My point is that serious cost management is the most neglected lever in Sri Lankan business. It looks like this:
+
+Know what everything really costs. Many companies cannot tell you the true cost of serving a customer, running a branch or delivering a product line. Tools, software subscriptions and support services are often bought centrally and never charged to the teams that use them, so no one feels responsible for them.
+
+Question every non-core activity. Payroll, accounting, IT support and other back-office functions can often be outsourced to specialists at a lower cost and higher quality, freeing management to focus on what earns money.
+
+Make cost part of every role. In most organisations, staff are measured on what they sell or deliver, but rarely on what they spend. Every role should carry a clear responsibility for cost, not only for revenue.
+
+Use AI to fix throughput, not just to cut heads. The biggest savings come from removing delays, duplication and rework, not from simply doing the same broken process with fewer people.
+
+In today’s world, where revenue is volatile and AI is reshaping cost structures across every industry, the companies that master both halves of the profit equation will be the ones still standing.
+
+If the tools are available and the arithmetic is clear, why do so many companies fail to adapt?
+
+This year, across my coaching engagements, one pattern kept repeating itself. The greatest fear of change, and the strongest resistance to it, was not on the shop floor. It was at the top.
+
+Watch what happens when things are not going right and the numbers are not coming in. Management looks everywhere except in the mirror. Our people are not good enough. Our processes are slow. The market is tough. It is the economy, the competition, the Government. Some of these may even be true. But they are rarely the root cause. The real cancer usually sits in the core of the management: in its beliefs, habits and comfort zones.
+
+I see this most clearly in small companies, family-owned businesses and mid-sized SMEs, which together form the backbone of the Sri Lankan economy. Their success was usually built on a founder’s instinct, hard work and a formula that worked. Over the years, that formula hardened into a belief: what worked before will work again. It became “the way we do things here”. Questioning it can feel like questioning the founder, or the family itself.
+
+But past success is not a guarantee. It is often a trap. The more something has worked, the harder it is to let go of it. And the harder it is to let go, the greater the risk when the world moves on.
+
+Remember BlackBerry. It once dominated the smartphone market, and it was overtaken within a few short years by competitors willing to start again. Size did not save it. Past success did not save it. In the age of AI, they will not save anyone else either.
+
+It would be comfortable to treat all this as a problem for individual companies. It is not. When enough companies fail to adapt, a country loses its competitiveness. Exporters lose orders, investors look elsewhere, jobs disappear and young people leave. The Dinosaur Syndrome then becomes a national condition.
+
+Sri Lanka measures inflation, the exchange rate and the budget deficit with great care. Yet we never put a figure on the cost of unemployment. So let me attempt one.
+
+In 2025, the economy produced Rs. 32,751 billion of output with about 8.08 million people in work. That is roughly Rs. 4 million of output per worker per year. At the same time, around 329,000 Sri Lankans were unemployed. If they were working at average productivity, the economy would produce about Rs. 1.3 trillion more each year, roughly 4% of GDP. Even on a cautious assumption that they would produce only half as much as the average worker, the figure is around Rs. 670 billion, or 2% of GDP, every single year.
+
+Some unemployment is unavoidable, as people move between jobs, so these numbers are estimates, not precise measurements. But they count only lost output. They leave out lost tax revenue, the social cost, and the lasting damage done when young people begin their working lives without work.
+
+The larger hidden cost lies elsewhere. More than 8.6 million Sri Lankans aged 15 and over, about half of that age group, are not in the labour force at all, and most of them are women. That is the biggest untapped resource in the country.
+
+Then there are those who give up on finding opportunity at home. In 2025, about 311,000 Sri Lankans left for employment abroad, and around three in four of them were classed as skilled workers. That is roughly 237,000 skilled people in a single year, almost as many as the 329,000 who were unemployed at home. Their remittances, a record $ 8 billion in 2025, keep our external accounts afloat. But a country that exports its skills, instead of adapting its economy to use them, is living off its seed corn.
+
+On the evidence of international rankings, not yet. The IMF’s AI Preparedness Index ranked Sri Lanka 92nd out of 174 countries. The 2024 Tortoise Media Global AI Index placed us 82nd out of 83. Within the state itself, four in five Government agencies connected to the Lanka Government Network operate at just 2 Mbps. The national AI strategy, “AI Sri Lanka 2028”, was released as a draft for public consultation in July 2024 and still needs to move from paper to practice.
+
+Companies must adapt, but the state sets the conditions in which they do. Seven steps would make the biggest difference:
+
+1. Measure the problem. Publish an annual estimate of what unemployment and the under-use of our labour force cost the economy, and update the national labour demand survey, which has not been carried out since 2017. What gets measured gets managed.
+
+2. Turn the AI strategy into law and action. Investors need clear rules on data, privacy and AI, and a permanent institution to implement them that survives changes of Government.
+
+3. Help SMEs adopt AI. Most small and medium enterprises cannot afford to experiment. Co-funded vouchers for AI tools and training, prioritising exporters, would spread the gains beyond a few large firms.
+
+4. Create a national reskilling fund. Singapore’s SkillsFuture programme, which funds adults to retrain throughout their working lives, shows what is possible. The cost can be shared between the state and employers.
+
+5. Support workers through transitions. As AI displaces jobs, people need income support and retraining while they move to new work. Without it, displacement turns into long-term unemployment or migration.
+
+6. Fix the state’s own throughput. Using AI to speed up approvals, licensing, customs and tax administration would cut the cost of doing business for every company in the country. The Government should practise what it asks of business.
+
+7. Turn brain drain into brain circulation. Create real pathways for skilled migrants to return, invest and bring back the skills and networks they have built abroad.
+
+None of this requires a miracle. It requires a state willing to apply the same discipline it expects of the private sector: to start, to stop and to continue.
+
+Beating the Dinosaur Syndrome does not start with a new system, a new hire or a new consultant. It starts with the people at the top being willing to look in the mirror.
+
+With the leaders I coach, I use a simple discipline I call SSC:
+
+Start something new: the capability, market or way of working that the next ten years will demand.
+
+Stop something that is obsolete: the habit, product, process or belief that no longer adds value, however much it once did.
+
+Continue what is most effective: protect and scale what genuinely still works.
+
+For a company, SSC might mean starting to use AI to redesign its throughput, stopping spending that no one owns, and continuing the customer relationships that built the business.
+
+The hardest of the three is always Stop. Letting go of what made you successful feels like a loss. But a leader who cannot stop anything will never have room to start anything.
+
+And SSC must begin with the leaders themselves, in the boardroom: their own roles, behaviours and beliefs, before it is applied to the people and processes below them.
+
+The dinosaurs were not wiped out because they were weak. They were wiped out because they could not adapt to a world that had changed. The asteroid is already visible on our horizon. As we step into 2027, every leader in Sri Lanka, in the boardroom and in Government, should ask one honest question: am I leading my organisation into the future, or protecting it from it?
+
+(The author is the Founder of Business Athletes Ltd., an executive coaching, training and strategic consulting firm)
