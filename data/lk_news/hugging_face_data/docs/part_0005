@@ -160860,5 +160860,104 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798618468.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-4ece46e7",
+    "num": "dailymirrorlk-4ece46e7",
+    "date_str": "2026-12-30",
+    "description": "Is Metro getting priority over SLTB buses?",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Is-Metro-getting-priority-over-SLTB-buses/108-358314",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798619224.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-4539a282",
+    "num": "dailymirrorlk-4539a282",
+    "date_str": "2026-12-30",
+    "description": "Over 15,000 Praja Shakthi projects implemented island-wide",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-15-000-Praja-Shakthi-projects-implemented-island-wide/108-358315",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798619444.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-3b1c27df",
+    "num": "dailymirrorlk-3b1c27df",
+    "date_str": "2026-12-30",
+    "description": "Lorry carrying empty gas cylinders overturns on Southern Expressway",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Lorry-carrying-empty-gas-cylinders-overturns-on-Southern-Expressway/108-358325",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798620866.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-e7cbebcb",
+    "num": "dailymirrorlk-e7cbebcb",
+    "date_str": "2026-12-30",
+    "description": "One cyberattack could cripple Sri Lanka, researcher warns",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/One-cyberattack-could-cripple-Sri-Lanka-researcher-warns/108-358326",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798620867.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-c8ae0637",
+    "num": "dailymirrorlk-c8ae0637",
+    "date_str": "2026-12-30",
+    "description": "Raul Castro instructs family to kill him if US tries to take him alive",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Raul-Castro-instructs-family-to-kill-him-if-US-tries-to-take-him-alive/108-358330",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798622367.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-4dea1b83",
+    "num": "dailymirrorlk-4dea1b83",
+    "date_str": "2026-12-30",
+    "description": "Container crash at Orugodawatta yard",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/Container-crash-at-Orugodawatta-yard/110-358331",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798622801.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-65c3d4fd",
+    "num": "dailymirrorlk-65c3d4fd",
+    "date_str": "2026-12-30",
+    "description": "LAUGFS offers Hambantota LPG terminal facilities to Litro",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/LAUGFS-offers-Hambantota-LPG-terminal-facilities-to-Litro/108-358332",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798623179.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-c9c0eacf",
+    "num": "dailymirrorlk-c9c0eacf",
+    "date_str": "2026-12-30",
+    "description": "Beira Lake certified as water aerodrome",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Beira-Lake-certified-as-water-aerodrome/108-358334",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798624876.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-f8a57516",
+    "num": "dailymirrorlk-f8a57516",
+    "date_str": "2026-12-30",
+    "description": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/South-Korea-set-to-end-year-with-no-foreign-adoptions-for-first-time-in-70-years/108-358335",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798625200.0
   }
 ]

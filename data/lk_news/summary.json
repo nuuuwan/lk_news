@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-30 13:55:11",
-  "n_docs": 140568,
+  "time_updated": "2026-12-30 15:51:04",
+  "n_docs": 140577,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140568,
+  "n_docs_with_text": 140577,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-30",
-  "dataset_size": 2171192872,
+  "dataset_size": 2171802685,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "ta",
     "si",
-    "en",
-    "ta"
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-30-dailymirrorlk-1a14a567",
-    "num": "dailymirrorlk-1a14a567",
+    "doc_id": "2026-12-30-dailymirrorlk-f8a57516",
+    "num": "dailymirrorlk-f8a57516",
     "date_str": "2026-12-30",
-    "description": "Pakistan seeks closer naval ties with Sri Lanka amid Indian Ocean security challenges",
-    "url_metadata": "https://www.dailymirror.lk/hard-talk/Pakistan-seeks-closer-naval-ties-with-Sri-Lanka-amid-Indian-Ocean-security-challenges/334-358312",
+    "description": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/South-Korea-set-to-end-year-with-no-foreign-adoptions-for-first-time-in-70-years/108-358335",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798618468.0
+    "time_ut": 1798625200.0
   }
 }

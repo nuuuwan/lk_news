@@ -1,0 +1,23 @@
+One cyberattack could cripple Sri Lanka, researcher warns
+
+Senior cybersecurity researcher Dr. Sanjana Hattotuwa has warned that a major cyberattack could cripple Sri Lanka’s essential services, derail its economic recovery and erode public trust, urging the Government to urgently address serious security weaknesses.
+
+In a letter dated December 29 to President Anura Kumara Dissanayake and Prime Minister Harini Amarasuriya, accompanied by a 20-page report, Hattotuwa said research conducted over three months had uncovered major vulnerabilities across government institutions, hospitals, banks, telecommunications companies, police and universities.
+
+The report found that 80 government and public-service websites were exposed to a serious software vulnerability, with 61 running outdated software no longer supported by developers.
+
+It also identified around 48,000 banking-related and 81,000 telecommunications-related login credentials in criminal hands, alongside credentials linked to the Immigration Department and a university.
+
+Hattotuwa said several vulnerabilities reported to authorities in October remained unresolved the following month, highlighting weaknesses in cybersecurity enforcement. He also noted that Sri Lanka CERT lacked the legal authority to compel institutions to implement its recommendations.
+
+Warning of the economic consequences, he said a major attack targeting electricity, banking, hospitals or telecommunications could reverse some of the gains Sri Lanka had made since 2022.
+
+He cited the US$2.5 million Treasury cyber fraud and the Rs. 13.6 billion fraud involving NDB as examples of the financial risks associated with weak internal controls.
+
+He warned that even a two-week disruption to the Port of Colombo, national payment systems or major hospitals could affect trade, government revenue and patient care while undermining investor confidence.
+
+Hattotuwa proposed five urgent measures, including strengthening email security, monitoring fraudulent and abandoned government websites, preventing personal data from being stored in insecure testing systems, introducing multi-factor authentication and strengthening enforcement of cybersecurity regulations.
+
+He stressed that most of the proposed measures did not require major technology investments or new legislation, but depended on political leadership, clear deadlines and institutional accountability.
+
+“The country cannot afford such an attack, the weaknesses that invite one are already known, and those in office will be asked what they did when they were warned,” he said.
