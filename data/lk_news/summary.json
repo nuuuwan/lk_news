@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-30 15:51:04",
-  "n_docs": 140577,
+  "time_updated": "2026-12-30 17:54:20",
+  "n_docs": 140587,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140577,
+  "n_docs_with_text": 140587,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-30",
-  "dataset_size": 2171802685,
+  "dataset_size": 2171873453,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "en",
     "ta",
-    "si",
-    "en"
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-30-dailymirrorlk-f8a57516",
-    "num": "dailymirrorlk-f8a57516",
+    "doc_id": "2026-12-30-dailymirrorlk-4c1c0d0e",
+    "num": "dailymirrorlk-4c1c0d0e",
     "date_str": "2026-12-30",
-    "description": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/South-Korea-set-to-end-year-with-no-foreign-adoptions-for-first-time-in-70-years/108-358335",
+    "description": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "url_metadata": "https://www.dailymirror.lk/international/Pope-welcomes-Chow-Chow-puppy-Max-to-Vatican/107-358352",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798625200.0
+    "time_ut": 1798632074.0
   }
 }
