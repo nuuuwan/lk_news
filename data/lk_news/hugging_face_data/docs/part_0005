@@ -161179,5 +161179,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798645604.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-34c43a03",
+    "num": "dailymirrorlk-34c43a03",
+    "date_str": "2026-12-30",
+    "description": "Thousands in Sri Lanka trained to create AI videos targeting British, US audiences: Report",
+    "url_metadata": "https://www.dailymirror.lk/international/Thousands-in-Sri-Lanka-trained-to-create-AI-videos-targeting-British-US-audiences-Report/107-358368",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798647418.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-f5d9dc3a",
+    "num": "dailymirrorlk-f5d9dc3a",
+    "date_str": "2026-12-30",
+    "description": "Driver and suspected getaway car seized over Galle shooting",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Driver-and-suspected-getaway-car-seized-over-Galle-shooting/108-358369",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798648091.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-021e83b1",
+    "num": "dailymirrorlk-021e83b1",
+    "date_str": "2026-12-30",
+    "description": "The AI Brief: 2026, the year AI was everything at once",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/The-AI-Brief-2026-the-year-AI-was-everything-at-once/108-358370",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798649807.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-553fd90b",
+    "num": "dailymirrorlk-553fd90b",
+    "date_str": "2026-12-30",
+    "description": "Shooting targets house in Dehiwala",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Shooting-targets-house-in-Dehiwala/108-358371",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798650240.0
   }
 ]
