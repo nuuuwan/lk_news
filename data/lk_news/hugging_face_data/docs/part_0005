@@ -160126,6 +160126,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-58cd3d85",
+    "num": "dailymirrorlk-58cd3d85",
+    "date_str": "2026-12-30",
+    "description": "Showery weather condition to continue across Sri Lanka",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Showery-weather-condition-to-continue-across-Sri-Lanka/108-358270",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798602793.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-30-dailymirrorlk-a2ba4dac",
     "num": "dailymirrorlk-a2ba4dac",
     "date_str": "2026-12-30",
@@ -160134,5 +160145,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798603082.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-a58f999a",
+    "num": "dailymirrorlk-a58f999a",
+    "date_str": "2026-12-30",
+    "description": "Capital Airlines to resume direct flights between Beijing and Colombo",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Capital-Airlines-to-resume-direct-flights-between-Beijing-and-Colombo/108-358272",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798605023.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-f221f9d7",
+    "num": "dailymirrorlk-f221f9d7",
+    "date_str": "2026-12-30",
+    "description": "Mohamed Shiraz included as Sri Lanka name ODI Squad for New Zealand tour",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Mohamed-Shiraz-included-as-Sri-Lanka-name-ODI-Squad-for-New-Zealand-tour/108-358274",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798606466.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-13a86bcc",
+    "num": "dailymirrorlk-13a86bcc",
+    "date_str": "2026-12-30",
+    "description": "CarePolicy\u2122 Announces 2027 Rebrand and Unveils CareRegs at The Night of Excellence 2026",
+    "url_metadata": "https://www.dailymirror.lk/business/CarePolicy-Announces-2027-Rebrand-and-Unveils-CareRegs-at-The-Night-of-Excellence-2026/215-358275",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798606949.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-c3c21ef1",
+    "num": "dailymirrorlk-c3c21ef1",
+    "date_str": "2026-12-30",
+    "description": "25-year-old arrested over USD 79 Mn illegal fund transfers",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/25-year-old-arrested-over-USD-79-Mn-illegal-fund-transfers/108-358276",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798608111.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-f3c221d2",
+    "num": "dailymirrorlk-f3c221d2",
+    "date_str": "2026-12-30",
+    "description": "Google says cutting-edge AI code stolen in Christmas hack",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Google-says-cutting-edge-AI-code-stolen-in-Christmas-hack/108-358277",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798609331.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-3c8fd83c",
+    "num": "dailymirrorlk-3c8fd83c",
+    "date_str": "2026-12-30",
+    "description": "India looks into entry denial of Maldives Prez aide, says MEA",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/India-looks-into-entry-denial-of-Maldives-Prez-aide-says-MEA/108-358279",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798609940.0
   }
 ]

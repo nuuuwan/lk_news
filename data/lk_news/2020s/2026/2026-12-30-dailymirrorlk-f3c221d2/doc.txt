@@ -1,0 +1,51 @@
+Google says cutting-edge AI code stolen in Christmas hack
+
+BBC - Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.
+
+The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon.
+
+Google says it is working with the Federal Bureau of Investigation (FBI) to "investigate the incident and identify the attacker". The FBI declined to comment.
+
+The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns.
+
+The firm experienced a "cyber intrusion" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post.
+
+The attacker exploited a vulnerability involving an employee's credential - such as a password - to obtain copies of Gemini 4 Hydrogen and Carbon code, according to the post.
+
+The two models were released in November, though the codes were kept secret by Google, which is part of technology group Alphabet.
+
+They specialise in carrying out autonomous tasks on behalf of users, with Carbon the more advanced of the two.
+
+The incident is believed to be the first publicly disclosed attack where code has been stolen from a major AI company, Paul Spain, chief executive of Gorilla Cyber Security, told the BBC.
+
+Spain added that tech companies are frequently targeted by attackers that aim to steal their code and other intellectual property that can potentially boost the performance of competing AI models.
+
+Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said.
+
+It was part of a "number of attempts" to access and steal code of AI models from Google and other AI firms, they added.
+
+"Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker," they added.
+
+The Google executives also said there had been a number of attempts to "distill" its AI models, referring to the process of extracting data from a more advanced AI model to train a less sophisticated one.
+
+US tech companies and authorities have repeatedly accused Chinese AI companies like DeepSeek and MoonShot of distilling American models to improve their own.
+
+The Chinese government has refuted those claims, saying the progress of the country's companies was "the result of its own dedication and effort as well as international cooperation".
+
+The latest incident is likely to raise concerns that even one of the world's largest technology companies is vulnerable to cyber-attacks.
+
+Authorities around the world have issued warnings over a rise in the number of cyber-attacks.
+
+Last month, the FBI warned that a Chinese open source AI system called Artex was being used by hackers - even by those with low expertise - to attack financial services, governments and other sectors.
+
+The bureau urged organisations, especially those with internet applications, to boost their cyber-security measures to reduce the likelihood of their networks being breached.
+
+As scrutiny of the AI industry intensifies, top executives US tech firms - including OpenAI, Google and Anthropic - have been summoned to testify before Congress in February.
+
+The hearing will be one of the first held by the new Congress after a slew of victories for the Democratic party in November's midterm elections.
+
+During their election campaigns many Democratic candidates pledged to push for stronger safeguards on AI development.
+
+The House Energy and Commerce Committee's incoming chairman, Frank Pallone, announced the hearing on Tuesday.
+
+"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails," Pallone said in a statement.
