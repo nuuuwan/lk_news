@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-30 07:54:08",
-  "n_docs": 140500,
+  "time_updated": "2026-12-30 09:52:00",
+  "n_docs": 140502,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140500,
+  "n_docs_with_text": 140502,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-30",
-  "dataset_size": 2170782278,
+  "dataset_size": 2170877963,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -38,13 +38,13 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-30-dailyftlk-65c4de66",
-    "num": "dailyftlk-65c4de66",
+    "doc_id": "2026-12-30-dailymirrorlk-a2ba4dac",
+    "num": "dailymirrorlk-a2ba4dac",
     "date_str": "2026-12-30",
-    "description": "Human Capital as Statecraft:  How investing in people can power Sri Lanka\u2019s economic renaissance",
-    "url_metadata": "https://www.ft.lk/columns/Human-Capital-as-Statecraft-How-investing-in-people-can-power-Sri-Lanka-s-economic-renaissance/4-802157",
+    "description": "Hackers expose 398,000 records on South Korean immigration websites",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Hackers-expose-398-000-records-on-South-Korean-immigration-websites/108-358271",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1798591162.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798603082.0
   }
 }

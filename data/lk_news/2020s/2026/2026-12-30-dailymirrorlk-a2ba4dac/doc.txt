@@ -1,0 +1,17 @@
+Hackers expose 398,000 records on South Korean immigration websites
+
+The personal information of about 398,000 foreign nationals who applied for Korean visas or entry permits or are staying in the country was found to have been exposed in hacks of three Ministry of Justice immigration websites, according to foreign media.
+
+Of those records, 88% came from the Visa Portal, a visa application website.
+
+The Ministry of Justice said on the 29th that about 352,000 records were exposed on the Visa Portal, 34,000 on Hi Korea and 12,000 on the Korea Electronic Travel Authorization (K-ETA) website. The figures came from an analysis of records of unauthorized access and other data through that day.
+
+Hi Korea is a website where foreign nationals can handle matters related to their stay. K-ETA is a system through which foreign nationals seeking to visit Korea without a visa apply for entry authorization before departure.
+
+The first hack occurred on the K-ETA website on the 13th. The Visa Portal was hacked on the 14th, and Hi Korea was hacked twice, on the 14th and 19th.
+
+The Ministry of Justice believes information exposed included the names, dates of birth, nationalities, passport numbers and contact details of foreign nationals who applied for visas and K-ETA. For foreign nationals staying in Korea, the exposed information included their residency status and expiration dates. The information exposed varies by person because registration requirements differ across the sites.
+
+The Ministry of Justice individually notified people whose information was suspected of having been exposed about the data involved and how to prevent harm, and posted a notice on its website. It reported the breach to the Personal Information Protection Commission and asked the Korean National Police Agency to investigate.
+
+"We deeply apologize for the concern and inconvenience caused by the personal information breach," the Ministry of Justice said. "We will closely examine security vulnerabilities across our immigration information systems and develop measures to address them."

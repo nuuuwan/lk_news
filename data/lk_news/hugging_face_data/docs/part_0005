@@ -160112,5 +160112,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1798591162.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-3ca11518",
+    "num": "dailymirrorlk-3ca11518",
+    "date_str": "2026-12-30",
+    "description": "Heavy showers expected across Sri Lanka in coming days",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Heavy-showers-expected-across-Sri-Lanka-in-coming-days/108-358270",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798602793.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-a2ba4dac",
+    "num": "dailymirrorlk-a2ba4dac",
+    "date_str": "2026-12-30",
+    "description": "Hackers expose 398,000 records on South Korean immigration websites",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Hackers-expose-398-000-records-on-South-Korean-immigration-websites/108-358271",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798603082.0
   }
 ]
