@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-30 19:51:31",
-  "n_docs": 140592,
+  "time_updated": "2026-12-30 21:54:44",
+  "n_docs": 140597,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140592,
+  "n_docs_with_text": 140597,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-30",
-  "dataset_size": 2171944752,
+  "dataset_size": 2171977928,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "si",
-    "ta"
+    "ta",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-30-dailymirrorlk-9bb77b1d",
-    "num": "dailymirrorlk-9bb77b1d",
+    "doc_id": "2026-12-30-dailymirrorlk-e4729d34",
+    "num": "dailymirrorlk-e4729d34",
     "date_str": "2026-12-30",
-    "description": "President tells Police to deliver results in drug and crime crackdown",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-tells-Police-to-deliver-results-in-drug-and-crime-crackdown/108-358360",
+    "description": "\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes",
+    "url_metadata": "https://www.dailymirror.lk/international/Its-been-a-whirlwind-Thousands-of-Americans-feared-stranded-in-Cuba-after-US-strikes/107-358366",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798639663.0
+    "time_ut": 1798645604.0
   }
 }

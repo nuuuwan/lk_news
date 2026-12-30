@@ -161124,5 +161124,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798639663.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-463b44d7",
+    "num": "dailymirrorlk-463b44d7",
+    "date_str": "2026-12-30",
+    "description": "Over 100 Chinese nationals arrested in online financial fraud raids in Katunayake",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-100-Chinese-nationals-arrested-in-online-financial-fraud-raids-in-Katunayake/108-358361",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798640051.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-1e316873",
+    "num": "dailymirrorlk-1e316873",
+    "date_str": "2026-12-30",
+    "description": "CSE ends five-session losing streak as buying interest returns",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-ends-five-session-losing-streak-as-buying-interest-returns/108-358362",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798640181.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-d3a03533",
+    "num": "dailymirrorlk-d3a03533",
+    "date_str": "2026-12-30",
+    "description": "Police issue public advisory ahead of New Year celebrations",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Police-issue-public-advisory-ahead-of-New-Year-celebrations/108-358363",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798643750.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-95da841c",
+    "num": "dailymirrorlk-95da841c",
+    "date_str": "2026-12-30",
+    "description": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+    "url_metadata": "https://www.dailymirror.lk/international/Flydubai-co-pilot-to-stand-trial-in-UAE-on-hijacking-and-terrorism-charges/107-358365",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798644901.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-e4729d34",
+    "num": "dailymirrorlk-e4729d34",
+    "date_str": "2026-12-30",
+    "description": "\u2018It\u2019s been a whirlwind\u2019: Thousands of Americans feared stranded in Cuba after US strikes",
+    "url_metadata": "https://www.dailymirror.lk/international/Its-been-a-whirlwind-Thousands-of-Americans-feared-stranded-in-Cuba-after-US-strikes/107-358366",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798645604.0
   }
 ]
