@@ -161061,6 +161061,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-8764eb0c",
+    "num": "dailymirrorlk-8764eb0c",
+    "date_str": "2026-12-30",
+    "description": "Air Vice Marshal Sumanaweera promoted, appointed Air Force Chief",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Air-Vice-Marshal-Sumanaweera-promoted-appointed-Air-Force-Chief/108-358347",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798630701.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-30-dailymirrorlk-4c1c0d0e",
     "num": "dailymirrorlk-4c1c0d0e",
     "date_str": "2026-12-30",
@@ -161069,5 +161080,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798632074.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-4b74e3c0",
+    "num": "dailymirrorlk-4b74e3c0",
+    "date_str": "2026-12-30",
+    "description": "FSP protests US blockade on Cuba",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/FSP-protests-US-blockade-on-Cuba/110-358356",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798634888.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-42356140",
+    "num": "dailymirrorlk-42356140",
+    "date_str": "2026-12-30",
+    "description": "MP D.V. Chanaka\u2019s brother arrested over illegal explosives storage",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/MP-D-V-Chanakas-brother-arrested-over-illegal-explosives-storage/108-358357",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798636367.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-c78219fc",
+    "num": "dailymirrorlk-c78219fc",
+    "date_str": "2026-12-30",
+    "description": "Woman shot dead in Galle",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Woman-shot-dead-in-Galle/108-358358",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798638872.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-30-dailymirrorlk-9bb77b1d",
+    "num": "dailymirrorlk-9bb77b1d",
+    "date_str": "2026-12-30",
+    "description": "President tells Police to deliver results in drug and crime crackdown",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/President-tells-Police-to-deliver-results-in-drug-and-crime-crackdown/108-358360",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798639663.0
   }
 ]
