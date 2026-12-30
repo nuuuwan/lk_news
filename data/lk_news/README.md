@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--30_06:04:57-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--30_07:54:54-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,497** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,500** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-30**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-30-dailyftlk-09f24509",
-    "num": "dailyftlk-09f24509",
+    "doc_id": "2026-12-30-dailyftlk-65c4de66",
+    "num": "dailyftlk-65c4de66",
     "date_str": "2026-12-30",
-    "description": "The greatest investment a company can make",
-    "url_metadata": "https://www.ft.lk/columns/The-greatest-investment-a-company-can-make/4-802153",
+    "description": "Human Capital as Statecraft:  How investing in people can power Sri Lanka\u2019s economic renaissance",
+    "url_metadata": "https://www.ft.lk/columns/Human-Capital-as-Statecraft-How-investing-in-people-can-power-Sri-Lanka-s-economic-renaissance/4-802157",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1798590033.0
+    "time_ut": 1798591162.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-30 | `dailyftlk-65c4de66` | Human Capital as Statecraft:  How investing in people can power Sri Lanka’s economic renaissance | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailyftlk-65c4de66)
+- 2026-12-30 | `dailyftlk-213f731f` | Forget the IMF after March 2027, but never forget lessons learned | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailyftlk-213f731f)
+- 2026-12-30 | `dailyftlk-a82de571` | A bridge over troubled waters | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailyftlk-a82de571)
 - 2026-12-30 | `dailyftlk-09f24509` | The greatest investment a company can make | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailyftlk-09f24509)
 - 2026-12-30 | `dailyftlk-15b0c844` | An integrated data and investment framework to support Sri Lanka’s development goal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailyftlk-15b0c844)
 - 2026-12-30 | `dailyftlk-04adf51e` | Beating the dinosaur syndrome | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailyftlk-04adf51e)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-29 | `dailymirrorlk-9b1e253e` | US strikes on Cuba violated international law, UN secretary general tells emergency meeting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-9b1e253e)
 - 2026-12-29 | `dailymirrorlk-58337ce0` | Three youths, including two brothers, drown in Wey Ganga | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-58337ce0)
 - 2026-12-29 | `dailymirrorlk-999aa987` | 8.5 million foreign cigarettes seized in Customs raid | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-999aa987)
-- 2026-12-29 | `dailymirrorlk-171ace07` | No drug traffickers in police uniform, President warns | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-171ace07)
-- 2026-12-29 | `dailymirrorlk-e193d8ec` | Language education should reach every school, not just urban institutions: PM | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-e193d8ec)
-- 2026-12-29 | `dailymirrorlk-b27d7ee9` | SriLankan Airlines rejects social media allegations as false and malicious | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-29-dailymirrorlk-b27d7ee9)
 
 ---
 
