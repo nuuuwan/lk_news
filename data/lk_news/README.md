@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_03:52:00-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_06:03:51-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,603** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,608** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-31-dailyftlk-7eaeb57d",
-    "num": "dailyftlk-7eaeb57d",
+    "doc_id": "2026-12-31-dailyftlk-d7378389",
+    "num": "dailyftlk-d7378389",
     "date_str": "2026-12-31",
-    "description": "WHO leadership and Sri Lankan forced cremation controversy",
-    "url_metadata": "https://www.ft.lk/columns/WHO-leadership-and-Sri-Lankan-forced-cremation-controversy/4-802180",
+    "description": "GSP+ and US tariff: Effective road map for winning markets",
+    "url_metadata": "https://www.ft.lk/columns/GSP-and-US-tariff-Effective-road-map-for-winning-markets/4-802186",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1798668250.0
+    "time_ut": 1798674043.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-31 | `dailyftlk-d7378389` | GSP+ and US tariff: Effective road map for winning markets | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-d7378389)
+- 2026-12-31 | `dailyftlk-60daf6fe` | Sri Lanka’s economic trajectory in 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-60daf6fe)
+- 2026-12-31 | `dailyftlk-812b4487` | Sri Lanka’s economic crisis not financial but deeper structural and institutional crisis | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-812b4487)
+- 2026-12-31 | `dailyftlk-0876e83f` | The bridge Sri Lanka should not fear | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-0876e83f)
+- 2026-12-31 | `dailyftlk-ef30b32a` | Indo-Lanka bridge unbalances East, expands Tamil Nadu, bifurcates island, annexes Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-ef30b32a)
 - 2026-12-31 | `dailyftlk-7eaeb57d` | WHO leadership and Sri Lankan forced cremation controversy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-7eaeb57d)
 - 2026-12-31 | `dailyftlk-8278d3e6` | Chathuranga lists how NPP has proven critics wrong; Rehan checkmates | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-8278d3e6)
 - 2026-12-30 | `dailymirrorlk-553fd90b` | Shooting targets house in Dehiwala | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-553fd90b)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2026-12-30 | `dailymirrorlk-c78219fc` | Woman shot dead in Galle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-c78219fc)
 - 2026-12-30 | `dailymirrorlk-42356140` | MP D.V. Chanaka’s brother arrested over illegal explosives storage | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-42356140)
 - 2026-12-30 | `dailymirrorlk-4b74e3c0` | FSP protests US blockade on Cuba | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-4b74e3c0)
-- 2026-12-30 | `dailymirrorlk-4c1c0d0e` | Pope welcomes Chow Chow puppy Max to Vatican | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-4c1c0d0e)
-- 2026-12-30 | `dailymirrorlk-8764eb0c` | Air Vice Marshal Sumanaweera promoted, appointed Air Force Chief | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-8764eb0c)
-- 2026-12-30 | `dailymirrorlk-0f2c8745` | New Air Force Commander appointed | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-0f2c8745)
-- 2026-12-30 | `dailymirrorlk-1dbc26df` | Allow those who participate in anti-drugs, anti-alcohol marches to use Galle Face | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-1dbc26df)
-- 2026-12-30 | `dailymirrorlk-e9d3c67f` | CTOA urges urgent development of Kerawalapitiya container inspection yard | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-e9d3c67f)
 
 ---
 

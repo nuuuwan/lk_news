@@ -161245,5 +161245,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1798668250.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-ef30b32a",
+    "num": "dailyftlk-ef30b32a",
+    "date_str": "2026-12-31",
+    "description": "Indo-Lanka bridge unbalances East, expands Tamil Nadu, bifurcates island, annexes Lanka",
+    "url_metadata": "https://www.ft.lk/columns/Indo-Lanka-bridge-unbalances-East-expands-Tamil-Nadu-bifurcates-island-annexes-Lanka/4-802181",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798670227.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-0876e83f",
+    "num": "dailyftlk-0876e83f",
+    "date_str": "2026-12-31",
+    "description": "The bridge Sri Lanka should not fear",
+    "url_metadata": "https://www.ft.lk/columns/The-bridge-Sri-Lanka-should-not-fear/4-802183",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798671666.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-812b4487",
+    "num": "dailyftlk-812b4487",
+    "date_str": "2026-12-31",
+    "description": "Sri Lanka\u2019s economic crisis not financial but deeper structural and institutional crisis",
+    "url_metadata": "https://www.ft.lk/columns/Sri-Lanka-s-economic-crisis-not-financial-but-deeper-structural-and-institutional-crisis/4-802184",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798672031.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-60daf6fe",
+    "num": "dailyftlk-60daf6fe",
+    "date_str": "2026-12-31",
+    "description": "Sri Lanka\u2019s economic trajectory in 2026",
+    "url_metadata": "https://www.ft.lk/columns/Sri-Lanka-s-economic-trajectory-in-2026/4-802185",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798673077.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-d7378389",
+    "num": "dailyftlk-d7378389",
+    "date_str": "2026-12-31",
+    "description": "GSP+ and US tariff: Effective road map for winning markets",
+    "url_metadata": "https://www.ft.lk/columns/GSP-and-US-tariff-Effective-road-map-for-winning-markets/4-802186",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798674043.0
   }
 ]
