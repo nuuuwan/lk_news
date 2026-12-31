@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_17:54:50-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_19:51:23-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,711** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,717** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-31-virakesarilk-7fe42b3e",
-    "num": "virakesarilk-7fe42b3e",
+    "doc_id": "2026-12-31-dailymirrorlk-dc5d6b4e",
+    "num": "dailymirrorlk-dc5d6b4e",
     "date_str": "2026-12-31",
-    "description": "\u0baa\u0bc6\u0bb0\u0bc1\u0bae\u0bb3\u0bb5\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b87\u0ba3\u0bc8\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0b87\u0bb2\u0b99\u0bcd\u0b95\u0bc8\u0baf\u0bc8\u0b95\u0bcd \u0b95\u0b9f\u0bcd\u0b9f\u0bbf\u0baf\u0bc6\u0bb4\u0bc1\u0baa\u0bcd\u0baa\u0bc1\u0ba4\u0bb2\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/271967",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798717980.0
+    "description": "Ministry of Defence to support construction of National Centre for AI Excellence",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Ministry-of-Defence-to-support-construction-of-National-Centre-for-AI-Excellence/108-358445",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798724741.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-31 | `dailymirrorlk-dc5d6b4e` | Ministry of Defence to support construction of National Centre for AI Excellence | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-dc5d6b4e)
+- 2026-12-31 | `dailymirrorlk-c9a68f69` | China-Sri Lanka friendship logo competition receives hundreds of entries | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-c9a68f69)
+- 2026-12-31 | `dailymirrorlk-007f579b` | China projects economy to reach 148 trillion yuan as Xi Jinping welcomes 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-007f579b)
+- 2026-12-31 | `dailymirrorlk-31e7c81e` | 10% additional charge imposed on vehicle excise duties from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-31e7c81e)
 - 2026-12-31 | `virakesarilk-7fe42b3e` | பெருமளவுக்கு இணைக்கப்பட்ட இலங்கையைக் கட்டியெழுப்புதல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-7fe42b3e)
 - 2026-12-31 | `dailymirrorlk-19c6e768` | New Special Commodity Levy rates take effect from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-19c6e768)
 - 2026-12-31 | `dailymirrorlk-89ab7acd` | Excise duty on imported vehicles revised from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-89ab7acd)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-31 | `virakesarilk-4696339a` | காலி துறைமுகக் கடற்பரப்பை வந்தடைந்த ஆடம்பர சொகுசு கப்பலான 'எம். எஸ். யூரோபா 2' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-4696339a)
 - 2026-12-31 | `virakesarilk-d315ae2e` | களுதாவளை பொருளாதார மத்திய நிலைய ஆய்வு: 2027-ல் எரிவாயு தட்டுப்பாடு இல்லை; சதொச மறுசீரமைப்பு — அமைச்சர் வசந்த சமரசிங்க | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-d315ae2e)
 - 2026-12-31 | `virakesarilk-1970cf95` | பூஞ்சை மூலம் இயற்கையாக ஒளிரும் மர நகைகள் : சுவிற்ஸர்லாந்து ஆய்வாளர்களின் புதுமை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-1970cf95)
-- 2026-12-31 | `virakesarilk-5182a2c9` | உலகிலேயே முதலில் 2027 புத்தாண்டை வரவேற்ற கிரிபாட்டி தீவு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-5182a2c9)
-- 2026-12-31 | `dailymirrorlk-e29bc808` | Tour bus cliff crash kills 23 tourists in eastern Turkey | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-e29bc808)
-- 2026-12-31 | `virakesarilk-f99c449d` | போதைப்பொருள் ஒழிப்புத் தேசிய செயற்பாடு தவிர்க்க முடியாத சமூகப் பொறுப்பு - ஜனாதிபதி அநுர குமார திசாநாயக்க | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-f99c449d)
-- 2026-12-31 | `virakesarilk-149faee5` | சாதனை படைத்து வரும் சந்தோஷ் நாராயணனின் 'தேயா தேயா' சுயாதீன இசை அல்பக் காணொளி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-149faee5)
 
 ---
 
