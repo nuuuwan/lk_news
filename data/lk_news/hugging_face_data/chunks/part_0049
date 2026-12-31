@@ -77199,6 +77199,23 @@ s by 32.6% in 5 years\n\nIndependent verification of emissions for 5th consecuti
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-23-dailymirrorlk-15d28bd8",
+    "num": "dailymirrorlk-15d28bd8",
+    "date_str": "2026-12-23",
+    "description": "New Year shopping rush in Pettah",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/New-Year-shopping-rush-in-Pettah/110-357970",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798023127.0,
+    "chunk_id": "2026-12-23-dailymirrorlk-15d28bd8-0000",
+    "chunk_index": 0,
+    "language": "en",
+    "md5": "0f83128aff0a19f49dbe4aa2973e126b",
+    "chunk_size_bytes": 331,
+    "chunk_text": "New Year shopping rush in Pettah\n\nPeople flock to shops and markets in Pettah, Colombo, to purchase essential goods, including food, clothing, footwear and other household items, ahead of the New Year celebrations. Shoppers make their final preparations due to increased buying activity on the eve of 2027. Pix by Pradeep Pathirana"
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-23-virakesarilk-b5585c3e",
     "num": "virakesarilk-b5585c3e",
     "date_str": "2026-12-23",
@@ -92647,9 +92664,4 @@ s by 32.6% in 5 years\n\nIndependent verification of emissions for 5th consecuti
     "chunk_index": 0,
     "language": "en",
     "md5": "7a4cbd2d05e5074e8f001dacd9a89b8b",
-    "chunk_size_bytes": 851,
-    "chunk_text": "Arjun, Geoffrey Aloysius denied bail in Excise bribery case\n\nW.M. Mendis & Company Directors Arjun Aloysius and his father Geoffrey Aloysius were yesterday denied bail and further remanded until 8 January, 2027 in connection with an alleged bribery incident involving an Excise Department official.\n\nColombo Chief Magistrate also rejected bail for two other suspects in the case, holding that no exceptional circumstances had been established to justify the release of the four.\n\nThe ruling came after the Chief Magistrate considered submissions by officials of the Commission to Investigate Allegations of Bribery or Corruption (CIABOC) and lawyers representing the suspects, who had filed applications for their release from remand custody.\n\nCIABOC also submitted a report to the Court outlining the progress of its investigations into the incident."
-  },
-  {
-    "doc_type": "lk_news",
-    "doc_id": "
+    "chunk_size_bytes": 851
