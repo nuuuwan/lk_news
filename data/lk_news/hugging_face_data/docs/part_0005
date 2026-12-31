@@ -162535,6 +162535,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-dc776a2c",
+    "num": "dailymirrorlk-dc776a2c",
+    "date_str": "2026-12-31",
+    "description": "CSE ends 2026 on a positive note as buying interest strengthens",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CSE-ends-2026-on-a-positive-note-as-buying-interest-strengthens/108-358449",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798729880.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2026-12-31-dailymirrorlk-e10f5e97",
     "num": "dailymirrorlk-e10f5e97",
     "date_str": "2026-12-31",
@@ -162543,5 +162554,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798731624.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-a89689c6",
+    "num": "dailymirrorlk-a89689c6",
+    "date_str": "2026-12-31",
+    "description": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "url_metadata": "https://www.dailymirror.lk/international/Tour-bus-crashes-in-Turkey-killing-23-and-injuring-25/107-358452",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798739292.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-1a5a30be",
+    "num": "dailymirrorlk-1a5a30be",
+    "date_str": "2026-12-31",
+    "description": "Five men\u2019s teams confirm qualification for LA28",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Five-mens-teams-confirm-qualification-for-LA28/108-358453",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798740098.0
   }
 ]

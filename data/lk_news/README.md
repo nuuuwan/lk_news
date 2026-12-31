@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_21:52:41-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_23:52:29-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,721** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,724** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-31-dailymirrorlk-e10f5e97",
-    "num": "dailymirrorlk-e10f5e97",
+    "doc_id": "2026-12-31-dailymirrorlk-1a5a30be",
+    "num": "dailymirrorlk-1a5a30be",
     "date_str": "2026-12-31",
-    "description": "SLEDS marks National Eye Donation Day 2026",
-    "url_metadata": "https://www.dailymirror.lk/caption-story/SLEDS-marks-National-Eye-Donation-Day-2026/110-358450",
+    "description": "Five men\u2019s teams confirm qualification for LA28",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Five-mens-teams-confirm-qualification-for-LA28/108-358453",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798731624.0
+    "time_ut": 1798740098.0
 }
 ```
 
@@ -41,7 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-31 | `dailymirrorlk-1a5a30be` | Five men’s teams confirm qualification for LA28 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-1a5a30be)
+- 2026-12-31 | `dailymirrorlk-a89689c6` | Tour bus crashes in Turkey, killing 23 and injuring 25 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-a89689c6)
 - 2026-12-31 | `dailymirrorlk-e10f5e97` | SLEDS marks National Eye Donation Day 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-e10f5e97)
+- 2026-12-31 | `dailymirrorlk-dc776a2c` | CSE ends 2026 on a positive note as buying interest strengthens | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-dc776a2c)
 - 2026-12-31 | `dailymirrorlk-447f2962` | CM Vijay writes to S Jaishankar seeking release of 26 fishermen held by Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-447f2962)
 - 2026-12-31 | `dailymirrorlk-6023eded` | Five agencies approved for vehicle pre-shipment inspections from tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-6023eded)
 - 2026-12-31 | `dailymirrorlk-0127dd3f` | School stationery purchase deadline extended until January 31 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-0127dd3f)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2026-12-31 | `virakesarilk-e484db77` | ஜனவரி முதலாம் திகதி முதல் இணையவழியில் சுற்றுச்சூழல் அனுமதிப்பத்திரம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-e484db77)
 - 2026-12-31 | `virakesarilk-f739629e` | அனைவரையும் உள்ளடக்கிய டிஜிட்டல் இலங்கையைக் கட்டியெழுப்பும் நோக்கில் ‘DigiTruck’ நடமாடும் கற்றல் திட்டம் ஆரம்பம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-f739629e)
 - 2026-12-31 | `dailymirrorlk-14cc6eef` | IGP warns Police officers against festive gift-giving | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-14cc6eef)
-- 2026-12-31 | `dailymirrorlk-6f85e143` | Rs. 100 million property linked to ‘Dematagoda Ruwan’ frozen | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-6f85e143)
-- 2026-12-31 | `dailymirrorlk-7909ee5a` | Kiribati becomes first country to welcome 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-7909ee5a)
-- 2026-12-31 | `virakesarilk-0e670225` | மன்னார் மக்களின் அடிப்படை மனித உரிமைகள் குறித்த பிரச்சினைகளுக்கு 2027இலாவது நீதி கிடைக்குமா? - சிவில் சமூக பிரதிநிதிகள் கூட்டாக கேள்வி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-0e670225)
 
 ---
 
