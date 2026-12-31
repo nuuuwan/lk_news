@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_15:51:55-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_17:54:50-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,694** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,711** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-31-dailymirrorlk-e29bc808",
-    "num": "dailymirrorlk-e29bc808",
+    "doc_id": "2026-12-31-virakesarilk-7fe42b3e",
+    "num": "virakesarilk-7fe42b3e",
     "date_str": "2026-12-31",
-    "description": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-    "url_metadata": "https://www.dailymirror.lk/international/Tour-bus-cliff-crash-kills-23-tourists-in-eastern-Turkey/107-358434",
-    "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798712061.0
+    "description": "\u0baa\u0bc6\u0bb0\u0bc1\u0bae\u0bb3\u0bb5\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b87\u0ba3\u0bc8\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0b87\u0bb2\u0b99\u0bcd\u0b95\u0bc8\u0baf\u0bc8\u0b95\u0bcd \u0b95\u0b9f\u0bcd\u0b9f\u0bbf\u0baf\u0bc6\u0bb4\u0bc1\u0baa\u0bcd\u0baa\u0bc1\u0ba4\u0bb2\u0bcd",
+    "url_metadata": "https://www.virakesari.lk/article/271967",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798717980.0
 }
 ```
 
@@ -41,26 +41,26 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-31 | `virakesarilk-7fe42b3e` | பெருமளவுக்கு இணைக்கப்பட்ட இலங்கையைக் கட்டியெழுப்புதல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-7fe42b3e)
+- 2026-12-31 | `dailymirrorlk-19c6e768` | New Special Commodity Levy rates take effect from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-19c6e768)
+- 2026-12-31 | `dailymirrorlk-89ab7acd` | Excise duty on imported vehicles revised from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-89ab7acd)
+- 2026-12-31 | `dailymirrorlk-495c1e3d` | Applications open for 2027/2028 A/L Vocational Stream until January 20 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-495c1e3d)
+- 2026-12-31 | `virakesarilk-54eade16` | மட்டு.ஆயித்தியமலை பகுதியில்  வீட்டில் தனிமையில் நித்திரையில் இருந்த வயோதிபர்  சடலமாக கண்டெடுப்பு ; இருவர் கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-54eade16)
+- 2026-12-31 | `dailymirrorlk-f0c09d5f` | Less than 20% of preschool children eat recommended daily portions of fruits and vegetables | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-f0c09d5f)
+- 2026-12-31 | `virakesarilk-e484db77` | ஜனவரி முதலாம் திகதி முதல் இணையவழியில் சுற்றுச்சூழல் அனுமதிப்பத்திரம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-e484db77)
+- 2026-12-31 | `virakesarilk-f739629e` | அனைவரையும் உள்ளடக்கிய டிஜிட்டல் இலங்கையைக் கட்டியெழுப்பும் நோக்கில் ‘DigiTruck’ நடமாடும் கற்றல் திட்டம் ஆரம்பம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-f739629e)
+- 2026-12-31 | `dailymirrorlk-14cc6eef` | IGP warns Police officers against festive gift-giving | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-14cc6eef)
+- 2026-12-31 | `dailymirrorlk-6f85e143` | Rs. 100 million property linked to ‘Dematagoda Ruwan’ frozen | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-6f85e143)
+- 2026-12-31 | `dailymirrorlk-7909ee5a` | Kiribati becomes first country to welcome 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-7909ee5a)
+- 2026-12-31 | `virakesarilk-0e670225` | மன்னார் மக்களின் அடிப்படை மனித உரிமைகள் குறித்த பிரச்சினைகளுக்கு 2027இலாவது நீதி கிடைக்குமா? - சிவில் சமூக பிரதிநிதிகள் கூட்டாக கேள்வி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-0e670225)
+- 2026-12-31 | `virakesarilk-6e886536` | ‘முழு நாடும் ஒன்றாக’ தேசிய போதைப்பொருள் ஒழிப்பு நடவடிக்கையில் 3 இலட்சத்துக்கும்  மேற்பட்டோர் கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-6e886536)
+- 2026-12-31 | `virakesarilk-4696339a` | காலி துறைமுகக் கடற்பரப்பை வந்தடைந்த ஆடம்பர சொகுசு கப்பலான 'எம். எஸ். யூரோபா 2' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-4696339a)
+- 2026-12-31 | `virakesarilk-d315ae2e` | களுதாவளை பொருளாதார மத்திய நிலைய ஆய்வு: 2027-ல் எரிவாயு தட்டுப்பாடு இல்லை; சதொச மறுசீரமைப்பு — அமைச்சர் வசந்த சமரசிங்க | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-d315ae2e)
+- 2026-12-31 | `virakesarilk-1970cf95` | பூஞ்சை மூலம் இயற்கையாக ஒளிரும் மர நகைகள் : சுவிற்ஸர்லாந்து ஆய்வாளர்களின் புதுமை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-1970cf95)
+- 2026-12-31 | `virakesarilk-5182a2c9` | உலகிலேயே முதலில் 2027 புத்தாண்டை வரவேற்ற கிரிபாட்டி தீவு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-5182a2c9)
 - 2026-12-31 | `dailymirrorlk-e29bc808` | Tour bus cliff crash kills 23 tourists in eastern Turkey | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-e29bc808)
 - 2026-12-31 | `virakesarilk-f99c449d` | போதைப்பொருள் ஒழிப்புத் தேசிய செயற்பாடு தவிர்க்க முடியாத சமூகப் பொறுப்பு - ஜனாதிபதி அநுர குமார திசாநாயக்க | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-f99c449d)
 - 2026-12-31 | `virakesarilk-149faee5` | சாதனை படைத்து வரும் சந்தோஷ் நாராயணனின் 'தேயா தேயா' சுயாதீன இசை அல்பக் காணொளி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-149faee5)
-- 2026-12-31 | `dailymirrorlk-cdb9b111` | Colombo Port surpasses 9 million container mark in 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-cdb9b111)
-- 2026-12-31 | `dailymirrorlk-d81f3266` | Doctor warns parents against drunk driving with children | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-d81f3266)
-- 2026-12-31 | `virakesarilk-a1508eec` | நடிகர் தனுஷ் வெளியிட்ட கௌதம் ராம் கார்த்திக்கின் 'ரூட் - ROOT' பட டீஸர் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-a1508eec)
-- 2026-12-31 | `virakesarilk-d1d936c3` | நடிகர் சித்து நடிக்கும் 'தி லாஸ்ட் கேஸ்' படத்தின் டைட்டில் & ஃபர்ஸ்ட் லுக் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-d1d936c3)
-- 2026-12-31 | `virakesarilk-95dfe111` | நடிகர் மாதவன் நடிக்கும் 'சர்க்கிள்' படத்தின் டைட்டில் லுக் வெளியீடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-95dfe111)
-- 2026-12-31 | `dailymirrorlk-5f7f2bed` | Man arrested over disorderly conduct at female ward of Kandy Hospital | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-5f7f2bed)
-- 2026-12-31 | `virakesarilk-ef3bdc36` | 2025 மற்றும் 2026 காலப்பகுதியில் வெளிநாடுகளில் இருந்த 94 குற்றவாளிகள் நாட்டிற்கு அழைத்து வரப்பட்டனர்: பொலிஸ் மா அதிபர் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-ef3bdc36)
-- 2026-12-31 | `virakesarilk-b1257816` | வடமாகாணத்தில் செயற்கை நுண்ணறிவு மற்றும் ரோபோட்டிக்ஸ் பயிற்சிப் பட்டறைகள் : கேம்பிரிட்ஜ் கல்வியாளர் அறிவிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-b1257816)
-- 2026-12-31 | `virakesarilk-c66f09ff` | காஷ்மீரில் பனிச்சரிவு ; 28 பேர் பலி ; 60-க்கும் மேற்பட்டோர் மாயம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-c66f09ff)
-- 2026-12-31 | `virakesarilk-22e307c0` | அடுத்த மாதம் எரிபொருள் விலையில் மாற்றம் இல்லை! - இலங்கை பெற்றோலிய கூட்டுத்தாபனம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-22e307c0)
-- 2026-12-31 | `virakesarilk-e9dac480` | பண மோசடி வழக்கு : பனாமா முன்னாள் ஜனாதிபதிக்கு 10 ஆண்டுகள் சிறைத்தண்டனை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-e9dac480)
-- 2026-12-31 | `virakesarilk-a9f2b4b4` | விமானப்படையின் புதிய தளபதியாக எயார் மார்ஷல் லசித சுமனவீர உத்தியோகபூர்வமாகப் பொறுப்பேற்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-a9f2b4b4)
-- 2026-12-31 | `virakesarilk-5192fe98` | துருக்கியில் சுற்றுலாப் பேருந்து நெடுஞ்சாலையிலிருந்து பள்ளத்தில் கவிழ்ந்து விபத்து ; 23 பேர் பலி ; 26 பேர் காயம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-5192fe98)
-- 2026-12-31 | `dailymirrorlk-de1cf229` | Ex-Panama president hit with 10-year jail term for money laundering | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-de1cf229)
-- 2026-12-31 | `virakesarilk-79e60c98` | இலங்கையில் பயணிகள் ட்ரோன் விமானச் சேவைக்கு அனுமதி : பெய்ரா ஏரி நீர்வழி விமான நிலையமாக அங்கீகாரம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-79e60c98)
-- 2026-12-31 | `virakesarilk-1a7011d3` | அன்டோனியோ குட்டரெஸின் ஐ.நா பொதுச்செயலாளர் பதவிக்காலம் இன்றோடு நிறைவு ; தலைமைப் பொறுப்பை தற்காலிகமாக ஏற்கும் முதல் பெண்ணாக கேத்தரின் பொல்லார்ட்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-1a7011d3)
-- 2026-12-31 | `virakesarilk-b192af1b` | 3,700 மெட்ரிக் தொன் எரிவாயு கப்பல் வருகை : நாடளாவிய ரீதியில் 300,000 சிலிண்டர்கள் விநியோகிக்கப்படும் - லிட்ரோ அறிவிப்பு! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-b192af1b)
 
 ---
 
