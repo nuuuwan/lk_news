@@ -161300,5 +161300,137 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1798674043.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-d45641f2",
+    "num": "dailymirrorlk-d45641f2",
+    "date_str": "2026-12-31",
+    "description": "Tourism businesses get one-month extension to obtain liquor licences",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Tourism-businesses-get-one-month-extension-to-obtain-liquor-licences/108-358372",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798677127.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-0f30cf86",
+    "num": "dailyftlk-0f30cf86",
+    "date_str": "2026-12-31",
+    "description": "Ambassador visits Haycarb Group Carbokarn\u2019s activated carbon manufacturing facility in Thailand",
+    "url_metadata": "https://www.ft.lk/business/Ambassador-visits-Haycarb-Group-Carbokarn-s-activated-carbon-manufacturing-facility-in-Thailand/34-802206",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798679306.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-8d72ba23",
+    "num": "dailyftlk-8d72ba23",
+    "date_str": "2026-12-31",
+    "description": "Abans promotes next-generation smart security solutions for homes, biz",
+    "url_metadata": "https://www.ft.lk/business/Abans-promotes-next-generation-smart-security-solutions-for-homes-biz/34-802207",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798679651.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-0ebd279f",
+    "num": "dailyftlk-0ebd279f",
+    "date_str": "2026-12-31",
+    "description": "Udapussellawa Plantations ups Tea Smallholder Factories stake to 81.84%",
+    "url_metadata": "https://www.ft.lk/business/Udapussellawa-Plantations-ups-Tea-Smallholder-Factories-stake-to-81-84/34-802208",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798679679.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-4dc77d6e",
+    "num": "dailyftlk-4dc77d6e",
+    "date_str": "2026-12-31",
+    "description": "EDB inaugurates Advisory Committee  on Trade Finance, Business Environment and Investment Climate Reforms",
+    "url_metadata": "https://www.ft.lk/business/EDB-inaugurates-Advisory-Committee-on-Trade-Finance-Business-Environment-and-Investment-Climate-Reforms/34-802209",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798680087.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-ef3b9d6c",
+    "num": "dailyftlk-ef3b9d6c",
+    "date_str": "2026-12-31",
+    "description": "ILFDO Sri Lanka congratulates new Israel Govt., makes special appeal",
+    "url_metadata": "https://www.ft.lk/news/ILFDO-Sri-Lanka-congratulates-new-Israel-Govt-makes-special-appeal/56-802220",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798681953.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-c37509d4",
+    "num": "dailyftlk-c37509d4",
+    "date_str": "2026-12-31",
+    "description": "Economy running on thin formal private sector job base, IMF data show",
+    "url_metadata": "https://www.ft.lk/news/Economy-running-on-thin-formal-private-sector-job-base-IMF-data-show/56-802221",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798682001.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-13667620",
+    "num": "dailyftlk-13667620",
+    "date_str": "2026-12-31",
+    "description": "Mongolia enthrones US-born boy, 11, as top Buddhist leader, defying China",
+    "url_metadata": "https://www.ft.lk/news/Mongolia-enthrones-US-born-boy-11-as-top-Buddhist-leader-defying-China/56-802222",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798682111.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-47c763aa",
+    "num": "dailyftlk-47c763aa",
+    "date_str": "2026-12-31",
+    "description": "Sri Lanka, Netherlands celebrate 75 years of formal diplomatic ties with \u201cA Taste of Heritage\u201d",
+    "url_metadata": "https://www.ft.lk/news/Sri-Lanka-Netherlands-celebrate-75-years-of-formal-diplomatic-ties-with-A-Taste-of-Heritage/56-802223",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798682395.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-0f010fa9",
+    "num": "dailyftlk-0f010fa9",
+    "date_str": "2026-12-31",
+    "description": "Presidential Secretariat opens online channel for public grievances",
+    "url_metadata": "https://www.ft.lk/news/Presidential-Secretariat-opens-online-channel-for-public-grievances/56-802224",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798682531.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-bc1f63ee",
+    "num": "dailyftlk-bc1f63ee",
+    "date_str": "2026-12-31",
+    "description": "President names Air Vice Marshal Sumanaweera 21st Air Force Commander",
+    "url_metadata": "https://www.ft.lk/news/President-names-Air-Vice-Marshal-Sumanaweera-21st-Air-Force-Commander/56-802225",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798682649.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailyftlk-0a933ca0",
+    "num": "dailyftlk-0a933ca0",
+    "date_str": "2026-12-31",
+    "description": "Court finds Police assault caused Homagama suspect\u2019s death",
+    "url_metadata": "https://www.ft.lk/news/Court-finds-Police-assault-caused-Homagama-suspect-s-death/56-802226",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798682727.0
   }
 ]

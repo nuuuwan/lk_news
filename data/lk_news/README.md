@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_06:03:51-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_07:55:06-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,608** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,620** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-31-dailyftlk-d7378389",
-    "num": "dailyftlk-d7378389",
+    "doc_id": "2026-12-31-dailyftlk-0a933ca0",
+    "num": "dailyftlk-0a933ca0",
     "date_str": "2026-12-31",
-    "description": "GSP+ and US tariff: Effective road map for winning markets",
-    "url_metadata": "https://www.ft.lk/columns/GSP-and-US-tariff-Effective-road-map-for-winning-markets/4-802186",
+    "description": "Court finds Police assault caused Homagama suspect\u2019s death",
+    "url_metadata": "https://www.ft.lk/news/Court-finds-Police-assault-caused-Homagama-suspect-s-death/56-802226",
     "lang": "en",
     "newspaper_id": "dailyftlk",
-    "time_ut": 1798674043.0
+    "time_ut": 1798682727.0
 }
 ```
 
@@ -41,6 +41,18 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-31 | `dailyftlk-0a933ca0` | Court finds Police assault caused Homagama suspect’s death | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-0a933ca0)
+- 2026-12-31 | `dailyftlk-bc1f63ee` | President names Air Vice Marshal Sumanaweera 21st Air Force Commander | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-bc1f63ee)
+- 2026-12-31 | `dailyftlk-0f010fa9` | Presidential Secretariat opens online channel for public grievances | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-0f010fa9)
+- 2026-12-31 | `dailyftlk-47c763aa` | Sri Lanka, Netherlands celebrate 75 years of formal diplomatic ties with “A Taste of Heritage” | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-47c763aa)
+- 2026-12-31 | `dailyftlk-13667620` | Mongolia enthrones US-born boy, 11, as top Buddhist leader, defying China | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-13667620)
+- 2026-12-31 | `dailyftlk-c37509d4` | Economy running on thin formal private sector job base, IMF data show | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-c37509d4)
+- 2026-12-31 | `dailyftlk-ef3b9d6c` | ILFDO Sri Lanka congratulates new Israel Govt., makes special appeal | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-ef3b9d6c)
+- 2026-12-31 | `dailyftlk-4dc77d6e` | EDB inaugurates Advisory Committee  on Trade Finance, Business Environment and Investment Climate Reforms | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-4dc77d6e)
+- 2026-12-31 | `dailyftlk-0ebd279f` | Udapussellawa Plantations ups Tea Smallholder Factories stake to 81.84% | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-0ebd279f)
+- 2026-12-31 | `dailyftlk-8d72ba23` | Abans promotes next-generation smart security solutions for homes, biz | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-8d72ba23)
+- 2026-12-31 | `dailyftlk-0f30cf86` | Ambassador visits Haycarb Group Carbokarn’s activated carbon manufacturing facility in Thailand | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-0f30cf86)
+- 2026-12-31 | `dailymirrorlk-d45641f2` | Tourism businesses get one-month extension to obtain liquor licences | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-d45641f2)
 - 2026-12-31 | `dailyftlk-d7378389` | GSP+ and US tariff: Effective road map for winning markets | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-d7378389)
 - 2026-12-31 | `dailyftlk-60daf6fe` | Sri Lanka’s economic trajectory in 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-60daf6fe)
 - 2026-12-31 | `dailyftlk-812b4487` | Sri Lanka’s economic crisis not financial but deeper structural and institutional crisis | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-812b4487)
@@ -49,18 +61,6 @@ A collection of lk_news documents.
 - 2026-12-31 | `dailyftlk-7eaeb57d` | WHO leadership and Sri Lankan forced cremation controversy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-7eaeb57d)
 - 2026-12-31 | `dailyftlk-8278d3e6` | Chathuranga lists how NPP has proven critics wrong; Rehan checkmates | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-8278d3e6)
 - 2026-12-30 | `dailymirrorlk-553fd90b` | Shooting targets house in Dehiwala | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-553fd90b)
-- 2026-12-30 | `dailymirrorlk-021e83b1` | The AI Brief: 2026, the year AI was everything at once | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-021e83b1)
-- 2026-12-30 | `dailymirrorlk-f5d9dc3a` | Driver and suspected getaway car seized over Galle shooting | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-f5d9dc3a)
-- 2026-12-30 | `dailymirrorlk-34c43a03` | Thousands in Sri Lanka trained to create AI videos targeting British, US audiences: Report | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-34c43a03)
-- 2026-12-30 | `dailymirrorlk-e4729d34` | ‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-e4729d34)
-- 2026-12-30 | `dailymirrorlk-95da841c` | Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-95da841c)
-- 2026-12-30 | `dailymirrorlk-d3a03533` | Police issue public advisory ahead of New Year celebrations | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-d3a03533)
-- 2026-12-30 | `dailymirrorlk-1e316873` | CSE ends five-session losing streak as buying interest returns | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-1e316873)
-- 2026-12-30 | `dailymirrorlk-463b44d7` | Over 100 Chinese nationals arrested in online financial fraud raids in Katunayake | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-463b44d7)
-- 2026-12-30 | `dailymirrorlk-9bb77b1d` | President tells Police to deliver results in drug and crime crackdown | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-9bb77b1d)
-- 2026-12-30 | `dailymirrorlk-c78219fc` | Woman shot dead in Galle | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-c78219fc)
-- 2026-12-30 | `dailymirrorlk-42356140` | MP D.V. Chanaka’s brother arrested over illegal explosives storage | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-42356140)
-- 2026-12-30 | `dailymirrorlk-4b74e3c0` | FSP protests US blockade on Cuba | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-4b74e3c0)
 
 ---
 
