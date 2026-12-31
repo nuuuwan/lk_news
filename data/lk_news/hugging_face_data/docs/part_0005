@@ -161454,5 +161454,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798687581.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-250d4544",
+    "num": "dailymirrorlk-250d4544",
+    "date_str": "2026-12-31",
+    "description": "Navy seizes two Indian fishing trawlers with 16 fishermen off Delft Island",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Navy-seizes-two-Indian-fishing-trawlers-with-16-fishermen-off-Delft-Island/108-358375",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798694146.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-23423d23",
+    "num": "dailymirrorlk-23423d23",
+    "date_str": "2026-12-31",
+    "description": "Bodies of abducted retired Police Sergeant and wife found",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Bodies-of-abducted-retired-Police-Sergeant-and-wife-found/108-358376",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798695029.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-c781715f",
+    "num": "dailymirrorlk-c781715f",
+    "date_str": "2026-12-31",
+    "description": "Trump signs legislation to ban Chinese cars from US market",
+    "url_metadata": "https://www.dailymirror.lk/international/Trump-signs-legislation-to-ban-Chinese-cars-from-US-market/107-358377",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798695309.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-90566630",
+    "num": "dailymirrorlk-90566630",
+    "date_str": "2026-12-31",
+    "description": "EU Ambassador discusses GSP+ opportunities with Prime Minister Harini",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/EU-Ambassador-discusses-GSP-opportunities-with-Prime-Minister-Harini/108-358378",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798696274.0
   }
 ]
