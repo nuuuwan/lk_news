@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_23:52:29-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--01_01:49:52-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,724** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,733** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2027-01-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-31-dailymirrorlk-1a5a30be",
-    "num": "dailymirrorlk-1a5a30be",
-    "date_str": "2026-12-31",
-    "description": "Five men\u2019s teams confirm qualification for LA28",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Five-mens-teams-confirm-qualification-for-LA28/108-358453",
-    "lang": "en",
-    "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798740098.0
+    "doc_id": "2027-01-01-virakesarilk-b5c8c826",
+    "num": "virakesarilk-b5c8c826",
+    "date_str": "2027-01-01",
+    "description": "\u0baa\u0bc1\u0ba4\u0bcd\u0ba4\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1 \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bbe\u0b9f\u0bcd\u0b9f\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b9f\u0ba9\u0bcd 2027\u0b86\u0bae\u0bcd \u0b86\u0ba3\u0bcd\u0b9f\u0bc1 \u0b89\u0ba4\u0baf\u0bae\u0bcd",
+    "url_metadata": "https://www.virakesari.lk/article/271970",
+    "lang": "ta",
+    "newspaper_id": "virakesarilk",
+    "time_ut": 1798744320.0
 }
 ```
 
@@ -41,8 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2027-01-01 | `virakesarilk-b5c8c826` | புத்தாண்டு கொண்டாட்டங்களுடன் 2027ஆம் ஆண்டு உதயம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-virakesarilk-b5c8c826)
 - 2026-12-31 | `dailymirrorlk-1a5a30be` | Five men’s teams confirm qualification for LA28 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-1a5a30be)
 - 2026-12-31 | `dailymirrorlk-a89689c6` | Tour bus crashes in Turkey, killing 23 and injuring 25 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-a89689c6)
+- 2026-12-31 | `virakesarilk-14103c8e` | கரடியனாற்றில் நிறுத்தியிருந்த வான் ஒன்றுடன் மோட்டார் சைக்கிள் மோதி விபத்து இளைஞர் ஒருவர் உயிரிழப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-14103c8e)
+- 2026-12-31 | `virakesarilk-4ae58675` | வேலைநிறுத்தத்தின்போது பொலிஸார் அழுத்தம் பிரயோகித்ததாக மனித உரிமைகள் ஆணைக்குழுவில் முறைப்பாடு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-4ae58675)
 - 2026-12-31 | `dailymirrorlk-e10f5e97` | SLEDS marks National Eye Donation Day 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-e10f5e97)
 - 2026-12-31 | `dailymirrorlk-dc776a2c` | CSE ends 2026 on a positive note as buying interest strengthens | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-dc776a2c)
 - 2026-12-31 | `dailymirrorlk-447f2962` | CM Vijay writes to S Jaishankar seeking release of 26 fishermen held by Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-447f2962)
@@ -53,14 +56,11 @@ A collection of lk_news documents.
 - 2026-12-31 | `dailymirrorlk-007f579b` | China projects economy to reach 148 trillion yuan as Xi Jinping welcomes 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-007f579b)
 - 2026-12-31 | `dailymirrorlk-31e7c81e` | 10% additional charge imposed on vehicle excise duties from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-31e7c81e)
 - 2026-12-31 | `virakesarilk-7fe42b3e` | பெருமளவுக்கு இணைக்கப்பட்ட இலங்கையைக் கட்டியெழுப்புதல் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-7fe42b3e)
+- 2026-12-31 | `virakesarilk-229f4d0d` | அரசாங்கத்தின் உள்முரண்பாடுகளால் அரச நிறுவனத் தலைவர்கள் பதவி விலகுகின்றனர் - நிரோஷன் பாதுக்க | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-229f4d0d)
 - 2026-12-31 | `dailymirrorlk-19c6e768` | New Special Commodity Levy rates take effect from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-19c6e768)
 - 2026-12-31 | `dailymirrorlk-89ab7acd` | Excise duty on imported vehicles revised from January 1 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-89ab7acd)
 - 2026-12-31 | `dailymirrorlk-495c1e3d` | Applications open for 2027/2028 A/L Vocational Stream until January 20 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-495c1e3d)
-- 2026-12-31 | `virakesarilk-54eade16` | மட்டு.ஆயித்தியமலை பகுதியில்  வீட்டில் தனிமையில் நித்திரையில் இருந்த வயோதிபர்  சடலமாக கண்டெடுப்பு ; இருவர் கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-54eade16)
-- 2026-12-31 | `dailymirrorlk-f0c09d5f` | Less than 20% of preschool children eat recommended daily portions of fruits and vegetables | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-f0c09d5f)
-- 2026-12-31 | `virakesarilk-e484db77` | ஜனவரி முதலாம் திகதி முதல் இணையவழியில் சுற்றுச்சூழல் அனுமதிப்பத்திரம்! | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-e484db77)
-- 2026-12-31 | `virakesarilk-f739629e` | அனைவரையும் உள்ளடக்கிய டிஜிட்டல் இலங்கையைக் கட்டியெழுப்பும் நோக்கில் ‘DigiTruck’ நடமாடும் கற்றல் திட்டம் ஆரம்பம் | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-f739629e)
-- 2026-12-31 | `dailymirrorlk-14cc6eef` | IGP warns Police officers against festive gift-giving | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-14cc6eef)
+- 2026-12-31 | `virakesarilk-521add64` | சட்ட ரீதியான மற்றும் சந்தை வட்டி வீதங்கள் 2027இல் 12.67 சதவீதமாக நிர்ணயம் - இலங்கை மத்திய வங்கி அறிவிப்பு | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-521add64)
 
 ---
 
