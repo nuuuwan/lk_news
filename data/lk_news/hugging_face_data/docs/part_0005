@@ -162499,5 +162499,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798724741.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-0127dd3f",
+    "num": "dailymirrorlk-0127dd3f",
+    "date_str": "2026-12-31",
+    "description": "School stationery purchase deadline extended until January 31",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/School-stationery-purchase-deadline-extended-until-January-31/108-358446",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798726887.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-6023eded",
+    "num": "dailymirrorlk-6023eded",
+    "date_str": "2026-12-31",
+    "description": "Five agencies approved for vehicle pre-shipment inspections from tomorrow",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Five-agencies-approved-for-vehicle-pre-shipment-inspections-from-tomorrow/108-358447",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798727502.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-447f2962",
+    "num": "dailymirrorlk-447f2962",
+    "date_str": "2026-12-31",
+    "description": "CM Vijay writes to S Jaishankar seeking release of 26 fishermen held by Sri Lanka",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CM-Vijay-writes-to-S-Jaishankar-seeking-release-of-26-fishermen-held-by-Sri-Lanka/108-358448",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798727916.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-e10f5e97",
+    "num": "dailymirrorlk-e10f5e97",
+    "date_str": "2026-12-31",
+    "description": "SLEDS marks National Eye Donation Day 2026",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/SLEDS-marks-National-Eye-Donation-Day-2026/110-358450",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798731624.0
   }
 ]

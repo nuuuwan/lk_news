@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_19:51:23-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_21:52:41-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,717** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,721** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-31-dailymirrorlk-dc5d6b4e",
-    "num": "dailymirrorlk-dc5d6b4e",
+    "doc_id": "2026-12-31-dailymirrorlk-e10f5e97",
+    "num": "dailymirrorlk-e10f5e97",
     "date_str": "2026-12-31",
-    "description": "Ministry of Defence to support construction of National Centre for AI Excellence",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Ministry-of-Defence-to-support-construction-of-National-Centre-for-AI-Excellence/108-358445",
+    "description": "SLEDS marks National Eye Donation Day 2026",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/SLEDS-marks-National-Eye-Donation-Day-2026/110-358450",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798724741.0
+    "time_ut": 1798731624.0
 }
 ```
 
@@ -41,6 +41,10 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-31 | `dailymirrorlk-e10f5e97` | SLEDS marks National Eye Donation Day 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-e10f5e97)
+- 2026-12-31 | `dailymirrorlk-447f2962` | CM Vijay writes to S Jaishankar seeking release of 26 fishermen held by Sri Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-447f2962)
+- 2026-12-31 | `dailymirrorlk-6023eded` | Five agencies approved for vehicle pre-shipment inspections from tomorrow | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-6023eded)
+- 2026-12-31 | `dailymirrorlk-0127dd3f` | School stationery purchase deadline extended until January 31 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-0127dd3f)
 - 2026-12-31 | `dailymirrorlk-dc5d6b4e` | Ministry of Defence to support construction of National Centre for AI Excellence | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-dc5d6b4e)
 - 2026-12-31 | `dailymirrorlk-c9a68f69` | China-Sri Lanka friendship logo competition receives hundreds of entries | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-c9a68f69)
 - 2026-12-31 | `dailymirrorlk-007f579b` | China projects economy to reach 148 trillion yuan as Xi Jinping welcomes 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-007f579b)
@@ -57,10 +61,6 @@ A collection of lk_news documents.
 - 2026-12-31 | `dailymirrorlk-6f85e143` | Rs. 100 million property linked to ‘Dematagoda Ruwan’ frozen | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-6f85e143)
 - 2026-12-31 | `dailymirrorlk-7909ee5a` | Kiribati becomes first country to welcome 2027 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-7909ee5a)
 - 2026-12-31 | `virakesarilk-0e670225` | மன்னார் மக்களின் அடிப்படை மனித உரிமைகள் குறித்த பிரச்சினைகளுக்கு 2027இலாவது நீதி கிடைக்குமா? - சிவில் சமூக பிரதிநிதிகள் கூட்டாக கேள்வி | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-0e670225)
-- 2026-12-31 | `virakesarilk-6e886536` | ‘முழு நாடும் ஒன்றாக’ தேசிய போதைப்பொருள் ஒழிப்பு நடவடிக்கையில் 3 இலட்சத்துக்கும்  மேற்பட்டோர் கைது | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-6e886536)
-- 2026-12-31 | `virakesarilk-4696339a` | காலி துறைமுகக் கடற்பரப்பை வந்தடைந்த ஆடம்பர சொகுசு கப்பலான 'எம். எஸ். யூரோபா 2' | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-4696339a)
-- 2026-12-31 | `virakesarilk-d315ae2e` | களுதாவளை பொருளாதார மத்திய நிலைய ஆய்வு: 2027-ல் எரிவாயு தட்டுப்பாடு இல்லை; சதொச மறுசீரமைப்பு — அமைச்சர் வசந்த சமரசிங்க | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-d315ae2e)
-- 2026-12-31 | `virakesarilk-1970cf95` | பூஞ்சை மூலம் இயற்கையாக ஒளிரும் மர நகைகள் : சுவிற்ஸர்லாந்து ஆய்வாளர்களின் புதுமை | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-virakesarilk-1970cf95)
 
 ---
 

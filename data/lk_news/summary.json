@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2026-12-31 19:50:49",
-  "n_docs": 140717,
+  "time_updated": "2026-12-31 21:51:50",
+  "n_docs": 140721,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140717,
+  "n_docs_with_text": 140721,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2026-12-31",
-  "dataset_size": 2173685980,
+  "dataset_size": 2173753967,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "si",
+    "en",
     "ta",
-    "en"
+    "si"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-31-dailymirrorlk-dc5d6b4e",
-    "num": "dailymirrorlk-dc5d6b4e",
+    "doc_id": "2026-12-31-dailymirrorlk-e10f5e97",
+    "num": "dailymirrorlk-e10f5e97",
     "date_str": "2026-12-31",
-    "description": "Ministry of Defence to support construction of National Centre for AI Excellence",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Ministry-of-Defence-to-support-construction-of-National-Centre-for-AI-Excellence/108-358445",
+    "description": "SLEDS marks National Eye Donation Day 2026",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/SLEDS-marks-National-Eye-Donation-Day-2026/110-358450",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798724741.0
+    "time_ut": 1798731624.0
   }
 }
