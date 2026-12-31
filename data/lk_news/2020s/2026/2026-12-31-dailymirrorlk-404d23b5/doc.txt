@@ -1,0 +1,29 @@
+Australian supermarket giant Woolworths says cyber-attack cost it $647m
+
+BBC - Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.
+
+The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.
+
+Days later, it said it had detected further potential "unauthorised activity" and shut the Woolworths and Big W department store websites and Milkrun delivery service.
+
+On Thursday it said the worst impact of its losses, between 8 and 30 December, were in the week before Christmas "as customer demand peaked and availability was most constrained".
+
+Around A$860m of the total figure was related to food sales in Australia, the company's largest source of revenue.
+
+The outage also cost the firm's Big W department stores A$80m, while its New Zealand food operations took a NZ$90m ($48.1m; £37.9m) hit.
+
+The company said it expected online shopping at Woolworths to be restored by the end of January and that customers can now browse its website. Some Milkrun delivery services have also been restored.
+
+The supermarket's physical stores have remained open but disruption to its distribution network has led to empty shelves in some stores, particularly regional areas.
+
+Days after the company said hackers had accessed data including the names, addresses, dates of birth and emails of its customers the Australian national broadcaster, ABC, reported that the data of 10 million customers had been put up for sale on the dark web.
+
+The hack was one of many that have hit Australian companies in the recent weeks.
+
+Australia Post, DIY chain Bunnings, department store David Jones, home appliances company Electrolux, fertility firm Monash IVF and the country's second largest supermarket chain Coles are among those that have also reported attacks.
+
+The country's government has also been affected, with the Department of Home Affairs, which is responsible for cyber-security, reporting a cyber-incident just before Christmas and the Attorney General's department confirming a breach on 11 December.
+
+The hacks have raised concerns that the rapid development of artificial intelligence (AI) has made it easier for cyber criminals to attack businesses and other organisations, including key infrastructure like water and power providers.
+
+Australian Home Affairs Minister Tony Burke warned on 9 December that cyber-attacks that were previously two and a half years in the making could now take just 31 minutes due to hackers having access to tools that were "previously unheard of".

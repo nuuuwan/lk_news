@@ -161432,5 +161432,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1798682727.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-404d23b5",
+    "num": "dailymirrorlk-404d23b5",
+    "date_str": "2026-12-31",
+    "description": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "url_metadata": "https://www.dailymirror.lk/international/Australian-supermarket-giant-Woolworths-says-cyber-attack-cost-it-647m/107-358373",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798687172.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2026-12-31-dailymirrorlk-ca60304e",
+    "num": "dailymirrorlk-ca60304e",
+    "date_str": "2026-12-31",
+    "description": "No tsunami threat to Sri Lanka after 6.8 magnitude quake",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/No-tsunami-threat-to-Sri-Lanka-after-6-8-magnitude-quake/108-358374",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798687581.0
   }
 ]

@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_07:55:06-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--31_09:53:58-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,620** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,622** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2026-12-31**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2026-12-31-dailyftlk-0a933ca0",
-    "num": "dailyftlk-0a933ca0",
+    "doc_id": "2026-12-31-dailymirrorlk-ca60304e",
+    "num": "dailymirrorlk-ca60304e",
     "date_str": "2026-12-31",
-    "description": "Court finds Police assault caused Homagama suspect\u2019s death",
-    "url_metadata": "https://www.ft.lk/news/Court-finds-Police-assault-caused-Homagama-suspect-s-death/56-802226",
+    "description": "No tsunami threat to Sri Lanka after 6.8 magnitude quake",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/No-tsunami-threat-to-Sri-Lanka-after-6-8-magnitude-quake/108-358374",
     "lang": "en",
-    "newspaper_id": "dailyftlk",
-    "time_ut": 1798682727.0
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798687581.0
 }
 ```
 
@@ -41,6 +41,8 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-31 | `dailymirrorlk-ca60304e` | No tsunami threat to Sri Lanka after 6.8 magnitude quake | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-ca60304e)
+- 2026-12-31 | `dailymirrorlk-404d23b5` | Australian supermarket giant Woolworths says cyber-attack cost it $647m | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailymirrorlk-404d23b5)
 - 2026-12-31 | `dailyftlk-0a933ca0` | Court finds Police assault caused Homagama suspect’s death | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-0a933ca0)
 - 2026-12-31 | `dailyftlk-bc1f63ee` | President names Air Vice Marshal Sumanaweera 21st Air Force Commander | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-bc1f63ee)
 - 2026-12-31 | `dailyftlk-0f010fa9` | Presidential Secretariat opens online channel for public grievances | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-0f010fa9)
@@ -59,8 +61,6 @@ A collection of lk_news documents.
 - 2026-12-31 | `dailyftlk-0876e83f` | The bridge Sri Lanka should not fear | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-0876e83f)
 - 2026-12-31 | `dailyftlk-ef30b32a` | Indo-Lanka bridge unbalances East, expands Tamil Nadu, bifurcates island, annexes Lanka | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-ef30b32a)
 - 2026-12-31 | `dailyftlk-7eaeb57d` | WHO leadership and Sri Lankan forced cremation controversy | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-7eaeb57d)
-- 2026-12-31 | `dailyftlk-8278d3e6` | Chathuranga lists how NPP has proven critics wrong; Rehan checkmates | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-31-dailyftlk-8278d3e6)
-- 2026-12-30 | `dailymirrorlk-553fd90b` | Shooting targets house in Dehiwala | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2026/2026-12-30-dailymirrorlk-553fd90b)
 
 ---
 
