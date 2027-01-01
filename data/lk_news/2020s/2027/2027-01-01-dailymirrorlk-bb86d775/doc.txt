@@ -1,0 +1,17 @@
+RDMNS Railway Network hit by cyber attack, user data breached
+
+Colombo, January 1 (Daily Mirror) - The RDMNS Railway Network, a social network for railway passengers in Sri Lanka, has reported a cyber attack targeting its User Portal, resulting in the exposure of personal information belonging to a group of volunteer members.
+
+In an urgent notice issued today (January 1), its President, Viraj Harshana Ariyarathna, said an unauthorised party gained access to the portal at around 8.00 a.m. and targeted the volunteer user database, source code and personal information of some members.
+
+The compromised information includes the names, National Identity Card (NIC) numbers and telephone numbers of volunteer members, the notice said.
+
+However, the network confirmed that its other services had not been affected by the incident.
+
+Addressing recent complaints about disruptions to the RDMNS application, the organisation said its technical team had detected early warning signs of the cyber threat and had been carrying out a major security upgrade to prevent the attack and protect user information. This had resulted in temporary interruptions to the service.
+
+The organisation said it took full responsibility for the incident and regretted the inconvenience and distress caused to affected members.
+
+It also confirmed that the incident had been reported to the Sri Lanka Computer Emergency Readiness Team (Sri Lanka CERT|CC), while a complaint was being lodged with the Computer Crime Investigation Division (CCID) of the Sri Lanka Police.
+
+Meanwhile, volunteer members have been urged to remain vigilant against suspicious telephone calls, SMS messages and requests for One-Time Passwords (OTPs), particularly those using their NIC or telephone numbers.

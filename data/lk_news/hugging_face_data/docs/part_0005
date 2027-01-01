@@ -163115,5 +163115,93 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798775866.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-9c213e95",
+    "num": "dailymirrorlk-9c213e95",
+    "date_str": "2027-01-01",
+    "description": "New year blessings at Gangaramaya Temple",
+    "url_metadata": "https://www.dailymirror.lk/caption-story/New-year-blessings-at-Gangaramaya-Temple/110-358458",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798777941.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-0b757f22",
+    "num": "dailymirrorlk-0b757f22",
+    "date_str": "2027-01-01",
+    "description": "Drug traffickers using children as young as five, Police reveal",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Drug-traffickers-using-children-as-young-as-five-Police-reveal/108-358459",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798781098.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-96327157",
+    "num": "dailymirrorlk-96327157",
+    "date_str": "2027-01-01",
+    "description": "Female sex workers receive highest share of condoms distributed",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Female-sex-workers-receive-highest-share-of-condoms-distributed/108-358460",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798781752.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-890484f7",
+    "num": "dailymirrorlk-890484f7",
+    "date_str": "2027-01-01",
+    "description": "IGP downplays reports after check with Indian High Commission",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/IGP-downplays-reports-after-check-with-Indian-High-Commission/108-358461",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798782237.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-a8beccb5",
+    "num": "dailymirrorlk-a8beccb5",
+    "date_str": "2027-01-01",
+    "description": "Earth slip blocks Badulla\u2013Mahiyanganaya main road",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Earth-slip-blocks-BadullaMahiyanganaya-main-road/108-358462",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798782655.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-a4bd7d64",
+    "num": "dailymirrorlk-a4bd7d64",
+    "date_str": "2027-01-01",
+    "description": "Gas shortage caused by supplier transition, delayed shipments",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Gas-shortage-caused-by-supplier-transition-delayed-shipments/108-358463",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798782788.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-bb86d775",
+    "num": "dailymirrorlk-bb86d775",
+    "date_str": "2027-01-01",
+    "description": "RDMNS Railway Network hit by cyber attack, user data breached",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/RDMNS-Railway-Network-hit-by-cyber-attack-user-data-breached/108-358464",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798783052.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-7349ff51",
+    "num": "dailymirrorlk-7349ff51",
+    "date_str": "2027-01-01",
+    "description": "Sri Lanka to double anti-drug raids in 2027",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-double-anti-drug-raids-in-2027/108-358465",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798783878.0
   }
 ]
