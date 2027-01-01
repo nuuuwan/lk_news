@@ -163866,6 +163866,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-db587988",
+    "num": "dailymirrorlk-db587988",
+    "date_str": "2027-01-01",
+    "description": "China ready to work with Sri Lanka to overcome interference, meet challenges: Chinese Ambassador",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/China-ready-to-work-with-Sri-Lanka-to-overcome-interference-meet-challenges-Chinese-Ambassador/108-358530",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798798860.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2027-01-01-dailymirrorlk-ec6ac9b9",
     "num": "dailymirrorlk-ec6ac9b9",
     "date_str": "2027-01-01",
@@ -163907,5 +163918,71 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798800945.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-09fb006c",
+    "num": "dailymirrorlk-09fb006c",
+    "date_str": "2027-01-01",
+    "description": "Air Marshal Lasitha Sumanaweera assumes duties as 21st Air Force Commander",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Air-Marshal-Lasitha-Sumanaweera-assumes-duties-as-21st-Air-Force-Commander/108-358535",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798803224.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-e1f3c479",
+    "num": "dailymirrorlk-e1f3c479",
+    "date_str": "2027-01-01",
+    "description": "\u2019Neighbour wants puppet govt\u2019: Maldives President Muizzu jabs India",
+    "url_metadata": "https://www.dailymirror.lk/international/Neighbour-wants-puppet-govt-Maldives-President-Muizzu-jabs-India/107-358537",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798806641.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-3f539f55",
+    "num": "dailymirrorlk-3f539f55",
+    "date_str": "2027-01-01",
+    "description": "Sri Lanka confirms detention of 93 people in Malaysia",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-confirms-detention-of-93-people-in-Malaysia/108-358541",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798810091.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-3dff0ce5",
+    "num": "dailymirrorlk-3dff0ce5",
+    "date_str": "2027-01-01",
+    "description": "Sri Lanka records all-time high of 2.4 million tourist arrivals in 2026",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-records-all-time-high-of-2-4-million-tourist-arrivals-in-2026/108-358542",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798810352.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-b6e2ac76",
+    "num": "dailymirrorlk-b6e2ac76",
+    "date_str": "2027-01-01",
+    "description": "125-year-old railway bridge in Colombo to be replaced by Rs. 729 mn project",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/125-year-old-railway-bridge-in-Colombo-to-be-replaced-by-Rs-729-mn-project/108-358543",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798811163.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-5ad3aee0",
+    "num": "dailymirrorlk-5ad3aee0",
+    "date_str": "2027-01-01",
+    "description": "Badulla-Mahiyanganaya road closed at Thaldena",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Badulla-Mahiyanganaya-road-closed-at-Thaldena/108-358545",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798812139.0
   }
 ]

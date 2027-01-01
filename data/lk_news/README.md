@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--01_17:53:53-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--01_19:52:17-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,845** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2027-01-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,852** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2027-01-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2027-01-01-dailymirrorlk-7cc4ef1d",
-    "num": "dailymirrorlk-7cc4ef1d",
+    "doc_id": "2027-01-01-dailymirrorlk-5ad3aee0",
+    "num": "dailymirrorlk-5ad3aee0",
     "date_str": "2027-01-01",
-    "description": "Sri Lanka Cricket gets new acting CEO",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-gets-new-acting-CEO/108-358534",
+    "description": "Badulla-Mahiyanganaya road closed at Thaldena",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Badulla-Mahiyanganaya-road-closed-at-Thaldena/108-358545",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798800945.0
+    "time_ut": 1798812139.0
 }
 ```
 
@@ -41,10 +41,17 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2027-01-01 | `dailymirrorlk-5ad3aee0` | Badulla-Mahiyanganaya road closed at Thaldena | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-5ad3aee0)
+- 2027-01-01 | `dailymirrorlk-b6e2ac76` | 125-year-old railway bridge in Colombo to be replaced by Rs. 729 mn project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-b6e2ac76)
+- 2027-01-01 | `dailymirrorlk-3dff0ce5` | Sri Lanka records all-time high of 2.4 million tourist arrivals in 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-3dff0ce5)
+- 2027-01-01 | `dailymirrorlk-3f539f55` | Sri Lanka confirms detention of 93 people in Malaysia | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-3f539f55)
+- 2027-01-01 | `dailymirrorlk-e1f3c479` | ’Neighbour wants puppet govt’: Maldives President Muizzu jabs India | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-e1f3c479)
+- 2027-01-01 | `dailymirrorlk-09fb006c` | Air Marshal Lasitha Sumanaweera assumes duties as 21st Air Force Commander | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-09fb006c)
 - 2027-01-01 | `dailymirrorlk-7cc4ef1d` | Sri Lanka Cricket gets new acting CEO | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-7cc4ef1d)
 - 2027-01-01 | `dailymirrorlk-e20bc22c` | Over 90 Sri Lankans arrested in Malaysian Police raid | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-e20bc22c)
 - 2027-01-01 | `dailymirrorlk-b6724d19` | Former MP Buddhika Pathirana further remanded | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-b6724d19)
 - 2027-01-01 | `dailymirrorlk-ec6ac9b9` | Year 2026 ends in green | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-ec6ac9b9)
+- 2027-01-01 | `dailymirrorlk-db587988` | China ready to work with Sri Lanka to overcome interference, meet challenges: Chinese Ambassador | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-db587988)
 - 2027-01-01 | `dailymirrorlk-734333ca` | Yields hold steady as the year draws to a close | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-734333ca)
 - 2027-01-01 | `dailymirrorlk-5c4d3be3` | Actor Kiefer Sutherland facing charges in alleged assault on Uber driver | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-5c4d3be3)
 - 2027-01-01 | `dailymirrorlk-36cb165a` | New Year, old inflation woes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-36cb165a)
@@ -54,13 +61,6 @@ A collection of lk_news documents.
 - 2027-01-01 | `dailymirrorlk-d068f7bb` | Construction industry sector eyes 2027 turnaround | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-d068f7bb)
 - 2027-01-01 | `dailymirrorlk-a183da3f` | Govt.-funded projects fuel faster construction sector growth in November | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-a183da3f)
 - 2027-01-01 | `dailymirrorlk-4edf8791` | British High Commissioner welcomes government’s anti-narcotics campaign | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-4edf8791)
-- 2027-01-01 | `dailymirrorlk-8f463e21` | Sampath Bank Private Banking champions wellness, connection, community through pickleball | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-8f463e21)
-- 2027-01-01 | `dailymirrorlk-afe66e85` | Prasanna Karandagolla assumes duties as PMF Finance CEO | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-afe66e85)
-- 2027-01-01 | `dailymirrorlk-7633fd47` | DFCC Aloka helps women salon owners build business skills | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-7633fd47)
-- 2027-01-01 | `dailymirrorlk-8a130376` | Colombo Int’l Campus opens enrolments for January and March 2027 intakes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-8a130376)
-- 2027-01-01 | `dailymirrorlk-45e6088e` | SENARO records 272.5% sales growth | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-45e6088e)
-- 2027-01-01 | `dailymirrorlk-0e4a0f85` | ONYX Nutrition launches ElectroFlytes supplement | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-0e4a0f85)
-- 2027-01-01 | `dailymirrorlk-2c6d4bda` | Allianz Lanka brings together industry leaders to navigate an evolving risk landscape | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-2c6d4bda)
 
 ---
 
