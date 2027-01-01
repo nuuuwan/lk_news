@@ -164017,5 +164017,126 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798815574.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-e29ce586",
+    "num": "dailyftlk-e29ce586",
+    "date_str": "2027-01-01",
+    "description": "The Maldives is thinking big: Is Sri Lanka missing another historic economic opportunity?",
+    "url_metadata": "https://www.ft.lk/columns/The-Maldives-is-thinking-big-Is-Sri-Lanka-missing-another-historic-economic-opportunity/4-802296",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798825190.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-fac28127",
+    "num": "dailyftlk-fac28127",
+    "date_str": "2027-01-01",
+    "description": "Three Sinha Industries\u2019 Manjula Ariyakumara named Western Province Best Entrepreneur 2026",
+    "url_metadata": "https://www.ft.lk/business/Three-Sinha-Industries-Manjula-Ariyakumara-named-Western-Province-Best-Entrepreneur-2026/34-802297",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798825265.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-c78f4e7d",
+    "num": "dailyftlk-c78f4e7d",
+    "date_str": "2027-01-01",
+    "description": "Gems and Jewellery Advisory Committee holds first meeting to support industry growth and export development",
+    "url_metadata": "https://www.ft.lk/business/Gems-and-Jewellery-Advisory-Committee-holds-first-meeting-to-support-industry-growth-and-export-development/34-802298",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798825312.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-03005607",
+    "num": "dailyftlk-03005607",
+    "date_str": "2027-01-01",
+    "description": "Sri Lanka needs India: This moment must not be lost",
+    "url_metadata": "https://www.ft.lk/columns/Sri-Lanka-needs-India-This-moment-must-not-be-lost/4-802299",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798825470.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-165f2ae8",
+    "num": "dailyftlk-165f2ae8",
+    "date_str": "2027-01-01",
+    "description": "\u201cIt takes women five years to ask for help\u201d: Sri Lanka\u2019s experts call for a united front against gender-based violence",
+    "url_metadata": "https://www.ft.lk/opinion/It-takes-women-five-years-to-ask-for-help-Sri-Lanka-s-experts-call-for-a-united-front-against-gender-based-violence/14-802300",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798825618.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-dd5162f6",
+    "num": "dailyftlk-dd5162f6",
+    "date_str": "2027-01-01",
+    "description": "Police bust ecstasy pill factory posing as jewellery workshop in Mirihana",
+    "url_metadata": "https://www.ft.lk/news/Police-bust-ecstasy-pill-factory-posing-as-jewellery-workshop-in-Mirihana/56-802307",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798826218.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-0cfecda1",
+    "num": "dailyftlk-0cfecda1",
+    "date_str": "2027-01-01",
+    "description": "UK envoy, JVP discuss anti-terror law, apparel tariff concessions",
+    "url_metadata": "https://www.ft.lk/news/UK-envoy-JVP-discuss-anti-terror-law-apparel-tariff-concessions/56-802308",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798826265.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-83d41d10",
+    "num": "dailyftlk-83d41d10",
+    "date_str": "2027-01-01",
+    "description": "One island, one Tamil political vision",
+    "url_metadata": "https://www.ft.lk/columns/One-island-one-Tamil-political-vision/4-802310",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798826566.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-9c9103bc",
+    "num": "dailyftlk-9c9103bc",
+    "date_str": "2027-01-01",
+    "description": "Sri Lankan economic vision: Expecting different results by doing same thing?",
+    "url_metadata": "https://www.ft.lk/columns/Sri-Lankan-economic-vision-Expecting-different-results-by-doing-same-thing/4-802311",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798826807.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-98d94935",
+    "num": "dailyftlk-98d94935",
+    "date_str": "2027-01-01",
+    "description": "Remembering S.C. Chandrahasan: A humanitarian who built  bridges in times of conflict",
+    "url_metadata": "https://www.ft.lk/columns/Remembering-S-C-Chandrahasan-A-humanitarian-who-built-bridges-in-times-of-conflict/4-802318",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798827447.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-6bdf8326",
+    "num": "dailyftlk-6bdf8326",
+    "date_str": "2027-01-01",
+    "description": "A diplomacy that  touches people\u2019s hearts",
+    "url_metadata": "https://www.ft.lk/columns/A-diplomacy-that-touches-people-s-hearts/4-802319",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798827585.0
   }
 ]
