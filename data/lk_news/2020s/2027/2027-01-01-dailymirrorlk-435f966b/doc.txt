@@ -1,0 +1,25 @@
+Virginia declares state of emergency over escalating cyberattacks
+
+Law Commentary - Virginia Governor Abigail Spanberger declared a state of emergency on December 31, 2026, activating the Virginia National Guard and authorizing up to $12 million in emergency funding after cyberattacks targeting government agencies exposed residents' personal information and disrupted public assistance services.
+
+Under Executive Order 27, state agencies have been granted expanded emergency powers to respond to cyber threats that Spanberger warned are becoming increasingly sophisticated as artificial intelligence accelerates the speed and scale of attacks.
+
+Among the agencies affected is the Virginia Department of Social Services, which confirmed that hackers accessed Supplemental Nutrition Assistance Program (SNAP) EBT card information and personal information belonging to some Virginians. The attacks disrupted multiple systems, including CommonHelp, the state's online portal for public assistance programs, and the Virginia Case Management System.
+
+January payments under the Temporary Assistance for Needy Families (TANF) program will be delayed by one day. Social services officials are working to determine which records were accessed and will notify affected residents directly.
+
+Separate attacks between December 24 and 25 affected a technology vendor serving the Virginia Department of Wildlife Resources. Brandt Information Services, which operates online licensing platforms for wildlife agencies in multiple states, detected suspicious activity on Christmas Eve. Virginia's licensing platform was fully restored on December 26, although investigators have yet to determine the extent of the data breach.
+
+Earlier cybersecurity incidents targeted eight systems across four Virginia government agencies and an outside vendor, prompting Spanberger to mobilize an initial group of National Guard cybersecurity specialists on December 15.
+
+With the emergency declaration now in effect, executive branch agency heads may, with approval from their respective Cabinet secretaries, waive state regulatory requirements and enter into cybersecurity-related contracts without following standard procurement procedures. Agencies must publicly disclose any waivers they issue on their websites.
+
+Of the $12 million authorized for emergency response and recovery operations, $2 million has been designated for the Virginia Department of Military Affairs. All cybersecurity incidents and threats involving state agencies must also be reported to the Commonwealth's Cyber Center, which will coordinate response efforts.
+
+Virginia joins a growing number of states exercising emergency powers in response to escalating cybersecurity threats. Wyoming declared a state of emergency on December 28 after cyberattacks compromised government systems and exposed personal information. Kansas issued an emergency declaration on December 21 following an AI-assisted breach of its unemployment insurance system, six days after Missouri invoked emergency powers to strengthen its cybersecurity defenses.
+
+Spanberger's administration has identified artificial intelligence as a growing threat to the continuity of essential government services. Officials have yet to publicly establish the role AI played in each of the recent Virginia attacks or determine how many residents were affected.
+
+Under Section 44-146.17 of the Virginia Code, emergency orders issued through the governor's statutory emergency authority cannot remain effective beyond 45 days. The governor is also prohibited from issuing the same or a similar order relating to the same emergency after that period unless the General Assembly takes action within the statutory timeframe.
+
+State social services officials will continue issuing updates on the availability of public assistance programs, restoring affected systems and notifying residents as investigators determine which personal records were compromised.
