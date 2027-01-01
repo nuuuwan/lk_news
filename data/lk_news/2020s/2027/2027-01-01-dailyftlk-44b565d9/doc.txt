@@ -1,0 +1,27 @@
+Cyber risk and AI advances will recalibrate banking in Sri Lanka in 2027
+
+Banking is entering a period of profound change. Artificial intelligence (AI), digitalisation and increasingly sophisticated cyber threats are reshaping how banks operate, compete and manage risk. Recent cyberattacks on international banks have sent shock waves through the financial sector, highlighting the growing vulnerability of even well-established institutions.
+
+For Sri Lankan banks, cybersecurity and AI are no longer simply technology issues. They are strategic imperatives that will increasingly determine which institutions remain competitive, resilient and trusted. Investing heavily in technology merely to win industry awards or enhance brand positioning is no longer a sustainable approach. Technology investments must be driven by genuine business needs, supported by robust security frameworks and sound risk management. Otherwise, the pursuit of digital recognition can inadvertently expose banks to greater vulnerabilities and operational risks.
+
+A serious cyber incident can disrupt operations, compromise sensitive customer information, damage a reputation built over decades and invite significant regulatory scrutiny. Above all, it can undermine customer confidence. Central Bank Governor Dr Nandalal Weerasinghe has emphasised the need for banks, like all sectors, to continuously upgrade their technological systems to protect themselves against cyberattacks.
+
+However, upgrading systems is only the starting point. Cybersecurity must move beyond the IT department and become a central boardroom responsibility. Boards need a clear understanding of where their institutions are exposed, whether existing safeguards are effective and whether investments adequately reflect the risks. Independent security assessments, incident simulations, strong access controls, employee awareness and rigorous third-party oversight must become standard practice.
+
+In my view, cyber resilience is now a test of leadership, not merely technology. Banks are entrusted with customers’ money and personal information. They must earn that trust every day.
+
+AI offers enormous opportunities for banking, from improving credit assessments and personalising customer service to detecting fraud more effectively, strengthening risk management and reducing operating costs. Properly deployed, it can improve productivity and fundamentally change how banks serve customers.
+
+However, these opportunities come with significant risks, including algorithmic bias, inaccurate outputs, data privacy breaches, model manipulation and excessive reliance on automated decisions. AI systems must therefore be secure, transparent and subject to appropriate human oversight. A bank may automate a decision, but it cannot automate accountability.
+
+The challenge is particularly relevant in Sri Lanka, where many banks must modernise legacy technology, respond to increasing compliance requirements and manage cost pressures while customers expect faster, seamless digital services. Modernisation without compromising security, governance and operational resilience will increasingly distinguish the winners from the rest.
+
+Talent may ultimately prove to be the biggest constraint. Banks need people who understand banking, technology, cybersecurity, data analytics, risk and regulation. Developing this multidisciplinary expertise, attracting specialised talent and investing in continuous learning must become board-level priorities.
+
+As banking becomes more complex, institutions will need to rethink traditional workforce capabilities and build teams equipped to understand both the opportunities and risks of emerging technologies. Cybersecurity and AI governance must be embedded in business strategy and product design from the outset, rather than introduced after problems emerge.
+
+The future of Sri Lankan banking will not be determined by which institutions adopt the newest technology first, but by those that deploy it responsibly, strengthen their resilience and preserve customer confidence. In 2027, trust, resilience and dependability will be among banking’s most valuable currencies. If the sector moves too aggressively towards digitalisation without adequately addressing the associated vulnerabilities, a major cyber incident could trigger a backlash, forcing banks to reconsider their technology strategies and, potentially, return to some of the traditional systems and controls that have stood the test of time. Progress must not come at the expense of security and trust.
+
+¹ Munasinghe, J. (2026, December 20). Reforms key to economic growth – CBSL Governor. Sunday Observer. https://www.sundayobserver.lk/2026/12/20/opinion/90039/reforms-key-to-economic-growth-cbsl-governor/
+
+Cyber threats to the financial system are growing, and the global community must cooperate to protect it. Tim Maurer and Arthur Nelson. IMF

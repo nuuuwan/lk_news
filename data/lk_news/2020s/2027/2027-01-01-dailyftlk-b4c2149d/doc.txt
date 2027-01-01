@@ -1,0 +1,45 @@
+A tax resolution for 2027:  Fix the system behind the tax
+
+Sri Lanka’s tax administration rests on a single piece of software. Registration, return filing, payments, refunds, arrears, audit and enforcement all depend on the Revenue Administration Management Information System, better known as RAMIS. When it works, no one notices. When it fails, the entire tax system fails with it.
+
+2026 gave us several reminders. Yet the debate on tax policy still focuses almost entirely on rates, thresholds and targets, and rarely on the system that has to deliver them. That needs to change. The harder question for 2027 is whether we have the systems and the governance to collect tax well.
+
+The International Monetary Fund’s Revenue Administration Diagnostic, published by the Ministry of Finance in October, is unusually direct on this point. It describes the scheduled expiry of the RAMIS maintenance contract at the end of January 2027 as an immediate business-continuity risk to the Inland Revenue Department.
+
+The concern has been known for some time, which makes it more troubling. The IRD’s own IT Strategic Plan of August 2025 envisaged moving from the current overseas vendor support arrangement to a Sri Lanka-based model before the contract ended. It set out a clear timetable: choose the support model in early 2025, begin procurement by mid-2025, award a contract by the end of 2025, and transition through 2026. According to the IMF, the envisaged transition arrangements had not begun when its mission visited in mid-2026. The report also notes that vendor staff assigned to the IRD were beginning to look for other jobs, which risks draining critical system knowledge, and that source-code and system-access constraints remain unresolved.
+
+The IMF’s assessment is blunt. Given the IRD’s limited in-house capacity, it is not realistic for the department to manage RAMIS on its own over the next three to five years. Its recommendation is equally clear: secure vendor continuity or a credible transition, insist on structured knowledge transfer, resolve access to the source code and systems, build internal capability, and prepare a contingency plan before the contract ends.
+
+At the time of writing, the public has not been told which option has been chosen. If the necessary steps are already underway, that is reassuring. Even so, a brief statement from the Ministry of Finance confirming the continuity arrangements would do much to strengthen taxpayer confidence.
+
+The strain is already visible. In November, the IRD granted a two-week grace period for income tax returns after a surge of first-time filers congested RAMIS in the days before the deadline.
+
+The IMF points to deeper problems. The IRD still lacks a functioning data warehouse. Server capacity is so limited that cleaning up the individual income tax register cannot proceed. Key actions under the 2025–2027 IT plan, including data warehouse procurement, ICT governance arrangements and defining the requirements for the next version of RAMIS, have slipped. Without reliable data, the IRD cannot identify the large numbers of taxpayers who simply do not file, match third-party information or target its audits.
+
+The clearest example of technology shaping policy came in November. The Inland Revenue (Amendment) Act No. 11 of 2026 made a valid Taxpayer Identification Number (TIN) a precondition for eight everyday transactions, including opening a bank account, registering land or a vehicle, renewing a vehicle licence, registering a business and obtaining a credit card. Originally due from 1 April 2026, the requirement was pushed to 1 November 2026. When it took effect, queues formed at IRD offices and the online registration system struggled to cope. Within days, the requirement for new bank accounts and vehicle licence renewals was relaxed, and on 5 November the IRD deferred the entire requirement to 1 April 2027.
+
+The policy goal was sound. Linking the TIN to property, vehicles and financial accounts is how modern tax administrations broaden the base. But when the system cannot deliver a policy, what the public sees is an announcement followed by a reversal. The IMF makes this point when it says that tax measures should be tested against administrative readiness, including systems, data and taxpayer communication, before they are introduced. Each reversal also makes the next announcement harder to believe.
+
+As the tax net widens, the Inland Revenue Department is building one of the most sensitive databases in the country. Through TIN-linked transactions, withholding returns, third-party reporting and e-invoicing, the State is gathering information on our income, bank accounts, land, vehicles, shareholdings and business dealings. The Budget 2026 e-invoicing program already connects business ERP systems directly to RAMIS through a web interface, transmitting invoice data in real time.
+
+This concentration of data is necessary for good tax administration, but it also makes the IRD an obvious target. We have already seen Government institutions, including the Ministry of Finance, fall victim to cyberattacks this year. The point in mentioning them is to learn from them. If established Government systems can be compromised, it is fair to ask how well a decade-old tax platform is protected while its support arrangements are in transition and local capacity is still being built.
+
+The legal safety net is still being built. Key parts of the Personal Data Protection Act, including the core obligations on organisations that process personal data, come into operation only on 1 January 2027. Other parts, including data subject rights and penalties, await further gazette orders. The Data Protection Authority has asked public institutions, which includes the IRD, to appoint data protection officers and put management programs in place. A Cyber Security Act that would give the national cyber authority binding powers over critical information systems is still in its final drafting stages after several attempts since 2019, and may be enacted in 2027.
+
+In other words, the State has expanded its collection of personal and financial data faster than it has built the legal and technical framework to protect it. The IMF itself recommends that cybersecurity and business-continuity safeguards be written into every major revenue digital project, and that digital risks be treated as core reform risks. Taxpayers deserve to know whether that is happening.
+
+Several questions deserve public answers. Has RAMIS undergone an independent security assessment, and will it be designated as critical national information infrastructure? Who can access taxpayers’ bank, property and income data, and are those access logs monitored? What happens, and who is told, if taxpayer data is breached? How are credentials protected when intermediaries are filing on taxpayers’ behalf? And what is the recovery plan if the system fails during a filing deadline?
+
+First, confirm continuity and publish a road map. The Ministry of Finance should confirm the RAMIS support arrangement from February 2027, including knowledge transfer, source-code access and a contingency plan. Taxpayers and businesses need to know whether RAMIS will be upgraded or replaced, on what timetable, and how data warehouse and server investments fit in. Hence a road map should be published
+
+Secondly, make readiness a test for every policy. No measure that depends on the system, such as TIN linkage, lower VAT thresholds or e-invoicing, should take effect until the IRD can show it is ready to deliver it.
+
+Next, treat tax data as critical infrastructure. Commission independent security audits, enforce strong authentication and access controls, monitor privileged access, and adopt a clear breach-notification protocol in line with the
+
+Fourth, is to  build in-house capability. No institution can safely depend on outside vendors for its core system indefinitely. The IRD needs a permanent team that owns RAMIS and is accountable for its data and security.
+
+Sri Lanka has asked its citizens to pay more tax, register more widely and share more information with the State. Most have complied. In return, they are entitled to a system that works on deadline day and rules that stay in place once announced. They should also be able to trust that their financial information is safe.
+
+Revenue targets will be met or missed each year. Trust, once lost through a system failure or a data breach, takes far longer to rebuild. That is why 2027 matters. Within its first month, the RAMIS maintenance contract runs out. By April, the TIN requirement is due to return. During the year, Parliament may finally enact a Cyber Security Act. Each is a chance to show that policy and the system behind it can move together. If the new year calls for one resolution in tax administration, it should be to get the system ready before making the decision, and then to stand by it. Before the State asks for more of our data, it must show that it can run, and protect, the system that holds it.
+
+(The views expressed in this article are those of the author in her personal capacity)
