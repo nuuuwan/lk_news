@@ -163852,5 +163852,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798797922.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-734333ca",
+    "num": "dailymirrorlk-734333ca",
+    "date_str": "2027-01-01",
+    "description": "Yields hold steady as the year draws to a close",
+    "url_metadata": "https://www.dailymirror.lk/business/Yields-hold-steady-as-the-year-draws-to-a-close/215-358529",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798798745.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-ec6ac9b9",
+    "num": "dailymirrorlk-ec6ac9b9",
+    "date_str": "2027-01-01",
+    "description": "Year 2026 ends in green",
+    "url_metadata": "https://www.dailymirror.lk/business/Year-2026-ends-in-green/215-358531",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798798987.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-b6724d19",
+    "num": "dailymirrorlk-b6724d19",
+    "date_str": "2027-01-01",
+    "description": "Former MP Buddhika Pathirana further remanded",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Former-MP-Buddhika-Pathirana-further-remanded/108-358532",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798799711.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-e20bc22c",
+    "num": "dailymirrorlk-e20bc22c",
+    "date_str": "2027-01-01",
+    "description": "Over 90 Sri Lankans arrested in Malaysian Police raid",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Over-90-Sri-Lankans-arrested-in-Malaysian-Police-raid/108-358533",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798800766.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-7cc4ef1d",
+    "num": "dailymirrorlk-7cc4ef1d",
+    "date_str": "2027-01-01",
+    "description": "Sri Lanka Cricket gets new acting CEO",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-gets-new-acting-CEO/108-358534",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798800945.0
   }
 ]

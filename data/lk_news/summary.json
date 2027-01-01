@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2027-01-01 15:51:39",
-  "n_docs": 140840,
+  "time_updated": "2027-01-01 17:53:11",
+  "n_docs": 140845,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140840,
+  "n_docs_with_text": 140845,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2027-01-01",
-  "dataset_size": 2175365880,
+  "dataset_size": 2175575593,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "en",
     "si",
-    "ta"
+    "ta",
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2027-01-01-dailymirrorlk-5c4d3be3",
-    "num": "dailymirrorlk-5c4d3be3",
+    "doc_id": "2027-01-01-dailymirrorlk-7cc4ef1d",
+    "num": "dailymirrorlk-7cc4ef1d",
     "date_str": "2027-01-01",
-    "description": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-    "url_metadata": "https://www.dailymirror.lk/international/Actor-Kiefer-Sutherland-facing-charges-in-alleged-assault-on-Uber-driver/107-358528",
+    "description": "Sri Lanka Cricket gets new acting CEO",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-gets-new-acting-CEO/108-358534",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798797922.0
+    "time_ut": 1798800945.0
   }
 }

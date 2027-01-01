@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--01_15:52:46-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--01_17:53:53-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,840** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2027-01-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,845** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2027-01-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2027-01-01-dailymirrorlk-5c4d3be3",
-    "num": "dailymirrorlk-5c4d3be3",
+    "doc_id": "2027-01-01-dailymirrorlk-7cc4ef1d",
+    "num": "dailymirrorlk-7cc4ef1d",
     "date_str": "2027-01-01",
-    "description": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-    "url_metadata": "https://www.dailymirror.lk/international/Actor-Kiefer-Sutherland-facing-charges-in-alleged-assault-on-Uber-driver/107-358528",
+    "description": "Sri Lanka Cricket gets new acting CEO",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-gets-new-acting-CEO/108-358534",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798797922.0
+    "time_ut": 1798800945.0
 }
 ```
 
@@ -41,6 +41,11 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2027-01-01 | `dailymirrorlk-7cc4ef1d` | Sri Lanka Cricket gets new acting CEO | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-7cc4ef1d)
+- 2027-01-01 | `dailymirrorlk-e20bc22c` | Over 90 Sri Lankans arrested in Malaysian Police raid | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-e20bc22c)
+- 2027-01-01 | `dailymirrorlk-b6724d19` | Former MP Buddhika Pathirana further remanded | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-b6724d19)
+- 2027-01-01 | `dailymirrorlk-ec6ac9b9` | Year 2026 ends in green | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-ec6ac9b9)
+- 2027-01-01 | `dailymirrorlk-734333ca` | Yields hold steady as the year draws to a close | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-734333ca)
 - 2027-01-01 | `dailymirrorlk-5c4d3be3` | Actor Kiefer Sutherland facing charges in alleged assault on Uber driver | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-5c4d3be3)
 - 2027-01-01 | `dailymirrorlk-36cb165a` | New Year, old inflation woes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-36cb165a)
 - 2027-01-01 | `dailymirrorlk-65773d1c` | Making 2027 count | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-65773d1c)
@@ -56,11 +61,6 @@ A collection of lk_news documents.
 - 2027-01-01 | `dailymirrorlk-45e6088e` | SENARO records 272.5% sales growth | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-45e6088e)
 - 2027-01-01 | `dailymirrorlk-0e4a0f85` | ONYX Nutrition launches ElectroFlytes supplement | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-0e4a0f85)
 - 2027-01-01 | `dailymirrorlk-2c6d4bda` | Allianz Lanka brings together industry leaders to navigate an evolving risk landscape | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-2c6d4bda)
-- 2027-01-01 | `dailymirrorlk-e0d69ac4` | Woman arrested at BIA with foreign cigarettes worth Rs. 3.59Mn | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-e0d69ac4)
-- 2027-01-01 | `dailymirrorlk-315551f0` | President pays homage to Sacred Tooth Relic... | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-315551f0)
-- 2027-01-01 | `dailymirrorlk-f6d99f00` | Trump hikes tariffs on cars, auto parts from Canada | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-f6d99f00)
-- 2027-01-01 | `dailymirrorlk-71f2551a` | SLAASMB marks new milestone in digital transformation launching ‘e-Submit’ | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-71f2551a)
-- 2027-01-01 | `dailymirrorlk-a78fd731` | HIPG receives sustainability recognition for Human-Elephant Peace Project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-a78fd731)
 
 ---
 
