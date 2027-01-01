@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2027-01-01 03:51:04",
-  "n_docs": 140733,
+  "time_updated": "2027-01-01 06:05:41",
+  "n_docs": 140737,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140733,
+  "n_docs_with_text": 140737,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2027-01-01",
-  "dataset_size": 2174075297,
+  "dataset_size": 2174086752,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "si",
     "ta",
-    "en",
-    "si"
+    "en"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2027-01-01-virakesarilk-b5c8c826",
-    "num": "virakesarilk-b5c8c826",
+    "doc_id": "2027-01-01-dailyftlk-3434a519",
+    "num": "dailyftlk-3434a519",
     "date_str": "2027-01-01",
-    "description": "\u0baa\u0bc1\u0ba4\u0bcd\u0ba4\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1 \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bbe\u0b9f\u0bcd\u0b9f\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b9f\u0ba9\u0bcd 2027\u0b86\u0bae\u0bcd \u0b86\u0ba3\u0bcd\u0b9f\u0bc1 \u0b89\u0ba4\u0baf\u0bae\u0bcd",
-    "url_metadata": "https://www.virakesari.lk/article/271970",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798744320.0
+    "description": "PM discusses SL\u2019s GSP+ trade concession reapplication with EU Ambassador",
+    "url_metadata": "https://www.ft.lk/news/PM-discusses-SL-s-GSP-trade-concession-reapplication-with-EU-Ambassador/56-802244",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798761806.0
   }
 }

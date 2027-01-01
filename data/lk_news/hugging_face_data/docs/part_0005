@@ -162675,5 +162675,49 @@ _type": "lk_news",
     "lang": "ta",
     "newspaper_id": "virakesarilk",
     "time_ut": 1798744320.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-b091973a",
+    "num": "dailyftlk-b091973a",
+    "date_str": "2027-01-01",
+    "description": "Defence Ministry to facilitate renovation, construction work at National Centre for AI Excellence",
+    "url_metadata": "https://www.ft.lk/news/Defence-Ministry-to-facilitate-renovation-construction-work-at-National-Centre-for-AI-Excellence/56-802241",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798760797.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-e236fc52",
+    "num": "dailyftlk-e236fc52",
+    "date_str": "2027-01-01",
+    "description": "Police top brass detail 2026 toll of online scams, narcotics and road accidents",
+    "url_metadata": "https://www.ft.lk/news/Police-top-brass-detail-2026-toll-of-online-scams-narcotics-and-road-accidents/56-802242",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798760847.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-ca29edcb",
+    "num": "dailyftlk-ca29edcb",
+    "date_str": "2027-01-01",
+    "description": "Treasury wants Ditwah rebuild completed in 2027",
+    "url_metadata": "https://www.ft.lk/news/Treasury-wants-Ditwah-rebuild-completed-in-2027/56-802243",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798761434.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailyftlk-3434a519",
+    "num": "dailyftlk-3434a519",
+    "date_str": "2027-01-01",
+    "description": "PM discusses SL\u2019s GSP+ trade concession reapplication with EU Ambassador",
+    "url_metadata": "https://www.ft.lk/news/PM-discusses-SL-s-GSP-trade-concession-reapplication-with-EU-Ambassador/56-802244",
+    "lang": "en",
+    "newspaper_id": "dailyftlk",
+    "time_ut": 1798761806.0
   }
 ]
