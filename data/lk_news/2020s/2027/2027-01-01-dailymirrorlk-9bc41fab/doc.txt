@@ -1,0 +1,15 @@
+Sri Lanka Dreamin’ 2026 brings industry and talent together to advance AI skills, digital innovation
+
+Sri Lanka Dreamin’ 2026, a Salesforce community conference, brought together over 300+ technology professionals, aspiring developers and industry leaders at the Lotus Tower in Colombo, reflecting the growing strength of Sri Lanka’s Salesforce ecosystem. Organised by the Sri Lankan Salesforce Ohana, the conference featured knowledge-sharing sessions, hands-on learning and industry discussions focused on emerging technologies, particularly AI and digital transformation, helping participants build skills for the future.
+
+nStrengthening the Salesforce community: Kavindra Patel, Head of Trailblazer Event Programs at Salesforce highlighted the power of community and collaboration in the agentic era, reflecting the growth of Sri Lanka’s Salesforce ecosystem from one community group to 14 groups and over 3,000 Trailblazers.
+
+nBuilding future-ready talent: Yudhisther Yadav, Lead, Global Workforce Development Program, South Asia at Salesforce and Tuan Abdeen, Forward Deployed Engineering Lead at Salesforce, highlighted emerging career opportunities in the AIforce era and the importance of continuous learning, certifications and community engagement.
+
+nHands-on learning with AIforce: Led by Satya Sekhar Chegondi, Lead Developer Advocate at Salesforce, the Build and Extend with AIforce workshop enabled participants to connect AI assistants such as Claude with Salesforce and build interactive AI-powered experiences.
+
+nAdvancing AI adoption: Five parallel tracks explored enterprise AI adoption, Agentforce deployment, AI applications in banking, governance, security and enterprise integration.
+
+nCareer development and knowledge sharing: Circle of Success roundtables brought together Salesforce MVPs and community leaders to share career insights, practical experiences and pathways to building AI-ready skills.
+
+Sri Lanka is an important growth market for Salesforce, with leading businesses leveraging its technology to advance digital transformation and strengthen customer engagement. Salesforce continues to deepen its commitment to the country by supporting digital skills and a growing partner ecosystem. With increasing adoption of AI and digital technologies, Sri Lanka presents significant opportunities for businesses to innovate, develop future-ready talent and participate in the global digital economy.

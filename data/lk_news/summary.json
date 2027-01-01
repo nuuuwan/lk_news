@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2027-01-01 13:52:29",
-  "n_docs": 140807,
+  "time_updated": "2027-01-01 15:51:39",
+  "n_docs": 140840,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140807,
+  "n_docs_with_text": 140840,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2027-01-01",
-  "dataset_size": 2174994400,
+  "dataset_size": 2175365880,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
-    "ta",
+    "en",
     "si",
-    "en"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2027-01-01-virakesarilk-96602ea3",
-    "num": "virakesarilk-96602ea3",
+    "doc_id": "2027-01-01-dailymirrorlk-5c4d3be3",
+    "num": "dailymirrorlk-5c4d3be3",
     "date_str": "2027-01-01",
-    "description": "\u0ba8\u0bbe\u0b9f\u0bb3\u0bbe\u0bb5\u0bbf\u0baf \u0bb0\u0bc0\u0ba4\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0b87\u0b9f\u0bae\u0bcd\u0baa\u0bc6\u0bb1\u0bcd\u0bb1  \u0baa\u0bc1\u0ba4\u0bcd\u0ba4\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1\u0b95\u0bcd \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bbe\u0b9f\u0bcd\u0b9f\u0b99\u0bcd\u0b95\u0bb3\u0bcd!",
-    "url_metadata": "https://www.virakesari.lk/article/271991",
-    "lang": "ta",
-    "newspaper_id": "virakesarilk",
-    "time_ut": 1798791480.0
+    "description": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+    "url_metadata": "https://www.dailymirror.lk/international/Actor-Kiefer-Sutherland-facing-charges-in-alleged-assault-on-Uber-driver/107-358528",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798797922.0
   }
 }
