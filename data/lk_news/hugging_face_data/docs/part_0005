@@ -163984,5 +163984,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798812139.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-297d95a4",
+    "num": "dailymirrorlk-297d95a4",
+    "date_str": "2027-01-01",
+    "description": "Pavan Rathnayake to captain Sri Lanka in New Zealand T20I series",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Pavan-Rathnayake-to-captain-Sri-Lanka-in-New-Zealand-T20I-series/108-358549",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798814463.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-3cbf3ef7",
+    "num": "dailymirrorlk-3cbf3ef7",
+    "date_str": "2027-01-01",
+    "description": "Retired High Court Judge Thennakoon assumes duties as CIABOC Commissioner",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Retired-High-Court-Judge-Thennakoon-assumes-duties-as-CIABOC-Commissioner/108-358550",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798815332.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-4f6bdca9",
+    "num": "dailymirrorlk-4f6bdca9",
+    "date_str": "2027-01-01",
+    "description": "Turning 18 in the UK this year? You\u2019ll never be able to buy cigarettes",
+    "url_metadata": "https://www.dailymirror.lk/international/Turning-18-in-the-UK-this-year-Youll-never-be-able-to-buy-cigarettes/107-358551",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798815574.0
   }
 ]

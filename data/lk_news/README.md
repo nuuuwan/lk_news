@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--01_19:52:17-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--01_21:53:18-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,852** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2027-01-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,855** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2027-01-01**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2027-01-01-dailymirrorlk-5ad3aee0",
-    "num": "dailymirrorlk-5ad3aee0",
+    "doc_id": "2027-01-01-dailymirrorlk-4f6bdca9",
+    "num": "dailymirrorlk-4f6bdca9",
     "date_str": "2027-01-01",
-    "description": "Badulla-Mahiyanganaya road closed at Thaldena",
-    "url_metadata": "https://www.dailymirror.lk/breaking-news/Badulla-Mahiyanganaya-road-closed-at-Thaldena/108-358545",
+    "description": "Turning 18 in the UK this year? You\u2019ll never be able to buy cigarettes",
+    "url_metadata": "https://www.dailymirror.lk/international/Turning-18-in-the-UK-this-year-Youll-never-be-able-to-buy-cigarettes/107-358551",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798812139.0
+    "time_ut": 1798815574.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2027-01-01 | `dailymirrorlk-4f6bdca9` | Turning 18 in the UK this year? You’ll never be able to buy cigarettes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-4f6bdca9)
+- 2027-01-01 | `dailymirrorlk-3cbf3ef7` | Retired High Court Judge Thennakoon assumes duties as CIABOC Commissioner | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-3cbf3ef7)
+- 2027-01-01 | `dailymirrorlk-297d95a4` | Pavan Rathnayake to captain Sri Lanka in New Zealand T20I series | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-297d95a4)
 - 2027-01-01 | `dailymirrorlk-5ad3aee0` | Badulla-Mahiyanganaya road closed at Thaldena | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-5ad3aee0)
 - 2027-01-01 | `dailymirrorlk-b6e2ac76` | 125-year-old railway bridge in Colombo to be replaced by Rs. 729 mn project | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-b6e2ac76)
 - 2027-01-01 | `dailymirrorlk-3dff0ce5` | Sri Lanka records all-time high of 2.4 million tourist arrivals in 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-3dff0ce5)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2027-01-01 | `dailymirrorlk-65773d1c` | Making 2027 count | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-65773d1c)
 - 2027-01-01 | `dailymirrorlk-527dd6dd` | Govt. steps in to avert peak-season tourism disruption | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-527dd6dd)
 - 2027-01-01 | `dailymirrorlk-ca532127` | No mandatory offer for Convenience Foods after Rs. 3.98bn stake transfer | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-ca532127)
-- 2027-01-01 | `dailymirrorlk-d068f7bb` | Construction industry sector eyes 2027 turnaround | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-d068f7bb)
-- 2027-01-01 | `dailymirrorlk-a183da3f` | Govt.-funded projects fuel faster construction sector growth in November | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-a183da3f)
-- 2027-01-01 | `dailymirrorlk-4edf8791` | British High Commissioner welcomes government’s anti-narcotics campaign | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-4edf8791)
 
 ---
 
