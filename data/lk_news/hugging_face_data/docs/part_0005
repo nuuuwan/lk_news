@@ -163976,6 +163976,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-76dd6332",
+    "num": "dailymirrorlk-76dd6332",
+    "date_str": "2027-01-01",
+    "description": "I am even ready to clean party office premises at Pelawatte if asked: Ranjan Jayalal",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/I-am-even-ready-to-clean-party-office-premises-at-Pelawatte-if-asked-Ranjan-Jayalal/108-358544",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798811863.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2027-01-01-dailymirrorlk-5ad3aee0",
     "num": "dailymirrorlk-5ad3aee0",
     "date_str": "2027-01-01",
@@ -163984,6 +163995,17 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798812139.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-9a8beea2",
+    "num": "dailymirrorlk-9a8beea2",
+    "date_str": "2027-01-01",
+    "description": "Man paid to impersonate fraud accused remanded",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Man-paid-to-impersonate-fraud-accused-remanded/108-358546",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798812525.0
   },
   {
     "doc_type": "lk_news",
@@ -164215,5 +164237,38 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798862932.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-53d6eabc",
+    "num": "dailymirrorlk-53d6eabc",
+    "date_str": "2027-01-02",
+    "description": "SriLankan Airlines cancels all Middle East flights amid escalating tensions",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-cancels-all-Middle-East-flights-amid-escalating-tensions/108-358559",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798866762.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-1c4b6de0",
+    "num": "dailymirrorlk-1c4b6de0",
+    "date_str": "2027-01-02",
+    "description": "IRGC declares ban on oil tankers docking in Gulf, Gulf of Oman",
+    "url_metadata": "https://www.dailymirror.lk/international/IRGC-declares-ban-on-oil-tankers-docking-in-Gulf-Gulf-of-Oman/107-358561",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798868718.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-a2921f7b",
+    "num": "dailymirrorlk-a2921f7b",
+    "date_str": "2027-01-02",
+    "description": "Sri Lanka suspends Middle East flights for today",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-suspends-Middle-East-flights-for-today/108-358562",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798869556.0
   }
 ]

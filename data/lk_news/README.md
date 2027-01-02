@@ -1,12 +1,12 @@
 # 📄#SriLanka 🇱🇰 News `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--02_09:52:23-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2027--01--02_11:56:29-green)
 
 [https://github.com/nuuuwan/lk_news/tree/data/data/lk_news](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news)
 
 A collection of lk_news documents.
 
-- [**140,873** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2027-01-02**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
+- [**140,878** documents](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news) (**2.2 GB**), from **2021-09-12** to **2027-01-02**, scraped from [https://www.virakesari.lk](https://www.virakesari.lk), [https://www.tamilmirror.lk](https://www.tamilmirror.lk), [https://www.dailymirror.lk](https://www.dailymirror.lk), [http://sinhala.adaderana.lk](http://sinhala.adaderana.lk), [https://www.ada.lk](https://www.ada.lk), [https://www.ft.lk](https://www.ft.lk), [https://www.adaderana.lk](https://www.adaderana.lk), [http://island.lk](http://island.lk), [https://economynext.com](https://economynext.com), [https://www.lankadeepa.lk](https://www.lankadeepa.lk), [https://www.colombotelegraph.com](https://www.colombotelegraph.com), [https://www.bbc.com](https://www.bbc.com), [https://dbsjeyaraj.com](https://dbsjeyaraj.com), [https://www.newsfirst.lk](https://www.newsfirst.lk), [https://english.newsfirst.lk](https://english.newsfirst.lk) & [https://island.lk](https://island.lk)
 
 - In **JSON**, **TXT** & **🤗 Hugging Face**
 
@@ -19,14 +19,14 @@ A collection of lk_news documents.
 ```json
 {
     "doc_type": "lk_news",
-    "doc_id": "2027-01-02-dailymirrorlk-06bdb7e6",
-    "num": "dailymirrorlk-06bdb7e6",
+    "doc_id": "2027-01-02-dailymirrorlk-a2921f7b",
+    "num": "dailymirrorlk-a2921f7b",
     "date_str": "2027-01-02",
-    "description": "\u201870-30 chance\u2019 US strikes on Iran killed Supreme Leader Mojtaba Khamenei, Trump says",
-    "url_metadata": "https://www.dailymirror.lk/international/70-30-chance-US-strikes-on-Iran-killed-Supreme-Leader-Mojtaba-Khamenei-Trump-says/107-358558",
+    "description": "Sri Lanka suspends Middle East flights for today",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-suspends-Middle-East-flights-for-today/108-358562",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798862932.0
+    "time_ut": 1798869556.0
 }
 ```
 
@@ -41,6 +41,9 @@ A collection of lk_news documents.
 
 ## 🆕 20 Latest documents
 
+- 2027-01-02 | `dailymirrorlk-a2921f7b` | Sri Lanka suspends Middle East flights for today | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-02-dailymirrorlk-a2921f7b)
+- 2027-01-02 | `dailymirrorlk-1c4b6de0` | IRGC declares ban on oil tankers docking in Gulf, Gulf of Oman | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-02-dailymirrorlk-1c4b6de0)
+- 2027-01-02 | `dailymirrorlk-53d6eabc` | SriLankan Airlines cancels all Middle East flights amid escalating tensions | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-02-dailymirrorlk-53d6eabc)
 - 2027-01-02 | `dailymirrorlk-06bdb7e6` | ‘70-30 chance’ US strikes on Iran killed Supreme Leader Mojtaba Khamenei, Trump says | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-02-dailymirrorlk-06bdb7e6)
 - 2027-01-02 | `dailymirrorlk-49070892` | Countries across Middle East report missile threats as Iran retaliates after US-Israeli attacks | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-02-dailymirrorlk-49070892)
 - 2027-01-02 | `dailymirrorlk-a14209b6` | Israel, Iran and Syria close airspace after US-Israeli strikes; US raises travel warning | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-02-dailymirrorlk-a14209b6)
@@ -58,9 +61,6 @@ A collection of lk_news documents.
 - 2027-01-01 | `dailyftlk-03005607` | Sri Lanka needs India: This moment must not be lost | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailyftlk-03005607)
 - 2027-01-01 | `dailyftlk-c78f4e7d` | Gems and Jewellery Advisory Committee holds first meeting to support industry growth and export development | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailyftlk-c78f4e7d)
 - 2027-01-01 | `dailyftlk-fac28127` | Three Sinha Industries’ Manjula Ariyakumara named Western Province Best Entrepreneur 2026 | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailyftlk-fac28127)
-- 2027-01-01 | `dailyftlk-e29ce586` | The Maldives is thinking big: Is Sri Lanka missing another historic economic opportunity? | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailyftlk-e29ce586)
-- 2027-01-01 | `dailymirrorlk-4f6bdca9` | Turning 18 in the UK this year? You’ll never be able to buy cigarettes | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-4f6bdca9)
-- 2027-01-01 | `dailymirrorlk-3cbf3ef7` | Retired High Court Judge Thennakoon assumes duties as CIABOC Commissioner | [data](https://github.com/nuuuwan/lk_news/tree/data/data/lk_news/2020s/2027/2027-01-01-dailymirrorlk-3cbf3ef7)
 
 ---
 
