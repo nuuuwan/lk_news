@@ -2,15 +2,15 @@
   "doc_class_label": "lk_news",
   "doc_class_emoji": "\ud83d\udcc4",
   "doc_class_description": "A collection of lk_news documents.",
-  "time_updated": "2027-01-02 13:53:44",
-  "n_docs": 140894,
+  "time_updated": "2027-01-02 15:49:12",
+  "n_docs": 140901,
   "n_docs_with_pdfs": 0,
-  "n_docs_with_text": 140894,
+  "n_docs_with_text": 140901,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2021-09-12",
   "date_str_max": "2027-01-02",
-  "dataset_size": 2176121204,
+  "dataset_size": 2176265737,
   "url_source_list": [
     "https://www.virakesari.lk",
     "https://www.tamilmirror.lk",
@@ -32,19 +32,19 @@
   "url_data": "https://github.com/nuuuwan/lk_news/tree/data/data/lk_news",
   "url_chart": "https://raw.githubusercontent.com/nuuuwan/lk_news/refs/heads/data/data/lk_news/docs_by_month_and_lang.png",
   "langs": [
+    "si",
     "en",
-    "ta",
-    "si"
+    "ta"
   ],
   "latest_doc_d": {
     "doc_type": "lk_news",
-    "doc_id": "2027-01-02-dailymirrorlk-9409f3b1",
-    "num": "dailymirrorlk-9409f3b1",
+    "doc_id": "2027-01-02-dailymirrorlk-fc3c536f",
+    "num": "dailymirrorlk-fc3c536f",
     "date_str": "2027-01-02",
-    "description": "Sri Lanka ends 2026 with record tourist arrivals",
-    "url_metadata": "https://www.dailymirror.lk/business/Sri-Lanka-ends-2026-with-record-tourist-arrivals/215-358584",
+    "description": "Trump posts map of strikes on 159 sites across 27 Iranian provinces",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Trump-posts-map-of-strikes-on-159-sites-across-27-Iranian-provinces/108-358599",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
-    "time_ut": 1798876112.0
+    "time_ut": 1798884247.0
   }
 }

@@ -164020,6 +164020,17 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2027-01-01-dailymirrorlk-07660eeb",
+    "num": "dailymirrorlk-07660eeb",
+    "date_str": "2027-01-01",
+    "description": "Sri Lanka\u2019s national disability policy dates back to 2003",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankas-national-disability-policy-dates-back-to-2003/108-358548",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798813140.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2027-01-01-dailymirrorlk-297d95a4",
     "num": "dailymirrorlk-297d95a4",
     "date_str": "2027-01-01",
@@ -164372,6 +164383,28 @@ _type": "lk_news",
   },
   {
     "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-c138ecd2",
+    "num": "dailymirrorlk-c138ecd2",
+    "date_str": "2027-01-02",
+    "description": "Christell first to launch DUTEXOME hair restoration therapy in Sri Lanka",
+    "url_metadata": "https://www.dailymirror.lk/business/Christell-first-to-launch-DUTEXOME-hair-restoration-therapy-in-Sri-Lanka/215-358576",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798874847.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-5ff7df5f",
+    "num": "dailymirrorlk-5ff7df5f",
+    "date_str": "2027-01-02",
+    "description": "Pearl Bay announces 75 winners of World Children\u2019s Day Competition",
+    "url_metadata": "https://www.dailymirror.lk/business/Pearl-Bay-announces-75-winners-of-World-Childrens-Day-Competition/215-358577",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798875148.0
+  },
+  {
+    "doc_type": "lk_news",
     "doc_id": "2027-01-02-dailymirrorlk-381f4926",
     "num": "dailymirrorlk-381f4926",
     "date_str": "2027-01-02",
@@ -164446,5 +164479,49 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798876112.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-68ba740d",
+    "num": "dailymirrorlk-68ba740d",
+    "date_str": "2027-01-02",
+    "description": "Sri Lankans in Bahrain urged to stay alert due to regional tensions",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Sri-Lankans-in-Bahrain-urged-to-stay-alert-due-to-regional-tensions/108-358591",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798878322.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-538920fa",
+    "num": "dailymirrorlk-538920fa",
+    "date_str": "2027-01-02",
+    "description": "Iran\u2019s ex-foreign minister Ali Bagheri Kani killed in new US-Israeli strikes",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Irans-ex-foreign-minister-Ali-Bagheri-Kani-killed-in-new-US-Israeli-strikes/108-358597",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798879765.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-4ac1441b",
+    "num": "dailymirrorlk-4ac1441b",
+    "date_str": "2027-01-02",
+    "description": "Karalahinge Chandrasena appointed new Kaduwela Mayor",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Karalahinge-Chandrasena-appointed-new-Kaduwela-Mayor/108-358598",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798883743.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-fc3c536f",
+    "num": "dailymirrorlk-fc3c536f",
+    "date_str": "2027-01-02",
+    "description": "Trump posts map of strikes on 159 sites across 27 Iranian provinces",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Trump-posts-map-of-strikes-on-159-sites-across-27-Iranian-provinces/108-358599",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798884247.0
   }
 ]
