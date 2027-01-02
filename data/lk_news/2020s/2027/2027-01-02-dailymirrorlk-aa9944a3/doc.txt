@@ -1,0 +1,39 @@
+Govt.’s Rs.626mn digital platform gets policy brief with no mention of AI
+
+Cabinet approved platform with AI tools but GovTech’s brief to consultants is silent on them
+
+Researcher flags gaps in security testing, legal review and public consultation
+
+Sri Lanka has begun the search for consultants to draft the rules for a Rs.626 million digital platform that will eventually connect the entire public sector workforce but their brief makes no reference to artificial intelligence (AI), although the Cabinet had approved the platform with the AI tools built in, the official documents revealed.
+
+GovTech Sri Lanka issued the terms of reference on December 31, seeking a consultancy firm to develop the National Digital Communication Policy, together with a security master plan, a business continuity plan and a training programme for the public officers.  The assignment will be financed by the World Bank and the interested firms have until January 18 to come forward.
+
+President Anura Kumara Dissanayake, in his capacity as Digital Economy Minister, secured the Cabinet clearance for the platform in March last year, under a proposal that included AI tools and set 2026 as the year of implementation.
+
+The ministry’s guidelines to the public sector, issued in April, also pointed the officials to AI tools for transcribing and summarising the meetings. However, neither the 12-page terms of reference nor the accompanying notice calling for expressions of interest makes any mention of the technology.
+
+The policy gap comes at a time when the state spending on digitalisation is set to rise sharply. Budget 2027 has set aside Rs.9.49 billion for digital government transformation, which is about 13.5 times the revised Rs.702 million for 2026.
+
+Senior researcher Dr. Sanjana Hattotuwa, who met the public servants from all 25 districts last year, pointed out that those using AI did so through free or personal accounts, which were sometimes paid for with their own credit cards, as the procurement rules made the alternatives close to impossible. He warned that the citizens’ data was being carried into these accounts as a result.
+
+“A communications policy that ignores how the officials already work will be out of date the day the Cabinet approves it,” Dr. Hattotuwa noted in a LinkedIn post, although he described the intent of the initiative as sound and long overdue.
+
+GovTech’s document acknowledges that the public officers currently rely on personal messaging and email accounts for official business and that this has delayed decision-making, increased security vulnerabilities and left the official correspondence without legal auditability.
+
+Meanwhile, Dr. Hattotuwa also raised concerns over the security assessment, which will be carried out only at a policy and process level and excludes vulnerability assessments and penetration testing.
+
+In October, he identified 80 websites of state institutions that were running vulnerable software, of which 61 were on versions that no longer receive security fixes.
+
+He alerted GovTech and Sri Lanka CERT that month to separate the weaknesses in the systems linked to Lanka Electricity Company, the Police and Health Ministry and found them still exposed when he checked again in November.
+
+The consultants have been asked to review the laws including the Electronic Transactions Act and Personal Data Protection Act, the core provisions of which came into operation on January 1.
+
+However, the terms of reference do not name the Right to Information Act or laws and bills that, according to Dr. Hattotuwa, enable the interception and decryption of communications. He argued that the document fails to ask who would be able to read, search, keep or delete what the officials write.
+
+The Auditor General’s Department and Attorney General’s Department have been named for consultation but the Data Protection Authority, Right to Information Commission and Sri Lanka CERT are not mentioned. Although the consultants are required to hold validation workshops with key stakeholders, there is no requirement to publish the draft policy for public comment.
+
+GovTech plans to run a pilot covering 7,000 users in parallel with the consultancy, before the platform is extended to the wider public sector. However, the policy and security requirements must be approved before the full pilot can progress. As the Cabinet-ready policy is due only in the fifth or sixth month of the 12-month contract, it is unlikely to be ready before the second half of this year.
+
+The Government Digital Marketplace, through which approved solutions for the platform are to be procured, is also yet to be built. GovTech is still accepting bids to design and develop the marketplace, with the tender open until January 21.
+
+Dr. Hattotuwa stressed that the gaps could be addressed at very little cost before a contract is signed and cautioned that it would be much harder to do so once the Cabinet approval has been granted.
