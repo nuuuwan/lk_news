@@ -164138,5 +164138,27 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailyftlk",
     "time_ut": 1798827585.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-2e3b070c",
+    "num": "dailymirrorlk-2e3b070c",
+    "date_str": "2027-01-02",
+    "description": "US, Israel launch major attack on Iran; Tehran fires missiles at Israel",
+    "url_metadata": "https://www.dailymirror.lk/international/US-Israel-launch-major-attack-on-Iran-Tehran-fires-missiles-at-Israel/107-358552",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798854303.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-b77dafc2",
+    "num": "dailymirrorlk-b77dafc2",
+    "date_str": "2027-01-02",
+    "description": "Two suspects arrested over Kohuwala shooting",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/Two-suspects-arrested-over-Kohuwala-shooting/108-358553",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798854510.0
   }
 ]
