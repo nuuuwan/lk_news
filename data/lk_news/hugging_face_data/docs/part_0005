@@ -164160,5 +164160,60 @@ _type": "lk_news",
     "lang": "en",
     "newspaper_id": "dailymirrorlk",
     "time_ut": 1798854510.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-455f969a",
+    "num": "dailymirrorlk-455f969a",
+    "date_str": "2027-01-02",
+    "description": "Iran confirms former chief nuclear negotiator Saeed Jalili killed in US-Israeli strikes",
+    "url_metadata": "https://www.dailymirror.lk/international/Iran-confirms-former-chief-nuclear-negotiator-Saeed-Jalili-killed-in-US-Israeli-strikes/107-358554",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798859461.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-fe47cb3c",
+    "num": "dailymirrorlk-fe47cb3c",
+    "date_str": "2027-01-02",
+    "description": "CBSL introduces new USD/LKR Spot Reference Exchange Rate",
+    "url_metadata": "https://www.dailymirror.lk/breaking-news/CBSL-introduces-new-USDLKR-Spot-Reference-Exchange-Rate/108-358555",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798860005.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-a14209b6",
+    "num": "dailymirrorlk-a14209b6",
+    "date_str": "2027-01-02",
+    "description": "Israel, Iran and Syria close airspace after US-Israeli strikes; US raises travel warning",
+    "url_metadata": "https://www.dailymirror.lk/international/Israel-Iran-and-Syria-close-airspace-after-US-Israeli-strikes-US-raises-travel-warning/107-358556",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798860858.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-49070892",
+    "num": "dailymirrorlk-49070892",
+    "date_str": "2027-01-02",
+    "description": "Countries across Middle East report missile threats as Iran retaliates after US-Israeli attacks",
+    "url_metadata": "https://www.dailymirror.lk/international/Countries-across-Middle-East-report-missile-threats-as-Iran-retaliates-after-US-Israeli-attacks/107-358557",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798862310.0
+  },
+  {
+    "doc_type": "lk_news",
+    "doc_id": "2027-01-02-dailymirrorlk-06bdb7e6",
+    "num": "dailymirrorlk-06bdb7e6",
+    "date_str": "2027-01-02",
+    "description": "\u201870-30 chance\u2019 US strikes on Iran killed Supreme Leader Mojtaba Khamenei, Trump says",
+    "url_metadata": "https://www.dailymirror.lk/international/70-30-chance-US-strikes-on-Iran-killed-Supreme-Leader-Mojtaba-Khamenei-Trump-says/107-358558",
+    "lang": "en",
+    "newspaper_id": "dailymirrorlk",
+    "time_ut": 1798862932.0
   }
 ]
